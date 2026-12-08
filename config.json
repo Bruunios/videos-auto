@@ -1,0 +1,29 @@
+{
+  "buffer_organization_id": "6b1755cd729451c1a87c434a",
+  "horario_postagem": "12:00",
+  "fuso": "America/Sao_Paulo",
+  "duracao_max_s": 150,
+  "canais": {
+    "filmes": {
+      "nome": "Filme em Minutos",
+      "buffer_channel_id": "6b175a9f5ead0a865d5024b5",
+      "youtube_category_id": "1",
+      "hashtags": "#shorts #filmes #resumodefilme #cinema",
+      "estilo": "Resumo de filme com spoiler, gancho em forma de pergunta, fecha com pergunta ao público."
+    },
+    "curiosidades": {
+      "nome": "ImaginaSó",
+      "buffer_channel_id": "6b175abc5ead0a865d50260d",
+      "youtube_category_id": "27",
+      "hashtags": "#shorts #curiosidades #ese #vocesabia",
+      "estilo": "Temas 'E se...' e histórias reais curiosas; escalada de consequências e reviravolta no final."
+    },
+    "anime": {
+      "nome": "Studio Anime Flash",
+      "buffer_channel_id": "6b175ad45ead0a865d502735",
+      "youtube_category_id": "1",
+      "hashtags": "#shorts #anime #resumodeanime #otaku",
+      "estilo": "Resumo de anime; personagens SEMPRE com visual original nosso, nunca cópia do design do anime."
+    }
+  }
+}

@@ -1,0 +1,620 @@
+"""Personagens chibi em vetor (SVG), parametrizados por tipo e expressão.
+Cada personagem cabe numa caixa 300x520, origem no canto superior esquerdo."""
+
+OL = "#2a2230"   # contorno
+SW = 6           # espessura do contorno
+
+CHARS = {
+    "desmond": dict(skin="#f2c6a0", hair="#7a4a2a", hair_style="spiky", shirt="#6f7f45",
+                    shirt2="#5c6a38", pants="#5c6a38", shoes="#4a3324", armband=True,
+                    helmet=False, cap=None, age="adult", label="Desmond"),
+    "desmond_helmet": dict(skin="#f2c6a0", hair="#7a4a2a", hair_style="spiky", shirt="#6f7f45",
+                    shirt2="#5c6a38", pants="#5c6a38", shoes="#4a3324", armband=True,
+                    helmet=True, cap=None, age="adult", label="Desmond (combate)"),
+    "desmond_kid": dict(skin="#f2c6a0", hair="#7a4a2a", hair_style="spiky", shirt="#e9d9a8",
+                    shirt2="#cdbb85", pants="#5b6f8f", shoes="#4a3324", armband=False,
+                    helmet=False, cap=None, age="kid", label="Desmond criança"),
+    "hal": dict(skin="#f2c6a0", hair="#c08a4a", hair_style="side", shirt="#c0504d",
+                    shirt2="#9e3e3c", pants="#5b6f8f", shoes="#4a3324", armband=False,
+                    helmet=False, cap=None, age="kid", label="Hal (irmão)"),
+    "dorothy": dict(skin="#f5cfae", hair="#3d2a22", hair_style="bun", shirt="#ffffff",
+                    shirt2="#dfe7ee", pants=None, dress="#8fb6d6", shoes="#ffffff", armband=False,
+                    helmet=False, cap="nurse", age="adult", label="Dorothy"),
+    "pai": dict(skin="#e8b896", hair="#8a8078", hair_style="messy", shirt="#9a7d55",
+                    shirt2="#7f6644", pants="#7f6644", shoes="#3b2a20", armband=False,
+                    helmet=False, cap=None, age="old", stubble=True, label="Tom (pai)"),
+    "sargento": dict(skin="#e0aa86", hair="#3a2a20", hair_style="short", shirt="#7b8650",
+                    shirt2="#636d3f", pants="#636d3f", shoes="#2e221a", armband=False,
+                    helmet=False, cap="drill", age="adult", label="Sargento"),
+    "desmond_civil": dict(skin="#f2c6a0", hair="#7a4a2a", hair_style="spiky", shirt="#5d8fc4",
+                    shirt2="#4a77a8", pants="#6b5a48", shoes="#4a3324", armband=False,
+                    helmet=False, cap=None, age="adult", label="Desmond"),
+    "soldado": dict(skin="#f0c09a", hair="#4a3020", hair_style="short", shirt="#6f7f45",
+                    shirt2="#5c6a38", pants="#5c6a38", shoes="#3b2a20", armband=False,
+                    helmet=True, helmet_cross=False, cap=None, age="adult", label="Soldado"),
+    "soldado2": dict(skin="#b97a55", hair="#2a1a12", hair_style="short", shirt="#6f7f45",
+                    shirt2="#5c6a38", pants="#5c6a38", shoes="#3b2a20", armband=False,
+                    helmet=True, helmet_cross=False, cap=None, age="adult", label="Soldado"),
+    "soldado3": dict(skin="#e8b48c", hair="#c89a5a", hair_style="short", shirt="#6f7f45",
+                    shirt2="#5c6a38", pants="#5c6a38", shoes="#3b2a20", armband=False,
+                    helmet=True, helmet_cross=False, cap=None, age="adult", label="Soldado"),
+    "general": dict(skin="#e8b896", hair="#d8d2cc", hair_style="short", shirt="#8a7650",
+                    shirt2="#6f5e3e", pants="#6f5e3e", shoes="#2e221a", armband=False,
+                    helmet=False, cap="officer", age="old", medal=True, label="Comandante"),
+    "juiz": dict(skin="#e8b896", hair="#bdb6ae", hair_style="short", shirt="#7b8650",
+                    shirt2="#636d3f", pants="#636d3f", shoes="#2e221a", armband=False,
+                    helmet=False, cap="officer", age="old", label="Oficial"),
+    "presidente": dict(skin="#efc3a0", hair="#cfc8c0", hair_style="short", shirt="#2f3446",
+                    shirt2="#23283a", pants="#2f3446", shoes="#1e1e24", armband=False,
+                    helmet=False, cap=None, age="old", glasses=True, tie=True, label="Presidente"),
+    "menino": dict(skin="#f2c6a0", hair="#5a3420", hair_style="spiky", shirt="#f08a3c", shirt2="#d0702a",
+                    pants="#4a6a9a", shoes="#3b2a20", armband=False, helmet=False, cap=None, age="kid", label="Menino"),
+    "menina": dict(skin="#c98a62", hair="#2a1a12", hair_style="bun", shirt="#7fc4a8", shirt2="#5fa488",
+                    pants="#6a4a8a", shoes="#3b2a20", armband=False, helmet=False, cap=None, age="kid", label="Menina"),
+    "mae": dict(skin="#f0c2a0", hair="#4a2a1a", hair_style="bun", shirt="#a98ad0", shirt2="#8a6ab0",
+                    pants="#3f4f7a", shoes="#3b2a20", armband=False, helmet=False, cap=None, age="adult", label="Mãe"),
+    "homem": dict(skin="#b97a55", hair="#1e1410", hair_style="short", shirt="#5d8fc4", shirt2="#4a77a8",
+                    pants="#3a3a48", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="adult", tie=True, label="Homem"),
+    "vovo": dict(skin="#efc6a8", hair="#e0dcd6", hair_style="bun", shirt="#d0607a", shirt2="#b04a62",
+                    pants="#5a4a6a", shoes="#3b2a20", armband=False, helmet=False, cap=None, age="old", glasses=True, label="Vovó"),
+    "menino_frio": dict(skin="#f2c6a0", hair="#5a3420", hair_style="short", shirt="#d24a3c", shirt2="#b03a2e",
+                    pants="#3a4a6a", shoes="#3b2a20", armband=False, helmet=False, cap="beanie", scarf=True, age="kid", label="Menino (frio)"),
+    "mae_frio": dict(skin="#f0c2a0", hair="#4a2a1a", hair_style="short", shirt="#4a7a9a", shirt2="#3a6a8a",
+                    pants="#3f4f7a", shoes="#3b2a20", armband=False, helmet=False, cap="beanie", scarf=True, age="adult", label="Mãe (frio)"),
+    "menina_frio": dict(skin="#c98a62", hair="#2a1a12", hair_style="short", shirt="#e0a03a", shirt2="#c0862a",
+                    pants="#6a4a8a", shoes="#3b2a20", armband=False, helmet=False, cap="beanie", scarf=True, age="kid", label="Menina (frio)"),
+    "satoru": dict(skin="#f2c6a0", hair="#4a3426", hair_style="spiky", shirt="#7a8494", shirt2="#636c7a",
+                    pants="#3a3f52", shoes="#2a2230", armband=False, helmet=False, cap=None, age="adult", label="Satoru"),
+    "satoru_pizza": dict(skin="#f2c6a0", hair="#4a3426", hair_style="spiky", shirt="#e06a3a", shirt2="#c0542a",
+                    pants="#3a3f52", shoes="#2a2230", armband=False, helmet=False, cap=None, age="adult", label="Satoru"),
+    "satoru_kid": dict(skin="#f2c6a0", hair="#4a3426", hair_style="spiky", shirt="#4a78b8", shirt2="#3a62a0",
+                    pants="#3a3f52", shoes="#2a2230", armband=False, helmet=False, cap=None, scarf=True, age="kid", label="Satoru criança"),
+    "satoru_hosp": dict(skin="#efc8aa", hair="#4a3426", hair_style="messy", shirt="#cfe0ea", shirt2="#b0c8d8",
+                    pants="#cfe0ea", shoes="#e8e8e8", armband=False, helmet=False, cap=None, age="adult", label="Satoru (hospital)"),
+    "sachiko": dict(skin="#f0c2a0", hair="#5a3a2a", hair_style="bun", shirt="#d8a03a", shirt2="#b8862a",
+                    pants="#4a4a62", shoes="#3b2a20", armband=False, helmet=False, cap=None, age="adult", label="Sachiko"),
+    "sachiko_old": dict(skin="#efc6a8", hair="#a8a29a", hair_style="bun", shirt="#d8a03a", shirt2="#b8862a",
+                    pants="#4a4a62", shoes="#3b2a20", armband=False, helmet=False, cap=None, age="old", label="Sachiko"),
+    "kayo": dict(skin="#f5d0b4", hair="#6a4430", hair_style="bun", shirt="#3a9a8a", shirt2="#2e7e70",
+                    pants="#5a4a6a", shoes="#3b2a20", armband=False, helmet=False, cap=None, scarf=True, age="kid", label="Kayo"),
+    "kayo_adult": dict(skin="#f5d0b4", hair="#6a4430", hair_style="bun", shirt="#9ad0c0", shirt2="#7ab8a8",
+                    pants="#5a4a6a", shoes="#3b2a20", armband=False, helmet=False, cap=None, age="adult", label="Kayo adulta"),
+    "hiromi": dict(skin="#f0c09a", hair="#2a1a12", hair_style="side", shirt="#8a6ab0", shirt2="#6e5294",
+                    pants="#3a3a48", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="adult", label="Hiromi"),
+    "airi": dict(skin="#f5cfae", hair="#a0502a", hair_style="side", shirt="#e06a3a", shirt2="#c0542a",
+                    pants="#3a3f52", shoes="#2a2230", armband=False, helmet=False, cap=None, age="adult", label="Airi"),
+    "yashiro": dict(skin="#efc3a0", hair="#2e2620", hair_style="short", shirt="#8a6a48", shirt2="#6e5436",
+                    pants="#4a4038", shoes="#2a2230", armband=False, helmet=False, cap=None, age="adult", glasses=True, tie=True, label="Yashiro"),
+    "yashiro_pol": dict(skin="#efc3a0", hair="#5a5450", hair_style="short", shirt="#2f3446", shirt2="#23283a",
+                    pants="#2f3446", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="old", glasses=True, tie=True, label="Político"),
+    "amigo1": dict(skin="#f2c6a0", hair="#1e1410", hair_style="short", shirt="#c0504d", shirt2="#9e3e3c",
+                    pants="#3a4a6a", shoes="#3b2a20", armband=False, helmet=False, cap=None, scarf=True, age="kid", label="Amigo"),
+    "amigo2": dict(skin="#c98a62", hair="#2a1a12", hair_style="spiky", shirt="#e0a03a", shirt2="#c0862a",
+                    pants="#3a4a6a", shoes="#3b2a20", armband=False, helmet=False, cap="beanie", age="kid", label="Amigo"),
+    "amigo3": dict(skin="#f0c09a", hair="#2a1a12", hair_style="side", shirt="#8a6ab0", shirt2="#6e5294",
+                    pants="#3a4a6a", shoes="#3b2a20", armband=False, helmet=False, cap=None, age="kid", label="Amigo"),
+    "policial": dict(skin="#e0aa86", hair="#2a1a12", hair_style="short", shirt="#2c4a7a", shirt2="#22385e",
+                    pants="#22385e", shoes="#1e1e24", armband=False, helmet=False, cap="police", age="adult", label="Policial"),
+    "silhueta": dict(skin="#14121e", hair="#14121e", hair_style="short", shirt="#14121e", shirt2="#14121e",
+                    pants="#14121e", shoes="#14121e", armband=False, helmet=False, cap=None, age="adult", label="?"),
+    "goreng": dict(skin="#efc3a0", hair="#3a2a20", hair_style="messy", shirt="#a8a090", shirt2="#8a8474",
+                    pants="#8a8474", shoes="#4a4440", armband=False, helmet=False, cap=None, age="adult", stubble=True, label="Goreng"),
+    "trimagasi": dict(skin="#e8b896", hair="#c8c2ba", hair_style="short", shirt="#a8a090", shirt2="#8a8474",
+                    pants="#8a8474", shoes="#4a4440", armband=False, helmet=False, cap=None, age="old", stubble=True, label="Trimagasi"),
+    "miharu": dict(skin="#f2cfb0", hair="#1e1610", hair_style="bun", shirt="#9a9488", shirt2="#7e786c",
+                    pants="#7e786c", shoes="#4a4440", armband=False, helmet=False, cap=None, age="adult", label="Miharu"),
+    "imoguiri": dict(skin="#efc6a8", hair="#9a948e", hair_style="short", shirt="#b0a898", shirt2="#948c7c",
+                    pants="#948c7c", shoes="#4a4440", armband=False, helmet=False, cap=None, age="old", glasses=True, label="Imoguiri"),
+    "baharat": dict(skin="#8a5a3c", hair="#140e0a", hair_style="short", shirt="#a8a090", shirt2="#8a8474",
+                    pants="#8a8474", shoes="#4a4440", armband=False, helmet=False, cap=None, age="adult", label="Baharat"),
+    "menina_poco": dict(skin="#f2cfb0", hair="#1e1610", hair_style="side", shirt="#b8b0a0", shirt2="#9a9284",
+                    pants="#9a9284", shoes="#4a4440", armband=False, helmet=False, cap=None, age="kid", label="Menina"),
+    "chef": dict(skin="#efc3a0", hair="#3a2a20", hair_style="short", shirt="#f8f8f4", shirt2="#dcdcd4",
+                    pants="#2a2a30", shoes="#1e1e24", armband=False, helmet=False, cap="chef", age="adult", label="Chef"),
+    "medico": dict(skin="#e8b896", hair="#3a2a20", hair_style="short", shirt="#f0f6f6", shirt2="#d0dede",
+                    pants="#4a8a9a", shoes="#e8e8e8", armband=False, helmet=False, cap=None, age="adult", glasses=True, label="Médico"),
+    "heroina": dict(skin="#f5d0b4", hair="#4a2a1e", hair_style="bun", shirt="#6ab07a", shirt2="#4e9060",
+                    pants="#3f4f7a", shoes="#5a3a26", armband=False, helmet=False, cap=None, age="kid", label="Emma"),
+    "genio": dict(skin="#f2c6a0", hair="#a07a4a", hair_style="spiky", shirt="#5d8fc4", shirt2="#4a77a8",
+                    pants="#3f4f7a", shoes="#5a3a26", armband=False, helmet=False, cap=None, age="kid", label="Norman"),
+    "espiao": dict(skin="#e8b896", hair="#2a1e1a", hair_style="side", shirt="#d8a03a", shirt2="#b8862a",
+                    pants="#3f4f7a", shoes="#5a3a26", armband=False, helmet=False, cap=None, age="kid", label="Ray"),
+    "cuidadora": dict(skin="#f0c2a0", hair="#7a4a3a", hair_style="bun", shirt="#5a6a8a", shirt2="#4a5a78",
+                    pants=None, dress="#5a6a8a", shoes="#2a2230", armband=False, helmet=False, cap=None, age="adult", label="Mamãe"),
+    "pequena": dict(skin="#f2cfb0", hair="#c08a4a", hair_style="bun", shirt="#e58aa0", shirt2="#c86e84",
+                    pants="#6a4a8a", shoes="#5a3a26", armband=False, helmet=False, cap=None, age="kid", label="Conny"),
+    "crianca1": dict(skin="#c98a62", hair="#1e1410", hair_style="spiky", shirt="#e0703a", shirt2="#c0582a",
+                    pants="#3f4f7a", shoes="#5a3a26", armband=False, helmet=False, cap=None, age="kid", label="Criança"),
+    "crianca2": dict(skin="#f2c6a0", hair="#3a2a20", hair_style="side", shirt="#9a7ad0", shirt2="#7e60b0",
+                    pants="#3f4f7a", shoes="#5a3a26", armband=False, helmet=False, cap=None, age="kid", label="Criança"),
+    "pai_fam": dict(skin="#e8b896", hair="#5a3a26", hair_style="short", shirt="#a8503a", shirt2="#8a3e2c",
+                    pants="#4a5a6a", shoes="#5a4030", armband=False, helmet=False, cap=None, age="adult", stubble=True, label="Pai"),
+    "mae_fam": dict(skin="#f0c8a8", hair="#6a4a30", hair_style="bun", shirt="#7a9aaa", shirt2="#5e7e8e",
+                    pants=None, dress="#7a9aaa", shoes="#5a4030", armband=False, helmet=False, cap=None, age="adult", label="Mãe"),
+    "regan": dict(skin="#f5d0b4", hair="#c8a060", hair_style="side", shirt="#d8a83a", shirt2="#b88a2a",
+                    pants="#4a5a6a", shoes="#5a4030", armband=False, helmet=False, cap=None, age="kid", label="Regan"),
+    "marcus": dict(skin="#f2c6a0", hair="#4a3020", hair_style="spiky", shirt="#5a8a6a", shirt2="#46705a",
+                    pants="#4a5a6a", shoes="#5a4030", armband=False, helmet=False, cap=None, age="kid", label="Marcus"),
+    "caçula": dict(skin="#f5d0b4", hair="#8a6040", hair_style="messy", shirt="#6aa0d8", shirt2="#4e84bc",
+                    pants="#4a5a6a", shoes="#5a4030", armband=False, helmet=False, cap=None, age="kid", label="Caçula"),
+    "heroi_t": dict(skin="#efc3a0", hair="#1e1610", hair_style="spiky", shirt="#4a5a7a", shirt2="#3a4866",
+                    pants="#d8ccb0", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", label="Eren"),
+    "heroi_kid": dict(skin="#efc3a0", hair="#1e1610", hair_style="spiky", shirt="#c8b890", shirt2="#a89870",
+                    pants="#5a4a3a", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="kid", label="Eren criança"),
+    "amiga_t": dict(skin="#f2d2b8", hair="#5a3a2a", hair_style="bun", shirt="#4a5a7a", shirt2="#3a4866",
+                    pants="#d8ccb0", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", label="Mikasa"),
+    "amigo_t": dict(skin="#f2c6a0", hair="#8a4a2a", hair_style="messy", shirt="#4a5a7a", shirt2="#3a4866",
+                    pants="#d8ccb0", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", label="Armin"),
+    "colega1": dict(skin="#e8b896", hair="#3a2a20", hair_style="short", shirt="#4a5a7a", shirt2="#3a4866",
+                    pants="#d8ccb0", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", label="Colega"),
+    "colega2": dict(skin="#c98a62", hair="#140e0a", hair_style="side", shirt="#4a5a7a", shirt2="#3a4866",
+                    pants="#d8ccb0", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", label="Colega"),
+    "mae_t": dict(skin="#f0c2a0", hair="#4a2a1a", hair_style="bun", shirt="#b8805a", shirt2="#9a6a48",
+                    pants=None, dress="#b8805a", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", label="Mãe"),
+    "heroi_dark": dict(skin="#d8b090", hair="#1e1610", hair_style="messy", shirt="#2a2a34", shirt2="#1e1e26",
+                    pants="#2a2a34", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="adult", stubble=True, label="Eren mais velho"),
+    "estudante": dict(skin="#f2c6a0", hair="#4a3426", hair_style="side", shirt="#6a8a6a", shirt2="#567456",
+                    pants="#3a3f52", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", glasses=True, label="Kaneki"),
+    "estudante_branco": dict(skin="#e8c4a8", hair="#e8e8ec", hair_style="messy", shirt="#2a2a34", shirt2="#1e1e26",
+                    pants="#2a2a34", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="adult", label="Kaneki depois"),
+    "garota_g": dict(skin="#f5d0b4", hair="#2a5a5a", hair_style="bun", shirt="#b8323a", shirt2="#9a2a30",
+                    pants=None, dress="#b8323a", shoes="#2a2230", armband=False, helmet=False, cap=None, age="adult", label="Rize"),
+    "amigo_g": dict(skin="#e8b896", hair="#d8a040", hair_style="spiky", shirt="#e0703a", shirt2="#c0582a",
+                    pants="#3a3f52", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", label="Melhor amigo"),
+    "barista": dict(skin="#efc3a0", hair="#a8a29a", hair_style="short", shirt="#f8f4ec", shirt2="#dcd6cc",
+                    pants="#2a2a30", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="old", tie=True, label="Gerente"),
+    "garcom": dict(skin="#f2d2b8", hair="#2a3a6a", hair_style="side", shirt="#f8f4ec", shirt2="#dcd6cc",
+                    pants="#2a2a30", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="adult", tie=True, label="Garçonete"),
+    "cacador": dict(skin="#e0aa86", hair="#3a3430", hair_style="short", shirt="#6a6e7c", shirt2="#565a68",
+                    pants="#3a3e4a", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="adult", tie=True, label="Investigador"),
+    "bear": dict(skin="#f0c8a4", hair="#6a4a32", hair_style="messy", shirt="#a8453a", shirt2="#8a3630",
+                    pants="#3a4a6a", shoes="#2a2a30", armband=False, helmet=False, cap="beanie", age="adult", label="Bear"),
+    "nikki": dict(skin="#f2cdb2", hair="#2a1e1a", hair_style="long", shirt="#7a9ad0", shirt2="#6a88bc",
+                    pants=None, dress="#7a9ad0", shoes="#3a2a30", armband=False, helmet=False, cap=None, age="adult", flowers=True, label="Nikki"),
+    "sarah": dict(skin="#f5d6be", hair="#e8c060", hair_style="pony", shirt="#5aa078", shirt2="#4a8866",
+                    pants="#3a3f52", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", label="Sarah"),
+    "ian": dict(skin="#d9a27c", hair="#1e1610", hair_style="spiky", shirt="#3a6a9a", shirt2="#2e5880",
+                    pants="#4a4a52", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="adult", stubble=True, label="Ian"),
+    "onoda": dict(skin="#e8c39e", hair="#1a1410", hair_style="short", shirt="#6a7440", shirt2="#58612f",
+                    pants="#5e6838", shoes="#3a2a20", armband=False, helmet=False, cap="field", flaps=True, age="adult", label="Onoda"),
+    "onoda_selva": dict(skin="#d8ae86", hair="#1a1410", hair_style="short", shirt="#5a5e36", shirt2="#4a4e2a",
+                    pants="#4e5430", shoes="#3a2a20", armband=False, helmet=False, cap="field", cap_c="#5a5e36", flaps=True, age="adult", stubble=True, label="Onoda na selva"),
+    "onoda_civil": dict(skin="#e8c39e", hair="#1a1410", hair_style="short", shirt="#2a2a34", shirt2="#1e1e26",
+                    pants="#2a2a34", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="adult", tie=True, label="Onoda de terno"),
+    "onoda_velho": dict(skin="#e2b994", hair="#c8c4bc", hair_style="short", shirt="#b8503a", shirt2="#9a4030",
+                    pants="#4a5a7a", shoes="#5a3a26", armband=False, helmet=False, cap="straw", age="old", glasses=True, label="Onoda fazendeiro"),
+    "soldado_j1": dict(skin="#e2b48e", hair="#1a1410", hair_style="short", shirt="#6a7440", shirt2="#58612f",
+                    pants="#5e6838", shoes="#3a2a20", armband=False, helmet=False, cap="field", age="adult", label="Soldado"),
+    "soldado_j2": dict(skin="#d4a47c", hair="#1a1410", hair_style="short", shirt="#6a7440", shirt2="#58612f",
+                    pants="#5e6838", shoes="#3a2a20", armband=False, helmet=False, cap="field", age="adult", stubble=True, label="Soldado 2"),
+    "suzuki": dict(skin="#ecc6a2", hair="#1a1410", hair_style="messy", shirt="#e0803a", shirt2="#c0682a",
+                    pants="#3a4a6a", shoes="#5a3a26", armband=False, helmet=False, cap=None, age="adult", label="Suzuki"),
+    "comandante": dict(skin="#e2b994", hair="#9a968e", hair_style="side", shirt="#6a5a4a", shirt2="#584a3c",
+                    pants="#3a3430", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="old", glasses=True, tie=True, label="Comandante"),
+    "teddy": dict(skin="#efc6a2", hair="#c89a5a", hair_style="side", shirt="#8a7458", shirt2="#74604a",
+                    pants="#4a4038", shoes="#2a2220", armband=False, helmet=False, cap="fedora", age="adult", tie=True, label="Teddy"),
+    "chuck": dict(skin="#e8bc96", hair="#2a1a12", hair_style="short", shirt="#4a5468", shirt2="#3c4456",
+                    pants="#3a3e4a", shoes="#1e1e24", armband=False, helmet=False, cap="fedora", cap_c="#6a6a72", age="adult", tie=True, label="Chuck"),
+    "teddy_pac": dict(skin="#efc6a2", hair="#c89a5a", hair_style="side", shirt="#e8e4d8", shirt2="#d2cdbf",
+                    pants="#d2cdbf", shoes="#8a8478", armband=False, helmet=False, cap=None, age="adult", stubble=True, label="Paciente 67"),
+    "diretor": dict(skin="#e2b994", hair="#8a8680", hair_style="short", shirt="#f0f6f6", shirt2="#d0dede",
+                    pants="#3a3a44", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="old", glasses=True, tie=True, label="Diretor"),
+    "psiquiatra": dict(skin="#e8bc96", hair="#2a1a12", hair_style="short", shirt="#f0f6f6", shirt2="#d0dede",
+                    pants="#3a3e4a", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="adult", tie=True, label="Chuck psiquiatra"),
+    "dolores": dict(skin="#f2d0b6", hair="#e0b860", hair_style="long", shirt="#a88ac8", shirt2="#9478b4",
+                    pants=None, dress="#a88ac8", shoes="#5a3a4a", armband=False, helmet=False, cap=None, age="adult", label="Dolores"),
+    "rachel": dict(skin="#e8c0a0", hair="#2a1a12", hair_style="long", shirt="#bcd4dc", shirt2="#a4bcc6",
+                    pants=None, dress="#bcd4dc", shoes="#8a8478", armband=False, helmet=False, cap=None, age="adult", label="Rachel"),
+    "light": dict(skin="#f2cdb0", hair="#8a5a32", hair_style="side", shirt="#3a4a6a", shirt2="#2e3c58",
+                    pants="#3a4a6a", shoes="#2a2220", armband=False, helmet=False, cap=None, age="adult", tie=True, label="Light"),
+    "detetive": dict(skin="#f0d8c8", hair="#14121a", hair_style="messy", shirt="#8a8a94", shirt2="#74747e",
+                    pants="#4a5a7a", shoes="#e8d8c8", armband=False, helmet=False, cap=None, age="adult", bags=True, label="L"),
+    "misa": dict(skin="#f5d6c2", hair="#f0a8c8", hair_style="long", shirt="#2a2230", shirt2="#1e1824",
+                    pants=None, dress="#2a2230", shoes="#2a2230", armband=False, helmet=False, cap=None, age="adult", label="Misa"),
+    "pai_light": dict(skin="#e2b994", hair="#3a3430", hair_style="short", shirt="#5a5a64", shirt2="#4a4a54",
+                    pants="#3a3a44", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="old", glasses=True, tie=True, label="Pai"),
+    "near": dict(skin="#f5e2d4", hair="#e8e8ee", hair_style="messy", shirt="#f0f0f4", shirt2="#d8d8e0",
+                    pants="#e0e0e8", shoes="#c8c8d0", armband=False, helmet=False, cap=None, age="adult", label="Near"),
+    "mello": dict(skin="#f2d0b4", hair="#f0d060", hair_style="side", shirt="#1e1e24", shirt2="#141418",
+                    pants="#1e1e24", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", label="Mello"),
+    "cooper": dict(skin="#e8bc96", hair="#6a4a32", hair_style="side", shirt="#4a6a8a", shirt2="#3c5a78",
+                    pants="#5a5040", shoes="#4a3424", armband=False, helmet=False, cap=None, age="adult", stubble=True, label="Cooper"),
+    "cooper_astro": dict(skin="#e8bc96", hair="#6a4a32", hair_style="side", shirt="#e8e8ec", shirt2="#d0d0d8",
+                    pants="#d8d8e0", shoes="#8a8a94", armband=False, helmet=False, cap="astro", age="adult", stubble=True, medal=False, label="Cooper astronauta"),
+    "murph_kid": dict(skin="#f2cdb2", hair="#6a3a22", hair_style="bob", shirt="#c8803a", shirt2="#b0702e",
+                    pants="#4a5a7a", shoes="#5a3a26", armband=False, helmet=False, cap=None, age="kid", label="Murph criança"),
+    "murph": dict(skin="#f2cdb2", hair="#6a3a22", hair_style="long", shirt="#5a7a5a", shirt2="#4a6a4a",
+                    pants="#3a3a44", shoes="#2a2220", armband=False, helmet=False, cap=None, age="adult", label="Murph adulta"),
+    "murph_velha": dict(skin="#ecc8ae", hair="#e0dcd4", hair_style="bun", shirt="#c8d8e8", shirt2="#b0c4d8",
+                    pants="#a8b8c8", shoes="#8a8a94", armband=False, helmet=False, cap=None, age="old", label="Murph idosa"),
+    "tom_kid": dict(skin="#efc6a2", hair="#8a5a32", hair_style="short", shirt="#8a3a3a", shirt2="#742e2e",
+                    pants="#4a5a7a", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="kid", label="Tom"),
+    "professor": dict(skin="#ecc8ae", hair="#e8e4dc", hair_style="side", shirt="#4a4a54", shirt2="#3c3c46",
+                    pants="#3a3a44", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="old", glasses=True, tie=True, label="Professor"),
+    "astronauta2": dict(skin="#f2d0b6", hair="#d8b060", hair_style="bob", shirt="#e8e8ec", shirt2="#d0d0d8",
+                    pants="#d8d8e0", shoes="#8a8a94", armband=False, helmet=False, cap="astro", age="adult", label="Cientista"),
+    "orfa": dict(skin="#f2cfb0", hair="#3a2a20", hair_style="bun", shirt="#9ad0c0", shirt2="#7ab8a8",
+                    pants="#5a4a6a", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="kid", label="Menina"),
+}
+
+
+def _eyes(expr, cx, cy, sp, ghoul=None):
+    out = []
+    for s in (-1, 1):
+        x = cx + s * sp
+        g_on = ghoul == "both" or (ghoul == "one" and s == 1)
+        if expr in ("happy",):
+            out.append(f'<path d="M{x-20},{cy+4} Q{x},{cy-18} {x+20},{cy+4}" fill="none" stroke="{OL}" stroke-width="7" stroke-linecap="round"/>')
+        elif expr == "closed" or expr == "pray":
+            out.append(f'<path d="M{x-20},{cy} Q{x},{cy+14} {x+20},{cy}" fill="none" stroke="{OL}" stroke-width="7" stroke-linecap="round"/>')
+        else:
+            r = 30 if expr in ("surprised", "creepy") else 27
+            pr = 13 if expr == "surprised" else (7 if expr == "creepy" else 17)
+            out.append(f'<ellipse cx="{x}" cy="{cy}" rx="{r-4}" ry="{r}" fill="{"#0c0a10" if g_on else "#fff"}" stroke="{OL}" stroke-width="{SW}"/>')
+            out.append(f'<circle cx="{x}" cy="{cy+3}" r="{pr}" fill="{"#e8202a" if g_on or expr == "evil" else "#4a7fbf"}"/>')
+            out.append(f'<circle cx="{x}" cy="{cy+3}" r="{pr*0.55:.1f}" fill="{"#5a0008" if g_on else OL}"/>')
+            if g_on:
+                out.append(f'<path d="M{x+r-6},{cy+4} q18,8 30,30 M{x+r-8},{cy-6} q22,0 36,12" fill="none" stroke="#c81a24" stroke-width="3"/>')
+            out.append(f'<circle cx="{x-6}" cy="{cy-5}" r="6" fill="#fff"/>')
+            out.append(f'<circle cx="{x+6}" cy="{cy+9}" r="2.6" fill="#fff"/>')
+            if expr == "evil":
+                out.append(f'<path d="M{x-r+3},{cy-2 + s*7} Q{x-r+2},{cy-r-6} {x},{cy-r-2} Q{x+r-2},{cy-r-6} {x+r-3},{cy-2 - s*7} Z" fill="#e8b89a" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/>')
+            if expr == "cry":
+                out.append(f'<path d="M{x-4},{cy+28} Q{x-14},{cy+70} {x-2},{cy+96} Q{x+10},{cy+70} {x+2},{cy+28} Z" fill="#8fd0f0" stroke="{OL}" stroke-width="3" opacity="0.9"/>')
+            if expr == "sad":
+                out.append(f'<path d="M{x-22},{cy-12} L{x+22},{cy-12} L{x+22},{cy-32} L{x-22},{cy-32} Z" fill="none"/>')
+    return "".join(out)
+
+
+def _brows(expr, cx, cy, sp):
+    out = []
+    for s in (-1, 1):
+        x = cx + s * sp
+        if expr in ("angry", "determined", "evil"):
+            d = f"M{x - s*24},{cy-30} L{x + s*18},{cy-44}"
+        elif expr in ("sad", "cry"):
+            d = f"M{x - s*22},{cy-44} L{x + s*18},{cy-30}"
+        elif expr == "surprised":
+            d = f"M{x-18},{cy-52} Q{x},{cy-62} {x+18},{cy-52}"
+        else:
+            d = f"M{x-18},{cy-42} Q{x},{cy-50} {x+18},{cy-42}"
+        out.append(f'<path d="{d}" fill="none" stroke="{OL}" stroke-width="7" stroke-linecap="round"/>')
+    return "".join(out)
+
+
+def _mouth(expr, cx, cy):
+    if expr == "evil":
+        return f'<path d="M{cx-30},{cy+2} Q{cx+6},{cy+16} {cx+34},{cy-14}" fill="none" stroke="{OL}" stroke-width="7" stroke-linecap="round"/>'
+    if expr == "creepy":
+        return (f'<path d="M{cx-40},{cy-4} Q{cx},{cy+40} {cx+40},{cy-4} Q{cx},{cy+14} {cx-40},{cy-4} Z" fill="#a8323a" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/>'
+                f'<path d="M{cx-30},{cy+4} Q{cx},{cy+18} {cx+30},{cy+4}" fill="none" stroke="#fff" stroke-width="6"/>')
+    if expr == "cry":
+        return (f'<path d="M{cx-18},{cy+16} Q{cx},{cy-2} {cx+18},{cy+16} Z" fill="#a8323a" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/>')
+    if expr in ("happy", "smile"):
+        return (f'<path d="M{cx-22},{cy} Q{cx},{cy+30} {cx+22},{cy} Z" fill="#a8323a" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/>'
+                f'<path d="M{cx-12},{cy+14} Q{cx},{cy+8} {cx+12},{cy+14}" fill="#e66a6a"/>')
+    if expr == "surprised":
+        return f'<ellipse cx="{cx}" cy="{cy+8}" rx="10" ry="14" fill="#a8323a" stroke="{OL}" stroke-width="5"/>'
+    if expr == "sad":
+        return f'<path d="M{cx-14},{cy+12} Q{cx},{cy} {cx+14},{cy+12}" fill="none" stroke="{OL}" stroke-width="6" stroke-linecap="round"/>'
+    if expr == "angry":
+        return f'<path d="M{cx-18},{cy+10} Q{cx},{cy+2} {cx+18},{cy+10}" fill="none" stroke="{OL}" stroke-width="6" stroke-linecap="round"/>'
+    if expr in ("determined", "neutral", "closed", "pray"):
+        return f'<path d="M{cx-12},{cy+6} L{cx+12},{cy+6}" stroke="{OL}" stroke-width="6" stroke-linecap="round"/>'
+    return f'<path d="M{cx-14},{cy+4} Q{cx},{cy+14} {cx+14},{cy+4}" fill="none" stroke="{OL}" stroke-width="6" stroke-linecap="round"/>'
+
+
+def _hair_back(c, cx, cy, rx, ry):
+    h = c["hair"]
+    if c["hair_style"] == "long_back":
+        return (f'<path d="M{cx-rx-10},{cy-10} Q{cx-rx-30},{cy+150} {cx-rx+10},{cy+215} L{cx+rx-10},{cy+215} Q{cx+rx+30},{cy+150} {cx+rx+10},{cy-10} '
+                f'Q{cx},{cy-ry-40} {cx-rx-10},{cy-10} Z" fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
+    if c["hair_style"] == "pony":
+        return (f'<path d="M{cx+rx-30},{cy-ry+20} Q{cx+rx+70},{cy-40} {cx+rx+40},{cy+120} Q{cx+rx+10},{cy+40} {cx+rx-40},{cy-ry+50} Z" '
+                f'fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<ellipse cx="{cx}" cy="{cy-8}" rx="{rx+5}" ry="{ry+4}" fill="{h}" stroke="{OL}" stroke-width="{SW}"/>')
+    if c["hair_style"] == "bun":
+        return (f'<circle cx="{cx}" cy="{cy-ry-18}" r="36" fill="{h}" stroke="{OL}" stroke-width="{SW}"/>'
+                f'<ellipse cx="{cx}" cy="{cy-8}" rx="{rx+6}" ry="{ry+4}" fill="{h}" stroke="{OL}" stroke-width="{SW}"/>')
+    return ""
+
+
+def _hair_front(c, cx, cy, rx, ry):
+    h = c["hair"]
+    st = c["hair_style"]
+    top = cy - ry
+    if st == "spiky":
+        return (f'<path d="M{cx-rx+4},{cy-20} Q{cx-rx+10},{top-6} {cx-10},{top-4} '
+                f'L{cx-4},{top-46} L{cx+14},{top-6} L{cx+34},{top-36} L{cx+40},{top+2} '
+                f'Q{cx+rx-6},{top+10} {cx+rx-4},{cy-20} '
+                f'Q{cx+40},{top+40} {cx+10},{top+30} Q{cx-30},{top+44} {cx-rx+4},{cy-20} Z" '
+                f'fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
+    if st == "side":
+        return (f'<path d="M{cx-rx+2},{cy-14} Q{cx-rx},{top-4} {cx},{top-8} Q{cx+rx},{top-4} {cx+rx-2},{cy-14} '
+                f'Q{cx+30},{top+20} {cx-20},{top+38} Q{cx-60},{top+40} {cx-rx+2},{cy-14} Z" '
+                f'fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
+    if st == "long":
+        return (f'<path d="M{cx-rx-2},{cy+20} Q{cx-rx-8},{top-10} {cx},{top-8} Q{cx+rx+8},{top-10} {cx+rx+2},{cy+20} '
+                f'Q{cx+rx-20},{top+30} {cx+20},{top+34} Q{cx-10},{top+48} {cx-40},{top+30} Q{cx-rx+10},{top+40} {cx-rx-2},{cy+20} Z" '
+                f'fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
+    if st == "pony":
+        st = "bun"
+    if st == "bun":
+        return (f'<path d="M{cx-rx+2},{cy-6} Q{cx-rx},{top-4} {cx},{top-6} Q{cx+rx},{top-4} {cx+rx-2},{cy-6} '
+                f'Q{cx+60},{top+30} {cx},{top+28} Q{cx-60},{top+30} {cx-rx+2},{cy-6} Z" '
+                f'fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
+    if st == "messy":
+        return (f'<path d="M{cx-rx+2},{cy-10} Q{cx-rx-10},{top} {cx-40},{top-4} L{cx-30},{top-22} L{cx-10},{top-6} '
+                f'L{cx+6},{top-24} L{cx+20},{top-6} L{cx+44},{top-18} L{cx+50},{top+2} Q{cx+rx+8},{top+10} {cx+rx-2},{cy-10} '
+                f'Q{cx+50},{top+26} {cx},{top+22} Q{cx-50},{top+26} {cx-rx+2},{cy-10} Z" '
+                f'fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
+    # short
+    return (f'<path d="M{cx-rx+4},{cy-16} Q{cx-rx},{top-2} {cx},{top-4} Q{cx+rx},{top-2} {cx+rx-4},{cy-16} '
+            f'Q{cx+40},{top+22} {cx},{top+20} Q{cx-40},{top+22} {cx-rx+4},{cy-16} Z" '
+            f'fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
+
+
+def _headwear(c, cx, cy, rx, ry):
+    top = cy - ry
+    if c.get("flowers"):
+        out = ""
+        for i, (fx, fy) in enumerate([(-80, 30), (-50, 4), (-16, -8), (20, -8), (54, 4), (82, 30)]):
+            col = ["#f07a9a", "#f8f4ec", "#f2c94c"][i % 3]
+            X, Y = cx + fx, top + fy
+            for k in range(5):
+                a = k * 72 * 3.14159 / 180
+                out += f'<circle cx="{X + 11*__import__("math").cos(a):.1f}" cy="{Y + 11*__import__("math").sin(a):.1f}" r="9" fill="{col}" stroke="{OL}" stroke-width="3"/>'
+            out += f'<circle cx="{X}" cy="{Y}" r="6" fill="#e8a83a"/>'
+        return out
+    if c.get("helmet"):
+        return (f'<path d="M{cx-rx-14},{cy-18} Q{cx-rx},{top-30} {cx},{top-32} Q{cx+rx},{top-30} {cx+rx+14},{cy-18} Z" '
+                f'fill="#5f6e3c" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<rect x="{cx-rx-22}" y="{cy-26}" width="{2*rx+44}" height="16" rx="8" fill="#55633a" stroke="{OL}" stroke-width="{SW}"/>'
+                + (f'<circle cx="{cx}" cy="{top+10}" r="20" fill="#fff" stroke="{OL}" stroke-width="4"/>'
+                f'<path d="M{cx-12},{top+10} H{cx+12} M{cx},{top-2} V{top+22}" stroke="#d23b3b" stroke-width="7"/>' if c.get("helmet_cross", True) else ""))
+    if c.get("cap") == "nurse":
+        return (f'<path d="M{cx-58},{top+18} L{cx-46},{top-26} L{cx+46},{top-26} L{cx+58},{top+18} Q{cx},{top+6} {cx-58},{top+18} Z" '
+                f'fill="#fff" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<path d="M{cx-10},{top-4} H{cx+10} M{cx},{top-14} V{top+6}" stroke="#d23b3b" stroke-width="6"/>')
+    if c.get("cap") == "field":
+        col = c.get("cap_c", "#6a7440")
+        return (f'<path d="M{cx-rx-4},{cy-6} Q{cx-rx-30},{cy+60} {cx-rx+6},{cy+80} L{cx-rx+26},{cy-6} Z" fill="{col}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<path d="M{cx+rx+4},{cy-6} Q{cx+rx+30},{cy+60} {cx+rx-6},{cy+80} L{cx+rx-26},{cy-6} Z" fill="{col}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>' if c.get("flaps") else "") + (
+                f'<path d="M{cx-rx+4},{cy-14} Q{cx-rx+2},{top-20} {cx},{top-24} Q{cx+rx-2},{top-20} {cx+rx-4},{cy-14} Z" fill="{col}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<path d="M{cx-rx+10},{cy-14} Q{cx},{cy-30} {cx+rx-10},{cy-14} Q{cx+rx+20},{cy+2} {cx+rx-30},{cy+4} Q{cx},{cy-10} {cx-rx+30},{cy+4} Q{cx-rx-20},{cy+2} {cx-rx+10},{cy-14} Z" fill="{col}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<circle cx="{cx}" cy="{top+10}" r="11" fill="#e8c14a" stroke="{OL}" stroke-width="4"/>')
+    if c.get("cap") == "straw":
+        return (f'<ellipse cx="{cx}" cy="{cy-30}" rx="{rx+70}" ry="30" fill="#e2c27a" stroke="{OL}" stroke-width="{SW}"/>'
+                f'<path d="M{cx-rx+10},{cy-34} Q{cx-rx+6},{top-36} {cx},{top-40} Q{cx+rx-6},{top-36} {cx+rx-10},{cy-34} Z" fill="#e8ca86" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<rect x="{cx-rx+10}" y="{cy-60}" width="{2*rx-20}" height="20" fill="#7a4a2a"/>')
+    if c.get("cap") == "astro":
+        return (f'<circle cx="{cx}" cy="{cy}" r="{rx+34}" fill="#bfe6f6" fill-opacity="0.10" stroke="#e8eef2" stroke-width="12"/>'
+                f'<circle cx="{cx}" cy="{cy}" r="{rx+34}" fill="none" stroke="{OL}" stroke-width="5"/>'
+                f'<path d="M{cx-rx},{cy-ry+10} Q{cx-rx+20},{cy-ry-20} {cx-20},{cy-ry-24}" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity="0.8"/>')
+    if c.get("cap") == "fedora":
+        col = c.get("cap_c", "#5a4a3a")
+        return (f'<ellipse cx="{cx}" cy="{cy-26}" rx="{rx+46}" ry="22" fill="{col}" stroke="{OL}" stroke-width="{SW}"/>'
+                f'<path d="M{cx-rx+12},{cy-30} Q{cx-rx+4},{top-30} {cx-30},{top-34} Q{cx},{top-14} {cx+30},{top-34} Q{cx+rx-4},{top-30} {cx+rx-12},{cy-30} Z" fill="{col}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<rect x="{cx-rx+12}" y="{cy-56}" width="{2*rx-24}" height="20" fill="#2a2228"/>')
+    if c.get("cap") == "beanie":
+        return (f'<path d="M{cx-rx+2},{cy-10} Q{cx-rx},{top-30} {cx},{top-34} Q{cx+rx},{top-30} {cx+rx-2},{cy-10} Z" fill="#3a6aa8" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<rect x="{cx-rx-6}" y="{cy-34}" width="{2*rx+12}" height="34" rx="14" fill="#2c5490" stroke="{OL}" stroke-width="{SW}"/>'
+                f'<circle cx="{cx}" cy="{top-40}" r="24" fill="#f3ead8" stroke="{OL}" stroke-width="{SW}"/>')
+    if c.get("cap") == "chef":
+        return (f'<rect x="{cx-70}" y="{top-40}" width="140" height="60" fill="#fff" stroke="{OL}" stroke-width="{SW}"/>'
+                f'<circle cx="{cx-50}" cy="{top-70}" r="45" fill="#fff" stroke="{OL}" stroke-width="{SW}"/><circle cx="{cx+50}" cy="{top-70}" r="45" fill="#fff" stroke="{OL}" stroke-width="{SW}"/>'
+                f'<circle cx="{cx}" cy="{top-95}" r="55" fill="#fff" stroke="{OL}" stroke-width="{SW}"/><rect x="{cx-66}" y="{top-50}" width="132" height="50" fill="#fff"/>')
+    if c.get("cap") == "police":
+        return (f'<path d="M{cx-rx+6},{top+22} Q{cx-rx+10},{top-34} {cx},{top-38} Q{cx+rx-10},{top-34} {cx+rx-6},{top+22} Z" '
+                f'fill="#22385e" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<path d="M{cx-rx+2},{top+22} Q{cx},{top+46} {cx+rx-2},{top+22} Q{cx},{top+30} {cx-rx+2},{top+22} Z" fill="#2a2230"/>'
+                f'<path d="M{cx},{top-24} l12,10 -4,16 h-16 l-4,-16 Z" fill="#e8c14a" stroke="{OL}" stroke-width="3"/>')
+    if c.get("cap") == "officer":
+        return (f'<path d="M{cx-rx+6},{top+22} Q{cx-rx+10},{top-34} {cx},{top-38} Q{cx+rx-10},{top-34} {cx+rx-6},{top+22} Z" '
+                f'fill="#6f5e3e" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<path d="M{cx-rx+2},{top+22} Q{cx},{top+46} {cx+rx-2},{top+22} Q{cx},{top+30} {cx-rx+2},{top+22} Z" fill="#2a2230"/>'
+                f'<circle cx="{cx}" cy="{top-4}" r="12" fill="#e8c14a" stroke="{OL}" stroke-width="4"/>')
+    if c.get("cap") == "drill":
+        return (f'<ellipse cx="{cx}" cy="{top+26}" rx="{rx+40}" ry="22" fill="#a8875a" stroke="{OL}" stroke-width="{SW}"/>'
+                f'<path d="M{cx-62},{top+24} Q{cx-60},{top-40} {cx-20},{top-36} L{cx},{top-22} L{cx+20},{top-36} Q{cx+60},{top-40} {cx+62},{top+24} Z" '
+                f'fill="#b8966a" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<rect x="{cx-62}" y="{top+8}" width="124" height="14" fill="#5a4630"/>')
+    return ""
+
+
+import math as _m
+
+# ângulos em graus: a1 = braço (0 = para baixo, positivo = para fora), a2 = antebraço relativo ao braço
+# legs: stand | walk | wide | run1 | run2 ; tilt: inclinação da cabeça ; front: mãos por cima da cabeça
+POSES = {
+    "stand":     dict(L=(12, -4), R=(12, -4)),
+    "wave":      dict(L=(12, -4), R=(130, 35), tilt=-5),
+    "both_up":   dict(L=(130, 35), R=(130, 35), legs="wide", tilt=0),
+    "point":     dict(L=(12, -4), R=(92, 0)),
+    "point_up":  dict(L=(40, -110), R=(135, 35)),
+    "hips":      dict(L=(45, -115), R=(45, -115), legs="wide"),
+    "think":     dict(L=(28, -118), R=(25, -160), tilt=8),
+    "scared":    dict(L=(115, 55), R=(115, 55), legs="wide", tilt=-4),
+    "shrug":     dict(L=(55, 95), R=(55, 95), tilt=7),
+    "cross":     dict(L=(25, -120), R=(25, -120)),
+    "fist_up":   dict(L=(45, -115), R=(135, 30), fist=True, tilt=-4),
+    "open":      dict(L=(100, 12), R=(100, 12), legs="wide"),
+    "head_hold": dict(L=(140, 70), R=(140, 70), front=True, tilt=0),
+    "walk":      dict(L=(30, 20), R=(-8, 10), legs="walk"),
+    "run1":      dict(L=(55, 75), R=(18, -40), legs="run1", tilt=-6),
+    "run2":      dict(L=(18, -40), R=(55, 75), legs="run2", tilt=6),
+    "reach":     dict(L=(12, -4), R=(70, 20), legs="walk"),
+}
+
+
+LEG_ROT = {"stand": (0, 0), "walk": (10, -14), "wide": (12, -12), "run1": (22, -18), "run2": (-18, 22)}
+
+
+def _dirv(s, ang):
+    a = _m.radians(ang)
+    return s * _m.sin(a), _m.cos(a)
+
+
+def _arm(c, s, sh, a1, a2, U, F, fist=False):
+    ux, uy = _dirv(s, a1)
+    ex, ey = sh[0] + U * ux, sh[1] + U * uy
+    fx, fy = _dirv(s, a1 + a2)
+    hx, hy = ex + F * fx, ey + F * fy
+    d = f"M{sh[0]:.1f},{sh[1]:.1f} L{ex:.1f},{ey:.1f} L{hx:.1f},{hy:.1f}"
+    out = (f'<path d="{d}" fill="none" stroke="{OL}" stroke-width="{34+2*SW}" stroke-linecap="round" stroke-linejoin="round"/>'
+           f'<path d="{d}" fill="none" stroke="{c["shirt"]}" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>')
+    hand = f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="{21 if fist else 17}" fill="{c["skin"]}" stroke="{OL}" stroke-width="{SW}"/>'
+    return out, hand, (ex, ey), (hx, hy)
+
+
+def _mouth_talk(expr, cx, cy, k):
+    """boca aberta falando; k = abertura 0..1"""
+    ry = 6 + 12 * k
+    rx = 13 + 4 * k if expr not in ("happy", "smile") else 20
+    return (f'<ellipse cx="{cx}" cy="{cy+8}" rx="{rx:.1f}" ry="{ry:.1f}" fill="#a8323a" stroke="{OL}" stroke-width="5"/>'
+            + (f'<ellipse cx="{cx}" cy="{cy+8+ry*0.45:.1f}" rx="{rx*0.55:.1f}" ry="{ry*0.35:.1f}" fill="#e66a6a"/>' if k > 0.4 else ""))
+
+
+def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=False, bandage=False, medal=False, hold=None, ghoul=None, blink=False, talk=0.0):
+    c = CHARS[kind]
+    kid = c["age"] == "kid"
+    cx, cy = 150, 150 if not kid else 175
+    rx, ry = (104, 98) if not kid else (100, 94)
+    body_top = cy + ry - 14
+    body_h = 120 if not kid else 95
+    bw = 120 if not kid else 108
+    leg_top = body_top + body_h - 10
+    leg_h = 90 if not kid else 70
+    g = []
+    if c["hair_style"] == "long":
+        g.append(_hair_back(dict(c, hair_style="long_back"), cx, cy, rx, ry))
+    # pernas
+    if isinstance(pose, dict):
+        P_ = pose
+    else:
+        P_ = POSES.get(pose, POSES["stand"]) if pose != "pray" else POSES["stand"]
+    legs = P_.get("legs", "stand")
+    leg_rot = legs if isinstance(legs, tuple) else LEG_ROT.get(legs, (0, 0))
+    for (lx, sx), rot in zip(((cx - 44, cx - 50), (cx + 6, cx + 2)), leg_rot):
+        hip_x, hip_y = lx + 19, leg_top
+        lg = ""
+        if c.get("dress"):
+            lg += f'<rect x="{lx+14}" y="{leg_top}" width="22" height="{leg_h-10}" rx="10" fill="{c["skin"]}" stroke="{OL}" stroke-width="{SW}"/>'
+        else:
+            lg += f'<rect x="{lx}" y="{leg_top}" width="38" height="{leg_h}" rx="16" fill="{c["pants"]}" stroke="{OL}" stroke-width="{SW}"/>'
+        lg += f'<rect x="{sx}" y="{leg_top+leg_h-16}" width="50" height="24" rx="12" fill="{c["shoes"]}" stroke="{OL}" stroke-width="{SW}"/>'
+        g.append(f'<g transform="rotate({rot} {hip_x} {hip_y})">{lg}</g>')
+    # braços
+    arm_y = body_top + 14
+    U, F = (62, 56) if not kid else (50, 46)
+    front_hands = ""
+    left_upper = None
+    if pose == "pray":
+        arms = (f'<path d="M{cx-bw/2+8},{arm_y} Q{cx-50},{arm_y+70} {cx-6},{arm_y+50}" fill="none" stroke="{OL}" stroke-width="{34+2*SW}" stroke-linecap="round"/>'
+                f'<path d="M{cx-bw/2+8},{arm_y} Q{cx-50},{arm_y+70} {cx-6},{arm_y+50}" fill="none" stroke="{c["shirt"]}" stroke-width="34" stroke-linecap="round"/>'
+                f'<path d="M{cx+bw/2-8},{arm_y} Q{cx+50},{arm_y+70} {cx+6},{arm_y+50}" fill="none" stroke="{OL}" stroke-width="{34+2*SW}" stroke-linecap="round"/>'
+                f'<path d="M{cx+bw/2-8},{arm_y} Q{cx+50},{arm_y+70} {cx+6},{arm_y+50}" fill="none" stroke="{c["shirt"]}" stroke-width="34" stroke-linecap="round"/>'
+                f'<ellipse cx="{cx}" cy="{arm_y+36}" rx="18" ry="26" fill="{c["skin"]}" stroke="{OL}" stroke-width="{SW}"/>')
+    else:
+        arms = ""
+        for s_, key in ((-1, "L"), (1, "R")):
+            a1, a2 = P_[key]
+            sh = (cx + s_ * (bw / 2 - 10), arm_y)
+            fist = P_.get("fist") and key == "R"
+            path, hand, elb, hnd = _arm(c, s_, sh, a1, a2, U, F, fist)
+            if a1 >= 110 and not P_.get("front"):
+                front_hands += path + hand
+            else:
+                arms += path + hand
+                if P_.get("front"):
+                    front_hands += hand
+            if s_ == -1:
+                left_upper = (sh, elb, a1)
+    # tronco
+    if c.get("dress"):
+        g.append(f'<path d="M{cx-bw/2+6},{body_top} L{cx+bw/2-6},{body_top} L{cx+bw/2+14},{leg_top+14} L{cx-bw/2-14},{leg_top+14} Z" '
+                 f'fill="{c["dress"]}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
+        g.append(f'<path d="M{cx-36},{body_top+30} H{cx+36} L{cx+44},{leg_top+6} H{cx-44} Z" fill="#fff" stroke="{OL}" stroke-width="4"/>')
+    else:
+        g.append(f'<rect x="{cx-bw/2}" y="{body_top}" width="{bw}" height="{body_h}" rx="34" fill="{c["shirt"]}" stroke="{OL}" stroke-width="{SW}"/>')
+        g.append(f'<path d="M{cx},{body_top+6} V{body_top+body_h-8}" stroke="{c["shirt2"]}" stroke-width="5"/>')
+        g.append(f'<rect x="{cx-bw/2+4}" y="{body_top+body_h-34}" width="{bw-8}" height="14" fill="{c["shirt2"]}"/>')
+    g.append(arms)
+    if c.get("armband") and pose != "pray" and left_upper:
+        (sx0, sy0), (ex0, ey0), a1l = left_upper
+        mx, my = (sx0 + ex0) / 2, (sy0 + ey0) / 2
+        g.append(f'<g transform="rotate({a1l:.0f} {mx:.1f} {my:.1f})"><rect x="{mx-21:.1f}" y="{my-13:.1f}" width="42" height="26" rx="5" fill="#fff" stroke="{OL}" stroke-width="4"/>'
+                 f'<path d="M{mx-9:.1f},{my:.1f} H{mx+9:.1f} M{mx:.1f},{my-9:.1f} V{my+9:.1f}" stroke="#d23b3b" stroke-width="6"/></g>')
+    head_start = len(g)
+    # pescoço/cabeça
+    g.append(_hair_back(c, cx, cy, rx, ry))
+    for s in (-1, 1):
+        g.append(f'<ellipse cx="{cx + s*rx}" cy="{cy+8}" rx="16" ry="22" fill="{c["skin"]}" stroke="{OL}" stroke-width="{SW}"/>')
+    g.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="{c["skin"]}" stroke="{OL}" stroke-width="{SW}"/>')
+    if c.get("stubble"):
+        g.append(f'<path d="M{cx-70},{cy+30} Q{cx},{cy+120} {cx+70},{cy+30} Q{cx},{cy+80} {cx-70},{cy+30} Z" fill="#8a7a6e" opacity="0.35"/>')
+    if c["age"] == "old":
+        g.append(f'<path d="M{cx-50},{cy-58} H{cx-20} M{cx+20},{cy-58} H{cx+50}" stroke="{OL}" stroke-width="3" opacity="0.5"/>')
+    # bochechas
+    for s in (-1, 1):
+        g.append(f'<ellipse cx="{cx + s*62}" cy="{cy+34}" rx="16" ry="9" fill="#f08a8a" opacity="0.45"/>')
+    if not c.get("helmet"):
+        g.append(_hair_front(c, cx, cy, rx, ry))
+    eye_y = cy + 6
+    g.append(_brows(expr, cx, eye_y, 38))
+    if c.get("bags"):
+        for sx in (-1, 1):
+            g.append(f'<path d="M{cx+sx*38-22},{eye_y+30} Q{cx+sx*38},{eye_y+42} {cx+sx*38+22},{eye_y+30}" fill="none" stroke="#7a5a6a" stroke-width="6" stroke-linecap="round"/>')
+    g.append(_eyes("closed" if blink and expr not in ("happy",) else expr, cx, eye_y, 38, ghoul))
+    g.append(_mouth_talk(expr, cx, cy + 48, talk) if talk > 0.05 else _mouth(expr, cx, cy + 48))
+    if c["age"] == "old" and expr not in ("happy", "closed", "pray"):
+        for s in (-1, 1):
+            g.append(f'<path d="M{cx + s*38 - 22},{eye_y+30} Q{cx + s*38},{eye_y+40} {cx + s*38 + 22},{eye_y+30}" fill="none" stroke="{OL}" stroke-width="3" opacity="0.5"/>')
+    if c.get("glasses"):
+        for sx in (-1, 1):
+            g.append(f'<circle cx="{cx+sx*38}" cy="{eye_y}" r="34" fill="none" stroke="{OL}" stroke-width="5"/>')
+        g.append(f'<path d="M{cx-4},{eye_y} H{cx+4}" stroke="{OL}" stroke-width="5"/>')
+    if bandage:
+        g.append(f'<path d="M{cx-rx+4},{cy-40} Q{cx},{cy-62} {cx+rx-4},{cy-40} L{cx+rx-2},{cy-14} Q{cx},{cy-36} {cx-rx+2},{cy-14} Z" fill="#fafafa" stroke="{OL}" stroke-width="4"/>'
+                 f'<circle cx="{cx+40}" cy="{cy-34}" r="7" fill="#d9534f" opacity="0.8"/>')
+    g.append(_headwear(c, cx, cy, rx, ry))
+    if c.get("scarf"):
+        g.append(f'<rect x="{cx-bw/2-6}" y="{body_top-8}" width="{bw+12}" height="34" rx="16" fill="#e0b040" stroke="{OL}" stroke-width="5"/>'
+                 f'<rect x="{cx+10}" y="{body_top+14}" width="30" height="70" rx="10" fill="#e0b040" stroke="{OL}" stroke-width="5"/>')
+    if c.get("tie") and pose != "pray":
+        g.append(f'<path d="M{cx-26},{body_top+2} L{cx},{body_top+30} L{cx+26},{body_top+2} Z" fill="#fff"/>'
+                 f'<path d="M{cx-8},{body_top+14} L{cx+8},{body_top+14} L{cx+12},{body_top+80} L{cx},{body_top+94} L{cx-12},{body_top+80} Z" fill="#b8323a" stroke="{OL}" stroke-width="3"/>')
+    if (c.get("medal") or medal) and pose != "pray":
+        g.append(f'<path d="M{cx+18},{body_top+20} L{cx+30},{body_top+52} L{cx+42},{body_top+20} Z" fill="#3b6fc4" stroke="{OL}" stroke-width="3"/>'
+                 f'<circle cx="{cx+30}" cy="{body_top+62}" r="15" fill="#f2c94c" stroke="{OL}" stroke-width="4"/>'
+                 f'<path d="M{cx+30},{body_top+52} l3,7 7,1 -5,5 1,7 -6,-3 -6,3 1,-7 -5,-5 7,-1 Z" fill="#fff6c8"/>')
+    tilt = P_.get("tilt", 0) if pose != "pray" else 0
+    if tilt:
+        head = "".join(g[head_start:])
+        del g[head_start:]
+        g.append(f'<g transform="rotate({tilt} {cx} {cy+ry})">{head}</g>')
+    if front_hands:
+        g.append(front_hands)
+    if hold:
+        g.append(hold)
+    tr = f"translate({x},{y}) scale({scale})"
+    if flip:
+        tr = f"translate({x + 300*scale},{y}) scale({-scale},{scale})"
+    return f'<g transform="{tr}">' + "".join(g) + "</g>"
+
+
+PAPER_DEFS = """
+<filter id="paper" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="4" result="n"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.28  0 0 0 0 0.2  0 0 0 0.10 0"/>
+</filter>
+<radialGradient id="vig" cx="50%" cy="50%" r="75%">
+  <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+  <stop offset="100%" stop-color="#2a1a10" stop-opacity="0.45"/>
+</radialGradient>
+"""
+
+
+def overlays(w, h):
+    return (f'<rect width="{w}" height="{h}" filter="url(#paper)"/>'
+            f'<rect width="{w}" height="{h}" fill="url(#vig)"/>')
