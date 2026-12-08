@@ -19,7 +19,8 @@ def dur(f):
 def prep(audio, roteiro):
     os.makedirs("audio", exist_ok=True); os.makedirs("out", exist_ok=True); os.makedirs("cache", exist_ok=True)
     shutil.copy(audio, "audio/raw.mp3")
-    shutil.copy(roteiro, "roteiro.txt")
+    if os.path.abspath(roteiro) != os.path.abspath("roteiro.txt"):
+        shutil.copy(roteiro, "roteiro.txt")
     sh('ffmpeg -hide_banner -i audio/raw.mp3 -af silencedetect=noise=-36dB:d=0.12 -f null - 2> audio/sil.txt')
     sh([sys.executable, "audio_cut.py"])
     sh([sys.executable, "align2.py"])
