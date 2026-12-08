@@ -20,7 +20,7 @@ Para CADA canal em `config.json` (filmes, curiosidades, anime):
 1. Pegue o menor `NN` que tenha **roteiro e áudio** com o mesmo nome. Se não houver áudio, pule o canal e avise.
 2. `cp -r engine /tmp/wk_<canal> && cd /tmp/wk_<canal>` e
    `python3 pipeline.py prep <audio.mp3> <roteiro.txt>`. A voz final (sem silêncios) deve ter ≤ 150 s.
-3. Crie `scenes.py` (base: `scenes_exemplo.py`). Regras:
+3. Crie `scenes.py` começando com `from scene_base import *` (exemplos reais em `canais/*/feitos/*.scenes.py`). Regras:
    - ~45–60 cenas; cada `at=` é um trecho literal do roteiro, **na ordem da narração** (casamento sequencial).
    - Personagens e designs **originais** (chibi do nosso estilo). Nunca copiar visual de personagens de anime/filme,
      logos, emblemas ou artes existentes. Pessoas reais: só versões genéricas.
@@ -37,8 +37,8 @@ Para CADA canal em `config.json` (filmes, curiosidades, anime):
    principal grande com expressão forte (surprised/creepy/evil/cry), cenário marcante do próprio vídeo, cor de destaque
    na última linha, `badge` opcional ("SPOILER", "REAL", "FINAL"). Olhe a imagem e corrija se o texto cobrir rostos.
    Depois `thumb.stamp_first_frame("out/render.mp4", "out/capa.jpg", "out/final.mp4")` (capa nos 2 primeiros frames).
-7. Publique o MP4 no branch `videos` com nome `<canal>-AAAA-MM-DD.mp4` (branch órfão contendo só os vídeos do dia;
-   force-push). URL: `https://raw.githubusercontent.com/Bruunios/videos-auto/videos/<arquivo>`. Confirme com `curl -I` (200).
+7. Publique o MP4 no branch `videos` com nome `<canal>-AAAA-MM-DD.mp4` (branch órfão; force-push). Antes, baixe os
+   arquivos atuais do branch e MANTENHA os dos últimos 2 dias (posts podem ainda não ter sido publicados); apague só os mais antigos. URL: `https://raw.githubusercontent.com/Bruunios/videos-auto/videos/<arquivo>`. Confirme com `curl -I` (200).
 8. Buffer `create_post`: `channelId` do config, `schedulingType: automatic`, `mode: customScheduled`,
    `dueAt` = hoje no `horario_postagem` (09:00, fuso -03:00; se já passou, +30 min a partir de agora),
    `assets: [{video: {url, metadata: {thumbnailOffset: 0}}}]`, `metadata.youtube = {type: "short", title (≤100 caracteres, chamativo, sem clickbait falso),
