@@ -5,7 +5,7 @@ com os vídeos — gancho forte, assunto em alta, nada de informação falsa.
 
 Canais (config.json → `canais`): **inexplicavel** (mistérios), **arquivo** (história e guerras), **psique**
 (psicologia/comportamento/relacionamentos). 1 vídeo por canal por dia, **segunda a sábado** (domingo não posta).
-Cada vídeo vai para YouTube Shorts (17:00), Instagram Reels (18:30) e TikTok (19:00), horário de Brasília, pelo Buffer.
+Cada vídeo vai para YouTube Shorts, Instagram Reels e TikTok às 09:00 (horário de Brasília; `config.json → horarios`), pelo Buffer.
 
 Os canais antigos (Filme em Minutos, ImaginaSó, Studio Anime Flash; pasta `engine/` + `canais/`) estão PARADOS.
 De `engine/` só se usa: alinhamento da voz (audio_cut/align2/refine) e a fonte Poppins.

@@ -2,49 +2,176 @@
   "buffer_organization_id": "6b1755cd729451c1a87c434a",
   "fuso": "America/Sao_Paulo",
   "dias": "segunda a sábado (domingo não posta)",
-  "horarios": {"youtube": "17:00", "instagram": "18:30", "tiktok": "19:00"},
+  "horarios": {
+    "youtube": "09:00",
+    "instagram": "09:00",
+    "tiktok": "09:00"
+  },
   "duracao_max_s": 150,
   "voz": {
     "modelo": "text2speech_v2",
     "variant": "elevenlabs",
     "voice_type": "preset",
-    "voice_id": "PENDENTE",
-    "nome": "PENDENTE"
+    "voice_id": "573e5163-59b3-4926-aab1-951ef2985f81",
+    "nome": "Harrison"
   },
   "canais": {
     "inexplicavel": {
       "nome": "INEXPLICÁVEL",
       "nicho": "mistérios reais, casos sem explicação, desaparecimentos, fenômenos estranhos, OVNIs, lugares assombrados, conspirações famosas (sempre separando fato de boato)",
-      "buffer": {"youtube": "PENDENTE", "instagram": "PENDENTE", "tiktok": "PENDENTE"},
+      "buffer": {
+        "youtube": "6b1f6bface80d47a49a92a89",
+        "instagram": "6b1f6f93ce80d47a49a94a48",
+        "tiktok": "6b1f6c6bce80d47a49a92fb9"
+      },
       "youtube_category_id": "24",
-      "hashtags_base": ["#misterio", "#inexplicavel"],
+      "hashtags_base": [
+        "#misterio",
+        "#inexplicavel"
+      ],
       "tema": {
-        "papel": [58, 56, 62], "recorte": [196, 194, 202], "recorte_linha": [70, 66, 78], "recorte_op": 0.32,
-        "caneta": [168, 85, 247], "destaque": [196, 132, 255], "ano": [196, 186, 214], "rajada": [220, 200, 255],
+        "papel": [
+          58,
+          56,
+          62
+        ],
+        "recorte": [
+          196,
+          194,
+          202
+        ],
+        "recorte_linha": [
+          70,
+          66,
+          78
+        ],
+        "recorte_op": 0.32,
+        "caneta": [
+          168,
+          85,
+          247
+        ],
+        "destaque": [
+          196,
+          132,
+          255
+        ],
+        "ano": [
+          196,
+          186,
+          214
+        ],
+        "rajada": [
+          220,
+          200,
+          255
+        ],
         "sepia": false
       }
     },
     "arquivo": {
       "nome": "ARQUIVO",
       "nicho": "história e guerras: batalhas, operações secretas, impérios, personagens históricos, fatos pouco conhecidos, datas que viram notícia",
-      "buffer": {"youtube": "PENDENTE", "instagram": "PENDENTE", "tiktok": "PENDENTE"},
+      "buffer": {
+        "youtube": "6b1f6c1fce80d47a49a92c58",
+        "instagram": "6b1f7098ce80d47a49a95150",
+        "tiktok": "6b1f6cd4ce80d47a49a933eb"
+      },
       "youtube_category_id": "27",
-      "hashtags_base": ["#historia", "#arquivo"],
+      "hashtags_base": [
+        "#historia",
+        "#arquivo"
+      ],
       "tema": {
-        "papel": [222, 204, 166], "recorte": [226, 214, 186], "recorte_linha": [95, 84, 70], "recorte_op": 0.5,
-        "caneta": [178, 40, 34], "destaque": [226, 178, 72], "ano": [120, 92, 56], "rajada": [246, 238, 220],
+        "papel": [
+          222,
+          204,
+          166
+        ],
+        "recorte": [
+          226,
+          214,
+          186
+        ],
+        "recorte_linha": [
+          95,
+          84,
+          70
+        ],
+        "recorte_op": 0.5,
+        "caneta": [
+          178,
+          40,
+          34
+        ],
+        "destaque": [
+          226,
+          178,
+          72
+        ],
+        "ano": [
+          120,
+          92,
+          56
+        ],
+        "rajada": [
+          246,
+          238,
+          220
+        ],
         "sepia": true
       }
     },
     "psique": {
       "nome": "PSIQUE",
       "nicho": "psicologia, comportamento humano e relacionamentos: experimentos famosos, vieses, manipulação, sinais do corpo, apego, hábitos (sem diagnosticar ninguém, com base em estudos)",
-      "buffer": {"youtube": "PENDENTE", "instagram": "PENDENTE", "tiktok": "PENDENTE"},
+      "buffer": {
+        "youtube": "6b1f6c39ce80d47a49a92d91",
+        "instagram": "6b1f70e6ce80d47a49a95384",
+        "tiktok": "6b1f6d08ce80d47a49a935ca"
+      },
       "youtube_category_id": "27",
-      "hashtags_base": ["#psicologia", "#psique"],
+      "hashtags_base": [
+        "#psicologia",
+        "#psique"
+      ],
       "tema": {
-        "papel": [40, 34, 28], "recorte": [214, 206, 192], "recorte_linha": [60, 52, 44], "recorte_op": 0.3,
-        "caneta": [214, 162, 64], "destaque": [236, 190, 92], "ano": [214, 196, 160], "rajada": [240, 220, 170],
+        "papel": [
+          40,
+          34,
+          28
+        ],
+        "recorte": [
+          214,
+          206,
+          192
+        ],
+        "recorte_linha": [
+          60,
+          52,
+          44
+        ],
+        "recorte_op": 0.3,
+        "caneta": [
+          214,
+          162,
+          64
+        ],
+        "destaque": [
+          236,
+          190,
+          92
+        ],
+        "ano": [
+          214,
+          196,
+          160
+        ],
+        "rajada": [
+          240,
+          220,
+          170
+        ],
         "sepia": false
       }
     }
