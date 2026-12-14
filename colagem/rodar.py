@@ -99,6 +99,19 @@ def todos(modo, quais=None, tempos=None):
             raise SystemExit("falha na renderização")
 
 
+def escolhe_trilha(canal):
+    """reveza as trilhas originais do canal (colagem/trilhas/<canal>/): usa a que está há mais tempo sem tocar"""
+    pasta = AQUI / "trilhas" / canal
+    uso_f = AQUI / "trilhas" / "uso.json"
+    uso = json.load(open(uso_f)) if uso_f.exists() else {}
+    faixas = sorted(pasta.glob("*.mp3"))
+    escolhida = min(faixas, key=lambda f: (uso.get(f"{canal}/{f.name}", ""), f.name))
+    import datetime
+    uso[f"{canal}/{escolhida.name}"] = datetime.datetime.now().isoformat(timespec="seconds")
+    json.dump(uso, open(uso_f, "w"), indent=1, sort_keys=True)
+    return escolhida
+
+
 def final():
     K, S = segs()
     n = len(S)
@@ -112,10 +125,16 @@ def final():
     ss = [K.montar(f()) for f in S]
     sfx_col.gerar(ss, K.DUR, out / "sfx.wav")
     d = K.DUR
-    sh(["ffmpeg", "-v", "error", "-y", "-i", "audio/voice.wav", "-i", str(out / "sfx.wav"), "-filter_complex",
+    trilha = escolhe_trilha(K.CANAL)
+    print("trilha:", trilha)
+    sh(["ffmpeg", "-v", "error", "-y", "-i", "audio/voice.wav", "-i", str(out / "sfx.wav"), "-stream_loop", "-1",
+        "-i", str(trilha), "-filter_complex",
         f"[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,loudnorm=I=-15:TP=-1.5:LRA=11,apad=whole_dur={d}[v];"
-        f"[1:a]aresample=48000,volume=1.4[s];[v][s]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.89[o]",
-        "-map", "[o]", "-t", str(d), "-c:a", "pcm_s16le", str(out / "mix.wav")])
+        f"[v]asplit[v1][v2];"
+        f"[2:a]aresample=48000,atrim=0:{d},loudnorm=I=-26:TP=-3,afade=t=in:d=1.2,afade=t=out:st={d - 2.5}:d=2.5[m];"
+        f"[m][v2]sidechaincompress=threshold=0.05:ratio=4:attack=25:release=450[md];"
+        f"[1:a]aresample=48000,volume=1.4[s];[v1][md][s]amix=inputs=3:normalize=0:duration=first,"
+        f"alimiter=limit=0.89[o]", "-map", "[o]", "-t", str(d), "-c:a", "pcm_s16le", str(out / "mix.wav")])
     sh(["ffmpeg", "-v", "error", "-y", "-i", str(out / "cenas.mp4"), "-i", str(out / "mix.wav"), "-map", "0:v",
         "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", str(out / "com_som.mp4")])
     import legenda_karaoke as LK

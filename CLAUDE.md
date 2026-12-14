@@ -13,7 +13,8 @@ De `engine/` só se usa: alinhamento da voz (audio_cut/align2/refine) e a fonte 
 ## Estrutura
 - `colagem/` — o estilo atual (colagem de papel antigo, fotos reais recortadas, caneta, carimbos, stop-motion):
   `kit.py` (peças, segmentos, câmera, tema do canal), `rodar.py` (prep/quadros/video/final), `capa.py`,
-  `fotos.py` (Wikimedia/NASA), `legenda_karaoke.py`, `sfx_col.py`, `marcas/` (logos), `exemplos/` (cenas completas).
+  `fotos.py` (Wikimedia/NASA), `legenda_karaoke.py`, `sfx_col.py`, `marcas/` (logos), `exemplos/` (cenas completas),
+  `trilhas/<canal>/` (músicas originais geradas no Higgsfield, sem direitos de terceiros).
 - O motor de colagem vem do repositório público paullabs/edit-labs-ai (não copiar para cá; clonar em /tmp):
   `GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/paullabs/edit-labs-ai /tmp/edit-labs-ai`
   Manual do motor: `/tmp/edit-labs-ai/plugins/edit-labs-ai/motor/colagem/LEIA.md` (leia uma vez se for mexer fundo).
@@ -64,7 +65,7 @@ export C=/home/claude/videos-auto/colagem
 8. **Render**: `python3 $C/rodar.py video` (~10 min). Enquanto isso, faça a **capa**: `python3 $C/capa.py <foto> "LINHA 1|LINHA 2|LINHA 3" [SELO]` → `out/capa.jpg`
    (2–3 linhas CURTAS em maiúsculas que despertem curiosidade sem mentir, ≠ do título; foto mais forte do vídeo;
    selo opcional: "REAL", "SECRETO", "CASO ABERTO"...). Olhe a capa. Depois `python3 $C/rodar.py final` →
-   `out/final.mp4` (efeitos + voz, SEM música, legenda karaokê, capa nos 2 primeiros quadros). Confira duração,
+   `out/final.mp4` (voz + efeitos + trilha original do canal em `colagem/trilhas/<canal>/`, revezando — NUNCA música comercial —, legenda karaokê, capa nos 2 primeiros quadros; `colagem/trilhas/uso.json` vai no commit). Confira duração,
    tamanho (< 100 MB) e uma tira de quadros (`ffmpeg -i out/final.mp4 -vf fps=1/10,scale=180:-1,tile=7x2 ...`).
 9. **Publicar o arquivo**: no branch `videos` (órfão, force-push) mantenha só os arquivos dos últimos 2 dias e
    adicione `<canal>-AAAA-MM-DD.mp4` e `<canal>-AAAA-MM-DD-capa.jpg`. URL:
