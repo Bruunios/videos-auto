@@ -1,62 +1,96 @@
-# videos-auto — produção diária de vídeos animados (Bruno)
+# videos-auto — produção diária dos canais INEXPLICÁVEL, ARQUIVO e PSIQUE (Bruno)
 
-Repositório do pipeline que gera 1 vídeo por dia para cada um dos 3 canais do YouTube do Bruno
-e agenda a postagem no Buffer. Toda a comunicação com o Bruno é em **português do Brasil**, curta e direta.
+Toda a comunicação com o Bruno é em **português do Brasil**, curta e direta. Objetivo dele: crescer e ganhar dinheiro
+com os vídeos — gancho forte, assunto em alta, nada de informação falsa.
+
+Canais (config.json → `canais`): **inexplicavel** (mistérios), **arquivo** (história e guerras), **psique**
+(psicologia/comportamento/relacionamentos). 1 vídeo por canal por dia, **segunda a sábado** (domingo não posta).
+Cada vídeo vai para YouTube Shorts (17:00), Instagram Reels (18:30) e TikTok (19:00), horário de Brasília, pelo Buffer.
+
+Os canais antigos (Filme em Minutos, ImaginaSó, Studio Anime Flash; pasta `engine/` + `canais/`) estão PARADOS.
+De `engine/` só se usa: alinhamento da voz (audio_cut/align2/refine) e a fonte Poppins.
 
 ## Estrutura
-- `engine/` — motor de animação (Python + SVG → rsvg-convert → PIL → ffmpeg). Personagens em `chars.py`,
-  cenários em `bg*.py` (cumulativos: `bg17.py` importa todos os anteriores), `render.py`, `motion.py` (animação fluida),
-  `sfx.py` (efeitos sintetizados), `pipeline.py` (prep/mix), `scenes_exemplo.py` (exemplo completo de cenas).
-- `canais/<canal>/roteiros/NN-titulo.txt` — roteiro exato que o Bruno grava (texto falado, sem título).
-- `canais/<canal>/audios/NN-titulo.mp3` — narração gravada pelo Bruno no ElevenLabs (mesmo nome do roteiro).
-- `canais/<canal>/feitos/` — roteiro + áudio já transformados em vídeo.
-- `config.json` — IDs do Buffer, horário de postagem, categorias e hashtags.
-- Branch `videos` (órfã, force-push diário): hospeda os MP4 do dia em URL pública para o Buffer baixar.
+- `colagem/` — o estilo atual (colagem de papel antigo, fotos reais recortadas, caneta, carimbos, stop-motion):
+  `kit.py` (peças, segmentos, câmera, tema do canal), `rodar.py` (prep/quadros/video/final), `capa.py`,
+  `fotos.py` (Wikimedia/NASA), `legenda_karaoke.py`, `sfx_col.py`, `marcas/` (logos), `exemplos/` (cenas completas).
+- O motor de colagem vem do repositório público paullabs/edit-labs-ai (não copiar para cá; clonar em /tmp):
+  `GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/paullabs/edit-labs-ai /tmp/edit-labs-ai`
+  Manual do motor: `/tmp/edit-labs-ai/plugins/edit-labs-ai/motor/colagem/LEIA.md` (leia uma vez se for mexer fundo).
+- `historico.json` — temas já feitos por canal (não repetir). `diario/AAAA-MM-DD/<canal>/` — roteiro, cenas.py,
+  video.json, créditos das fotos (o MP4 NÃO vai para o main).
+- Branch `videos` (órfão, force-push): MP4 e capas do dia, URL pública para o Buffer baixar.
 
-## Rotina diária (tarefa agendada)
-Preparação: `pip install --break-system-packages -q librosa scipy` (se faltar). `rsvg-convert` e `ffmpeg` já existem.
+## Preparação (uma vez por execução)
+```
+pip install --break-system-packages -q librosa scipy rembg[cpu]
+GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/paullabs/edit-labs-ai /tmp/edit-labs-ai
+export C=/home/claude/videos-auto/colagem
+```
 
-Para CADA canal em `config.json` (filmes, curiosidades, anime):
-1. Pegue o menor `NN` que tenha **roteiro e áudio** com o mesmo nome. Se não houver áudio, pule o canal e avise.
-2. `cp -r engine /tmp/wk_<canal> && cd /tmp/wk_<canal>` e
-   `python3 pipeline.py prep <audio.mp3> <roteiro.txt>`. A voz final (sem silêncios) deve ter ≤ 150 s.
-3. Crie `scenes.py` começando com `from scene_base import *` (exemplos reais em `canais/*/feitos/*.scenes.py`). Regras:
-   - ~45–60 cenas; cada `at=` é um trecho literal do roteiro, **na ordem da narração** (casamento sequencial).
-   - Personagens e designs **originais** (chibi do nosso estilo). Nunca copiar visual de personagens de anime/filme,
-     logos, emblemas ou artes existentes. Pessoas reais: só versões genéricas.
-   - Violência sempre implícita (flash, tela escura, tint vermelho) — nada de sangue/armas explícitos.
-   - Novos personagens: adicione em `chars.py` (dict CHARS). Novos cenários: crie `bgNN.py` importando o último.
-   - Use `cam`, `fx`, `tint`, `shake`, `flash`, `glow`, `sfx=[(nome, offset, vol)]`, `expr2`, `no_gesture`, props `P()`.
-4. `python3 render.py --preview` e monte uma folha de contato
-   (`ffmpeg -pattern_type glob -i 'preview/*.jpg' -vf scale=180:-1,tile=10x6 -frames:v 1 /tmp/pv.jpg`). Olhe a imagem e
-   corrija: texto cortado, props fora do quadro, personagem invisível no fundo escuro, cenas vazias sem motivo.
-5. `python3 pipeline.py mix` (voz + efeitos, **sem música** — músicas comerciais geram reclamação de direitos autorais).
-6. `OUT=out/render.mp4 python3 render.py`. Confira duração (≤150 s) e uma tira de frames.
-6b. **Capa (thumb)**: com `thumb.make_thumb("out/capa.jpg", bg_svg, título, actors, accent, badge)` crie uma capa
-   1080x1920: 2–3 linhas CURTAS em MAIÚSCULAS que despertem curiosidade (≠ do título do vídeo, sem mentir), o personagem
-   principal grande com expressão forte (surprised/creepy/evil/cry), cenário marcante do próprio vídeo, cor de destaque
-   na última linha, `badge` opcional ("SPOILER", "REAL", "FINAL"). Olhe a imagem e corrija se o texto cobrir rostos.
-   Depois `thumb.stamp_first_frame("out/render.mp4", "out/capa.jpg", "out/final.mp4")` (capa nos 2 primeiros frames).
-7. Publique o MP4 no branch `videos` com nome `<canal>-AAAA-MM-DD.mp4` (branch órfão; force-push). Antes, baixe os
-   arquivos atuais do branch e MANTENHA os dos últimos 2 dias (posts podem ainda não ter sido publicados); apague só os mais antigos. URL: `https://raw.githubusercontent.com/Bruunios/videos-auto/videos/<arquivo>`. Confirme com `curl -I` (200).
-8. Buffer `create_post`: `channelId` do config, `schedulingType: automatic`, `mode: customScheduled`,
-   `dueAt` = hoje no `horario_postagem` (09:00, fuso -03:00; se já passou, +30 min a partir de agora),
-   `assets: [{video: {url, metadata: {thumbnailOffset: 0}}}]`, `metadata.youtube = {type: "short", title (≤100 caracteres, chamativo, sem clickbait falso),
-   categoryId, privacy: "public", madeForKids: false}`, `text` = 1–2 frases de descrição + hashtags do canal.
-9. Mova roteiro e áudio para `feitos/`, faça commit no `main` (inclua personagens/cenários novos reutilizáveis em `engine/`)
-   e push.
-10. No fim, mande ao Bruno um resumo: título de cada vídeo, horário agendado e qualquer canal pulado (e por quê).
-   Anexe os 3 MP4 e as 3 capas (SendUserFile) para ele conferir antes do horário. Lembre que, se o YouTube não
-   usar a capa sozinho, ele pode trocá-la no app do YouTube (Short → editar → capa → adicionar da galeria).
-   Publique também as capas no branch `videos` como `<canal>-AAAA-MM-DD-capa.jpg`.
+## Rotina diária — para CADA canal (inexplicavel, arquivo, psique)
+1. **Tema em alta.** Pesquise (WebSearch, várias buscas) o que está em alta HOJE no nicho do canal (`nicho` no config):
+   notícia recente, aniversário de evento, documentário/série lançado, assunto viral no TikTok/YouTube Brasil.
+   Escolha 1 tema com história forte, verificável e que renda imagens livres. Não repita nada de `historico.json`.
+   Confira os fatos em 2+ fontes; nada de inventar números, datas ou citações.
+2. **Roteiro** (`roteiro.txt`): 330–380 palavras (≈2:00–2:25), português do Brasil falado. 1ª frase = gancho em
+   pergunta ou afirmação chocante; história em ordem, frases curtas; números por extenso quando soarem melhor falados;
+   fecha com pergunta ao público. Sem título dentro do arquivo. PSIQUE: nada de diagnóstico, cite estudos de forma
+   simples. INEXPLICÁVEL: separe fato de boato ("dizem que...", "a explicação oficial é...").
+3. **Voz (Higgsfield)**: `generate_audio` com `config.json → voz` (model text2speech_v2, variant, voice_type,
+   voice_id) e o roteiro inteiro como prompt, `use_unlim: false`. Espere com `jobs_wait`, baixe o MP3 com curl
+   (`result_url`, host d8j0ntlcm91z4.cloudfront.net) para `voz.mp3`. Custa ~6 créditos. Se falhar 2x, pule o canal.
+4. Pasta de trabalho: `W=/tmp/w_<canal> && mkdir -p $W/fotos && cd $W`, `video.json` = `{"canal": "<canal>"}`,
+   copie `roteiro.txt` e rode `python3 $C/rodar.py prep voz.mp3` → `audio/words.json` e `audio/voice.wav`
+   (voz ≤ 150 s). Depois `python3 $C/rodar.py frases` para ver os tempos.
+5. **Fotos** (6–10 por vídeo): `python3 $C/fotos.py busca "termo em inglês"`, escolha só licença livre, e
+   `python3 $C/fotos.py baixa <nome> "File:..."` (espera 20 s entre downloads — Wikimedia bloqueia se apressar).
+   NASA: `fotos.py nasa "termo"` + `fotos.py baixa_url <nome> <url ~medium.jpg>`. Objetos para recortar:
+   `fotos.py recorta <nome>` → `<nome>.png`. Sem foto boa? Use as peças desenhadas (documento, mapa_rio, visor,
+   etiquetas, carimbos, letras, contadores). Nunca foto de pessoa comum/privada; pessoa real só em foto real.
+6. **Cenas** (`cenas.py`): `from kit import *` e uma lista `SEGS` de funções, uma por segmento (7–10 segmentos de
+   10–20 s). Siga `colagem/exemplos/arquivo_exercito_fantasma.py` (copie o padrão, não o conteúdo). Regras:
+   - segmentos contínuos: `Seg(nome, t0, t1, (largura, altura))`, t0 do 1º = 0, t0 seguinte = t1 anterior,
+     múltiplos de 0,25 s; o último termina em `DUR`. Corte nos começos de frase.
+   - cada evento visual cai no tempo da fala: `s.q("trecho literal da narração")` (palavras na ordem da narração).
+   - algo novo na tela a cada 1–3 s; câmera `s.camera([(q, caixa, curva), ...])` indo de área em área, com
+     `deriva()` entre eventos; 1–2 transições por segmento longo (`M.Transicao(q0, q1, "empurra"|"rasgo"|...)`).
+   - o assunto fica na região REG (y 270–1250): a legenda karaokê entra depois, em y≈1395. Não ponha texto lá.
+   - use as cores do tema (`CANETA`, `ANO_COR`; `s.traco`, `s.carimbo`, `s.circulo`, `s.letras` já usam).
+   `python3 $C/rodar.py checa`.
+7. **Prévia**: `python3 $C/rodar.py quadros` e OLHE cada `out/folha_N.jpg`. Corrija: assunto pequeno demais ou
+   cortado, tela vazia por >2 s, texto ilegível/sobreposto, foto errada para a fala. Repita só os segmentos mexidos
+   (`quadros 3,5`).
+8. **Render**: `python3 $C/rodar.py video` (~10 min). Enquanto isso, faça a **capa**: `python3 $C/capa.py <foto> "LINHA 1|LINHA 2|LINHA 3" [SELO]` → `out/capa.jpg`
+   (2–3 linhas CURTAS em maiúsculas que despertem curiosidade sem mentir, ≠ do título; foto mais forte do vídeo;
+   selo opcional: "REAL", "SECRETO", "CASO ABERTO"...). Olhe a capa. Depois `python3 $C/rodar.py final` →
+   `out/final.mp4` (efeitos + voz, SEM música, legenda karaokê, capa nos 2 primeiros quadros). Confira duração,
+   tamanho (< 100 MB) e uma tira de quadros (`ffmpeg -i out/final.mp4 -vf fps=1/10,scale=180:-1,tile=7x2 ...`).
+9. **Publicar o arquivo**: no branch `videos` (órfão, force-push) mantenha só os arquivos dos últimos 2 dias e
+   adicione `<canal>-AAAA-MM-DD.mp4` e `<canal>-AAAA-MM-DD-capa.jpg`. URL:
+   `https://raw.githubusercontent.com/Bruunios/videos-auto/videos/<arquivo>`; confira com `curl -I` (200).
+10. **Buffer** (organização 6b1755cd729451c1a87c434a; ids dos perfis em `config.json → canais.<canal>.buffer`):
+    `upload_asset` com a URL do MP4 → espere `list_assets` dar "ready". Crie 3 posts `customScheduled`,
+    `schedulingType: automatic`, `dueAt` HOJE `-03:00` nos horários do config (se já passou: agora + 30 min),
+    asset `{video: {id, metadata: {thumbnailOffset: 0}}}`:
+    - YouTube: `metadata.youtube = {type: "short", title (≤100, chamativo, sem clickbait falso), categoryId,
+      privacy: "public", madeForKids: false}`, `text` = descrição.
+    - Instagram: `metadata.instagram = {type: "reel", shouldShareToFeed: true}`, `text` = descrição.
+    - TikTok: `metadata.tiktok = {title}` (≤ 90 caracteres), `text` = descrição.
+    **Descrição**: 2–3 frases que reforçam o gancho + pergunta para comentar + as **5 melhores hashtags** (as 2
+    `hashtags_base` do canal + 3 específicas do tema, pesquisadas, em português, sem #shorts no Instagram).
+11. Grave em `diario/AAAA-MM-DD/<canal>/`: roteiro.txt, cenas.py, video.json (tema, título, descrição, hashtags,
+    fontes consultadas, ids dos posts), fotos/creditos.json. Acrescente o tema em `historico.json`. Commit no `main`
+    (melhorias reutilizáveis do kit também) e push.
+12. **Resumo para o Bruno** (SendUserMessage + SendUserFile com os 3 `final.mp4` e as 3 capas): tema e título de
+    cada canal, horários, créditos do Higgsfield restantes (`balance`) e qualquer problema/canal pulado.
 
-## Escrever roteiros (quando o Bruno pedir mais)
-- 330–380 palavras (≈2:00–2:25 depois do corte de silêncios). Gancho em pergunta na 1ª frase, história clara em ordem,
-  fecho com pergunta ao público. Números por extenso quando ficam estranhos falados.
-- Salve em `canais/<canal>/roteiros/NN-titulo.txt` continuando a numeração. Sem título dentro do arquivo.
+Se algo falhar num canal, não poste vídeo quebrado: siga com os outros e explique no resumo.
+Commits terminam com `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 
-## Dicas técnicas conhecidas
-- Legenda sincroniza por DP palavra×trechos de fala + refino por núcleos silábicos (`refine.py`).
-- Cache de SVG rasterizado em `cache/` (por MD5). Render de ~2 min de vídeo leva ~4 min.
-- Commits terminam com:
-  `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`
+## Dicas técnicas
+- O motor desenha a 24 qps e sai a 28 qps; segmentos com t0/t1 múltiplos de 0,25 s juntam sem desvio.
+- Render: ~1 s de vídeo por 4–5 s de máquina (2 processos). `quadros` é rápido; use bastante.
+- Legenda karaokê é aplicada por cima do vídeo pronto (sincronia por quadro, palavra acende 0,06 s antes).
+- Fundo escuro (INEXPLICÁVEL, PSIQUE): fotos em P&B; ARQUIVO: sépia. Cores em `config.json → tema`.
+- Wikimedia: as miniaturas de 1280 px saem de upload.wikimedia.org/.../thumb/...; se der 429, espere minutos.

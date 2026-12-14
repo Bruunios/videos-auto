@@ -1,29 +1,52 @@
 {
   "buffer_organization_id": "6b1755cd729451c1a87c434a",
-  "horario_postagem": "09:00",
   "fuso": "America/Sao_Paulo",
+  "dias": "segunda a sábado (domingo não posta)",
+  "horarios": {"youtube": "17:00", "instagram": "18:30", "tiktok": "19:00"},
   "duracao_max_s": 150,
+  "voz": {
+    "modelo": "text2speech_v2",
+    "variant": "elevenlabs",
+    "voice_type": "preset",
+    "voice_id": "PENDENTE",
+    "nome": "PENDENTE"
+  },
   "canais": {
-    "filmes": {
-      "nome": "Filme em Minutos",
-      "buffer_channel_id": "6b175a9f5ead0a865d5024b5",
-      "youtube_category_id": "1",
-      "hashtags": "#shorts #filmes #resumodefilme #cinema",
-      "estilo": "Resumo de filme com spoiler, gancho em forma de pergunta, fecha com pergunta ao público."
+    "inexplicavel": {
+      "nome": "INEXPLICÁVEL",
+      "nicho": "mistérios reais, casos sem explicação, desaparecimentos, fenômenos estranhos, OVNIs, lugares assombrados, conspirações famosas (sempre separando fato de boato)",
+      "buffer": {"youtube": "PENDENTE", "instagram": "PENDENTE", "tiktok": "PENDENTE"},
+      "youtube_category_id": "24",
+      "hashtags_base": ["#misterio", "#inexplicavel"],
+      "tema": {
+        "papel": [58, 56, 62], "recorte": [196, 194, 202], "recorte_linha": [70, 66, 78], "recorte_op": 0.32,
+        "caneta": [168, 85, 247], "destaque": [196, 132, 255], "ano": [196, 186, 214], "rajada": [220, 200, 255],
+        "sepia": false
+      }
     },
-    "curiosidades": {
-      "nome": "ImaginaSó",
-      "buffer_channel_id": "6b175abc5ead0a865d50260d",
+    "arquivo": {
+      "nome": "ARQUIVO",
+      "nicho": "história e guerras: batalhas, operações secretas, impérios, personagens históricos, fatos pouco conhecidos, datas que viram notícia",
+      "buffer": {"youtube": "PENDENTE", "instagram": "PENDENTE", "tiktok": "PENDENTE"},
       "youtube_category_id": "27",
-      "hashtags": "#shorts #curiosidades #ese #vocesabia",
-      "estilo": "Temas 'E se...' e histórias reais curiosas; escalada de consequências e reviravolta no final."
+      "hashtags_base": ["#historia", "#arquivo"],
+      "tema": {
+        "papel": [222, 204, 166], "recorte": [226, 214, 186], "recorte_linha": [95, 84, 70], "recorte_op": 0.5,
+        "caneta": [178, 40, 34], "destaque": [226, 178, 72], "ano": [120, 92, 56], "rajada": [246, 238, 220],
+        "sepia": true
+      }
     },
-    "anime": {
-      "nome": "Studio Anime Flash",
-      "buffer_channel_id": "6b175ad45ead0a865d502735",
-      "youtube_category_id": "1",
-      "hashtags": "#shorts #anime #resumodeanime #otaku",
-      "estilo": "Resumo de anime; personagens SEMPRE com visual original nosso, nunca cópia do design do anime."
+    "psique": {
+      "nome": "PSIQUE",
+      "nicho": "psicologia, comportamento humano e relacionamentos: experimentos famosos, vieses, manipulação, sinais do corpo, apego, hábitos (sem diagnosticar ninguém, com base em estudos)",
+      "buffer": {"youtube": "PENDENTE", "instagram": "PENDENTE", "tiktok": "PENDENTE"},
+      "youtube_category_id": "27",
+      "hashtags_base": ["#psicologia", "#psique"],
+      "tema": {
+        "papel": [40, 34, 28], "recorte": [214, 206, 192], "recorte_linha": [60, 52, 44], "recorte_op": 0.3,
+        "caneta": [214, 162, 64], "destaque": [236, 190, 92], "ano": [214, 196, 160], "rajada": [240, 220, 170],
+        "sepia": false
+      }
     }
   }
 }
