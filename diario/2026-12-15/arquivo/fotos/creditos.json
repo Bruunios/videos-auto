@@ -1,0 +1,50 @@
+{
+ "eich42": {
+  "titulo": "File:Adolf Eichmann, 1942 (cropped).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Adolf_Eichmann%2C_1942_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 827,
+  "h": 1179,
+  "licenca": "Public domain",
+  "autor": "Author and location unknown.\nBettina Stangneth's caption for the image says: \"Unknown photographer, undated (1941), AKG "
+ },
+ "passaporte": {
+  "titulo": "File:WP Eichmann Passport.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/WP_Eichmann_Passport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1642,
+  "h": 2362,
+  "licenca": "Public domain",
+  "autor": "The photographer who took Eichmann's photo used in the passport is unknown."
+ },
+ "bauer": {
+  "titulo": "File:Generalstaatsanwalt Fritz Bauer.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Generalstaatsanwalt_Fritz_Bauer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 583,
+  "h": 800,
+  "licenca": "Public domain",
+  "autor": "Fritz Bauer Institut / A. Mergen"
+ },
+ "bengurion": {
+  "titulo": "File:Ben Gurion 1959.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ben_Gurion_1959.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1965,
+  "h": 2913,
+  "licenca": "Public domain",
+  "autor": "Fritz Cohen"
+ },
+ "julgamento": {
+  "titulo": "File:Adolf Eichmann at Trial1961.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Adolf_Eichmann_at_Trial1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1753,
+  "h": 2337,
+  "licenca": "Public domain",
+  "autor": "Israel Government Press Office"
+ },
+ "sentenca": {
+  "titulo": "File:Adolf Eichmann is sentenced to death at the conclusion of the Eichmann Trial USHMM 65289.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Adolf_Eichmann_is_sentenced_to_death_at_the_conclusion_of_the_Eichmann_Trial_USHMM_65289.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 2436,
+  "h": 2048,
+  "licenca": "Public domain",
+  "autor": "Israeli GPO photographer"
+ }
+}

@@ -1,11 +1,25 @@
 {
-    "inexplicavel": [],
-    "arquivo": [
-        {
-            "data": "2026-12-12",
-            "tema": "O Ex\u00e9rcito Fantasma (23rd HQ Special Troops, 2\u00aa Guerra)",
-            "teste": true
-        }
-    ],
-    "psique": []
+ "inexplicavel": [
+  {
+   "data": "2026-12-15",
+   "tema": "O desaparecimento de Glenn Miller sobre o Canal da Mancha (15/12/1944, 82 anos)"
+  }
+ ],
+ "arquivo": [
+  {
+   "data": "2026-12-12",
+   "tema": "O Exército Fantasma (23rd HQ Special Troops, 2ª Guerra)",
+   "teste": true
+  },
+  {
+   "data": "2026-12-15",
+   "tema": "65 anos da sentença de Adolf Eichmann (15/12/1961): da Argentina ao julgamento em Jerusalém"
+  }
+ ],
+ "psique": [
+  {
+   "data": "2026-12-15",
+   "tema": "Efeito recomeço (fresh start effect): por que as promessas começam em 1º de janeiro"
+  }
+ ]
 }

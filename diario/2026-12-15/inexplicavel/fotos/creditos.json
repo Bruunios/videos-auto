@@ -1,0 +1,82 @@
+{
+ "miller": {
+  "titulo": "File:Glenn Miller.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Glenn_Miller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1030,
+  "h": 1296,
+  "licenca": "Public domain",
+  "autor": "Unknown authorUnknown author"
+ },
+ "banda": {
+  "titulo": "File:Glenn Miller Band.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Glenn_Miller_Band.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 970,
+  "h": 768,
+  "licenca": "Public domain",
+  "autor": "Unknown, 1940-1941"
+ },
+ "norseman": {
+  "titulo": "File:Noorduyn UC-64A Norseman.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Noorduyn_UC-64A_Norseman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1800,
+  "h": 1200,
+  "licenca": "Public domain",
+  "autor": "United States Air Force"
+ },
+ "torre": {
+  "titulo": "File:RAF Twinwood Farm - Control Tower.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/RAF_Twinwood_Farm_-_Control_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 3859,
+  "h": 2256,
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Back ache"
+ },
+ "canal": {
+  "titulo": "File:English channel from air.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/English_channel_from_air.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1922,
+  "h": 566,
+  "licenca": "CC0",
+  "autor": "Justin Addison"
+ },
+ "billboard": {
+  "titulo": "File:Glenn Miller Billboard.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Glenn_Miller_Billboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1592,
+  "h": 1144,
+  "licenca": "Public domain",
+  "autor": "Unknown authorUnknown author"
+ },
+ "vdisc": {
+  "titulo": "File:Moon Dreams Glenn Miller V Disc 1944.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Moon_Dreams_Glenn_Miller_V_Disc_1944.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 500,
+  "h": 453,
+  "licenca": "Public domain",
+  "autor": ""
+ },
+ "lancaster": {
+  "titulo": "File:British Avro Lancaster bomber over Kaafjord during Operation Paravane.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/British_Avro_Lancaster_bomber_over_Kaafjord_during_Operation_Paravane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 2445,
+  "h": 1772,
+  "licenca": "Public domain",
+  "autor": "No. 5 Group RAF"
+ },
+ "twinwood": {
+  "titulo": "File:RAF Twinwood Farm - 28 Mar 1948 Airphoto.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/RAF_Twinwood_Farm_-_28_Mar_1948_Airphoto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1632,
+  "h": 1725,
+  "licenca": "Public domain",
+  "autor": "Royal Air Force"
+ },
+ "lancaster2": {
+  "titulo": "File:Avro Lancaster 300 dywizjonu.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Avro_Lancaster_300_dywizjonu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1621,
+  "h": 1039,
+  "licenca": "Public domain",
+  "autor": "K. Kobrzyński, K. Koszewski, T. Malinowski, J. Malujdy, ze zbiorów (from collection of): Komisja Historyczna Rady Senior"
+ }
+}

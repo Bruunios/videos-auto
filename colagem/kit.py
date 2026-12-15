@@ -313,3 +313,18 @@ def montar(seg):
     seg.add(C.vinheta(seg.n))
     assert seg.cam is not None, f"{seg.nome}: falta s.camera([...])"
     return seg
+
+
+def rota(s, paradas, aproxima=1.04):
+    """câmera de área em área: paradas = [(quadro, caixa_do_mundo), ...] (a 1ª em 0). Entre as paradas o plano
+    deriva devagar; 8 quadros antes da próxima parada ele viaja até ela."""
+    cam = C.Camera()
+    for i, (q, cx) in enumerate(paradas):
+        z = Q(cx)
+        cam.plano(q, z, "lin")
+        prox = paradas[i + 1][0] if i + 1 < len(paradas) else None
+        if prox is None:
+            cam.plano(s.n, deriva(z, aproxima + 0.02), "segura")
+        else:
+            cam.plano(max(q + 2, prox - 8), deriva(z, aproxima), "io")
+    s.cam = cam.montar()
