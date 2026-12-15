@@ -53,7 +53,8 @@ export C=/home/claude/videos-auto/colagem
       20 s entre downloads; se der "Wikimedia não respondeu", volte ao Openverse em vez de insistir).
    d) **NASA**: `fotos.py nasa "termo"` + `fotos.py baixa_url <nome> <url ~medium.jpg>`.
    Objetos para recortar: `fotos.py recorta <nome>` → `<nome>.png` (o rembg falha em foto com céu/chão: aí use o cartão).
-   Sem foto boa? Use as peças desenhadas (documento, mapa_rio, visor, etiquetas, carimbos, letras, contadores).
+   Meta: pelo menos 6 fotos reais por vídeo (o Bruno prefere com fotos). Vídeo só com peças desenhadas é o ÚLTIMO
+   recurso (todas as fontes falharam) e precisa ser avisado no resumo. Sem foto boa para um trecho? Use as peças desenhadas (documento, mapa_rio, visor, etiquetas, carimbos, letras, contadores).
    Nunca foto de pessoa comum/privada; pessoa real só em foto real. Rede liberada: wikimedia, api.openverse.org,
    images-api.nasa.gov, github (Flickr/loc.gov/s3 direto são bloqueados — por isso o Openverse baixa pela miniatura).
 6. **Cenas** (`cenas.py`): `from kit import *` e uma lista `SEGS` de funções, uma por segmento (7–10 segmentos de
