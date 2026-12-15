@@ -44,11 +44,18 @@ export C=/home/claude/videos-auto/colagem
 4. Pasta de trabalho: `W=/tmp/w_<canal> && mkdir -p $W/fotos && cd $W`, `video.json` = `{"canal": "<canal>"}`,
    copie `roteiro.txt` e rode `python3 $C/rodar.py prep voz.mp3` → `audio/words.json` e `audio/voice.wav`
    (voz ≤ 150 s). Depois `python3 $C/rodar.py frases` para ver os tempos.
-5. **Fotos** (6–10 por vídeo): `python3 $C/fotos.py busca "termo em inglês"`, escolha só licença livre, e
-   `python3 $C/fotos.py baixa <nome> "File:..."` (espera 20 s entre downloads — Wikimedia bloqueia se apressar).
-   NASA: `fotos.py nasa "termo"` + `fotos.py baixa_url <nome> <url ~medium.jpg>`. Objetos para recortar:
-   `fotos.py recorta <nome>` → `<nome>.png`. Sem foto boa? Use as peças desenhadas (documento, mapa_rio, visor,
-   etiquetas, carimbos, letras, contadores). Nunca foto de pessoa comum/privada; pessoa real só em foto real.
+5. **Fotos** (6–10 por vídeo), nesta ordem (uma fonte por vez, NUNCA buscas/downloads do Wikimedia em paralelo):
+   a) **acervo** (fotos já usadas, branch `acervo`): `fotos.py acervo_busca "termo"` → `fotos.py acervo_pega <nome> <CHAVE>`.
+   b) **Openverse** (Flickr, museus, rawpixel, Wikimedia; já filtra só CC0/PD/BY/BY-SA): `fotos.py ov "termo em inglês"
+      [n] [fonte]` → `fotos.py ov_baixa <nome> <ID>` (sai com ~1000 px). Ótimo para cenas genéricas (PSIQUE) e fotos
+      militares do Flickr (`fonte` = flickr). Retratos históricos em domínio público quase não aparecem aqui → Wikimedia.
+   c) **Wikimedia**: `fotos.py busca "termo em inglês"` + `fotos.py baixa <nome> "File:..."` (fila única com trava,
+      20 s entre downloads; se der "Wikimedia não respondeu", volte ao Openverse em vez de insistir).
+   d) **NASA**: `fotos.py nasa "termo"` + `fotos.py baixa_url <nome> <url ~medium.jpg>`.
+   Objetos para recortar: `fotos.py recorta <nome>` → `<nome>.png` (o rembg falha em foto com céu/chão: aí use o cartão).
+   Sem foto boa? Use as peças desenhadas (documento, mapa_rio, visor, etiquetas, carimbos, letras, contadores).
+   Nunca foto de pessoa comum/privada; pessoa real só em foto real. Rede liberada: wikimedia, api.openverse.org,
+   images-api.nasa.gov, github (Flickr/loc.gov/s3 direto são bloqueados — por isso o Openverse baixa pela miniatura).
 6. **Cenas** (`cenas.py`): `from kit import *` e uma lista `SEGS` de funções, uma por segmento (7–10 segmentos de
    10–20 s). Siga `colagem/exemplos/arquivo_exercito_fantasma.py` (copie o padrão, não o conteúdo). Regras:
    - segmentos contínuos: `Seg(nome, t0, t1, (largura, altura))`, t0 do 1º = 0, t0 seguinte = t1 anterior,
@@ -82,7 +89,8 @@ export C=/home/claude/videos-auto/colagem
     `hashtags_base` do canal + 3 específicas do tema, pesquisadas, em português, sem #shorts no Instagram).
 11. Grave em `diario/AAAA-MM-DD/<canal>/`: roteiro.txt, cenas.py, video.json (tema, título, descrição, hashtags,
     fontes consultadas, ids dos posts), fotos/creditos.json. Acrescente o tema em `historico.json`. Commit no `main`
-    (melhorias reutilizáveis do kit também) e push.
+    (melhorias reutilizáveis do kit também) e push. Guarde as fotos no acervo: na pasta de trabalho,
+    `python3 $C/fotos.py acervo_guarda "<canal> AAAA-MM-DD"` (empurra o branch `acervo`).
 12. **Resumo para o Bruno** (SendUserMessage + SendUserFile com os 3 `final.mp4` e as 3 capas): tema e título de
     cada canal, horários, créditos do Higgsfield restantes (`balance`) e qualquer problema/canal pulado.
 
