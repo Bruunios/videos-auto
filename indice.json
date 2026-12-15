@@ -1,4 +1,65 @@
 {
+ "adolf_eichmann_1942_cropped": {
+  "credito": {
+   "autor": "Author and location unknown.\nBettina Stangneth's caption for the image says: \"Unknown photographer, undated (1941), AKG ",
+   "h": 1179,
+   "licenca": "Public domain",
+   "titulo": "File:Adolf Eichmann, 1942 (cropped).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Adolf_Eichmann%2C_1942_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 827
+  },
+  "termos": [
+   "1942",
+   "adolf",
+   "cropped",
+   "eich42",
+   "eichmann"
+  ],
+  "usos": [
+   "arquivo 2026-12-15"
+  ]
+ },
+ "adolf_eichmann_at_trial1961": {
+  "credito": {
+   "autor": "Israel Government Press Office",
+   "h": 2337,
+   "licenca": "Public domain",
+   "titulo": "File:Adolf Eichmann at Trial1961.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Adolf_Eichmann_at_Trial1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1753
+  },
+  "termos": [
+   "adolf",
+   "eichmann",
+   "julgamento",
+   "trial1961"
+  ],
+  "usos": [
+   "arquivo 2026-12-15"
+  ]
+ },
+ "adolf_eichmann_is_sentenced_to_death_at_the_conclusion_of_the_eichmann": {
+  "credito": {
+   "autor": "Israeli GPO photographer",
+   "h": 2048,
+   "licenca": "Public domain",
+   "titulo": "File:Adolf Eichmann is sentenced to death at the conclusion of the Eichmann Trial USHMM 65289.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Adolf_Eichmann_is_sentenced_to_death_at_the_conclusion_of_the_Eichmann_Trial_USHMM_65289.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 2436
+  },
+  "termos": [
+   "adolf",
+   "conclusion",
+   "death",
+   "eichmann",
+   "sentenca",
+   "sentenced",
+   "the"
+  ],
+  "usos": [
+   "arquivo 2026-12-15"
+  ]
+ },
  "avro_lancaster_300_dywizjonu": {
   "credito": {
    "autor": "K. Kobrzyński, K. Koszewski, T. Malinowski, J. Malujdy, ze zbiorów (from collection of): Komisja Historyczna Rady Senior",
@@ -17,6 +78,25 @@
   ],
   "usos": [
    "inexplicavel 2026-12-15"
+  ]
+ },
+ "ben_gurion_1959": {
+  "credito": {
+   "autor": "Fritz Cohen",
+   "h": 2913,
+   "licenca": "Public domain",
+   "titulo": "File:Ben Gurion 1959.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ben_Gurion_1959.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1965
+  },
+  "termos": [
+   "1959",
+   "ben",
+   "bengurion",
+   "gurion"
+  ],
+  "usos": [
+   "arquivo 2026-12-15"
   ]
  },
  "british_avro_lancaster_bomber_over_kaafjord_during_operation_paravane": {
@@ -61,6 +141,24 @@
   ],
   "usos": [
    "inexplicavel 2026-12-15"
+  ]
+ },
+ "generalstaatsanwalt_fritz_bauer": {
+  "credito": {
+   "autor": "Fritz Bauer Institut / A. Mergen",
+   "h": 800,
+   "licenca": "Public domain",
+   "titulo": "File:Generalstaatsanwalt Fritz Bauer.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Generalstaatsanwalt_Fritz_Bauer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 583
+  },
+  "termos": [
+   "bauer",
+   "fritz",
+   "generalstaatsanwalt"
+  ],
+  "usos": [
+   "arquivo 2026-12-15"
   ]
  },
  "glenn_miller": {
@@ -197,6 +295,24 @@
   ],
   "usos": [
    "inexplicavel 2026-12-15"
+  ]
+ },
+ "wp_eichmann_passport": {
+  "credito": {
+   "autor": "The photographer who took Eichmann's photo used in the passport is unknown.",
+   "h": 2362,
+   "licenca": "Public domain",
+   "titulo": "File:WP Eichmann Passport.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/WP_Eichmann_Passport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1642
+  },
+  "termos": [
+   "eichmann",
+   "passaporte",
+   "passport"
+  ],
+  "usos": [
+   "arquivo 2026-12-15"
   ]
  }
 }
