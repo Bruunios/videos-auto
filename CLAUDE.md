@@ -34,7 +34,7 @@ export C=/home/claude/videos-auto/colagem
    notícia recente, aniversário de evento, documentário/série lançado, assunto viral no TikTok/YouTube Brasil.
    Escolha 1 tema com história forte, verificável e que renda imagens livres. Não repita nada de `historico.json`.
    Confira os fatos em 2+ fontes; nada de inventar números, datas ou citações.
-2. **Roteiro** (`roteiro.txt`): **150–190 palavras (≈50–75 s)**, português do Brasil falado. Vídeos de 2 min
+2. **Roteiro** (`roteiro.txt`): **175–200 palavras (≈62–75 s; NUNCA abaixo de 61 s — o TikTok só paga vídeos com 1 min ou mais)**, português do Brasil falado. Vídeos de 2 min
    perderam o público nos primeiros segundos (média de 3–16 s assistidos em 15/12): curto e direto.
    1ª frase = gancho com no máximo 12 palavras — o fato mais chocante logo de cara, sem introdução nem "hoje vamos
    falar"; a cada 2–3 frases uma nova virada/curiosidade; história em ordem, frases curtas; números por extenso quando soarem melhor falados;
