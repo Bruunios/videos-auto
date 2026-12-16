@@ -7,7 +7,7 @@
     "instagram": "09:00",
     "tiktok": "09:00"
   },
-  "duracao_max_s": 150,
+  "duracao_max_s": 80,
   "voz": {
     "modelo": "text2speech_v2",
     "variant": "elevenlabs",
@@ -26,8 +26,7 @@
       },
       "youtube_category_id": "24",
       "hashtags_base": [
-        "#misterio",
-        "#inexplicavel"
+        "#misterio"
       ],
       "tema": {
         "papel": [
@@ -79,8 +78,7 @@
       },
       "youtube_category_id": "27",
       "hashtags_base": [
-        "#historia",
-        "#arquivo"
+        "#historia"
       ],
       "tema": {
         "papel": [
@@ -132,8 +130,7 @@
       },
       "youtube_category_id": "27",
       "hashtags_base": [
-        "#psicologia",
-        "#psique"
+        "#psicologia"
       ],
       "tema": {
         "papel": [
@@ -175,5 +172,8 @@
         "sepia": false
       }
     }
-  }
+  },
+  "hashtags_tiktok": [
+    "#foryou"
+  ]
 }

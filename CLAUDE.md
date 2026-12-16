@@ -34,8 +34,10 @@ export C=/home/claude/videos-auto/colagem
    notícia recente, aniversário de evento, documentário/série lançado, assunto viral no TikTok/YouTube Brasil.
    Escolha 1 tema com história forte, verificável e que renda imagens livres. Não repita nada de `historico.json`.
    Confira os fatos em 2+ fontes; nada de inventar números, datas ou citações.
-2. **Roteiro** (`roteiro.txt`): 330–380 palavras (≈2:00–2:25), português do Brasil falado. 1ª frase = gancho em
-   pergunta ou afirmação chocante; história em ordem, frases curtas; números por extenso quando soarem melhor falados;
+2. **Roteiro** (`roteiro.txt`): **150–190 palavras (≈50–75 s)**, português do Brasil falado. Vídeos de 2 min
+   perderam o público nos primeiros segundos (média de 3–16 s assistidos em 15/12): curto e direto.
+   1ª frase = gancho com no máximo 12 palavras — o fato mais chocante logo de cara, sem introdução nem "hoje vamos
+   falar"; a cada 2–3 frases uma nova virada/curiosidade; história em ordem, frases curtas; números por extenso quando soarem melhor falados;
    fecha com pergunta ao público. Sem título dentro do arquivo. PSIQUE: nada de diagnóstico, cite estudos de forma
    simples. INEXPLICÁVEL: separe fato de boato ("dizem que...", "a explicação oficial é...").
 3. **Voz (Higgsfield)**: `generate_audio` com `config.json → voz` (model text2speech_v2, variant, voice_type,
@@ -43,7 +45,7 @@ export C=/home/claude/videos-auto/colagem
    (`result_url`, host d8j0ntlcm91z4.cloudfront.net) para `voz.mp3`. Custa ~6 créditos. Se falhar 2x, pule o canal.
 4. Pasta de trabalho: `W=/tmp/w_<canal> && mkdir -p $W/fotos && cd $W`, `video.json` = `{"canal": "<canal>"}`,
    copie `roteiro.txt` e rode `python3 $C/rodar.py prep voz.mp3` → `audio/words.json` e `audio/voice.wav`
-   (voz ≤ 150 s). Depois `python3 $C/rodar.py frases` para ver os tempos.
+   (voz ≤ 80 s). Depois `python3 $C/rodar.py frases` para ver os tempos.
 5. **Fotos** (6–10 por vídeo), nesta ordem (uma fonte por vez, NUNCA buscas/downloads do Wikimedia em paralelo):
    a) **acervo** (fotos já usadas, branch `acervo`): `fotos.py acervo_busca "termo"` → `fotos.py acervo_pega <nome> <CHAVE>`.
    b) **Openverse** (Flickr, museus, rawpixel, Wikimedia; já filtra só CC0/PD/BY/BY-SA): `fotos.py ov "termo em inglês"
@@ -57,20 +59,27 @@ export C=/home/claude/videos-auto/colagem
    recurso (todas as fontes falharam) e precisa ser avisado no resumo. Sem foto boa para um trecho? Use as peças desenhadas (documento, mapa_rio, visor, etiquetas, carimbos, letras, contadores).
    Nunca foto de pessoa comum/privada; pessoa real só em foto real. Rede liberada: wikimedia, api.openverse.org,
    images-api.nasa.gov, github (Flickr/loc.gov/s3 direto são bloqueados — por isso o Openverse baixa pela miniatura).
-6. **Cenas** (`cenas.py`): `from kit import *` e uma lista `SEGS` de funções, uma por segmento (7–10 segmentos de
-   10–20 s). Siga `colagem/exemplos/arquivo_exercito_fantasma.py` (copie o padrão, não o conteúdo). Regras:
+6. **Cenas** (`cenas.py`): `from kit import *` e uma lista `SEGS` de funções, uma por segmento (5–7 segmentos de
+   7–12 s). Siga `colagem/exemplos/arquivo_exercito_fantasma.py` (copie o padrão, não o conteúdo). Regras:
    - segmentos contínuos: `Seg(nome, t0, t1, (largura, altura))`, t0 do 1º = 0, t0 seguinte = t1 anterior,
      múltiplos de 0,25 s; o último termina em `DUR`. Corte nos começos de frase.
    - cada evento visual cai no tempo da fala: `s.q("trecho literal da narração")` (palavras na ordem da narração).
-   - algo novo na tela a cada 1–3 s; câmera `s.camera([(q, caixa, curva), ...])` indo de área em área, com
-     `deriva()` entre eventos; 1–2 transições por segmento longo (`M.Transicao(q0, q1, "empurra"|"rasgo"|...)`).
+   - **1º segundo = gancho**: o 1º segmento usa `fw, fh = abertura(s, "<foto mais forte>", ["FRASE CURTA", "DO
+     GANCHO"], cx, cy, selo="...")` (foto grande + frase em letras grandes já no quadro 0 + impacto sonoro) e a câmera
+     `rota(s, [(0, gancho_cam(cx, cy, fw, fh)), ...])`. Nada de título se escrevendo devagar no começo.
+   - **ritmo**: algo novo na tela a cada ~1 s (foto, etiqueta, carimbo, traço, contador); 2–3 áreas por segmento.
+     Use `rota(s, [(q, caixa), ...])` — já faz punch-in + whoosh a cada troca de área e começa em movimento.
+     Carimbos já soam com impacto e letras com whoosh; mais efeitos com `s.som(classe, q)`: "impacto", "whoosh",
+     "subida" (antes de revelação), "brilho", "grave" (momento chocante), "toque", "papel", "relogio", "obturador".
+   - O TikTok costuma restringir imagens com símbolos nazistas (o ARQUIVO de 15/12 teve 0 views lá): nada de suástica/caveira da SS em close ou na capa.
+   - 1–2 transições por segmento (`M.Transicao(q0, q1, "empurra"|"rasgo"|...)`).
    - o assunto fica na região REG (y 270–1250): a legenda karaokê entra depois, em y≈1395. Não ponha texto lá.
    - use as cores do tema (`CANETA`, `ANO_COR`; `s.traco`, `s.carimbo`, `s.circulo`, `s.letras` já usam).
    `python3 $C/rodar.py checa`.
 7. **Prévia**: `python3 $C/rodar.py quadros` e OLHE cada `out/folha_N.jpg`. Corrija: assunto pequeno demais ou
-   cortado, tela vazia por >2 s, texto ilegível/sobreposto, foto errada para a fala. Repita só os segmentos mexidos
+   cortado, tela parada (nada novo) por >1,5 s, começo sem gancho visual no quadro 0, texto ilegível/sobreposto, foto errada para a fala. Repita só os segmentos mexidos
    (`quadros 3,5`).
-8. **Render**: `python3 $C/rodar.py video` (~10 min). Enquanto isso, faça a **capa**: `python3 $C/capa.py <foto> "LINHA 1|LINHA 2|LINHA 3" [SELO]` → `out/capa.jpg`
+8. **Render**: `python3 $C/rodar.py video` (~5 min). Enquanto isso, faça a **capa**: `python3 $C/capa.py <foto> "LINHA 1|LINHA 2|LINHA 3" [SELO]` → `out/capa.jpg`
    (2–3 linhas CURTAS em maiúsculas que despertem curiosidade sem mentir, ≠ do título; foto mais forte do vídeo;
    selo opcional: "REAL", "SECRETO", "CASO ABERTO"...). Olhe a capa. Depois `python3 $C/rodar.py final` →
    `out/final.mp4` (voz + efeitos + trilha original do canal em `colagem/trilhas/<canal>/`, revezando — NUNCA música comercial —, legenda karaokê, capa nos 2 primeiros quadros; `colagem/trilhas/uso.json` vai no commit). Confira duração,
@@ -86,8 +95,12 @@ export C=/home/claude/videos-auto/colagem
       privacy: "public", madeForKids: false}`, `text` = descrição.
     - Instagram: `metadata.instagram = {type: "reel", shouldShareToFeed: true}`, `text` = descrição.
     - TikTok: `metadata.tiktok = {title}` (≤ 90 caracteres), `text` = descrição.
-    **Descrição**: 2–3 frases que reforçam o gancho + pergunta para comentar + as **5 melhores hashtags** (as 2
-    `hashtags_base` do canal + 3 específicas do tema, pesquisadas, em português, sem #shorts no Instagram).
+    **Descrição**: 2–3 frases que reforçam o gancho + pergunta para comentar + **5 hashtags de alcance** (nunca o
+    nome do canal, ex. #psique — não traz busca nenhuma):
+    - TikTok: a `hashtags_base` do nicho + `hashtags_tiktok` (#foryou) + 3 do tema.
+    - Instagram e YouTube: a `hashtags_base` do nicho + 4 do tema (#foryou não ajuda lá).
+    As do tema: pesquise as mais usadas no Brasil para o assunto (ex. #curiosidades, #segundaguerra, #misterios),
+    em português, específicas o bastante para cair no público certo; sem #shorts no Instagram.
 11. Grave em `diario/AAAA-MM-DD/<canal>/`: roteiro.txt, cenas.py, video.json (tema, título, descrição, hashtags,
     fontes consultadas, ids dos posts), fotos/creditos.json. Acrescente o tema em `historico.json`. Commit no `main`
     (melhorias reutilizáveis do kit também) e push. Guarde as fotos no acervo: na pasta de trabalho,

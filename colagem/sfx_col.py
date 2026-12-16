@@ -9,7 +9,9 @@ SR = SA.SR
 PICO = {"pouso": -20, "desliza": -22, "vira": -20, "levanta": -18, "janela": -20, "descasca": -20, "giro": -24,
         "estilhaco": -20, "mergulho": -20, "iris": -24, "rasgo": -19, "empurra": -21, "flash": -21, "chicote": -25,
         "caneta": -24, "tique": -24, "carimbo": -14}
-EXTRA = {"ar": "ar", "obturador": "obturador", "levanta": "levanta"}
+EXTRA = {"ar": "ar", "obturador": "obturador", "levanta": "levanta", "impacto": "baque", "whoosh": "ar",
+         "subida": "reverso", "brilho": "brilho", "grave": "grave", "toque": "toque", "papel": "papel",
+         "relogio": "relogio"}
 
 
 def _pos(sfx, s, t, modo, pico_db):

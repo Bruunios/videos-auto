@@ -201,7 +201,8 @@ class Seg:
                 self.c.append(L)
 
     def som(self, cls, q, ganho=0.0):
-        """efeito extra: 'ar', 'obturador', 'levanta'"""
+        """efeito extra: 'ar', 'obturador', 'levanta', 'impacto', 'whoosh', 'subida', 'brilho', 'grave', 'toque',
+        'papel', 'relogio' (sfx_col.EXTRA)"""
         self.sfx_extra.append((cls, q, ganho))
 
     # atalhos -------------------------------------------------------
@@ -216,6 +217,7 @@ class Seg:
                            esc=esc))
         if raj:
             self.add(C.rajada("RAJ_" + nome, x, y, q, raio=300 * esc / 0.6, cor=TEMA.get("rajada", (246, 238, 220))))
+        self.som("impacto", q, -3)                     # soco grave por baixo do carimbo
 
     def traco(self, nome, pontos, q0, q1, esp=24, **kw):
         kw.setdefault("cor", CANETA)
@@ -234,6 +236,7 @@ class Seg:
     def letras(self, nome, txt, q, x, y, corpo=300, cor=None, italico=True):
         self.add(C.letras(nome, txt, q, x, y, corpo=corpo, cor=cor or ANO_COR, mundo=True, passo=2,
                           fonte_nome="PlayfairDisplay-Italic[wght].ttf" if italico else "ArchivoBlack-Regular.ttf"))
+        self.som("whoosh", q, -7)
 
     def contador(self, nome, q, total, fmt, x, y, corpo=72, dur=16, ref=None):
         self.add(C.contador(nome, q, q + dur, 10 ** 6, total, fmt, x=x, y=y, corpo=corpo, mundo=True,
@@ -315,16 +318,48 @@ def montar(seg):
     return seg
 
 
-def rota(s, paradas, aproxima=1.04):
+def rota(s, paradas, aproxima=1.07, soco=True):
     """câmera de área em área: paradas = [(quadro, caixa_do_mundo), ...] (a 1ª em 0). Entre as paradas o plano
-    deriva devagar; 8 quadros antes da próxima parada ele viaja até ela."""
+    deriva (aproxima devagar); 8 quadros antes da próxima parada ele viaja rápido até ela (com 'whoosh') e, com
+    soco=True, chega um pouco mais perto e assenta (punch-in) — deixa o vídeo mais dinâmico."""
     cam = C.Camera()
     for i, (q, cx) in enumerate(paradas):
         z = Q(cx)
-        cam.plano(q, z, "lin")
+        if soco and q == 0:                             # abre já em movimento (puxa de perto)
+            cam.plano(0, deriva(z, 1.15), "out")
+            cam.plano(8, z, "io")
+        elif soco and q > 0:
+            cam.plano(q, deriva(z, 1.08), "out")
+            cam.plano(min(q + 6, s.n - 2), z, "io")
+            s.som("whoosh", max(0, q - 6), -9)
+        else:
+            cam.plano(q, z, "lin")
         prox = paradas[i + 1][0] if i + 1 < len(paradas) else None
         if prox is None:
             cam.plano(s.n, deriva(z, aproxima + 0.02), "segura")
         else:
-            cam.plano(max(q + 2, prox - 8), deriva(z, aproxima), "io")
+            cam.plano(max(q + 10, prox - 8), deriva(z, aproxima), "io")
     s.cam = cam.montar()
+
+
+def abertura(s, foto_nome, linhas, cx, cy, selo=None, larg=980, sem=91):
+    """GANCHO do 1º segundo: foto forte grande + frase em letras grandes JÁ no quadro 0, selo logo depois,
+    e som de impacto. A câmera do segmento deve começar em gancho_cam(...). Devolve (largura, altura) da foto."""
+    ft = cartao(foto_nome, larg, sem, fitas=((0.5, -5),))
+    fw, fh = ft.size
+    s.add(C.fixo("ABRE_FOTO", ft, cx, cy, rot=-2))
+    y = cy - fh / 2 - 40
+    for i, ln in enumerate(linhas):
+        s.add(C.fixo(f"ABRE_T{i}", etq([ln], sem + i, corpo=(120, 30)), cx + (-30 if i % 2 else 30),
+                     y + i * 175 - (len(linhas) - 1) * 175, rot=(-3, 2, -2)[i % 3], boil="paper",
+                     sombra=(4, 8, 0.2)))
+    if selo:
+        s.carimbo("abre_selo", selo, 8, cx + fw * 0.18, cy + fh * 0.3, rot=-9, esc=0.8)
+    s.som("grave", 0, -2)
+    s.som("impacto", 0, -1)
+    return fw, fh
+
+
+def gancho_cam(cx, cy, fw, fh, linhas=2):
+    """caixa da abertura: foto + frase (para usar como 1ª parada de rota)"""
+    return (cx - 560, cy - fh / 2 - 80 - linhas * 175, cx + 560, cy + fh / 2 + 40)
