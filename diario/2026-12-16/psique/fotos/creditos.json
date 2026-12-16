@@ -1,0 +1,92 @@
+{
+ "ampulheta": {
+  "titulo": "Hourglass",
+  "url": "https://www.flickr.com/photos/82523461@N04/8028151688",
+  "openverse": "300a6973-8356-4745-8986-2b05dbe047f3",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "dinohoax",
+  "fonte": "flickr",
+  "atribuicao": "\"Hourglass\" by dinohoax is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "relogio": {
+  "titulo": "clock",
+  "url": "https://www.flickr.com/photos/66322573@N00/306338445",
+  "openverse": "d2fa8a1c-f00a-4e5f-85f0-6d1f05410c57",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "skalas2",
+  "fonte": "flickr",
+  "atribuicao": "\"clock\" by skalas2 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "relogio_grande": {
+  "titulo": "Huge Clock",
+  "url": "https://www.flickr.com/photos/59043488@N00/1361716418",
+  "openverse": "4c5ffa37-4a1f-42a1-a5d1-8116e304eb03",
+  "licenca": "BY-SA 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "autor": "fw190a8",
+  "fonte": "flickr",
+  "atribuicao": "\"Huge Clock\" by fw190a8 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+ },
+ "cerebro": {
+  "titulo": "Brain Animation",
+  "url": "https://www.flickr.com/photos/22902505@N05/14615858263",
+  "openverse": "f98906b7-46e0-4803-880a-5a8093ded2d4",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "Misanthropic One",
+  "fonte": "flickr",
+  "atribuicao": "\"Brain Animation\" by Misanthropic One is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "calendario": {
+  "titulo": "office-bldg-with-new-years-calendar-pages",
+  "url": "https://www.flickr.com/photos/19257752@N00/4299489706",
+  "openverse": "f5b675b7-c00f-4810-b0a6-ebc72cc94a68",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "dandeluca",
+  "fonte": "flickr",
+  "atribuicao": "\"office-bldg-with-new-years-calendar-pages\" by dandeluca is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "mala": {
+  "titulo": "159 - Packing",
+  "url": "https://www.flickr.com/photos/15304975@N03/4707453800",
+  "openverse": "bd770998-b120-47bf-af22-70c5a8a41a4d",
+  "licenca": "BY-SA 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "autor": "LaMenta3",
+  "fonte": "flickr",
+  "atribuicao": "\"159 - Packing\" by LaMenta3 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+ },
+ "fogos": {
+  "titulo": "Taipei 101 New Year Fireworks 2013",
+  "url": "https://www.flickr.com/photos/30048753@N05/8409906821",
+  "openverse": "fd7d8f1e-daa9-4166-a6f7-532ed02d3c81",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "EpicFireworks",
+  "fonte": "flickr",
+  "atribuicao": "\"Taipei 101 New Year Fireworks 2013\" by EpicFireworks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "metro": {
+  "titulo": "Tokyo subway at rush hour",
+  "url": "https://www.flickr.com/photos/36217981@N02/13155481125",
+  "openverse": "6854bc73-95a4-4ada-9a07-4eea25504670",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "transitpeople",
+  "fonte": "flickr",
+  "atribuicao": "\"Tokyo subway at rush hour\" by transitpeople is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "praia": {
+  "titulo": "Seven Mile Beach",
+  "url": "https://www.flickr.com/photos/90556839@N00/218157737",
+  "openverse": "3ab8258a-37b2-44d8-ab18-b722215a3fb8",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "Chalky Lives",
+  "fonte": "flickr",
+  "atribuicao": "\"Seven Mile Beach\" by Chalky Lives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ }
+}

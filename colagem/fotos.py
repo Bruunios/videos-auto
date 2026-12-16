@@ -125,8 +125,11 @@ def _baixa(url, destino, wiki=True):
             code, _ = _curl(url, destino, 120)
         if code == "200" and _imagem_ok(destino):
             return True
-        print(f"  download falhou (HTTP {code}), tentando de novo em {90 * (k + 1)} s", file=sys.stderr)
-        time.sleep(90 * (k + 1))
+        if not wiki and code in ("424", "404"):        # Openverse não alcança a origem (ex.: Wikimedia bloqueado)
+            return False
+        espera = (90 if wiki else 15) * (k + 1)
+        print(f"  download falhou (HTTP {code}), tentando de novo em {espera} s", file=sys.stderr)
+        time.sleep(espera)
     return False
 
 

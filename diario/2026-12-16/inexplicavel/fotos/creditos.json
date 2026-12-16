@@ -1,0 +1,112 @@
+{
+ "farol1912": {
+  "titulo": "Flannan Isles Lighthouse 1912",
+  "url": "https://www.flickr.com/photos/66542060@N08/6968532875",
+  "openverse": "714744ae-59e0-4965-8bb1-07332cb79b4d",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "CartoonPeril2011",
+  "fonte": "flickr",
+  "atribuicao": "\"Flannan Isles Lighthouse 1912\" by CartoonPeril2011 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "farol_norte": {
+  "titulo": "Flannan Isles: lighthouse and northern cliffs",
+  "url": "https://www.geograph.org.uk/photo/3201966",
+  "openverse": "cd348156-a58f-4b40-8ecd-11ebcb345673",
+  "licenca": "BY-SA 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "autor": "Chris Downer",
+  "fonte": "geographorguk",
+  "atribuicao": "\"Flannan Isles: lighthouse and northern cliffs\" by Chris Downer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+ },
+ "cela_farol": {
+  "titulo": "St. Flannan's Cell and Flannan Isles Lighthouse",
+  "url": "https://www.geograph.org.uk/photo/623920",
+  "openverse": "cdb9d5c9-6099-47b9-b4f7-906e7da26b15",
+  "licenca": "BY-SA 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "autor": "JJM",
+  "fonte": "geographorguk",
+  "atribuicao": "\"St. Flannan's Cell and Flannan Isles Lighthouse\" by JJM is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+ },
+ "farol_flickr": {
+  "titulo": "623920_09b3aee2-1",
+  "url": "https://www.flickr.com/photos/66542060@N08/6822331964",
+  "openverse": "1e7f33e6-6729-4507-b773-1fbd935ea46d",
+  "licenca": "BY-SA 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "autor": "CartoonPeril2011",
+  "fonte": "flickr",
+  "atribuicao": "\"623920_09b3aee2-1\" by CartoonPeril2011 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+ },
+ "ilha_farol": {
+  "titulo": "Flannan Island and lighthouse",
+  "url": "https://www.flickr.com/photos/139791896@N06/31490607252",
+  "openverse": "bc4101dd-3479-499a-be92-a6d49b47b872",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "Mary Gillham Archive Project",
+  "fonte": "flickr",
+  "atribuicao": "\"Flannan Island and lighthouse\" by Mary Gillham Archive Project is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "ilha_farol2": {
+  "titulo": "Flannan Island lighthouse",
+  "url": "https://www.flickr.com/photos/139791896@N06/31264993090",
+  "openverse": "0a7586b7-2fd7-4803-aaae-34b0b31b6d97",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "Mary Gillham Archive Project",
+  "fonte": "flickr",
+  "atribuicao": "\"Flannan Island lighthouse\" by Mary Gillham Archive Project is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "ilhas_longe": {
+  "titulo": "Flannan Isles in the distance",
+  "url": "https://www.flickr.com/photos/81624096@N00/6049697194",
+  "openverse": "83193e0f-8108-4fe8-aea3-509802ba98ac",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "far closer",
+  "fonte": "flickr",
+  "atribuicao": "\"Flannan Isles in the distance\" by far closer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "lente": {
+  "titulo": "Lighthouse lens",
+  "url": "https://www.flickr.com/photos/59407191@N04/6991927284",
+  "openverse": "7d9d073b-afa3-4cbb-8652-09b747b87f7f",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "elminium",
+  "fonte": "flickr",
+  "atribuicao": "\"Lighthouse lens\" by elminium is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "navio": {
+  "titulo": "Transatlantic steamer La Bourgogne entering the port of Le Havre, France, ca. 1895",
+  "url": "https://www.flickr.com/photos/76204898@N00/2745486966",
+  "openverse": "27c73c87-b39f-4813-8716-3a71f19ef5e9",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "trialsanderrors",
+  "fonte": "flickr",
+  "atribuicao": "\"Transatlantic steamer La Bourgogne entering the port of Le Havre, France, ca. 1895\" by trialsanderrors is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "onda": {
+  "titulo": "Elemental Force (Beach Series 1/5)",
+  "url": "https://www.flickr.com/photos/37626043@N00/3896135733",
+  "openverse": "394a6c88-eb94-43d6-bbbb-7a7f6a280357",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "Fountain_Head",
+  "fonte": "flickr",
+  "atribuicao": "\"Elemental Force (Beach Series 1/5)\" by Fountain_Head is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "onda2": {
+  "titulo": "Wave! Santa Cruz by the lighthouse - 8.09",
+  "url": "https://www.flickr.com/photos/89224091@N00/4290913165",
+  "openverse": "8eca8b58-aea7-4603-93eb-68b0f10abc4d",
+  "licenca": "BY-SA 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "autor": "adecker31",
+  "fonte": "flickr",
+  "atribuicao": "\"Wave! Santa Cruz by the lighthouse - 8.09\" by adecker31 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+ }
+}
