@@ -41,7 +41,11 @@ export C=/home/claude/videos-auto/colagem
    Priorize o que o público já tem curiosidade: espaço e fenômenos que ninguém explica (sinais como o "Wow!",
    objetos interestelares como 'Oumuamua e 3I/ATLAS, estrela de Tabby, luzes no céu), alienígenas e OVNIs/UAPs
    (casos oficiais, relatórios do Pentágono/NASA, Roswell, Varginha), e curiosidades bizarras com um mistério no fim.
-   Ganchos tipo "a NASA não consegue explicar...". Sempre separando fato de boato. Evite crimes reais com crianças.
+   Ganchos tipo "a NASA não consegue explicar...". Sempre separando fato de boato.
+   **Todos os canais:** nada de acontecimentos envolvendo crianças (crimes, abusos, mortes, desaparecimentos), mesmo que
+   estejam em alta.
+   **PSIQUE — está indo bem (16/12):** manter a linha de temas relevantes do dia a dia ligados à época (ex.: efeito
+   recomeço, por que o ano passa voando), com estudos. Use `tendencias.py` quando ajudar a achar o assunto do momento.
    **ARQUIVO — variar (pedido do Bruno em 16/12):** nada de virar canal de "história de alemão"/2ª Guerra. Reveze:
    Guerra Fria (espiões, corrida espacial, crise dos mísseis, Muro de Berlim), grandes nomes que fizeram história
    (Einstein, Tesla, Marie Curie, Santos Dumont, Da Vinci...), impérios e civilizações antigas, história do Brasil,
