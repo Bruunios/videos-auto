@@ -34,6 +34,13 @@ export C=/home/claude/videos-auto/colagem
    notícia recente, aniversário de evento, documentário/série lançado, assunto viral no TikTok/YouTube Brasil.
    Escolha 1 tema com história forte, verificável e que renda imagens livres. Não repita nada de `historico.json`.
    Confira os fatos em 2+ fontes; nada de inventar números, datas ou citações.
+   **ARQUIVO — variar (pedido do Bruno em 16/12):** nada de virar canal de "história de alemão"/2ª Guerra. Reveze:
+   Guerra Fria (espiões, corrida espacial, crise dos mísseis, Muro de Berlim), grandes nomes que fizeram história
+   (Einstein, Tesla, Marie Curie, Santos Dumont, Da Vinci...), impérios e civilizações antigas, história do Brasil,
+   outras guerras. 2ª Guerra/Alemanha no máximo 1 vez por semana — confira em `historico.json` antes de escolher.
+   **Fontes de tendência** (se a rede liberar): `trends.google.com/trending/rss?geo=BR` (buscas em alta no Brasil),
+   `wikimedia.org/api/rest_v1/metrics/pageviews/top/pt.wikipedia/all-access/AAAA/MM/DD` (artigos mais lidos da
+   Wikipédia em português no dia anterior). Use-as antes das datas comemorativas; anote em video.json de onde veio o tema.
 2. **Roteiro** (`roteiro.txt`): **175–200 palavras (≈62–75 s; NUNCA abaixo de 61 s — o TikTok só paga vídeos com 1 min ou mais)**, português do Brasil falado. Vídeos de 2 min
    perderam o público nos primeiros segundos (média de 3–16 s assistidos em 15/12): curto e direto.
    1ª frase = gancho com no máximo 12 palavras — o fato mais chocante logo de cara, sem introdução nem "hoje vamos
