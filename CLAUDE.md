@@ -35,6 +35,8 @@ export C=/home/claude/videos-auto/colagem
    da Wikipédia em português ontem — os 2 domínios estão liberados) e veja o que serve para cada nicho. Depois pesquise
    (WebSearch, várias buscas) o que está em alta HOJE no nicho do canal (`nicho` no config): notícia recente,
    documentário/série lançado, assunto viral no TikTok/YouTube Brasil; aniversário de evento só se nada disso render.
+   Veja também os canais de `referencias.md` (vídeos recentes com mais views, pela página do vidIQ via web-fetch):
+   que temas e ganchos estão rendendo no nicho — adapte a ideia, nunca copie roteiro/imagem.
    Escolha 1 tema com história forte, verificável e que renda imagens livres. Não repita nada de `historico.json`.
    Confira os fatos em 2+ fontes; nada de inventar números, datas ou citações. Anote em video.json `origem_tema`
    (tendência Google/Wikipédia, notícia, série, data comemorativa) para comparar depois o que rende mais views.
