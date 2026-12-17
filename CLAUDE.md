@@ -5,7 +5,8 @@ com os vídeos — gancho forte, assunto em alta, nada de informação falsa.
 
 Canais (config.json → `canais`): **inexplicavel** (mistérios), **arquivo** (história e guerras), **psique**
 (psicologia/comportamento/relacionamentos). 1 vídeo por canal por dia, **segunda a sábado** (domingo não posta).
-Cada vídeo vai para YouTube Shorts, Instagram Reels e TikTok às 09:00 (horário de Brasília; `config.json → horarios`), pelo Buffer.
+Cada vídeo vai para YouTube Shorts, Instagram Reels e TikTok, pelo Buffer, em horários diferentes por plataforma
+(Brasília; `config.json → horarios`): TikTok 08:00, YouTube 15:00, Instagram 19:00; sábado TikTok 11:00 e Instagram 21:00.
 
 Os canais antigos (Filme em Minutos, ImaginaSó, Studio Anime Flash; pasta `engine/` + `canais/`) estão PARADOS.
 De `engine/` só se usa: alinhamento da voz (audio_cut/align2/refine) e a fonte Poppins.
@@ -105,12 +106,16 @@ export C=/home/claude/videos-auto/colagem
    `https://raw.githubusercontent.com/Bruunios/videos-auto/videos/<arquivo>`; confira com `curl -I` (200).
 10. **Buffer** (organização 6b1755cd729451c1a87c434a; ids dos perfis em `config.json → canais.<canal>.buffer`):
     `upload_asset` com a URL do MP4 → espere `list_assets` dar "ready". Crie 3 posts `customScheduled`,
-    `schedulingType: automatic`, `dueAt` HOJE `-03:00` nos horários do config (se já passou: agora + 30 min),
+    `schedulingType: automatic`, `dueAt` HOJE `-03:00` no horário de CADA plataforma em `config.json → horarios` (sábado: `horarios.sabado`;
+    se já passou: agora + 30 min),
     asset `{video: {id, metadata: {thumbnailOffset: 0}}}`:
-    - YouTube: `metadata.youtube = {type: "short", title (≤100, chamativo, sem clickbait falso), categoryId,
+    **Títulos CURTOS (pedido do Bruno em 17/12):** no máximo ~50 caracteres, a palavra que o pessoal pesquisa logo no
+    começo ("Mistério", "Alienígenas", "NASA", "Einstein"...), sem parênteses com local/ano, sem clickbait falso.
+    Ex.: "O farol onde 3 homens sumiram", "Alemães disfarçados de americanos", "Por que o ano passou voando?".
+    - YouTube: `metadata.youtube = {type: "short", title (curto, ver acima), categoryId,
       privacy: "public", madeForKids: false}`, `text` = descrição.
     - Instagram: `metadata.instagram = {type: "reel", shouldShareToFeed: true}`, `text` = descrição.
-    - TikTok: `metadata.tiktok = {title}` (≤ 90 caracteres), `text` = descrição.
+    - TikTok: `metadata.tiktok = {title}` (curto, ver acima), `text` = descrição.
     **Descrição**: 2–3 frases que reforçam o gancho + pergunta para comentar + **5 hashtags de alcance** (nunca o
     nome do canal, ex. #psique — não traz busca nenhuma):
     - TikTok: a `hashtags_base` do nicho + `hashtags_tiktok` (#foryou) + 3 do tema.

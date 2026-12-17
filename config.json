@@ -3,9 +3,15 @@
   "fuso": "America/Sao_Paulo",
   "dias": "segunda a sábado (domingo não posta)",
   "horarios": {
-    "youtube": "09:00",
-    "instagram": "09:00",
-    "tiktok": "09:00"
+    "youtube": "15:00",
+    "instagram": "19:00",
+    "tiktok": "08:00",
+    "sabado": {
+      "youtube": "15:00",
+      "instagram": "21:00",
+      "tiktok": "11:00"
+    },
+    "fontes": "Buffer (9,6 mi posts IG / 7,1 mi TikTok), Metricool (Shorts 14-18h), TimeToPost Brasil (YouTube 15h BRT), Cut.Pro (TikTok BR 7-9h) - pesquisa de 17/12/2026"
   },
   "duracao_max_s": 80,
   "voz": {
