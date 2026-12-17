@@ -1,0 +1,43 @@
+{
+ "canal": "arquivo",
+ "tema": "123 anos do voo dos irmãos Wright (17/12/1903) x Santos Dumont e o 14-Bis (23/10/1906): quem inventou o avião?",
+ "titulo": "Santos Dumont ou Wright: quem inventou o avião?",
+ "descricao": "Em 17 de dezembro de 1903, os irmãos Wright voaram 12 segundos nos EUA, quase sem testemunhas. Em 1906, Santos Dumont decolou o 14-Bis com as próprias rodas, diante de uma multidão em Paris.\n\nE pra você, quem inventou o avião? Comenta aí!",
+ "hashtags": {
+  "youtube_instagram": [
+   "#historia",
+   "#santosdumont",
+   "#aviacao",
+   "#curiosidades",
+   "#historiadobrasil"
+  ],
+  "tiktok": [
+   "#historia",
+   "#foryou",
+   "#santosdumont",
+   "#aviacao",
+   "#curiosidades"
+  ]
+ },
+ "capa": "QUEM INVENTOU|O AVIÃO?|EUA x BRASIL + selo 123 ANOS (foto primeiro_voo, NASA/domínio público)",
+ "origem_tema": "data comemorativa (17/12/1903, 123 anos do voo dos Wright) + debate Santos Dumont",
+ "fontes": [
+  "https://www.history.com/news/history-faceoff-who-was-first-in-flight",
+  "https://www.ebiografia.com/santos_dumont_irmaos_wright_inventor_aviao/",
+  "https://olhardigital.com.br/2023/01/03/tira-duvidas/quem-inventou-o-aviao/",
+  "https://canaltech.com.br/avioes/quem-inventou-o-aviao-213639/"
+ ],
+ "voz_job": "57b70706-6458-4c1f-9d2b-8264f1ba88d8",
+ "titulo_tiktok": "Santos Dumont ou Wright: quem inventou o avião?",
+ "buffer": {
+  "asset": "6b237dcfa1932889a035513b",
+  "tiktok": "6b237de7df101201b0d9a2f8",
+  "youtube": "6b237de8df101201b0d9a34a",
+  "instagram": "6b237dea7f34d5a51fdd56f1"
+ },
+ "agendado": {
+  "tiktok": "2026-12-17T08:00:00-03:00",
+  "youtube": "2026-12-17T15:00:00-03:00",
+  "instagram": "2026-12-17T19:00:00-03:00"
+ }
+}

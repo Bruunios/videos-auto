@@ -1,0 +1,92 @@
+{
+ "pentagono": {
+  "titulo": "Pentagon",
+  "url": "https://www.flickr.com/photos/10206399@N00/3733687366",
+  "openverse": "3d92f215-9967-4f7b-a9fb-98725067305c",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "gregwest98",
+  "fonte": "flickr",
+  "atribuicao": "\"Pentagon\" by gregwest98 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "f94": {
+  "titulo": "Lockheed F-94 'Starfire'",
+  "url": "https://www.flickr.com/photos/47430793@N08/45912431204",
+  "openverse": "9ddc181c-f161-4745-a663-c445d67c9d3b",
+  "licenca": "PDM 1.0",
+  "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "autor": "aeroman3",
+  "fonte": "flickr",
+  "atribuicao": "\"Lockheed F-94 'Starfire'\" by aeroman3 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+ },
+ "capitolio": {
+  "titulo": "Vintage Washington DC Postcard - The United States Capitol At Night, A Capsco Postcard, Circa 1950s",
+  "url": "https://www.flickr.com/photos/51764518@N02/48182018582",
+  "openverse": "54f28d83-05f0-45cc-8464-a8bbc4892c8f",
+  "licenca": "BY-SA 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "autor": "France1978",
+  "fonte": "flickr",
+  "atribuicao": "\"Vintage Washington DC Postcard - The United States Capitol At Night, A Capsco Postcard, Circa 1950s\" by France1978 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+ },
+ "radar": {
+  "titulo": "SAGE Radar Screen",
+  "url": "https://www.flickr.com/photos/45581782@N00/48083396",
+  "openverse": "ad163824-f740-42e6-9ca7-690c6bc8cc70",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "psd",
+  "fonte": "flickr",
+  "atribuicao": "\"SAGE Radar Screen\" by psd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "fbi": {
+  "titulo": "Federal Bureau of Investigation (FBI) Building, Washington, D.C.",
+  "url": "https://www.flickr.com/photos/75683070@N00/2838143365",
+  "openverse": "f3c2bca7-ee0a-4a18-8146-8e04e8a1f963",
+  "licenca": "BY-SA 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "autor": "Ken Lund",
+  "fonte": "flickr",
+  "atribuicao": "\"Federal Bureau of Investigation (FBI) Building, Washington, D.C.\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+ },
+ "nevoa": {
+  "titulo": "Night mist",
+  "url": "https://www.flickr.com/photos/40359044@N07/6028878199",
+  "openverse": "55f0d06d-a2c7-4935-9452-520d4bd3505b",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "Tom Bech",
+  "fonte": "flickr",
+  "atribuicao": "\"Night mist\" by Tom Bech is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "fumaca": {
+  "titulo": "Pollution",
+  "url": "https://www.flickr.com/photos/86191524@N05/22101262503",
+  "openverse": "0d1dcb3f-c2d6-4e3f-97ee-841b5f1e702c",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "BenChapmanphoto",
+  "fonte": "flickr",
+  "atribuicao": "\"Pollution\" by BenChapmanphoto is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "estacionamento": {
+  "titulo": "parkingLot001",
+  "url": "https://www.flickr.com/photos/46225170@N00/15656940494",
+  "openverse": "af5ffd7e-3a2a-43a9-9a24-bbbd2491a806",
+  "licenca": "BY-SA 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "autor": "Chris Weaver (catching up slowly)",
+  "fonte": "flickr",
+  "atribuicao": "\"parkingLot001\" by Chris Weaver (catching up slowly) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+ },
+ "fumaca2": {
+  "titulo": "smoke spectrum on white",
+  "url": "https://www.flickr.com/photos/36894712@N04/5599514726",
+  "openverse": "b6e526c6-d34f-418a-9e4c-9aff7a9e7999",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "Creativity103",
+  "fonte": "flickr",
+  "atribuicao": "\"smoke spectrum on white\" by Creativity103 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ }
+}

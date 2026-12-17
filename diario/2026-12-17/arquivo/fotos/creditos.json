@@ -1,0 +1,86 @@
+{
+ "santos": {
+  "titulo": "Alberto Santos-Dumont",
+  "url": "https://www.flickr.com/photos/65193799@N00/225532229",
+  "openverse": "b124d669-e16e-42a8-b67c-555f5466f615",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "dbking",
+  "fonte": "flickr",
+  "atribuicao": "\"Alberto Santos-Dumont\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "santos1903": {
+  "titulo": "Santos-Dumont-1903",
+  "url": "https://www.flickr.com/photos/51096110@N00/28925643864",
+  "openverse": "cf53d95e-93db-4946-9361-ff7290524164",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "dok1",
+  "fonte": "flickr",
+  "atribuicao": "\"Santos-Dumont-1903\" by dok1 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "flyer_museu": {
+  "titulo": "Air and Space Museum - Wright Brothers' Airplane",
+  "url": "https://www.flickr.com/photos/24736216@N07/4421595552",
+  "openverse": "f0a888a9-6902-4f4c-81e7-49ea1a9b1ff2",
+  "licenca": "BY-SA 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "autor": "roger4336",
+  "fonte": "flickr",
+  "atribuicao": "\"Air and Space Museum - Wright Brothers' Airplane\" by roger4336 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+ },
+ "bis_replica": {
+  "titulo": "Replica 1906 Santos-Dumont 14-bis. Museu do Ar, Sintra. 20-9-2022",
+  "url": "https://www.flickr.com/photos/65001151@N03/53789394636",
+  "openverse": "00b391f2-6406-4dfe-9ff0-a647e5fff408",
+  "licenca": "BY-SA 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "autor": "HawkeyeUK",
+  "fonte": "flickr",
+  "atribuicao": "\"Replica 1906 Santos-Dumont 14-bis. Museu do Ar, Sintra. 20-9-2022\" by HawkeyeUK is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+ },
+ "wday": {
+  "titulo": "Wright Brothers Day",
+  "url": "https://www.flickr.com/photos/27784370@N05/23179483054",
+  "openverse": "5c5a6e55-5efa-4d84-ad42-0ae274e6d1b4",
+  "licenca": "BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "autor": "U.S. Geological Survey",
+  "fonte": "flickr",
+  "atribuicao": "\"Wright Brothers Day\" by U.S. Geological Survey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+ },
+ "primeiro_voo": {
+  "url": "https://images-assets.nasa.gov/image/PIA24434/PIA24434~medium.jpg",
+  "licenca": "NASA (domínio público)"
+ },
+ "demoiselle": {
+  "titulo": "Demoiselle replica (Santo-Dumont)",
+  "url": "https://www.flickr.com/photos/21963517@N02/2662208256",
+  "openverse": "cd91ce51-e36f-40b7-ae89-82116185aa59",
+  "licenca": "BY-SA 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "autor": "rreis",
+  "fonte": "flickr",
+  "atribuicao": "\"Demoiselle replica (Santo-Dumont)\" by rreis is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+ },
+ "paris1900": {
+  "titulo": "Eiffel Tower and the Trocadero Palace, south from the Arch de Triumph, Paris pre 1920",
+  "url": "https://www.flickr.com/photos/70994841@N07/7879792882",
+  "openverse": "084ccaef-423c-40ee-ae6d-bdacd0104af8",
+  "licenca": "PDM 1.0",
+  "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "autor": "Aussie~mobs",
+  "fonte": "flickr",
+  "atribuicao": "\"Eiffel Tower and the Trocadero Palace, south from the Arch de Triumph, Paris pre 1920\" by Aussie~mobs is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+ },
+ "passaporte": {
+  "titulo": "Passaporte de Santos Dumont",
+  "url": "https://www.flickr.com/photos/152407672@N02/43553376691",
+  "openverse": "90105745-b519-42aa-b24c-aeca6cdd768f",
+  "licenca": "PDM 1.0",
+  "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "autor": "Arquivo Nacional do Brasil",
+  "fonte": "flickr",
+  "atribuicao": "\"Passaporte de Santos Dumont\" by Arquivo Nacional do Brasil is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+ }
+}
