@@ -1,4 +1,25 @@
 {
+ "100_dollar_bills": {
+  "credito": {
+   "atribuicao": "\"100 Dollar Bills\" by Philip Taylor PT is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/.",
+   "autor": "Philip Taylor PT",
+   "fonte": "flickr",
+   "licenca": "BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "openverse": "e02429de-c822-4897-812a-2384acb0ebf3",
+   "titulo": "100 Dollar Bills",
+   "url": "https://www.flickr.com/photos/9731367@N02/7643873724"
+  },
+  "termos": [
+   "100",
+   "bills",
+   "dolares",
+   "dollar"
+  ],
+  "usos": [
+   "psique 2026-12-17"
+  ]
+ },
  "159_packing": {
   "credito": {
    "atribuicao": "\"159 - Packing\" by LaMenta3 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/.",
@@ -349,6 +370,28 @@
    "inexplicavel 2026-12-15"
   ]
  },
+ "carnegie_mellon_university_pittsburgh_pa": {
+  "credito": {
+   "atribuicao": "\"Carnegie Mellon University, Pittsburgh PA\" by Nandgate is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+   "autor": "Nandgate",
+   "fonte": "flickr",
+   "licenca": "BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+   "openverse": "b05a28eb-2e6b-410a-a544-5e158c536046",
+   "titulo": "Carnegie Mellon University, Pittsburgh PA",
+   "url": "https://www.flickr.com/photos/51035709375@N01/9639385"
+  },
+  "termos": [
+   "carnegie",
+   "cmu",
+   "mellon",
+   "pittsburgh",
+   "university"
+  ],
+  "usos": [
+   "psique 2026-12-17"
+  ]
+ },
  "clock": {
   "credito": {
    "atribuicao": "\"clock\" by skalas2 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
@@ -366,6 +409,25 @@
   ],
   "usos": [
    "psique 2026-12-16"
+  ]
+ },
+ "closet": {
+  "credito": {
+   "atribuicao": "\"Closet\" by BeckyF is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+   "autor": "BeckyF",
+   "fonte": "flickr",
+   "licenca": "BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+   "openverse": "c574608f-44f0-434d-9390-afa936a394a8",
+   "titulo": "Closet",
+   "url": "https://www.flickr.com/photos/81757835@N00/6399706701"
+  },
+  "termos": [
+   "armario",
+   "closet"
+  ],
+  "usos": [
+   "psique 2026-12-17"
   ]
  },
  "demoiselle_replica_santo_dumont": {
@@ -387,6 +449,33 @@
   ],
   "usos": [
    "arquivo 2026-12-17"
+  ]
+ },
+ "diy_christmas_gift_wrap_with_doily_tie_and_tag": {
+  "credito": {
+   "atribuicao": "\"DIY Christmas Gift Wrap with doily, tie, and tag\" by Berries.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+   "autor": "Berries.com",
+   "fonte": "flickr",
+   "licenca": "BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+   "openverse": "2678cc6b-67d4-48ad-a7d3-f533c176525b",
+   "titulo": "DIY Christmas Gift Wrap with doily, tie, and tag",
+   "url": "https://www.flickr.com/photos/126560659@N06/15162484803"
+  },
+  "termos": [
+   "and",
+   "christmas",
+   "diy",
+   "doily",
+   "gift",
+   "presente",
+   "tag",
+   "tie",
+   "with",
+   "wrap"
+  ],
+  "usos": [
+   "psique 2026-12-17"
   ]
  },
  "eiffel_tower_and_the_trocadero_palace_south_from_the_arch_de_triumph_p": {
@@ -834,6 +923,28 @@
    "inexplicavel 2026-12-15"
   ]
  },
+ "my_most_recent_wish_list": {
+  "credito": {
+   "atribuicao": "\"My most recent WISH LIST\" by radiant guy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/.",
+   "autor": "radiant guy",
+   "fonte": "flickr",
+   "licenca": "BY-SA 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "openverse": "6620ab5a-e340-4b87-8f94-46f1ae99ddf6",
+   "titulo": "My most recent WISH LIST",
+   "url": "https://www.flickr.com/photos/68868401@N00/1419365583"
+  },
+  "termos": [
+   "list",
+   "lista",
+   "most",
+   "recent",
+   "wish"
+  ],
+  "usos": [
+   "psique 2026-12-17"
+  ]
+ },
  "night_mist": {
   "credito": {
    "atribuicao": "\"Night mist\" by Tom Bech is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
@@ -895,6 +1006,31 @@
   ],
   "usos": [
    "psique 2026-12-16"
+  ]
+ },
+ "p_30_cambridge_the_widener_library_1915_harvard_university_massachuset": {
+  "credito": {
+   "atribuicao": "\"P_30 Cambridge - The Widener Library (1915) - Harvard University - Massachusetts\" by CthulhuWho1 (Will Hart) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+   "autor": "CthulhuWho1 (Will Hart)",
+   "fonte": "flickr",
+   "licenca": "BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+   "openverse": "3d92df31-3ae6-4b52-b12b-2a63bd9dc48c",
+   "titulo": "P_30 Cambridge - The Widener Library (1915) - Harvard University - Massachusetts",
+   "url": "https://www.flickr.com/photos/41340252@N08/3805687772"
+  },
+  "termos": [
+   "1915",
+   "cambridge",
+   "harvard",
+   "library",
+   "massachuset",
+   "the",
+   "university",
+   "widener"
+  ],
+  "usos": [
+   "psique 2026-12-17"
   ]
  },
  "parkinglot001": {
@@ -972,6 +1108,25 @@
   ],
   "usos": [
    "inexplicavel 2026-12-17"
+  ]
+ },
+ "presents": {
+  "credito": {
+   "atribuicao": "\"Presents\" by andrewmalone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+   "autor": "andrewmalone",
+   "fonte": "flickr",
+   "licenca": "BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+   "openverse": "59e5f9ff-34d5-4ac4-a87f-20e71f783336",
+   "titulo": "Presents",
+   "url": "https://www.flickr.com/photos/41894170049@N01/4423249879"
+  },
+  "termos": [
+   "presentes",
+   "presents"
+  ],
+  "usos": [
+   "psique 2026-12-17"
   ]
  },
  "raf_twinwood_farm_28_mar_1948_airphoto": {
@@ -1193,6 +1348,28 @@
   ],
   "usos": [
    "psique 2026-12-16"
+  ]
+ },
+ "the_jaeger_vacuum_cleaner": {
+  "credito": {
+   "atribuicao": "\"The Jaeger Vacuum Cleaner\" by Glen Bledsoe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+   "autor": "Glen Bledsoe",
+   "fonte": "flickr",
+   "licenca": "BY 2.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+   "openverse": "fbdbef04-1a32-40d7-9114-8915032f43d5",
+   "titulo": "The Jaeger Vacuum Cleaner",
+   "url": "https://www.flickr.com/photos/22501424@N00/5449273873"
+  },
+  "termos": [
+   "aspirador",
+   "cleaner",
+   "jaeger",
+   "the",
+   "vacuum"
+  ],
+  "usos": [
+   "psique 2026-12-17"
   ]
  },
  "tokyo_subway_at_rush_hour": {
