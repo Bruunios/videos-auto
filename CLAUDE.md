@@ -1,5 +1,9 @@
 # videos-auto — produção diária dos canais INEXPLICÁVEL, ARQUIVO e PSIQUE (Bruno)
 
+> **18/12/2026: INEXPLICÁVEL, ARQUIVO e PSIQUE foram ENCERRADOS pelo Bruno** (tarefa agendada desligada; ele vai tirar
+> os perfis do Buffer). O foco agora são os canais de animação (seção no fim). A rotina abaixo fica só como referência
+> (pesquisa, voz, Buffer, Regra de dinâmica) — não produza nem poste vídeos desses 3 canais.
+
 Toda a comunicação com o Bruno é em **português do Brasil**, curta e direta. Objetivo dele: crescer e ganhar dinheiro
 com os vídeos — gancho forte, assunto em alta, nada de informação falsa.
 
