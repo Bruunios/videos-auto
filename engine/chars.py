@@ -242,6 +242,30 @@ CHARS = {
                     pants=None, dress="#c86a9a", shoes="#5a3a4a", armband=False, helmet=False, cap=None, age="adult", label="Namorada"),
     "juiz_toga": dict(skin="#e8bc96", hair="#cfc8c0", hair_style="short", shirt="#1e1e26", shirt2="#14141a",
                     pants="#1e1e26", shoes="#141418", armband=False, helmet=False, cap=None, age="old", glasses=True, tie=True, label="Juiz"),
+    "rafa": {'skin': '#c98a62', 'hair': '#1e1410', 'hair_style': 'curly', 'shirt': '#2a8a7a', 'shirt2': '#227066', 'pants': '#2a2a34', 'shoes': '#f0f0f0', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'build': 'slim', 'label': 'Rafa (jovem, cacheado)'},
+    "bia": {'skin': '#f5d6be', 'hair': '#c8401e', 'hair_style': 'long_curly', 'shirt': '#f2c94c', 'shirt2': '#d8ae36', 'pants': None, 'shoes': '#5a3a26', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'dress': '#f2c94c', 'freckles': True, 'label': 'Bia (ruiva, sardas)'},
+    "duda": {'skin': '#8a5a3c', 'hair': '#140e0a', 'hair_style': 'afro', 'shirt': '#e5566b', 'shirt2': '#c84a5c', 'pants': '#3a4a6a', 'shoes': '#f0f0f0', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'earrings': True, 'label': 'Duda (black power)'},
+    "jorge": {'skin': '#e8b896', 'hair': '#5a5450', 'hair_style': 'bald', 'shirt': '#7a8a5a', 'shirt2': '#66744a', 'pants': '#5a4a3a', 'shoes': '#3a2a20', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'build': 'wide', 'mustache': True, 'beard_c': '#6a625a', 'label': 'Jorge (careca, bigode)'},
+    "marcao": {'skin': '#a8704a', 'hair': '#1e1410', 'hair_style': 'buzz', 'shirt': '#2f3446', 'shirt2': '#23283a', 'pants': '#2f3446', 'shoes': '#141418', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'build': 'wide', 'beard': True, 'label': 'Marcão (barba, forte)'},
+    "lia": {'skin': '#f0c8a4', 'hair': '#141418', 'hair_style': 'fringe', 'shirt': '#8a6ab0', 'shirt2': '#6e5294', 'pants': '#2a2a34', 'shoes': '#1e1e24', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'glasses': True, 'label': 'Lia (franja, óculos)'},
+    "theo": {'skin': '#f5d6be', 'hair': '#e8c060', 'hair_style': 'messy', 'shirt': '#4a8ad0', 'shirt2': '#3a72b4', 'pants': '#e8d8b0', 'shoes': '#8a5a3a', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'freckles': True, 'build': 'slim', 'label': 'Theo (loiro)'},
+    "nina": {'skin': '#d9a27c', 'hair': '#3a2a20', 'hair_style': 'pony', 'shirt': '#f08a3c', 'shirt2': '#d0702a', 'pants': '#2a3a5a', 'shoes': '#f0f0f0', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'label': 'Nina (rabo de cavalo)'},
+    "kenji": {'skin': '#efc6a2', 'hair': '#141418', 'hair_style': 'fringe', 'shirt': '#3a3a44', 'shirt2': '#2a2a34', 'pants': '#3a3a44', 'shoes': '#141418', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'build': 'slim', 'label': 'Kenji (franja preta)'},
+    "yumi": {'skin': '#f2d2b8', 'hair': '#1e1610', 'hair_style': 'long', 'shirt': '#e8a0c0', 'shirt2': '#d088a8', 'pants': None, 'shoes': '#5a3a4a', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'dress': '#e8a0c0', 'label': 'Yumi (cabelo longo)'},
+    "rocky": {'skin': '#c98a62', 'hair': '#1a1410', 'hair_style': 'mohawk', 'shirt': '#1e1e24', 'shirt2': '#141418', 'pants': '#3a3a44', 'shoes': '#141418', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'earrings': True, 'label': 'Rocky (moicano)'},
+    "dona_cida": {'skin': '#efc6a8', 'hair': '#e0dcd6', 'hair_style': 'curly', 'shirt': '#c86a9a', 'shirt2': '#b05a86', 'pants': None, 'shoes': '#5a3a4a', 'armband': False, 'helmet': False, 'cap': None, 'age': 'old', 'dress': '#c86a9a', 'glasses': True, 'label': 'Dona Cida (vovó)'},
+    "seu_ze": {'skin': '#d9a27c', 'hair': '#e8e4dc', 'hair_style': 'bald', 'shirt': '#8a6a48', 'shirt2': '#745838', 'pants': '#4a4038', 'shoes': '#3a2a20', 'armband': False, 'helmet': False, 'cap': None, 'age': 'old', 'mustache': True, 'beard_c': '#e8e4dc', 'glasses': True, 'label': 'Seu Zé (vovô)'},
+    "dra_ana": {'skin': '#e8b896', 'hair': '#4a2a1a', 'hair_style': 'bun', 'shirt': '#f0f6f6', 'shirt2': '#d0dede', 'pants': '#3a4a6a', 'shoes': '#1e1e24', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'glasses': True, 'label': 'Dra. Ana (médica/cientista)'},
+    "detetive2": {'skin': '#d9a27c', 'hair': '#2a1e1a', 'hair_style': 'side', 'shirt': '#8a7458', 'shirt2': '#74604a', 'pants': '#4a4038', 'shoes': '#2a2220', 'armband': False, 'helmet': False, 'cap': 'fedora', 'age': 'adult', 'beard': True, 'tie': True, 'label': 'Detetive'},
+    "policial2": {'skin': '#a8704a', 'hair': '#140e0a', 'hair_style': 'buzz', 'shirt': '#2c4a7a', 'shirt2': '#22385e', 'pants': '#22385e', 'shoes': '#141418', 'armband': False, 'helmet': False, 'cap': 'police', 'age': 'adult', 'label': 'Policial'},
+    "chef2": {'skin': '#f0c8a4', 'hair': '#7a4a2a', 'hair_style': 'short', 'shirt': '#f8f8f4', 'shirt2': '#dcdcd4', 'pants': '#3a3a44', 'shoes': '#1e1e24', 'armband': False, 'helmet': False, 'cap': 'chef', 'age': 'adult', 'mustache': True, 'label': 'Cozinheiro'},
+    "atleta": {'skin': '#6e4630', 'hair': '#0e0a08', 'hair_style': 'buzz', 'shirt': '#e8202a', 'shirt2': '#c01a22', 'pants': '#1e1e24', 'shoes': '#f0f0f0', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'build': 'wide', 'label': 'Atleta'},
+    "gamer": {'skin': '#f5d6be', 'hair': '#5a8ad0', 'hair_style': 'messy', 'shirt': '#3a3a44', 'shirt2': '#2a2a34', 'pants': '#2a3a5a', 'shoes': '#e0703a', 'armband': False, 'helmet': False, 'cap': 'beanie', 'age': 'adult', 'cap_c': '#e0703a', 'build': 'slim', 'label': 'Gamer'},
+    "empresaria": {'skin': '#c98a62', 'hair': '#2a1a12', 'hair_style': 'long', 'shirt': '#2a2a34', 'shirt2': '#1e1e26', 'pants': '#2a2a34', 'shoes': '#1e1e24', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'tie': False, 'earrings': True, 'label': 'Empresária'},
+    "fazendeiro": {'skin': '#d9a27c', 'hair': '#5a3a22', 'hair_style': 'short', 'shirt': '#b8503a', 'shirt2': '#9a4030', 'pants': '#4a5a7a', 'shoes': '#5a3a26', 'armband': False, 'helmet': False, 'cap': 'straw', 'age': 'adult', 'beard': True, 'label': 'Fazendeiro'},
+    "cientista": {'skin': '#f0c8a4', 'hair': '#e8e4dc', 'hair_style': 'messy', 'shirt': '#f0f6f6', 'shirt2': '#d0dede', 'pants': '#4a4a52', 'shoes': '#1e1e24', 'armband': False, 'helmet': False, 'cap': None, 'age': 'old', 'glasses': True, 'mustache': True, 'beard_c': '#e8e4dc', 'label': 'Cientista maluco'},
+    "vilao": {'skin': '#e8c4a8', 'hair': '#14121a', 'hair_style': 'side', 'shirt': '#1e1e24', 'shirt2': '#141418', 'pants': '#1e1e24', 'shoes': '#141418', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'tie': True, 'mustache': True, 'build': 'slim', 'label': 'Vilão'},
+    "estudante2": {'skin': '#8a5a3c', 'hair': '#140e0a', 'hair_style': 'curly', 'shirt': '#f2c94c', 'shirt2': '#d8ae36', 'pants': '#3a4a6a', 'shoes': '#e8e8ec', 'armband': False, 'helmet': False, 'cap': None, 'age': 'adult', 'glasses': True, 'build': 'slim', 'label': 'Estudante'},
     "truman": dict(skin="#f0c8a4", hair="#7a5232", hair_style="side", shirt="#8ab4d8", shirt2="#76a0c4",
                     pants="#5a5a64", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", tie=True, label="Truman"),
     "esposa_tv": dict(skin="#f5d6be", hair="#f0d070", hair_style="long", shirt="#f0a8b8", shirt2="#e094a6",
@@ -333,6 +357,11 @@ def _mouth(expr, cx, cy):
 
 def _hair_back(c, cx, cy, rx, ry):
     h = c["hair"]
+    if c["hair_style"] == "afro":
+        return f'<ellipse cx="{cx}" cy="{cy-20}" rx="{rx+46}" ry="{ry+40}" fill="{h}" stroke="{OL}" stroke-width="{SW}"/>'
+    if c["hair_style"] == "long_curly":
+        return (f'<path d="M{cx-rx-20},{cy-20} Q{cx-rx-50},{cy+150} {cx-rx+10},{cy+215} L{cx+rx-10},{cy+215} Q{cx+rx+50},{cy+150} {cx+rx+20},{cy-20} '
+                f'Q{cx},{cy-ry-50} {cx-rx-20},{cy-20} Z" fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
     if c["hair_style"] == "long_back":
         return (f'<path d="M{cx-rx-10},{cy-10} Q{cx-rx-30},{cy+150} {cx-rx+10},{cy+215} L{cx+rx-10},{cy+215} Q{cx+rx+30},{cy+150} {cx+rx+10},{cy-10} '
                 f'Q{cx},{cy-ry-40} {cx-rx-10},{cy-10} Z" fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
@@ -363,6 +392,34 @@ def _hair_front(c, cx, cy, rx, ry):
     if st == "long":
         return (f'<path d="M{cx-rx-2},{cy+20} Q{cx-rx-8},{top-10} {cx},{top-8} Q{cx+rx+8},{top-10} {cx+rx+2},{cy+20} '
                 f'Q{cx+rx-20},{top+30} {cx+20},{top+34} Q{cx-10},{top+48} {cx-40},{top+30} Q{cx-rx+10},{top+40} {cx-rx-2},{cy+20} Z" '
+                f'fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
+    if st == "bald":
+        return (f'<path d="M{cx-rx+2},{cy+6} Q{cx-rx-4},{cy-30} {cx-rx+18},{cy-44}" fill="none" stroke="{h}" stroke-width="16" stroke-linecap="round"/>'
+                f'<path d="M{cx+rx-2},{cy+6} Q{cx+rx+4},{cy-30} {cx+rx-18},{cy-44}" fill="none" stroke="{h}" stroke-width="16" stroke-linecap="round"/>'
+                f'<ellipse cx="{cx-30}" cy="{top+26}" rx="26" ry="12" fill="#fff" opacity="0.35"/>')
+    if st == "buzz":
+        return (f'<path d="M{cx-rx+6},{cy-18} Q{cx-rx+2},{top-2} {cx},{top-2} Q{cx+rx-2},{top-2} {cx+rx-6},{cy-18} '
+                f'Q{cx+40},{top+12} {cx},{top+12} Q{cx-40},{top+12} {cx-rx+6},{cy-18} Z" fill="{h}" opacity="0.85"/>')
+    if st in ("curly", "afro"):
+        out = ""
+        n = 9
+        for i in range(n):
+            a_ = _m.pi * (0.92 + 1.16 * i / (n - 1))
+            r_ = 30 if st == "curly" else 38
+            x_ = cx + (rx + (2 if st == "curly" else 14)) * _m.cos(a_)
+            y_ = cy + (ry + (2 if st == "curly" else 16)) * _m.sin(a_) + 10
+            out += f'<circle cx="{x_:.1f}" cy="{y_:.1f}" r="{r_}" fill="{h}" stroke="{OL}" stroke-width="{SW}"/>'
+        for i in range(n):
+            a_ = _m.pi * (0.92 + 1.16 * i / (n - 1))
+            x_ = cx + (rx - 6) * _m.cos(a_)
+            y_ = cy + (ry - 6) * _m.sin(a_) + 12
+            out += f'<circle cx="{x_:.1f}" cy="{y_:.1f}" r="26" fill="{h}"/>'
+        return out
+    if st == "fringe":
+        return (f'<path d="M{cx-rx-2},{cy+10} Q{cx-rx-8},{top-10} {cx},{top-8} Q{cx+rx+8},{top-10} {cx+rx+2},{cy+10} '
+                f'L{cx+rx-14},{top+44} L{cx-rx+14},{top+44} Z" fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
+    if st == "mohawk":
+        return (f'<path d="M{cx-26},{top+20} L{cx-30},{top-40} L{cx-10},{top-20} L{cx},{top-56} L{cx+12},{top-20} L{cx+30},{top-40} L{cx+26},{top+20} Z" '
                 f'fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
     if st == "pony":
         st = "bun"
@@ -509,12 +566,14 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
     rx, ry = (104, 98) if not kid else (100, 94)
     body_top = cy + ry - 14
     body_h = 158 if not kid else 95
-    bw = 112 if not kid else 108
+    bw = (112 if not kid else 108) * {"wide": 1.28, "slim": 0.88}.get(c.get("build"), 1.0)
     leg_top = body_top + body_h - 10
     leg_h = 132 if not kid else 70
     g = []
     if c["hair_style"] == "long":
         g.append(_hair_back(dict(c, hair_style="long_back"), cx, cy, rx, ry))
+    if c["hair_style"] == "long_curly":
+        g.append(_hair_back(c, cx, cy, rx, ry))
     # pernas
     if isinstance(pose, dict):
         P_ = pose
@@ -589,6 +648,18 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
                  f'C{cx-rx*0.55},{_jy} {cx-rx},{cy+ry*0.62} {cx-rx},{cy} Z" fill="{c["skin"]}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
     if c.get("stubble"):
         g.append(f'<path d="M{cx-70},{cy+30} Q{cx},{cy+120} {cx+70},{cy+30} Q{cx},{cy+80} {cx-70},{cy+30} Z" fill="#8a7a6e" opacity="0.35"/>')
+    if c.get("beard"):
+        bc = c.get("beard_c", c["hair"])
+        g.append(f'<path d="M{cx-rx+6},{cy+4} Q{cx-rx+10},{cy+ry+30} {cx},{cy+ry+38} Q{cx+rx-10},{cy+ry+30} {cx+rx-6},{cy+4} '
+                 f'Q{cx+rx-30},{cy+50} {cx+30},{cy+40} Q{cx},{cy+58} {cx-30},{cy+40} Q{cx-rx+30},{cy+50} {cx-rx+6},{cy+4} Z" '
+                 f'fill="{bc}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
+    if c.get("freckles"):
+        for s_ in (-1, 1):
+            for dx_, dy_ in ((-10, 0), (6, -6), (10, 10), (-4, 12)):
+                g.append(f'<circle cx="{cx + s_*58 + dx_}" cy="{cy+26+dy_}" r="3.2" fill="#b0704a" opacity="0.7"/>')
+    if c.get("earrings"):
+        for s_ in (-1, 1):
+            g.append(f'<circle cx="{cx + s_*(rx+2)}" cy="{cy+34}" r="9" fill="#f2c94c" stroke="{OL}" stroke-width="3"/>')
     if c["age"] == "old":
         g.append(f'<path d="M{cx-50},{cy-58} H{cx-20} M{cx+20},{cy-58} H{cx+50}" stroke="{OL}" stroke-width="3" opacity="0.5"/>')
     # bochechas
@@ -611,6 +682,10 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
         else:
             g.append(f'<path d="M{cx-3},{_ny-6} L{cx+6},{_ny+16} L{cx-5},{_ny+18}" fill="none" stroke="{OL}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>')
     g.append(_mouth_talk(expr, cx, cy + 48, talk) if talk > 0.05 else _mouth(expr, cx, cy + 48))
+    if c.get("mustache"):
+        mc = c.get("beard_c", c["hair"])
+        g.append(f'<path d="M{cx-36},{cy+46} Q{cx-20},{cy+28} {cx},{cy+40} Q{cx+20},{cy+28} {cx+36},{cy+46} Q{cx+16},{cy+50} {cx},{cy+44} Q{cx-16},{cy+50} {cx-36},{cy+46} Z" '
+                 f'fill="{mc}" stroke="{OL}" stroke-width="4" stroke-linejoin="round"/>')
     if c["age"] == "old" and expr not in ("happy", "closed", "pray"):
         for s in (-1, 1):
             g.append(f'<path d="M{cx + s*38 - 22},{eye_y+30} Q{cx + s*38},{eye_y+40} {cx + s*38 + 22},{eye_y+30}" fill="none" stroke="{OL}" stroke-width="3" opacity="0.5"/>')

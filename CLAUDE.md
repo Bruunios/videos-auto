@@ -178,3 +178,12 @@ Skills de apoio em `skills_animacao/` (MIT, leia a que servir ao trabalho do dia
 Regras extras das animações, além da Regra de dinâmica: gesto do personagem principal em cada palavra forte da fala
 (não só a cada 1,25 s), objetos/ícones entrando por cima da fala, movimento secundário depois de cada gesto, e
 roteiro de 60–75 s (nada de 2 min). Passar na `checa_parado.py` com limite 1,0 s antes de qualquer post.
+Elenco (`engine/chars.py`, folha em `engine/elenco.jpg`): além dos antigos, 28 personagens adultos variados — voce,
+amigo_ad, par, juiz_toga, rafa, bia, duda, jorge, marcao, lia, theo, nina, kenji, yumi, rocky, dona_cida, seu_ze,
+dra_ana, detetive2, policial2, chef2, atleta, gamer, empresaria, fazendeiro, cientista, vilao, estudante2. Cabelos
+novos: curly, afro, bald, buzz, fringe, mohawk, long_curly; extras: beard, mustache, freckles, earrings,
+build (wide/slim). **Não repita o mesmo protagonista em vídeos seguidos do mesmo canal**; crie personagem novo
+quando a história pedir (filme/anime: visual ORIGINAL nosso, nunca cópia do design oficial).
+Trilhas ORIGINAIS (ElevenLabs Music no Higgsfield, 70 s, instrumentais): `engine/trilhas/<canal>/` (filmes,
+curiosidades, anime; 5 cada). `python3 pipeline.py mix <canal>` escolhe a menos usada (registro em
+`engine/trilhas/uso.json`, vai no commit), toca baixinho e abaixa quando a voz fala. Nunca música comercial.
