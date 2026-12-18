@@ -1,0 +1,35 @@
+{
+ "tema": "Attack on Titan (Shingeki no Kyojin) — resumo até o final",
+ "origem_tema": "tendência Google Trends BR: notícia do filme live-action de Attack on Titan em Hollywood (Warner, direção de J.A. Bayona)",
+ "titulo": "Attack on Titan resumido até o final",
+ "descricao": "Gigantes, muros e uma traição que ninguém esperava: Attack on Titan inteiro em 1 minuto, com spoiler até o final. Eren virou herói ou vilão? Comenta aí!",
+ "hashtags": {
+  "youtube_instagram": "#anime #attackontitan #shingekinokyojin #eren #animebrasil",
+  "tiktok": "#anime #foryou #attackontitan #shingekinokyojin #animebrasil"
+ },
+ "protagonista": "eren_c",
+ "personagens_novos": [
+  "eren_c",
+  "eren_frio",
+  "mika_c",
+  "armin_c",
+  "reiner_c",
+  "berth_c",
+  "mae_eren"
+ ],
+ "fontes": [
+  "Google Trends BR 18/12 (colagem/tendencias.py)",
+  "https://myanimelist.net/news/56099440"
+ ],
+ "buffer": {
+  "asset": "6b24c1caeecd35674981140a",
+  "youtube": "6b24c1d851188606e615f79c",
+  "instagram": "6b24c1d81944729d88aeb594",
+  "tiktok": "6b24c1d9fe56bf747ced46a1"
+ },
+ "duracao_s": 70.6,
+ "canal": "anime",
+ "data": "2026-12-18",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield"
+}

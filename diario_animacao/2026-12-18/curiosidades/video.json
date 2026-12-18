@@ -1,0 +1,28 @@
+{
+ "tema": "E se a Lua sumisse hoje à noite?",
+ "origem_tema": "tendência Google Trends BR ('lua hoje')",
+ "titulo": "E se a Lua sumisse hoje à noite?",
+ "descricao": "Noites escuras, marés pela metade e filhotes de tartaruga perdidos... e isso é só o começo. Sem a Lua, a Terra poderia até começar a balançar ao longo de milhões de anos. Você sentiria falta dela?",
+ "hashtags": {
+  "youtube_instagram": "#curiosidades #lua #espaco #astronomia #ciencia",
+  "tiktok": "#curiosidades #foryou #lua #astronomia #ciencia"
+ },
+ "protagonista": "bia",
+ "personagens_novos": [],
+ "fontes": [
+  "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow-2/",
+  "https://www.livescience.com/55477-what-if-the-moon-disappeared.html",
+  "https://space.com/33513-what-if-the-moon-disappeared.html"
+ ],
+ "buffer": {
+  "asset": "6b24c4c5331d97ed34350103",
+  "youtube": "6b24c4d21944729d88af8b5c",
+  "instagram": "6b24c4d21944729d88af8b5d",
+  "tiktok": "6b24c4d34487d8c9692410dc"
+ },
+ "duracao_s": 62.2,
+ "canal": "curiosidades",
+ "data": "2026-12-18",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield"
+}
