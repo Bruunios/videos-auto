@@ -1,0 +1,28 @@
+{
+ "filmes": [
+  {
+   "data": "2026-12-08",
+   "tema": "O Show de Truman",
+   "protagonista": "truman"
+  }
+ ],
+ "curiosidades": [
+  {
+   "data": "2026-12-08",
+   "tema": "E se você acordasse 100 anos no futuro",
+   "protagonista": "dorminhoco"
+  },
+  {
+   "data": "2026-12-18",
+   "tema": "E se ninguém pudesse mentir (teste, não postado)",
+   "protagonista": "voce"
+  }
+ ],
+ "anime": [
+  {
+   "data": "2026-12-08",
+   "tema": "Your Name",
+   "protagonista": "garoto_cidade"
+  }
+ ]
+}

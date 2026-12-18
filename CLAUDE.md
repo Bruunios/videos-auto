@@ -1,8 +1,81 @@
-# videos-auto — produção diária dos canais INEXPLICÁVEL, ARQUIVO e PSIQUE (Bruno)
+# videos-auto — produção diária dos canais de ANIMAÇÃO (Bruno): Filme em Minutos, ImaginaSó, Studio Anime Flash
 
-> **18/12/2026: INEXPLICÁVEL, ARQUIVO e PSIQUE foram ENCERRADOS pelo Bruno** (tarefa agendada desligada; ele vai tirar
-> os perfis do Buffer). O foco agora são os canais de animação (seção no fim). A rotina abaixo fica só como referência
-> (pesquisa, voz, Buffer, Regra de dinâmica) — não produza nem poste vídeos desses 3 canais.
+> **Desde 18/12/2026 a rotina diária é a dos canais de animação** (seção "ROTINA DIÁRIA — ANIMAÇÃO" logo abaixo).
+> INEXPLICÁVEL, ARQUIVO e PSIQUE foram ENCERRADOS (não produza nem poste nada deles); a rotina antiga deles fica mais
+> abaixo só como referência (pesquisa, Buffer, Regra de dinâmica).
+
+## ROTINA DIÁRIA — ANIMAÇÃO (todos os dias, começa ~2h, posts às 09:00 nas 3 plataformas ao mesmo tempo)
+Canais em `config.json → animacao.canais` (filmes, curiosidades, anime): nome, nicho, ids do Buffer, categoria do
+YouTube, hashtag base. 1 vídeo por canal por dia, TODOS os dias. Estilo: motor de animação v2 (`engine/`), voz
+Harrison tratada, trilha original, Regra de dinâmica — exatamente como o vídeo de teste aprovado pelo Bruno
+("E se ninguém pudesse mentir?", cenas em `engine/scenes_exemplo_v2.py` — copie o PADRÃO, não o conteúdo).
+
+**Preparação:** `pip install --break-system-packages -q librosa scipy`; `export E=/home/claude/videos-auto/engine`.
+
+Para CADA canal:
+1. **Tema — o que o pessoal mais está comentando no nicho HOJE.** Rode `python3 colagem/tendencias.py` (Google
+   Trends BR + mais lidos da Wikipédia PT) e pesquise (WebSearch, várias buscas):
+   - **filmes**: lançamentos e filmes em alta no Brasil (bilheteria da semana, top 10 Netflix/Prime/Max Brasil,
+     filme que viralizou no TikTok, estreia comentada); sem nada em alta que renda, um clássico com plot twist forte
+     que o público ama. Resumo COM spoiler (a bio do canal já avisa).
+   - **anime**: anime da temporada que está bombando, final/temporada nova comentada, o que está em alta no
+     TikTok/Crunchyroll BR; senão um clássico muito querido (Death Note, Attack on Titan, Your Name, etc.).
+   - **curiosidades (ImaginaSó)**: um "E se...?" ou curiosidade que prende até o fim, puxado do assunto do momento
+     (notícia, tendência, ciência, dia a dia) — fatos conferidos em 2+ fontes, hipótese marcada como hipótese.
+   Não repita nada de `historico_animacao.json`. Nada envolvendo crimes/abusos/mortes de crianças. Sem fatos
+   inventados (elenco, datas, bilheteria: confira). Anote `origem_tema` no video.json.
+   Fallback se a pesquisa falhar: os roteiros prontos em `canais/<canal>/roteiros/` (encurte para 185–200 palavras).
+2. **Roteiro** (`roteiro.txt`): 185–200 palavras (voz final 62–70 s), português falado do Brasil. 1ª frase = gancho de
+   no máx. 12 palavras (pergunta ou fato chocante, sem "hoje vamos falar"); virada a cada 2–3 frases; frases curtas;
+   história em ordem; fecha com pergunta ao público. Filmes/anime: conte o essencial até o final/reviravolta.
+3. **Voz**: Higgsfield `generate_audio` com `config.json → voz_animacao` (Harrison, ElevenLabs) e o roteiro INTEIRO,
+   `use_unlim: false`; `jobs_wait`; baixe o MP3 (curl). Confira: `python3 $E/voz_partes.py checa voz.mp3 "$(cat
+   roteiro.txt)"` — DEFEITO → gere de novo (máx. 2x; depois pule o canal e avise).
+4. **Pasta**: `cp -r $E /tmp/wk_<canal> && cd /tmp/wk_<canal> && rm -rf cache out preview audio` e
+   `python3 pipeline.py prep ../voz.mp3 ../roteiro.txt` (trata a voz + corta silêncios + alinha). Veja os tempos das
+   palavras em `audio/words.json` (voz final deve dar 60–75 s; abaixo de 60 → acrescente uma frase e refaça a voz).
+5. **Cenas** (`scenes.py`, `from scene_base import *`, lista `SCENES` de dicts com `at=` = trecho LITERAL da fala, na
+   ordem): **35–45 cenas de 1,2–2,5 s**. Padrão do exemplo v2:
+   - quadro 0 = gancho: cenário + personagem + frase grande (`fg=label(...)`, `fg_delay=0, fg_enter=False`), `flash`,
+     som de impacto;
+   - em toda cena algo acontece: balões `say()`, carimbos `stamp()`, ícones (`heart`, `broken_heart`, `icon_angry`,
+     `qm`, `gavel`...), contadores/`label`, objetos (`phone`, `poster`...), `shake`/`flash` nos impactos, `fx`
+     (sparkle, hearts, rain...), `tint` para clima; close (`A(..., 540, 2050, 2.6)`) alternando com plano aberto;
+   - **elenco variado**: escolha protagonista e coadjuvantes em `engine/chars.py` (folha `engine/elenco.jpg`); NÃO
+     repita o protagonista do último vídeo do canal (veja `historico_animacao.json`); filme/anime: crie personagens
+     NOVOS com visual ORIGINAL inspirado só no papel (cor de roupa/cabelo diferentes do oficial), nunca cópia do design;
+     acrescente-os em `$E/chars.py` (eles vão no commit);
+   - cenários: use os de `bg*.py` (lista com `grep -h "^def " bg*.py`); crie novos num `bg19.py`+ importando o último
+     quando a história pedir (vão no commit); bandeiras/placas sempre do Brasil ou neutras;
+   - nada de sangue/arma explícita (violência implícita: flash, tela escura, tint vermelho); nada de nazismo em close.
+   `python3 render.py --preview` → folha (`ffmpeg -pattern_type glob -i 'preview/*.jpg' -vf scale=180:-1,tile=10x5
+   -frames:v 1 /tmp/pv_<canal>.jpg`) e OLHE: texto cortado, personagem fora do quadro, cena vazia, ordem errada.
+6. **Som + render**: `python3 pipeline.py mix <canal>` (efeitos + trilha original revezando) →
+   `OUT=out/render.mp4 python3 render.py` (~3 min) → **trava**: `python3 pipeline.py checa out/render.mp4` — trecho
+   parado > 1 s: divida a cena ou ponha um evento ali, renderize de novo (máx. 2 rodadas; nada acima de 1,5 s vai ao ar).
+7. **Capa**: `from thumb import make_thumb, stamp_first_frame`; `make_thumb("out/capa.jpg", <cenário>, ["LINHA 1",
+   "LINHA 2", "LINHA 3"], actors=[(kind, expr, pose), ...], accent, badge)` — 2–3 linhas CURTAS em maiúsculas
+   (curiosidade sem mentir, ≠ do título), personagem com expressão forte, badge opcional ("SPOILER", "E SE?",
+   "FINAL"). OLHE a capa. `stamp_first_frame("out/render.mp4", "out/capa.jpg", "out/final_raw.mp4")` e comprima:
+   `ffmpeg -i out/final_raw.mp4 -c:v libx264 -preset veryfast -crf 24 -c:a copy -movflags +faststart out/final.mp4`
+   (< 100 MB). Confira duração (60–75 s) e uma tira de quadros.
+8. **Arquivo público**: branch `videos` (órfão, force-push): apague tudo que não seja dos últimos 2 dias, adicione
+   `<canal>-AAAA-MM-DD.mp4` e `-capa.jpg`; URL `https://raw.githubusercontent.com/Bruunios/videos-auto/videos/<arquivo>`
+   (curl -I = 200).
+9. **Buffer** (org 6b1755cd729451c1a87c434a): `upload_asset` (URL) → "ready". 3 posts `customScheduled`,
+   `schedulingType: automatic`, **`dueAt` = HOJE 09:00 -03:00 nas 3 plataformas** (se já passou: agora + 15 min),
+   asset `{video: {id, metadata: {thumbnailOffset: 0}}}`. Título CURTO (≤ ~50 caracteres, palavra buscada no começo:
+   nome do filme/anime, "E se..."). YouTube `{type: "short", title, categoryId, privacy: "public", madeForKids: false}`;
+   Instagram `{type: "reel", shouldShareToFeed: true}`; TikTok `{title}`. Descrição: 2–3 frases que reforçam o gancho
+   + pergunta para comentar + 5 hashtags de alcance em português (TikTok: base + #foryou + 3 do tema; YouTube/Instagram:
+   base + 4 do tema), nunca o nome do canal.
+10. **Registro**: `diario_animacao/AAAA-MM-DD/<canal>/` (roteiro.txt, scenes.py, video.json com tema, origem_tema,
+    título, descrição, hashtags, protagonista, fontes, ids do Buffer); acrescente em `historico_animacao.json`
+    (data, tema, protagonista); personagens/cenários novos e `engine/trilhas/uso.json` vão junto. Commit no `main` e push.
+11. **Aviso ao Bruno**: SendUserMessage + SendUserFile (3 final.mp4 + 3 capas) e PushNotification com o resumo:
+    tema e título de cada canal, horário (09:00), créditos do Higgsfield restantes (`balance`) e qualquer problema.
+Se um canal falhar (voz, render, Buffer), não poste vídeo quebrado: siga com os outros e explique no aviso.
+Ordem sugerida: faça a voz dos 3 canais logo no começo (jobs em paralelo) e renderize um canal por vez (só 2 CPUs).
 
 Toda a comunicação com o Bruno é em **português do Brasil**, curta e direta. Objetivo dele: crescer e ganhar dinheiro
 com os vídeos — gancho forte, assunto em alta, nada de informação falsa.

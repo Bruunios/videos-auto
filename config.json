@@ -189,5 +189,54 @@
     "voice_id": "573e5163-59b3-4926-aab1-951ef2985f81",
     "nome": "Harrison (ElevenLabs) — a mesma dos canais INEXPLICÁVEL/ARQUIVO/PSIQUE",
     "escolhida": "2026-12-18 pelo Bruno (trocou o Andre pela voz antiga)"
+  },
+  "animacao": {
+    "horario_postagem": "09:00",
+    "fuso": "America/Sao_Paulo",
+    "dias": "todos os dias (inclusive domingo)",
+    "hashtags_tiktok": [
+      "#foryou"
+    ],
+    "canais": {
+      "filmes": {
+        "nome": "Filme em Minutos",
+        "nicho": "resumo de filmes com spoiler em ~1 min: suspense, terror, ficção científica, drama, plot twists; filmes em alta no Brasil (cinema, Netflix/Prime/Max top 10) ou clássicos virais",
+        "buffer": {
+          "youtube": "6b24b9beb77058c04008e35a",
+          "instagram": "6b24b277b77058c04008a1c0",
+          "tiktok": "6b24ba6cb77058c04008e80d"
+        },
+        "youtube_category_id": "1",
+        "hashtags_base": [
+          "#filmes"
+        ]
+      },
+      "curiosidades": {
+        "nome": "ImaginaSó",
+        "nicho": "'E se...?' hipotéticos e curiosidades que prendem até o fim, ligados ao que o pessoal está comentando (tendências, notícias, ciência, dia a dia)",
+        "buffer": {
+          "youtube": "6b24b323b77058c04008a9ed",
+          "instagram": "6b24b2e2b77058c04008a6ec",
+          "tiktok": "6b24b4cbb77058c04008bb6b"
+        },
+        "youtube_category_id": "27",
+        "hashtags_base": [
+          "#curiosidades"
+        ]
+      },
+      "anime": {
+        "nome": "Studio Anime Flash",
+        "nicho": "resumo de anime com spoiler em ~1 min: animes em alta (temporada atual, Crunchyroll/Netflix, o que bomba no TikTok BR) ou clássicos queridos; personagens SEMPRE com visual original nosso",
+        "buffer": {
+          "youtube": "6b24b33eb77058c04008ab25",
+          "instagram": "6b24b3a2b77058c04008af88",
+          "tiktok": "6b24b5bab77058c04008c408"
+        },
+        "youtube_category_id": "1",
+        "hashtags_base": [
+          "#anime"
+        ]
+      }
+    }
   }
 }
