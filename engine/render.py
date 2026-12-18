@@ -265,7 +265,7 @@ def prepare(sc):
         if ac is sc["main"]:
             last = 0.0
             for w in ws_:
-                if w - last >= 1.25 and w < dur_ - 0.45:
+                if w - last >= 0.8 and w < dur_ - 0.45:   # gesto a cada palavra forte (regra de dinâmica)
                     times.append(w); last = w
         elif dur_ > 1.6:
             times.append(dur_ * rnd.uniform(0.4, 0.6))

@@ -3,6 +3,7 @@
   python3 render.py --preview                         # confere as cenas (preview/NN.jpg)
   python3 pipeline.py mix                             # sfx + voz (sem música: evita direitos autorais)
   OUT=out/final.mp4 python3 render.py                 # vídeo final 1080x1920
+  python3 pipeline.py checa out/final.mp4             # trava de dinâmica (nada parado > 1 s)
 """
 import os, sys, shutil, subprocess
 
@@ -42,3 +43,6 @@ if __name__ == "__main__":
         prep(sys.argv[2], sys.argv[3])
     elif sys.argv[1] == "mix":
         mix()
+    elif sys.argv[1] == "checa":          # trava de dinâmica: nada parado por mais de 1 s
+        sh([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "checa_parado.py"),
+            sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "1.0", "--sem-legenda-y=1450"])

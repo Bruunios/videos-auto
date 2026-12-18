@@ -8,8 +8,22 @@ Canais (config.json → `canais`): **inexplicavel** (mistérios), **arquivo** (h
 Cada vídeo vai para YouTube Shorts, Instagram Reels e TikTok, pelo Buffer, em horários diferentes por plataforma
 (Brasília; `config.json → horarios`): TikTok 08:00, YouTube 15:00, Instagram 19:00; sábado TikTok 11:00 e Instagram 21:00.
 
-Os canais antigos (Filme em Minutos, ImaginaSó, Studio Anime Flash; pasta `engine/` + `canais/`) estão PARADOS.
-De `engine/` só se usa: alinhamento da voz (audio_cut/align2/refine) e a fonte Poppins.
+Os canais antigos (Filme em Minutos, ImaginaSó, Studio Anime Flash; pasta `engine/` + `canais/`) estão PARADOS, em
+preparação para voltar com o motor de animação v2 (ver "Canais de animação" no fim). Na rotina diária, de `engine/`
+só se usa: alinhamento da voz (audio_cut/align2/refine), a fonte Poppins e a trava `checa_parado.py`.
+
+## Regra de dinâmica — TODOS os vídeos (pedido do Bruno em 18/12)
+Nos vídeos que fazem sucesso, a todo momento está acontecendo algo. Então:
+- **algo novo na tela a cada 1 s no máximo**: gesto/pose numa palavra forte, objeto ou foto entrando, ícone,
+  carimbo, onomatopeia, troca de expressão, contador, traço de caneta;
+- **câmera troca de enquadramento a cada ~2 s** (punch-in, pan, zoom) e **a cena/segmento troca a cada 2–4 s**;
+  o 1º quadro já começa em ação;
+- **personagem nunca congelado** (animação): respira, pisca, fala com a boca, e tem movimento secundário (cabelo,
+  gravata, braço que balança e assenta depois do gesto);
+- **todo evento visual tem efeito sonoro** (baixo, por baixo da voz);
+- **trava antes de publicar**: `python3 $REPO/engine/checa_parado.py <video sem legenda> 1.0` (REPO =
+  /home/claude/videos-auto). Ela compensa o movimento da câmera e ignora a faixa da legenda; se acusar trecho
+  parado, ponha um evento nele e renderize só esse segmento de novo. Não publique com trecho > 1,5 s parado.
 
 ## Estrutura
 - `colagem/` — o estilo atual (colagem de papel antigo, fotos reais recortadas, caneta, carimbos, stop-motion):
@@ -96,9 +110,13 @@ export C=/home/claude/videos-auto/colagem
    - use as cores do tema (`CANETA`, `ANO_COR`; `s.traco`, `s.carimbo`, `s.circulo`, `s.letras` já usam).
    `python3 $C/rodar.py checa`.
 7. **Prévia**: `python3 $C/rodar.py quadros` e OLHE cada `out/folha_N.jpg`. Corrija: assunto pequeno demais ou
-   cortado, tela parada (nada novo) por >1,5 s, começo sem gancho visual no quadro 0, texto ilegível/sobreposto, foto errada para a fala. Repita só os segmentos mexidos
+   cortado, tela parada (nada novo) por >1 s (Regra de dinâmica), começo sem gancho visual no quadro 0, texto ilegível/sobreposto, foto errada para a fala. Repita só os segmentos mexidos
    (`quadros 3,5`).
-8. **Render**: `python3 $C/rodar.py video` (~5 min). Enquanto isso, faça a **capa**: `python3 $C/capa.py <foto> "LINHA 1|LINHA 2|LINHA 3" [SELO]` → `out/capa.jpg`
+8. **Render**: `python3 $C/rodar.py video` (~5 min), depois a trava de dinâmica:
+   `python3 /home/claude/videos-auto/engine/checa_parado.py out/cenas.mp4 1.0` — trecho acusado: ache o segmento
+   (tempos em `rodar.py frases`), ponha um evento (etiqueta, carimbo, foto, traço, troca de área na `rota`) e
+   `python3 $C/rodar.py video N` só nele; repita até passar (no máximo 2 rodadas; o que sobrar entre 1 e 1,5 s pode ir,
+   acima disso não). Enquanto isso, faça a **capa**: `python3 $C/capa.py <foto> "LINHA 1|LINHA 2|LINHA 3" [SELO]` → `out/capa.jpg`
    (2–3 linhas CURTAS em maiúsculas que despertem curiosidade sem mentir, ≠ do título; foto mais forte do vídeo;
    selo opcional: "REAL", "SECRETO", "CASO ABERTO"...). Olhe a capa. Depois `python3 $C/rodar.py final` →
    `out/final.mp4` (voz + efeitos + trilha original do canal em `colagem/trilhas/<canal>/`, revezando — NUNCA música comercial —, legenda karaokê, capa nos 2 primeiros quadros; `colagem/trilhas/uso.json` vai no commit). Confira duração,
@@ -140,3 +158,19 @@ Commits terminam com `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 - Legenda karaokê é aplicada por cima do vídeo pronto (sincronia por quadro, palavra acende 0,06 s antes).
 - Fundo escuro (INEXPLICÁVEL, PSIQUE): fotos em P&B; ARQUIVO: sépia. Cores em `config.json → tema`.
 - Wikimedia: as miniaturas de 1280 px saem de upload.wikimedia.org/.../thumb/...; se der 429, espere minutos.
+
+## Canais de animação (Filme em Minutos, ImaginaSó, Studio Anime Flash) — em preparação (18/12)
+O Bruno escolheu o **motor melhorado** (`engine/`, v2: proporção adulta, rostos variados, cel shading, luz de cena,
+sombra de contato, câmera na mão, chicote com borrão, granulado). Ainda não postam: primeiro deixar a animação boa.
+Amostra de referência: os 22 s iniciais do Show de Truman (`canais/filmes/feitos/01-show-de-truman.*`).
+Skills de apoio em `skills_animacao/` (MIT, leia a que servir ao trabalho do dia):
+- `stick-figure/` — ritmo e cenários: começa em ação, troca a cada 2–4 s, câmera sempre andando, chicote, impacto =
+  estouro + tremida + flash; `referencia/*.js` mostra como desenhar cenários ricos (camadas, textura, luz).
+- `2d-character-rig-animation/` — personagem em peças com articulação, biblioteca de poses e de bocas, atuação
+  preparação → ação → pausa → acomodação, ciclos (andar/correr).
+- `animation-principles/` — os 12 princípios aplicados (tempo, arcos, sobreposição, apelo do personagem).
+- `openmontage/` — `pose-library-design` (fichas de pose/expressão) e `character-animation-qa` (checagem por
+  amostragem de quadros; a nossa versão é `engine/checa_parado.py`).
+Regras extras das animações, além da Regra de dinâmica: gesto do personagem principal em cada palavra forte da fala
+(não só a cada 1,25 s), objetos/ícones entrando por cima da fala, movimento secundário depois de cada gesto, e
+roteiro de 60–75 s (nada de 2 min). Passar na `checa_parado.py` com limite 1,0 s antes de qualquer post.
