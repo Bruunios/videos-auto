@@ -1,7 +1,8 @@
+import zlib as _zl
 """Personagens chibi em vetor (SVG), parametrizados por tipo e expressão.
 Cada personagem cabe numa caixa 300x520, origem no canto superior esquerdo."""
 
-OL = "#2a2230"   # contorno
+OL = "#221c22"   # contorno
 SW = 6           # espessura do contorno
 
 CHARS = {
@@ -499,10 +500,10 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
     cx, cy = 150, 150 if not kid else 175
     rx, ry = (104, 98) if not kid else (100, 94)
     body_top = cy + ry - 14
-    body_h = 120 if not kid else 95
-    bw = 120 if not kid else 108
+    body_h = 158 if not kid else 95
+    bw = 112 if not kid else 108
     leg_top = body_top + body_h - 10
-    leg_h = 90 if not kid else 70
+    leg_h = 132 if not kid else 70
     g = []
     if c["hair_style"] == "long":
         g.append(_hair_back(dict(c, hair_style="long_back"), cx, cy, rx, ry))
@@ -524,7 +525,7 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
         g.append(f'<g transform="rotate({rot} {hip_x} {hip_y})">{lg}</g>')
     # braços
     arm_y = body_top + 14
-    U, F = (62, 56) if not kid else (50, 46)
+    U, F = (76, 68) if not kid else (50, 46)
     front_hands = ""
     left_upper = None
     if pose == "pray":
@@ -568,7 +569,16 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
     g.append(_hair_back(c, cx, cy, rx, ry))
     for s in (-1, 1):
         g.append(f'<ellipse cx="{cx + s*rx}" cy="{cy+8}" rx="16" ry="22" fill="{c["skin"]}" stroke="{OL}" stroke-width="{SW}"/>')
-    g.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="{c["skin"]}" stroke="{OL}" stroke-width="{SW}"/>')
+    _V = _zl.crc32(kind.encode())
+    _sp = (33, 37, 41)[_V % 3]
+    _nose = (_V // 3) % 3
+    _jaw = (1.0, 1.1, 0.95)[(_V // 9) % 3]
+    if kid:
+        g.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="{c["skin"]}" stroke="{OL}" stroke-width="{SW}"/>')
+    else:
+        _jy = cy + ry * _jaw
+        g.append(f'<path d="M{cx-rx},{cy} A{rx},{ry*1.02} 0 0 1 {cx+rx},{cy} C{cx+rx},{cy+ry*0.62} {cx+rx*0.55},{_jy} {cx},{_jy} '
+                 f'C{cx-rx*0.55},{_jy} {cx-rx},{cy+ry*0.62} {cx-rx},{cy} Z" fill="{c["skin"]}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
     if c.get("stubble"):
         g.append(f'<path d="M{cx-70},{cy+30} Q{cx},{cy+120} {cx+70},{cy+30} Q{cx},{cy+80} {cx-70},{cy+30} Z" fill="#8a7a6e" opacity="0.35"/>')
     if c["age"] == "old":
@@ -579,11 +589,19 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
     if not c.get("helmet"):
         g.append(_hair_front(c, cx, cy, rx, ry))
     eye_y = cy + 6
-    g.append(_brows(expr, cx, eye_y, 38))
+    g.append(_brows(expr, cx, eye_y, _sp))
     if c.get("bags"):
         for sx in (-1, 1):
             g.append(f'<path d="M{cx+sx*38-22},{eye_y+30} Q{cx+sx*38},{eye_y+42} {cx+sx*38+22},{eye_y+30}" fill="none" stroke="#7a5a6a" stroke-width="6" stroke-linecap="round"/>')
-    g.append(_eyes("closed" if blink and expr not in ("happy",) else expr, cx, eye_y, 38, ghoul))
+    g.append(_eyes("closed" if blink and expr not in ("happy",) else expr, cx, eye_y, _sp, ghoul))
+    if not kid:
+        _ny = eye_y + 26
+        if _nose == 0:
+            g.append(f'<path d="M{cx+2},{_ny} q10,16 -6,20" fill="none" stroke="{OL}" stroke-width="5" stroke-linecap="round" opacity="0.8"/>')
+        elif _nose == 1:
+            g.append(f'<ellipse cx="{cx}" cy="{_ny+12}" rx="10" ry="7" fill="#000" opacity="0.13"/><path d="M{cx-9},{_ny+16} q9,6 18,0" fill="none" stroke="{OL}" stroke-width="4" stroke-linecap="round" opacity="0.7"/>')
+        else:
+            g.append(f'<path d="M{cx-3},{_ny-6} L{cx+6},{_ny+16} L{cx-5},{_ny+18}" fill="none" stroke="{OL}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>')
     g.append(_mouth_talk(expr, cx, cy + 48, talk) if talk > 0.05 else _mouth(expr, cx, cy + 48))
     if c["age"] == "old" and expr not in ("happy", "closed", "pray"):
         for s in (-1, 1):
@@ -596,6 +614,11 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
         g.append(f'<path d="M{cx-rx+4},{cy-40} Q{cx},{cy-62} {cx+rx-4},{cy-40} L{cx+rx-2},{cy-14} Q{cx},{cy-36} {cx-rx+2},{cy-14} Z" fill="#fafafa" stroke="{OL}" stroke-width="4"/>'
                  f'<circle cx="{cx+40}" cy="{cy-34}" r="7" fill="#d9534f" opacity="0.8"/>')
     g.append(_headwear(c, cx, cy, rx, ry))
+    if not kid:
+        _kh = 0.8
+        _hd = "".join(g[head_start:])
+        del g[head_start:]
+        g.append(f'<g transform="translate({cx},{cy+ry*0.97}) scale({_kh}) translate({-cx},{-(cy+ry*0.97)})">{_hd}</g>')
     if c.get("scarf"):
         g.append(f'<rect x="{cx-bw/2-6}" y="{body_top-8}" width="{bw+12}" height="34" rx="16" fill="#e0b040" stroke="{OL}" stroke-width="5"/>'
                  f'<rect x="{cx+10}" y="{body_top+14}" width="30" height="70" rx="10" fill="#e0b040" stroke="{OL}" stroke-width="5"/>')
@@ -618,7 +641,8 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
     tr = f"translate({x},{y}) scale({scale})"
     if flip:
         tr = f"translate({x + 300*scale},{y}) scale({-scale},{scale})"
-    return f'<g transform="{tr}">' + "".join(g) + "</g>"
+    _up = 0 if kid else -80
+    return f'<g transform="{tr}"><g transform="translate(0,{_up})">' + "".join(g) + "</g></g>"
 
 
 PAPER_DEFS = """

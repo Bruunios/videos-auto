@@ -121,13 +121,55 @@ def full_svg(body, transparent=False):
 PADX, PADY = 30, 60
 
 
+def sombreia(im):
+    """cel shading + luz de recorte: sombra fria embaixo/direita, brilho quente em cima/esquerda"""
+    import numpy as _np
+    from PIL import ImageFilter as _IF
+    a = _np.asarray(im).astype(_np.float32)
+    al = a[:, :, 3] / 255.0
+    if al.max() == 0:
+        return im
+    d = max(4, int(im.width / 40))
+    def sh(x, dx, dy):
+        o = _np.zeros_like(x)
+        h, w = x.shape
+        o[max(0, dy):h + min(0, dy), max(0, dx):w + min(0, dx)] = x[max(0, -dy):h - max(0, dy), max(0, -dx):w - max(0, dx)]
+        return o
+    lado_luz = _np.clip(al - sh(al, d, d), 0, 1)            # borda virada para a luz (cima/esquerda)
+    lado_sombra = _np.clip(al - sh(al, -2 * d, -2 * d), 0, 1)  # borda oposta
+    blur = lambda x, r: _np.asarray(Image.fromarray((x * 255).astype(_np.uint8)).filter(_IF.GaussianBlur(r))) / 255.0
+    ls = blur(lado_sombra, d * 0.8) * al
+    ll = blur(lado_luz, d * 0.4) * al
+    yy = _np.linspace(0, 1, im.height)[:, None]
+    grad = 1 - 0.10 * yy                                      # um pouco mais escuro embaixo
+    rgb = a[:, :, :3] * grad[:, :, None]
+    rgb = rgb * (1 - 0.30 * ls[:, :, None]) + _np.array([40, 30, 90]) * 0.30 * ls[:, :, None]
+    rgb = rgb + _np.array([255, 236, 200]) * 0.22 * ll[:, :, None]
+    a[:, :, :3] = _np.clip(rgb, 0, 255)
+    return Image.fromarray(a.astype(_np.uint8), "RGBA")
+
+
+def gradua(im):
+    """luz de cena no cenário: brilho quente vindo de cima, sombra embaixo, névoa leve de profundidade"""
+    import numpy as _np
+    a = _np.asarray(im.convert("RGB")).astype(_np.float32)
+    h, w = a.shape[:2]
+    yy, xx = _np.mgrid[0:h, 0:w]
+    luz = _np.exp(-(((xx - w * 0.25) / (w * 0.7)) ** 2 + ((yy - h * 0.05) / (h * 0.5)) ** 2))
+    a = a * (0.86 + 0.22 * luz[:, :, None]) + _np.array([255, 220, 170]) * 0.08 * luz[:, :, None]
+    nev = _np.clip((yy / h - 0.35) * 1.4, 0, 1) * _np.clip(1 - (yy / h - 0.55) * 3, 0, 1)
+    a = a * (1 - 0.10 * nev[:, :, None]) + _np.array([230, 235, 245]) * 0.10 * nev[:, :, None]
+    a = a * (1 - 0.18 * _np.clip(yy / h - 0.7, 0, 1)[:, :, None] * 3.3)
+    return Image.fromarray(_np.clip(a, 0, 255).astype(_np.uint8)).convert("RGBA")
+
+
 def actor_img(a, expr):
     kw = {k: a[k] for k in ("pose", "flip", "bandage", "medal") if k in a}
     body = character(a["kind"], expr, 0, 0, 1.0, **kw)
     s = a["s"] * SC
     vb = f"{-PADX} {-PADY} {300+2*PADX} {520+2*PADY}"
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{(300+2*PADX)*s:.0f}" height="{(520+2*PADY)*s:.0f}" viewBox="{vb}">{body}</svg>'
-    im = rsvg(svg, int((300 + 2 * PADX) * s), int((520 + 2 * PADY) * s))
+    im = sombreia(rsvg(svg, int((300 + 2 * PADX) * s), int((520 + 2 * PADY) * s)))
     if a.get("lying"):
         im = im.rotate(a.get("rot", 90), expand=True, resample=Image.BICUBIC)
     return im
@@ -147,7 +189,7 @@ def actor_dyn(a, expr, p, blink=False, talk=0.0):
     s = a["s"] * SC
     vb = f"{-PADX} {-PADY} {300+2*PADX} {520+2*PADY}"
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{(300+2*PADX)*s:.0f}" height="{(520+2*PADY)*s:.0f}" viewBox="{vb}">{body}</svg>'
-    im = rsvg(svg, int((300 + 2 * PADX) * s), int((520 + 2 * PADY) * s))
+    im = sombreia(rsvg(svg, int((300 + 2 * PADX) * s), int((520 + 2 * PADY) * s)))
     _DYN[key] = im
     if len(_DYN) > 300:
         _DYN.popitem(last=False)
@@ -179,7 +221,7 @@ def ease(x):
 
 
 def prepare(sc):
-    sc["bg_img"] = rsvg(full_svg(sc["bg"]), CW, CH)
+    sc["bg_img"] = gradua(rsvg(full_svg(sc["bg"]), CW, CH))
     sc["fg_img"] = rsvg(full_svg(sc["fg"]), CW, CH) if sc.get("fg") else None
     acts = []
     for a in sc.get("actors", []):
@@ -357,7 +399,44 @@ blue_layer = Image.new("RGBA", (OW, OH), (40, 120, 255, 70))
 red_layer = Image.new("RGBA", (OW, OH), (160, 20, 40, 60))
 
 
-def render_frame(sc, t):
+_SC_CACHE = {}
+
+
+def _sombra_contato(w, h):
+    k = (w // 8, h // 8)
+    if k not in _SC_CACHE:
+        im = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0))
+        ImageDraw.Draw(im).ellipse([20, 20, 20 + w, 20 + h], fill=(25, 15, 35, 95))
+        _SC_CACHE[k] = im.filter(ImageFilter.GaussianBlur(max(4, h // 4)))
+    return _SC_CACHE[k]
+
+
+def _graos():
+    import numpy as _np
+    out = []
+    for k in range(4):
+        r = _np.random.default_rng(11 + k)
+        v = (r.random((OH // 2, OW // 2)) - 0.5)
+        a = _np.zeros((OH // 2, OW // 2, 4), _np.uint8)
+        a[:, :, :3] = _np.where(v[:, :, None] > 0, 255, 0)
+        a[:, :, 3] = (_np.abs(v) * 2 * 22).astype(_np.uint8)
+        out.append(Image.fromarray(a, "RGBA").resize((OW, OH), Image.NEAREST))
+    return out
+
+
+GRAOS = _graos()
+
+
+def chicote(fr, desloc, borrao):
+    import numpy as _np, cv2 as _cv
+    a = _np.asarray(fr.convert("RGB"))
+    a = _np.roll(a, int(desloc), axis=1)
+    if borrao > 2:
+        a = _cv.blur(a, (int(borrao), 1))
+    return Image.fromarray(a)
+
+
+def render_frame(sc, t, leg=True):
     lt = t - sc["t0"]
     dur = sc["t1"] - sc["t0"]
     u = lt / max(dur, 0.01)
@@ -482,6 +561,13 @@ def render_frame(sc, t):
             ghost.putalpha(ghost.split()[3].point(lambda p: p * 0.28))
             for g in (2, 1):
                 base.alpha_composite(ghost, (int(x - vx * g * 40 * SC), int(y - vy * g * 40 * SC)))
+        if "svg" not in a and not a.get("lying") and anim not in ("float", "fall", "rise", "drift"):
+            sw_ = 150 * a["s"] * SC
+            fx_ = x + im.width / 2
+            fy_ = ac["y"] + (PADY + 438) * a["s"] * SC
+            if fy_ < CH:
+                sh_ = _sombra_contato(int(sw_ * 2), int(sw_ * 0.32))
+                base.alpha_composite(sh_, (int(fx_ - sh_.width / 2), int(fy_ - sh_.height / 2)))
         base.alpha_composite(im, (int(x), int(y)))
     if sc["fg_img"] is not None:
         tf = (lt - sc.get("fg_delay", 0.05)) / 0.3
@@ -523,9 +609,11 @@ def render_frame(sc, t):
     vw, vh = CW / z, CH / z
     # mostra 1/1.0 do canvas em z=1 (canvas inteiro); zoom recorta
     sx = sy = 0.0
+    sx += SC * 7 * (math.sin(t * 1.31) * .6 + math.sin(t * 0.73 + 1.3) * .4)
+    sy += SC * 7 * (math.sin(t * 1.17 + 2.1) * .6 + math.sin(t * 0.59 + .4) * .4)
     if sc.get("shake") and lt < 0.6:
         amp = 16 * SC * (1 - lt / 0.6)
-        sx, sy = random.uniform(-amp, amp), random.uniform(-amp, amp)
+        sx += random.uniform(-amp, amp); sy += random.uniform(-amp, amp)
     x0 = min(max(cx - vw / 2 + sx, 0), CW - vw)
     y0 = min(max(cy - vh / 2 + sy, 0), CH - vh)
     frame = base.crop((int(x0), int(y0), int(x0 + vw), int(y0 + vh))).resize((OW, OH), Image.BILINEAR)
@@ -551,15 +639,20 @@ def render_frame(sc, t):
             sc["glow_img"] = gl.filter(ImageFilter.GaussianBlur(120))
         frame.alpha_composite(sc["glow_img"])
     # transição: desfoque rápido no início da cena e na batida
-    bl = max(0.0, 1 - lt / 0.16)
-    frame = quick_blur(frame, bl * 0.9)
+    gi = GRAOS[int(t * FPS) % 4]
+    frame.alpha_composite(gi)
     if sc.get("shake"):
         impact_burst(frame, lt)
     particles(frame, sc, lt)
     frame.alpha_composite(ov)
     if sc.get("flash") and lt < 0.3:
         frame.alpha_composite(Image.new("RGBA", (OW, OH), (255, 255, 255, int(255 * (1 - lt / 0.3)))))
-    # legenda
+    if leg:
+        desenha_legenda(frame, t)
+    return frame
+
+
+def desenha_legenda(frame, t):
     for k, sg in enumerate(segs):
         if sg["s"] <= t < sg["e"]:
             act = 0
@@ -635,7 +728,17 @@ def main():
         t = f / FPS
         while si + 1 < len(SCENES) and t >= SCENES[si + 1]["t0"]:
             si += 1
-        fr = render_frame(SCENES[si], t).convert("RGB")
+        fr = render_frame(SCENES[si], t, leg=False).convert("RGB")
+        WT = 0.2
+        sc_ = SCENES[si]
+        if si + 1 < len(SCENES) and t > sc_["t1"] - WT:
+            p_ = ((t - (sc_["t1"] - WT)) / WT) ** 3
+            fr = chicote(fr, -p_ * 420, p_ * 260)
+        elif si > 0 and t < sc_["t0"] + WT:
+            p_ = 1 - (1 - (t - sc_["t0"]) / WT) ** 3
+            p_ = 1 - p_
+            fr = chicote(fr, p_ * 420, p_ * 260)
+        fr = fr.convert("RGBA"); desenha_legenda(fr, t); fr = fr.convert("RGB")
         ff.stdin.write(fr.tobytes())
         if f % 300 == 0:
             print(f"{f}/{n}", flush=True)
