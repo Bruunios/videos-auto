@@ -181,5 +181,13 @@
   },
   "hashtags_tiktok": [
     "#foryou"
-  ]
+  ],
+  "voz_animacao": {
+    "modelo": "text2speech_v2",
+    "variant": "minimax",
+    "voice_type": "preset",
+    "voice_id": "f1e8226e-2248-4d5f-b43c-0a79e9949dbf",
+    "nome": "Andre (MiniMax)",
+    "escolhida": "2026-12-18 pelo Bruno (Voz 11)"
+  }
 }

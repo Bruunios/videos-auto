@@ -187,3 +187,10 @@ quando a história pedir (filme/anime: visual ORIGINAL nosso, nunca cópia do de
 Trilhas ORIGINAIS (ElevenLabs Music no Higgsfield, 70 s, instrumentais): `engine/trilhas/<canal>/` (filmes,
 curiosidades, anime; 5 cada). `python3 pipeline.py mix <canal>` escolhe a menos usada (registro em
 `engine/trilhas/uso.json`, vai no commit), toca baixinho e abaixa quando a voz fala. Nunca música comercial.
+Voz das animações (escolha do Bruno em 18/12): `config.json → voz_animacao` (Andre, motor MiniMax). O MiniMax TRAVA
+em texto longo (sai uma batida repetida e a voz dobra de tamanho), então: `python3 engine/voz_partes.py partes
+roteiro.txt` → gere 1 áudio por parte (≤ 170 caracteres; no máx. 6 jobs por vez no Higgsfield) → confira cada uma com
+`voz_partes.py checa parte.mp3 "texto"` (regere a que der DEFEITO) → `voz_partes.py junta voz.mp3 p0.mp3 p1.mp3 ...`.
+O `pipeline.py prep` já trata a voz (`engine/trata_voz.py`: EQ de locutor, compressor, saturação leve, sala pequena,
+ritmo 1,05x e micro-variação de tom — menos "robô"); `RITMO=1.0` desliga a aceleração. Com o 1,05x, escreva
+185–200 palavras para a voz final cair em 62–70 s.

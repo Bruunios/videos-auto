@@ -19,7 +19,11 @@ def dur(f):
 
 def prep(audio, roteiro):
     os.makedirs("audio", exist_ok=True); os.makedirs("out", exist_ok=True); os.makedirs("cache", exist_ok=True)
-    shutil.copy(audio, "audio/raw.mp3")
+    # voz de IA tratada (menos robô): EQ de locutor, compressor, saturação leve, sala pequena, ritmo e micro-variação de tom
+    from trata_voz import trata
+    ritmo = float(os.environ.get("RITMO", "1.05"))
+    trata(audio, "audio/tratada.wav", ritmo)
+    sh(["ffmpeg", "-v", "error", "-y", "-i", "audio/tratada.wav", "-b:a", "256k", "audio/raw.mp3"])
     if os.path.abspath(roteiro) != os.path.abspath("roteiro.txt"):
         shutil.copy(roteiro, "roteiro.txt")
     sh('ffmpeg -hide_banner -i audio/raw.mp3 -af silencedetect=noise=-36dB:d=0.12 -f null - 2> audio/sil.txt')
