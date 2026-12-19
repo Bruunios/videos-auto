@@ -1,0 +1,33 @@
+{
+ "tema": "E se o Papai Noel existisse de verdade? (as contas da física)",
+ "origem_tema": "semana do Natal (19/12) — curiosidade sazonal; contas de físicos publicadas (Metin Tolan via Olhar Digital; Katy Sheen/Univ. Exeter via CORDIS)",
+ "titulo": "E se o Papai Noel existisse de verdade?",
+ "descricao": "Duas mil casas por segundo e um trenó de duas mil toneladas: físicos fizeram as contas e o resultado é assustador. Mas a ciência ainda deixa duas saídas pro bom velhinho. Você vai deixar biscoito pra ele esse ano? Comenta aí!",
+ "hashtags": {
+  "youtube_instagram": "#curiosidades #papainoel #natal #fisica #ciencia",
+  "tiktok": "#curiosidades #foryou #papainoel #natal #fisica"
+ },
+ "protagonista": "noel_c",
+ "personagens_novos": [
+  "noel_c (gorro 'santa' novo em chars.py)"
+ ],
+ "cenarios_novos": "bg20.py: sleigh, roof_night, cookies, gift, gauge, living_xmas, wave_santas",
+ "fatos": "234 mi de casas, 32 h voando contra a rotação, ~2 mil casas/s, 1 kg/criança, >2 mil t, energia > consumo anual da Alemanha, pegaria fogo, onda quântica (Olhar Digital/Tolan); 9,9 mi km/h e relatividade encolhendo (CORDIS/Sheen); 'meio milésimo de segundo' = 1/2000 s (conta nossa)",
+ "fontes": [
+  "https://olhardigital.com.br/2025/12/23/ciencia-e-espaco/como-o-papai-noel-viaja-o-mundo-em-uma-noite-fisico-explica/",
+  "https://cordis.europa.eu/article/id/120611-trending-science-a-stocking-full-of-science/es"
+ ],
+ "buffer": {
+  "asset": "6b261f1b7ca606f0dc9b53be",
+  "youtube": "6b261f2726775268ff2e7503",
+  "instagram": "6b261f2826775268ff2e7504",
+  "tiktok": "6b261f2887352906be0393fb"
+ },
+ "trilha": "05_eletronico_divertido.mp3",
+ "duracao_s": 66.6,
+ "canal": "curiosidades",
+ "data": "2026-12-19",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "obs": "checa_parado precisou de 3 renders (2 trechos parados corrigidos com eventos extras); versão final passou em 1,0 s"
+}

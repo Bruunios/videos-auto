@@ -1,0 +1,35 @@
+{
+ "tema": "Spy x Family — resumo com spoiler (da adoção da Anya ao Bond e o atentado)",
+ "origem_tema": "clássico querido ainda não feito no canal (temporada de outono 2026 sem título grande em alta no BR: ranking Anime Corner semana 10 liderado por Firefly Wedding/JoJo SBR, nichados)",
+ "titulo": "Spy x Family: a família de mentira",
+ "descricao": "Um espião, uma assassina e uma menina que lê mentes, todos fingindo ser uma família. Spy x Family resumido com spoiler, do orfanato até o atentado. Você queria ler mentes como a Anya? Comenta aí!",
+ "hashtags": {
+  "youtube_instagram": "#anime #spyxfamily #anya #animebrasil #otaku",
+  "tiktok": "#anime #foryou #spyxfamily #anya #animebrasil"
+ },
+ "protagonista": "espiao_c",
+ "personagens_novos": [
+  "espiao_c",
+  "yor_c",
+  "anya_c",
+  "damian_c",
+  "politico_c"
+ ],
+ "cenarios_novos": "bg20.py: eden_school, spy_room, orphanage, mind_waves, bomb, peanut",
+ "fontes": [
+  "https://animecorner.me/polls/vote/w10-fall2026/results",
+  "https://criticalhits.com.br/anime/10-animes-para-assistir-na-crunchyroll-em-dezembro-de-2026/"
+ ],
+ "buffer": {
+  "asset": "6b2617ce443dbef9c09a9f46",
+  "youtube": "6b2617d926775268ff2c2f57",
+  "instagram": "6b2617daa35e6e409da1d3c5",
+  "tiktok": "6b2617daa35e6e409da1d3cd"
+ },
+ "trilha": "02_acao_rock.mp3",
+ "duracao_s": 64.2,
+ "canal": "anime",
+ "data": "2026-12-19",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield"
+}

@@ -1,0 +1,38 @@
+{
+ "tema": "Duna: Parte Dois (2024) — resumo com spoiler antes de Duna: Parte Três",
+ "origem_tema": "estreia de Duna: Parte Três no Brasil (15/12/2026, disputa com Vingadores: Doutor Destino; 3º na pré-venda Ingresso.com 10–13/12) — resumo do filme anterior",
+ "titulo": "Duna 2 resumido antes de Duna 3",
+ "descricao": "Um garoto montou num verme gigante e virou um messias. Duna: Parte Dois resumido com spoiler, pra você chegar em Duna 3 sabendo de tudo. Você seguiria o Paul ou a Chani? Comenta aí!",
+ "hashtags": {
+  "youtube_instagram": "#filmes #duna #dunaparte2 #ficcaocientifica #resumodefilme",
+  "tiktok": "#filmes #foryou #duna #dunaparte2 #resumodefilme"
+ },
+ "protagonista": "paul_c",
+ "personagens_novos": [
+  "paul_c",
+  "chani_c",
+  "jessica_c",
+  "feyd_c",
+  "barao_c",
+  "imperador_c",
+  "irulan_c",
+  "stilgar_c"
+ ],
+ "cenarios_novos": "bg20.py: desert, sandworm, worm_rider, sietch, throne_room, arena, water_vial, visions",
+ "fontes": [
+  "https://www.ingresso.com/noticias/filme-vingadores-doutor-destino-lider-bilheteria-ingressocom-top-5-cinema-10-a-13-de-dezembro-2026",
+  "https://investalk.bb.com.br/noticias/economia/duna-x-vingadores-quem-deve-vencer-a-disputa-milionaria-nas-bilheterias"
+ ],
+ "buffer": {
+  "asset": "6b26148d6543c7db530ee7a2",
+  "youtube": "6b26149ab69b913abba35950",
+  "instagram": "6b26149ba35e6e409da0ee73",
+  "tiktok": "6b26149bd0c4ec9f2a3ae5e6"
+ },
+ "trilha": "03_aventura_epica.mp3",
+ "duracao_s": 67.4,
+ "canal": "filmes",
+ "data": "2026-12-19",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield"
+}

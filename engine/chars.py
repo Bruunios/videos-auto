@@ -320,6 +320,37 @@ CHARS = {
                     pants="#e8dcc0", shoes="#5a3a26", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Bertholdt (nosso)"),
     "mae_eren": dict(skin="#f0c2a0", hair="#3a2a20", hair_style="bun", shirt="#c8806a", shirt2="#b06a56",
                     pants=None, dress="#c8806a", shoes="#5a3a26", armband=False, helmet=False, cap=None, age="adult", label="Mãe (nossa)"),
+    # Duna: Parte Dois (visual original nosso, só inspirado no papel)
+    "paul_c": dict(skin="#efc6a2", hair="#6a3a1e", hair_style="messy", shirt="#8a7a5a", shirt2="#74664a",
+                    pants="#5a4e3a", shoes="#3a2e22", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Paul (nosso)"),
+    "chani_c": dict(skin="#c98a62", hair="#1e1410", hair_style="long_curly", shirt="#a0563a", shirt2="#86462e",
+                    pants="#5a3e2e", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", earrings=True, label="Chani (nossa)"),
+    "jessica_c": dict(skin="#f2d0b6", hair="#c8a86a", hair_style="bun", shirt="#2a2230", shirt2="#1e1824",
+                    pants=None, dress="#2a2230", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", label="Jessica (nossa)"),
+    "feyd_c": dict(skin="#ece8e4", hair="#ece8e4", hair_style="bald", shirt="#1a1a1e", shirt2="#101014",
+                    pants="#1a1a1e", shoes="#0a0a0c", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Feyd (nosso)"),
+    "barao_c": dict(skin="#e4e0dc", hair="#e4e0dc", hair_style="bald", shirt="#2a2a30", shirt2="#1e1e24",
+                    pants="#2a2a30", shoes="#0a0a0c", armband=False, helmet=False, cap=None, age="old", build="wide", label="Barão (nosso)"),
+    "imperador_c": dict(skin="#e8c4a4", hair="#b8b2aa", hair_style="short", shirt="#c8a040", shirt2="#a8862e",
+                    pants="#5a4a2a", shoes="#2a2018", armband=False, helmet=False, cap=None, age="old", beard=True, beard_c="#b8b2aa", medal=True, label="Imperador (nosso)"),
+    "irulan_c": dict(skin="#f5dcc6", hair="#e8d8a8", hair_style="long", shirt="#b8c4d8", shirt2="#9eaac0",
+                    pants=None, dress="#b8c4d8", shoes="#8a96aa", armband=False, helmet=False, cap=None, age="adult", label="Irulan (nossa)"),
+    "stilgar_c": dict(skin="#a8704a", hair="#1e1410", hair_style="buzz", shirt="#6a5a44", shirt2="#584a36",
+                    pants="#4a3e2e", shoes="#2a2018", armband=False, helmet=False, cap=None, age="adult", build="wide", beard=True, label="Stilgar (nosso)"),
+    # Spy x Family (visual original nosso)
+    "espiao_c": dict(skin="#efc6a2", hair="#4a3426", hair_style="side", shirt="#4a5a72", shirt2="#3c4a60",
+                    pants="#3c4a60", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="adult", tie=True, label="Crepúsculo (nosso)"),
+    "yor_c": dict(skin="#f5dcc6", hair="#7a1e2e", hair_style="long", shirt="#2f5a4a", shirt2="#244a3c",
+                    pants=None, dress="#2f5a4a", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", earrings=True, label="Yor (nossa)"),
+    "anya_c": dict(skin="#f5d6be", hair="#5ac8b0", hair_style="bob", shirt="#f2c94c", shirt2="#d8ae36",
+                    pants=None, dress="#f2c94c", shoes="#5a3a26", armband=False, helmet=False, cap=None, age="kid", label="Anya (nossa)"),
+    "damian_c": dict(skin="#f2d0b6", hair="#b8864a", hair_style="spiky", shirt="#2a3a6a", shirt2="#1e2e58",
+                    pants="#2a3a6a", shoes="#141418", armband=False, helmet=False, cap=None, age="kid", tie=True, label="Damian (nosso)"),
+    "politico_c": dict(skin="#e8c4a4", hair="#9a948c", hair_style="short", shirt="#2a2a32", shirt2="#1e1e26",
+                    pants="#2a2a32", shoes="#0a0a0c", armband=False, helmet=False, cap=None, age="old", tie=True, mustache=True, beard_c="#9a948c", label="Político (nosso)"),
+    # Papai Noel (ImaginaSó)
+    "noel_c": dict(skin="#f2c6a8", hair="#f8f4ec", hair_style="short", shirt="#d23b3b", shirt2="#b02e2e",
+                    pants="#d23b3b", shoes="#1e1e24", armband=False, helmet=False, cap="santa", age="old", build="wide", beard=True, beard_c="#f8f4ec", label="Papai Noel (nosso)"),
 }
 
 
@@ -514,6 +545,10 @@ def _headwear(c, cx, cy, rx, ry):
         return (f'<ellipse cx="{cx}" cy="{cy-26}" rx="{rx+46}" ry="22" fill="{col}" stroke="{OL}" stroke-width="{SW}"/>'
                 f'<path d="M{cx-rx+12},{cy-30} Q{cx-rx+4},{top-30} {cx-30},{top-34} Q{cx},{top-14} {cx+30},{top-34} Q{cx+rx-4},{top-30} {cx+rx-12},{cy-30} Z" fill="{col}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
                 f'<rect x="{cx-rx+12}" y="{cy-56}" width="{2*rx-24}" height="20" fill="#2a2228"/>')
+    if c.get("cap") == "santa":
+        return (f'<path d="M{cx-rx+2},{cy-14} Q{cx-rx+10},{top-40} {cx+10},{top-44} Q{cx+rx+30},{top-40} {cx+rx+60},{top+40} L{cx+rx-2},{cy-14} Z" fill="#d23b3b" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<rect x="{cx-rx-8}" y="{cy-40}" width="{2*rx+16}" height="38" rx="18" fill="#f8f4ec" stroke="{OL}" stroke-width="{SW}"/>'
+                f'<circle cx="{cx+rx+60}" cy="{top+46}" r="24" fill="#f8f4ec" stroke="{OL}" stroke-width="{SW}"/>')
     if c.get("cap") == "beanie":
         return (f'<path d="M{cx-rx+2},{cy-10} Q{cx-rx},{top-30} {cx},{top-34} Q{cx+rx},{top-30} {cx+rx-2},{cy-10} Z" fill="#3a6aa8" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
                 f'<rect x="{cx-rx-6}" y="{cy-34}" width="{2*rx+12}" height="34" rx="14" fill="#2c5490" stroke="{OL}" stroke-width="{SW}"/>'
