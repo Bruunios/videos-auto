@@ -26,10 +26,13 @@ Para CADA canal:
      filme que viralizou no TikTok, estreia comentada); sem nada em alta que renda, um clássico com plot twist forte
      que o público ama. Resumo COM spoiler (a bio do canal já avisa).
    - **anime**: anime da temporada que está bombando, final/temporada nova comentada, o que está em alta no
-     TikTok/Crunchyroll BR; senão um clássico muito querido (Death Note, Attack on Titan, Your Name, etc.).
+     TikTok/Crunchyroll BR; senão um clássico muito querido que AINDA NÃO saiu no canal (ex.: Steins;Gate,
+     Fullmetal Alchemist, Demon Slayer, Jujutsu Kaisen, Chainsaw Man, Spy x Family, A Voz do Silêncio).
    - **curiosidades (ImaginaSó)**: um "E se...?" ou curiosidade que prende até o fim, puxado do assunto do momento
      (notícia, tendência, ciência, dia a dia) — fatos conferidos em 2+ fontes, hipótese marcada como hipótese.
-   Não repita nada de `historico_animacao.json`. Nada envolvendo crimes/abusos/mortes de crianças. Sem fatos
+   **NUNCA repita tema** (pedido do Bruno em 19/12): confira `historico_animacao.json` do canal — inclui os vídeos
+   que já existiam no canal antes da rotina (entradas "antes de 2026-12-18"). Vale para o MESMO filme/anime/assunto
+   com outro ângulo também (saiu Attack on Titan → nada de "final de Attack on Titan", "quem é o Eren" etc.). Nada envolvendo crimes/abusos/mortes de crianças. Sem fatos
    inventados (elenco, datas, bilheteria: confira). Anote `origem_tema` no video.json.
    Fallback se a pesquisa falhar: os roteiros prontos em `canais/<canal>/roteiros/` (encurte para 185–200 palavras).
 2. **Roteiro** (`roteiro.txt`): 185–200 palavras (voz final 62–70 s), português falado do Brasil. 1ª frase = gancho de
