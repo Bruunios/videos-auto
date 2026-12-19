@@ -32,7 +32,9 @@ Para CADA canal:
      (notícia, tendência, ciência, dia a dia) — fatos conferidos em 2+ fontes, hipótese marcada como hipótese.
    **NUNCA repita tema** (pedido do Bruno em 19/12): confira `historico_animacao.json` do canal — inclui os vídeos
    que já existiam no canal antes da rotina (entradas "antes de 2026-12-18"). Vale para o MESMO filme/anime/assunto
-   com outro ângulo também (saiu Attack on Titan → nada de "final de Attack on Titan", "quem é o Eren" etc.). Nada envolvendo crimes/abusos/mortes de crianças. Sem fatos
+   com outro ângulo também (saiu Attack on Titan → nada de "final de Attack on Titan", "quem é o Eren" etc.).
+   Exceção: entradas com `"liberado": true` (saíram só no YouTube antigo, que foi apagado) podem ser refeitas;
+   Interestelar também está liberado (personagens cooper/murph já existem em chars.py). Nada envolvendo crimes/abusos/mortes de crianças. Sem fatos
    inventados (elenco, datas, bilheteria: confira). Anote `origem_tema` no video.json.
    Fallback se a pesquisa falhar: os roteiros prontos em `canais/<canal>/roteiros/` (encurte para 185–200 palavras).
 2. **Roteiro** (`roteiro.txt`): 185–200 palavras (voz final 62–70 s), português falado do Brasil. 1ª frase = gancho de

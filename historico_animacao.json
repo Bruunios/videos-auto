@@ -3,7 +3,9 @@
   {
    "data": "2026-12-08",
    "tema": "O Show de Truman",
-   "protagonista": "truman"
+   "protagonista": "truman",
+   "liberado": true,
+   "obs": "saiu só no YouTube antigo (canal apagado); pode refazer (Bruno, 19/12)"
   },
   {
    "data": "2026-12-18",
@@ -51,7 +53,9 @@
   {
    "data": "2026-12-08",
    "tema": "E se você acordasse 100 anos no futuro",
-   "protagonista": "dorminhoco"
+   "protagonista": "dorminhoco",
+   "liberado": true,
+   "obs": "saiu só no YouTube antigo (canal apagado); pode refazer (Bruno, 19/12)"
   },
   {
    "data": "2026-12-18",
@@ -104,7 +108,9 @@
   {
    "data": "2026-12-08",
    "tema": "Your Name",
-   "protagonista": "garoto_cidade"
+   "protagonista": "garoto_cidade",
+   "liberado": true,
+   "obs": "saiu só no YouTube antigo (canal apagado); pode refazer (Bruno, 19/12)"
   },
   {
    "data": "2026-12-18",
