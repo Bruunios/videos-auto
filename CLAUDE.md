@@ -10,6 +10,13 @@ YouTube, hashtag base. 1 vídeo por canal por dia, TODOS os dias. Estilo: motor 
 Harrison tratada, trilha original, Regra de dinâmica — exatamente como o vídeo de teste aprovado pelo Bruno
 ("E se ninguém pudesse mentir?", cenas em `engine/scenes_exemplo_v2.py` — copie o PADRÃO, não o conteúdo).
 
+**MANTER ESTE FORMATO (Bruno, 18/12):** os 3 primeiros vídeos (diario_animacao/2026-12-18: Thunderbolts, Attack on
+Titan, E se a Lua sumisse) foram muito bem — todos acima de 1,5 mil views e 50+ curtidas em cada plataforma. Use-os
+como referência principal (além do exemplo v2): tema puxado de algo em alta no dia (estreia/notícia/tendência do
+Google), gancho com frase grande no quadro 0, ~40–47 cenas curtas, close alternando com plano aberto, carimbos e
+labels em toda cena, personagens originais, 62–71 s, título curto com o nome do filme/anime ou "E se...", capa com
+3 linhas + badge (SPOILER / E SE?), post às 09:00 nas 3 plataformas. Não mude o formato sem o Bruno pedir.
+
 **Preparação:** `pip install --break-system-packages -q librosa scipy`; `export E=/home/claude/videos-auto/engine`.
 
 Para CADA canal:
