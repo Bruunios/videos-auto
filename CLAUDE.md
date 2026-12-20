@@ -17,6 +17,29 @@ Google), gancho com frase grande no quadro 0, ~40–47 cenas curtas, close alter
 labels em toda cena, personagens originais, 62–71 s, título curto com o nome do filme/anime ou "E se...", capa com
 3 linhas + badge (SPOILER / E SE?), post às 09:00 nas 3 plataformas. Não mude o formato sem o Bruno pedir.
 
+**CRESCIMENTO — regras novas (Bruno pediu em 20/12, a partir do vídeo de 21/12; meta: monetizar).** Pesquisa de 20/12
+(YouTube oficial, vidIQ, AIR, skills do GitHub claude-youtube/youtube-skills): no Shorts o que mais pesa é quantos
+ASSISTEM em vez de arrastar (meta ≥ 70% "visualizado") e quanto do vídeo assistem (loop conta de novo). Nossos vídeos
+de 19/12 tiveram média de 11–33 s assistidos de ~65 s → o problema é retenção. Então, em TODO roteiro:
+- **Frase 1 = o momento mais chocante/a reviravolta**, sem apresentação ("Esse é X, o filme que..." está PROIBIDO; o nome
+  do filme/anime vai só ESCRITO na tela no quadro 0–2). Ex.: "No final, o herói vira o vilão." / "Ela é assassina, e o
+  marido é espião, e nenhum dos dois sabe." Segunda frase confirma o que está em jogo; não entregue a resposta cedo.
+- **Re-gancho no meio** (~30 s): uma frase tipo "mas o pior ainda vem" / "e aí tudo vira de cabeça pra baixo".
+- **Final em LOOP**: a última frase emenda na primeira (quem assiste começa de novo sem perceber). A pergunta ao público
+  vem ANTES da frase de loop e é de escolha entre 2 opções ("Paul ou Chani?"), nunca "comenta aí" genérico.
+- **Duração 61–65 s** (o TikTok só paga ≥ 60 s; mais curto = maior % assistido): roteiro de 178–188 palavras.
+- **Variar o formato** (política "conteúdo inautêntico" do YouTube desde jul/2025 e jul/2026: canais com vídeos
+  template, repetitivos, só com diferenças superficiais perdem a monetização): cada vídeo com arco narrativo próprio,
+  frases de abertura/fecho diferentes das dos últimos 7 dias do canal, cenas e enquadramentos variados.
+- **Títulos** 20–40 caracteres, palavra buscada primeiro; **descrição**: 1ª frase (125 caracteres) = gancho; 3–5
+  hashtags (manter as 5 do padrão). YouTube: `notifySubscribers: true`.
+- **Anime**: personagens SEMPRE com visual e cores originais nossos (nunca a paleta oficial); apresente cada um com o
+  nome grande na 1ª aparição; pôr no vídeo/descrição "versão animada do Studio Anime Flash".
+- **Medir**: no começo da rotina, leia no Buffer (`get_post` com `includeMetrics: true`, ids no video.json de ontem) os
+  números dos posts do dia anterior e grave em `diario_animacao/<ontem>/<canal>/metricas.json` (views, curtidas,
+  comentários, tempo médio assistido por plataforma). Use isso para escolher o tema (o que rendeu mais) e cite no aviso.
+  (YouTube no Buffer costuma vir zerado: não tire conclusão dele.)
+
 **Preparação:** `pip install --break-system-packages -q librosa scipy`; `export E=/home/claude/videos-auto/engine`.
 
 Para CADA canal:
@@ -37,7 +60,7 @@ Para CADA canal:
    Interestelar também está liberado (personagens cooper/murph já existem em chars.py). Nada envolvendo crimes/abusos/mortes de crianças. Sem fatos
    inventados (elenco, datas, bilheteria: confira). Anote `origem_tema` no video.json.
    Fallback se a pesquisa falhar: os roteiros prontos em `canais/<canal>/roteiros/` (encurte para 185–200 palavras).
-2. **Roteiro** (`roteiro.txt`): 185–200 palavras (voz final 62–70 s), português falado do Brasil. 1ª frase = gancho de
+2. **Roteiro** (`roteiro.txt`): 178–188 palavras (voz final 61–65 s; siga as regras de CRESCIMENTO acima), português falado do Brasil. 1ª frase = gancho de
    no máx. 12 palavras (pergunta ou fato chocante, sem "hoje vamos falar"); virada a cada 2–3 frases; frases curtas;
    história em ordem; fecha com pergunta ao público. Filmes/anime: conte o essencial até o final/reviravolta.
 3. **Voz**: Higgsfield `generate_audio` com `config.json → voz_animacao` (Harrison, ElevenLabs) e o roteiro INTEIRO,
