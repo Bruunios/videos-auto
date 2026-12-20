@@ -4,9 +4,20 @@
 > INEXPLICÁVEL, ARQUIVO e PSIQUE foram ENCERRADOS (não produza nem poste nada deles); a rotina antiga deles fica mais
 > abaixo só como referência (pesquisa, Buffer, Regra de dinâmica).
 
-## ROTINA DIÁRIA — ANIMAÇÃO (todos os dias, começa ~2h, posts às 09:00 nas 3 plataformas ao mesmo tempo)
+## ROTINA DIÁRIA — ANIMAÇÃO (todos os dias, inclusive domingo; 2 RODADAS por dia)
+
+**2 VÍDEOS POR CANAL POR DIA (Bruno, 20/12), todos os dias, domingo também.** São 2 rodadas desta rotina, cada uma
+faz 1 vídeo por canal (3 vídeos):
+- **Rodada da MANHÃ** — começa ~01:53, posts às **09:00** -03:00. Pasta `diario_animacao/AAAA-MM-DD/<canal>/`,
+  arquivos `<canal>-AAAA-MM-DD.mp4` / `-capa.jpg`. Só ela faz o passo **Medir** (métricas de ontem).
+- **Rodada da TARDE** — começa ~14:41, posts às **18:00** -03:00 (se já passou: agora + 15 min). Pasta
+  `diario_animacao/AAAA-MM-DD/<canal>-tarde/`, arquivos `<canal>-AAAA-MM-DD-tarde.mp4` / `-tarde-capa.jpg`. Antes de
+  escolher o tema, dê `git pull` e leia o `historico_animacao.json` (já tem o vídeo da manhã): tema DIFERENTE do da
+  manhã e protagonista diferente do da manhã. No branch `videos`, NÃO apague os arquivos da manhã do mesmo dia
+  (mantenha os últimos 2 dias, manhã e tarde).
+Cada rodada avisa o Bruno no fim, com os 3 vídeos dela.
 Canais em `config.json → animacao.canais` (filmes, curiosidades, anime): nome, nicho, ids do Buffer, categoria do
-YouTube, hashtag base. 1 vídeo por canal por dia, TODOS os dias. Estilo: motor de animação v2 (`engine/`), voz
+YouTube, hashtag base. 2 vídeos por canal por dia (1 por rodada), TODOS os dias. Estilo: motor de animação v2 (`engine/`), voz
 Harrison tratada, trilha original, Regra de dinâmica — exatamente como o vídeo de teste aprovado pelo Bruno
 ("E se ninguém pudesse mentir?", cenas em `engine/scenes_exemplo_v2.py` — copie o PADRÃO, não o conteúdo).
 
@@ -98,7 +109,7 @@ Para CADA canal:
    `<canal>-AAAA-MM-DD.mp4` e `-capa.jpg`; URL `https://raw.githubusercontent.com/Bruunios/videos-auto/videos/<arquivo>`
    (curl -I = 200).
 9. **Buffer** (org 6b1755cd729451c1a87c434a): `upload_asset` (URL) → "ready". 3 posts `customScheduled`,
-   `schedulingType: automatic`, **`dueAt` = HOJE 09:00 -03:00 nas 3 plataformas** (se já passou: agora + 15 min),
+   `schedulingType: automatic`, **`dueAt` = HOJE 09:00 -03:00 (rodada da manhã) ou 18:00 -03:00 (rodada da tarde) nas 3 plataformas** (se já passou: agora + 15 min),
    asset `{video: {id, metadata: {thumbnailOffset: 0}}}`. Título CURTO (≤ ~50 caracteres, palavra buscada no começo:
    nome do filme/anime, "E se..."). YouTube `{type: "short", title, categoryId, privacy: "public", madeForKids: false}`;
    Instagram `{type: "reel", shouldShareToFeed: true}`; TikTok `{title}`. Descrição: 2–3 frases que reforçam o gancho

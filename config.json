@@ -191,9 +191,12 @@
     "escolhida": "2026-12-18 pelo Bruno (trocou o Andre pela voz antiga)"
   },
   "animacao": {
-    "horario_postagem": "09:00",
+    "horario_postagem": [
+      "09:00",
+      "18:00"
+    ],
     "fuso": "America/Sao_Paulo",
-    "dias": "todos os dias (inclusive domingo)",
+    "dias": "todos os dias (inclusive domingo), 2 vídeos por canal por dia: rodada da manhã (09:00) e da tarde (18:00)",
     "hashtags_tiktok": [
       "#foryou"
     ],
