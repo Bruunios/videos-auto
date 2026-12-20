@@ -1,0 +1,42 @@
+{
+ "canal": "anime",
+ "tema": "Demon Slayer: Castelo Infinito (filme 1) — resumo com spoiler",
+ "origem_tema": "anime nº 1 entre os filmes de anime mais vistos na Netflix em nov/2026 (O Vício/What's on Netflix, 11/12); clássico ainda não feito no canal; temporada sem ranking BR atual",
+ "titulo": "Demon Slayer: Castelo Infinito",
+ "descricao": "Cortaram a cabeça do Akaza e ele continuou de pé. Demon Slayer: Castelo Infinito resumido com spoiler, numa versão animada do Studio Anime Flash. Quem você queria ver contra o Muzan: Tanjiro ou Giyu?",
+ "hashtags": {
+  "youtube_instagram": "#anime #demonslayer #kimetsunoyaiba #casteloinfinito #animebrasil",
+  "tiktok": "#anime #foryou #demonslayer #kimetsunoyaiba #casteloinfinito"
+ },
+ "protagonista": "tanj_c",
+ "personagens_novos": [
+  "tanj_c",
+  "giyu_c",
+  "shinobu_c",
+  "douma_c",
+  "zenitsu_c",
+  "kaigaku_c",
+  "akaza_c",
+  "hakuji_c",
+  "koyuki_c",
+  "muzan_c"
+ ],
+ "cenarios_novos": "bg21.py: inf_castle, nichirin, butterfly, ice, ash_burst",
+ "fontes": [
+  "https://www.omelete.com.br/mangas-animes/demon-slayer-castelo-infinito-quem-morre",
+  "https://ovicio.com.br/com-cyberpunk-mercenarios-2-veja-a-lista-dos-animes-mais-assistidos-na-netflix-em-novembro-de-2026/"
+ ],
+ "buffer": {
+  "asset": "6b276b2f3bc763acbf47f4f1",
+  "youtube": "6b276b46c7a6e541bd1253c8",
+  "instagram": "6b276b46c7a6e541bd1253c9",
+  "tiktok": "6b276b47544619e160e65a2a"
+ },
+ "trilha": "03_lofi_noite.mp3",
+ "duracao_s": 64.1,
+ "palavras": 184,
+ "data": "2026-12-20",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield"
+}

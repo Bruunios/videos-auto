@@ -1,0 +1,43 @@
+{
+ "canal": "filmes",
+ "tema": "Vingadores: Doutor Destino (Avengers: Doomsday, 2026) — resumo com spoiler até o final",
+ "origem_tema": "estreia da semana (16/12/2026 no Brasil); em alta no Google Trends BR e entre os mais lidos da Wikipédia PT em 19/12",
+ "titulo": "Vingadores: Doutor Destino resumido",
+ "descricao": "No final de Vingadores: Doutor Destino, o vilão vence e os heróis viram estátuas. Resumo com spoiler, do plano dos canhões até o Mundo Bélico. Quem salva o multiverso: Steve ou o novo Stark?",
+ "hashtags": {
+  "youtube_instagram": "#filmes #vingadores #doutordestino #marvel #resumodefilme",
+  "tiktok": "#filmes #foryou #vingadores #doutordestino #marvel"
+ },
+ "protagonista": "destino_c",
+ "personagens_novos": [
+  "destino_c",
+  "stark_c",
+  "thor_c",
+  "steve_c",
+  "reed_c",
+  "wanda_c",
+  "loki_c",
+  "heroi_aranha_c"
+ ],
+ "cenarios_novos": "bg21.py: three_earths, cannon, bronze_mask, axe, capsule, battleworld, statues",
+ "fontes": [
+  "https://www.omelete.com.br/filmes/vingadores-doutor-destino-final-explicado-guerras-secretas-mundo-belico-e-mais-confira",
+  "https://criticalhits.com.br/cinema-e-tv/entenda-o-final-de-vingadores-doutor-destino/",
+  "https://ovicio.com.br/vingadores-doutor-destino-saiba-quem-vive-e-quem-morre-no-filme/",
+  "https://www.omelete.com.br/filmes/vingadores-doutor-destino-maiores-spoilers"
+ ],
+ "obs": "sacrifício do filho do Steve deixado de fora (regra: nada com mortes de crianças); 1º render com 2 trechos parados (1,1 e 1,2 s), corrigido",
+ "buffer": {
+  "asset": "6b276b2c437a3cfb8ff8825a",
+  "youtube": "6b276b45544619e160e65a20",
+  "instagram": "6b276b45544619e160e65a21",
+  "tiktok": "6b276b46ba690c34a1221256"
+ },
+ "trilha": "02_misterio_pizzicato.mp3",
+ "duracao_s": 65.2,
+ "palavras": 171,
+ "data": "2026-12-20",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield"
+}

@@ -1,16 +1,19 @@
 {
  "curiosidades": [
-  "01_curioso_marimba.mp3",
   "02_lofi_curioso.mp3",
   "03_ciencia_ukulele.mp3",
-  "05_eletronico_divertido.mp3"
+  "05_eletronico_divertido.mp3",
+  "04_e_se_futurista.mp3",
+  "01_curioso_marimba.mp3"
  ],
  "filmes": [
   "01_suspense_pulsante.mp3",
-  "03_aventura_epica.mp3"
+  "03_aventura_epica.mp3",
+  "02_misterio_pizzicato.mp3"
  ],
  "anime": [
   "01_emocional_piano.mp3",
-  "02_acao_rock.mp3"
+  "02_acao_rock.mp3",
+  "03_lofi_noite.mp3"
  ]
 }

@@ -1,0 +1,33 @@
+{
+ "canal": "curiosidades",
+ "tema": "E se a Terra não fosse inclinada? (solstício de verão 21/12)",
+ "origem_tema": "data do momento: solstício de verão/início do verão no Brasil em 21/12/2026 às 17h50 (Catraca Livre, 03/12 e 15/12)",
+ "titulo": "E se a Terra não fosse inclinada?",
+ "descricao": "Amanhã começa o verão com o dia mais longo do ano, e a culpa é da Terra torta. E se o eixo dela fosse reto? Você prefere verão eterno ou inverno eterno?",
+ "hashtags": {
+  "youtube_instagram": "#curiosidades #verao #solsticio #ciencia #terra",
+  "tiktok": "#curiosidades #foryou #verao #solsticio #ciencia"
+ },
+ "protagonista": "nina",
+ "personagens_novos": [],
+ "cenarios_novos": "(usou earth_tilt, season_split, sun_char, earth_char já existentes)",
+ "fatos": "solstício 21/12/2026 17h50 Brasília; inclinação ~23,4°; estações vêm da inclinação, não da distância (Catraca Livre); periélio no começo de janeiro (conhecimento astronômico estável); sem inclinação: sem estações e dia/noite de ~12 h; origem da inclinação: hipótese do grande impacto (marcada como hipótese)",
+ "fontes": [
+  "https://catracalivre.com.br/noticias/dia-21-de-dezembro-e-o-dia-mais-longo-do-ano-em-quase-todo-o-brasil-o-que-e-o-solsticio-e-por-que-ele-marca-o-inicio-do-verao/",
+  "https://catracalivre.com.br/noticias/solsticio-verao-quando-comeca-verao-brasil-muda-dias/"
+ ],
+ "obs": "1º render com 4 trechos parados (1,1–1,8 s), cenas divididas e renderizado de novo",
+ "buffer": {
+  "asset": "6b276c2abe1551a467d3b912",
+  "youtube": "6b276c37ba690c34a12249c5",
+  "instagram": "6b276c37544619e160e688a2",
+  "tiktok": "6b276c37c7a6e541bd128b0d"
+ },
+ "trilha": "01_curioso_marimba.mp3",
+ "duracao_s": 64.2,
+ "palavras": 180,
+ "data": "2026-12-20",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield"
+}

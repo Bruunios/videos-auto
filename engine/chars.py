@@ -351,8 +351,45 @@ CHARS = {
     # Papai Noel (ImaginaSó)
     "noel_c": dict(skin="#f2c6a8", hair="#f8f4ec", hair_style="short", shirt="#d23b3b", shirt2="#b02e2e",
                     pants="#d23b3b", shoes="#1e1e24", armband=False, helmet=False, cap="santa", age="old", build="wide", beard=True, beard_c="#f8f4ec", label="Papai Noel (nosso)"),
+    # Vingadores: Doutor Destino (visual original nosso, só inspirado no papel)
+    "destino_c": dict(skin="#b8863e", hair="#3a1a4a", hair_style="long", shirt="#4a1e5a", shirt2="#3a144a",
+                    pants="#2a1030", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="wide", label="Destino mascarado (nosso)"),
+    "stark_c": dict(skin="#e8bc96", hair="#2a1e1a", hair_style="side", shirt="#3a3a44", shirt2="#2a2a34",
+                    pants="#2a2a34", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", beard=True, label="Rosto Stark (nosso)"),
+    "thor_c": dict(skin="#f0c8a4", hair="#a8502a", hair_style="long", shirt="#3a5a6a", shirt2="#2c4a5a",
+                    pants="#2a3440", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", build="wide", beard=True, label="Thor (nosso)"),
+    "steve_c": dict(skin="#efc6a2", hair="#6a4a2a", hair_style="short", shirt="#5a6a3a", shirt2="#4a582e",
+                    pants="#3a3a2a", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", build="wide", label="Steve (nosso)"),
+    "reed_c": dict(skin="#efc6a2", hair="#4a3a30", hair_style="side", shirt="#d87a2a", shirt2="#b86222",
+                    pants="#2a2a34", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Reed (nosso)"),
+    "wanda_c": dict(skin="#f2d0b6", hair="#1e1410", hair_style="long", shirt="#2a7a7a", shirt2="#1e6262",
+                    pants=None, dress="#2a7a7a", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", label="Wanda (nossa)"),
+    "loki_c": dict(skin="#efd6c2", hair="#141418", hair_style="long", shirt="#c8a040", shirt2="#a8862e",
+                    pants="#2a2a34", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Loki (nosso)"),
+    "heroi_aranha_c": dict(skin="#efc6a2", hair="#5a3a26", hair_style="messy", shirt="#3a4a8a", shirt2="#2e3c74",
+                    pants="#2a2a34", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Herói aranha (nosso)"),
+    # Demon Slayer: Castelo Infinito (visual original nosso)
+    "tanj_c": dict(skin="#efc6a2", hair="#2a3a5a", hair_style="spiky", shirt="#c8642a", shirt2="#a8501e",
+                    pants="#2a2a34", shoes="#e8dcc0", armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, label="Tanjiro (nosso)"),
+    "giyu_c": dict(skin="#f0c8a4", hair="#3a2a20", hair_style="pony", shirt="#4a7a6a", shirt2="#3a6658",
+                    pants="#2a2a34", shoes="#e8dcc0", armband=False, helmet=False, cap=None, age="adult", label="Giyu (nosso)"),
+    "shinobu_c": dict(skin="#f5dcc6", hair="#e8a0c0", hair_style="bob", shirt="#e8e0f0", shirt2="#d0c6dc",
+                    pants="#2a2a34", shoes="#e8dcc0", armband=False, helmet=False, cap=None, age="adult", label="Shinobu (nossa)"),
+    "douma_c": dict(skin="#f2e6dc", hair="#5ac8e0", hair_style="long", shirt="#8a2a4a", shirt2="#741e3c",
+                    pants="#2a1a2a", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", label="Douma (nosso)"),
+    "zenitsu_c": dict(skin="#f2d0b6", hair="#e07a3a", hair_style="spiky", shirt="#5a8ad0", shirt2="#4a74b8",
+                    pants="#2a2a34", shoes="#e8dcc0", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Zenitsu (nosso)"),
+    "kaigaku_c": dict(skin="#d8ccd8", hair="#6a6a74", hair_style="short", shirt="#3a2a4a", shirt2="#2c1e3a",
+                    pants="#1e1e26", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Kaigaku (nosso)"),
+    "akaza_c": dict(skin="#d8c8e8", hair="#e8e4dc", hair_style="buzz", shirt="#2a2a34", shirt2="#1e1e26",
+                    pants="#e8dcc0", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="wide", label="Akaza (nosso)"),
+    "hakuji_c": dict(skin="#efc6a2", hair="#3a2a20", hair_style="buzz", shirt="#8a7458", shirt2="#74604a",
+                    pants="#4a4038", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", build="wide", label="Akaza humano (nosso)"),
+    "koyuki_c": dict(skin="#f5dcc6", hair="#3a2a20", hair_style="long", shirt="#e8c0d0", shirt2="#d0a8b8",
+                    pants=None, dress="#e8c0d0", shoes="#5a3a4a", armband=False, helmet=False, cap=None, age="adult", label="Moça amada (nossa)"),
+    "muzan_c": dict(skin="#efe0d8", hair="#2a1a2a", hair_style="side", shirt="#3a3a4a", shirt2="#2c2c3a",
+                    pants="#3a3a4a", shoes="#0a0a0c", armband=False, helmet=False, cap=None, age="adult", build="slim", tie=False, label="Muzan (nosso)"),
 }
-
 
 def _eyes(expr, cx, cy, sp, ghoul=None):
     out = []
