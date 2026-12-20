@@ -1,0 +1,42 @@
+{
+ "canal": "anime",
+ "tema": "Bleach — resumo com spoiler (Soul Society, traição do Aizen, Ichigo perde os poderes, Yhwach)",
+ "origem_tema": "Google Trends BR (Bleach em alta em 20/12) + temporada final de Bleach: Guerra Sangrenta dos Mil Anos",
+ "titulo": "Bleach resumido: Ichigo perde tudo",
+ "descricao": "Pra derrotar o Aizen, Ichigo aceitou perder todos os poderes. Bleach resumido com spoiler, numa versão animada do Studio Anime Flash. Quem é o maior vilão de Bleach: Aizen ou Yhwach?",
+ "hashtags": {
+  "youtube_instagram": "#anime #bleach #ichigo #aizen #animebrasil",
+  "tiktok": "#anime #foryou #bleach #ichigo #aizen"
+ },
+ "protagonista": "ichigo_c",
+ "personagens_novos": [
+  "ichigo_c",
+  "rukia_c",
+  "aizen_c",
+  "yhwach_c"
+ ],
+ "fontes": [
+  "https://tvtropes.org/pmwiki/pmwiki.php/Recap/BleachDeicideArc",
+  "https://www.viz.com/blog/posts/catch-up-bleach-373",
+  "https://www.sportskeeda.com/anime/why-aizen-fake-death-bleach",
+  "https://criticalhits.com.br/anime/entenda-o-que-realmente-e-o-hogyoku-em-bleach/",
+  "https://bleach.fandom.com/wiki/Royal_Training",
+  "https://bleach.fandom.com/wiki/Fall_of_the_Soul_King",
+  "https://sportskeeda.com/anime/why-masaki-lose-powers-bleach-explained",
+  "https://www.omelete.com.br/mangas-animes/bleach-anime-final-disney-impressoes"
+ ],
+ "obs": "visual original: Ichigo com cabelo verde-água e roupa índigo, Rukia lilás, Aizen de casaco branco e cabelo ameixa, Yhwach ruivo escuro; 1º render com 2 trechos parados (1,3 e 1,1 s), corrigido",
+ "data": "2026-12-20",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "buffer": {
+  "asset": "6b281d1715ed6f0fc06d1d68",
+  "youtube": "6b281d23d041768ecbcc539e",
+  "instagram": "6b281d23c7a6e541bd55a544",
+  "tiktok": "6b281d24544619e1602b56ea"
+ },
+ "trilha": "04_misterio_taiko.mp3",
+ "duracao_s": 64.3,
+ "palavras": 185
+}

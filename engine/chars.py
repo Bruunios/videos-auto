@@ -389,6 +389,22 @@ CHARS = {
                     pants=None, dress="#e8c0d0", shoes="#5a3a4a", armband=False, helmet=False, cap=None, age="adult", label="Moça amada (nossa)"),
     "muzan_c": dict(skin="#efe0d8", hair="#2a1a2a", hair_style="side", shirt="#3a3a4a", shirt2="#2c2c3a",
                     pants="#3a3a4a", shoes="#0a0a0c", armband=False, helmet=False, cap=None, age="adult", build="slim", tie=False, label="Muzan (nosso)"),
+    # Duro de Matar (visual original nosso, só inspirado no papel)
+    "mcclane_c": dict(skin="#e8bc96", hair="#5a3a26", hair_style="buzz", shirt="#7a8a6a", shirt2="#66765a",
+                    pants="#3a4a5a", shoes="#e8bc96", armband=False, helmet=False, cap=None, age="adult", build="wide", label="McClane (nosso)"),
+    "holly_c": dict(skin="#f2d0b6", hair="#c8843a", hair_style="long_curly", shirt="#2a5a8a", shirt2="#204a74",
+                    pants=None, dress="#2a5a8a", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", earrings=True, label="Holly (nossa)"),
+    "hans_c": dict(skin="#efd6c2", hair="#3a2a20", hair_style="side", shirt="#5a5a64", shirt2="#4a4a54",
+                    pants="#4a4a54", shoes="#0a0a0c", armband=False, helmet=False, cap=None, age="adult", build="slim", tie=True, beard=True, beard_c="#3a2a20", label="Hans (nosso)"),
+    # Bleach (visual original nosso)
+    "ichigo_c": dict(skin="#efc6a2", hair="#5ac8b0", hair_style="spiky", shirt="#2e2a5a", shirt2="#24204a",
+                    pants="#2e2a5a", shoes="#e8dcc0", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Ichigo (nosso)"),
+    "rukia_c": dict(skin="#f5dcc6", hair="#c88ae8", hair_style="bob", shirt="#3a2a4a", shirt2="#2c1e3a",
+                    pants=None, dress="#3a2a4a", shoes="#e8dcc0", armband=False, helmet=False, cap=None, age="adult", label="Rukia (nossa)"),
+    "aizen_c": dict(skin="#efd0b4", hair="#4a2a5a", hair_style="side", shirt="#f0ece4", shirt2="#d8d2c6",
+                    pants="#f0ece4", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", label="Aizen (nosso)"),
+    "yhwach_c": dict(skin="#e0c4a8", hair="#7a1e2e", hair_style="long", shirt="#1e1e26", shirt2="#141418",
+                    pants="#1e1e26", shoes="#0a0a0c", armband=False, helmet=False, cap=None, age="adult", build="wide", beard=True, beard_c="#7a1e2e", label="Yhwach (nosso)"),
 }
 
 def _eyes(expr, cx, cy, sp, ghoul=None):

@@ -1,0 +1,32 @@
+{
+ "canal": "curiosidades",
+ "tema": "E se todo mundo pulasse ao mesmo tempo? (gancho do Réveillon / pular sete ondas)",
+ "origem_tema": "data comemorativa: Réveillon daqui a 11 dias (pular sete ondas); clássico 'E se' de ciência",
+ "titulo": "E se todo mundo pulasse junto?",
+ "descricao": "Oito bilhões de pessoas pulam no mesmo segundo, e a Terra se mexe menos que um átomo. A física do maior pulo da história, do estrondo até a fila pra voltar pra casa. Você pularia no meio da multidão ou assistiria de longe?",
+ "hashtags": {
+  "youtube_instagram": "#curiosidades #ese #ciencia #reveillon #fatoscuriosos",
+  "tiktok": "#curiosidades #foryou #ese #ciencia #reveillon"
+ },
+ "protagonista": "rafa",
+ "personagens_novos": [],
+ "fontes": [
+  "https://www.livescience.com/33383-everyone-on-earth-jumping-at-once.html",
+  "https://science.howstuffworks.com/science-vs-myth/what-if/what-if-everyone-on-earth-jumped-at-same-time.htm",
+  "https://catracalivre.com.br/noticias/o-que-acontece-se-todos-os-humanos-do-mundo-pularem-ao-mesmo-tempo/"
+ ],
+ "obs": "massa: Live Science 363 bi kg (7 bi pessoas), Catraca 500 bi kg -> roteiro diz 'mais de trezentos bilhões'; área: HowStuffWorks ~805 km² (tamanho de Los Angeles) -> 'uma cidade grande'; deslocamento menor que um átomo de hidrogênio (3 fontes); fila pra voltar = hipótese; trava: 1º render com 4 trechos parados, depois de 2 correções sobrou 1 trecho de 1,2 s (46,0–47,2 s, cena do BUM), dentro do limite de 1,5 s",
+ "data": "2026-12-20",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "buffer": {
+  "asset": "6b281ddb15ed6f0fc06d1e33",
+  "youtube": "6b281de6cdca2b4c2aa37080",
+  "instagram": "6b281de7d041768ecbcca5bd",
+  "tiktok": "6b281de70a2e7b2b4289b86b"
+ },
+ "trilha": "02_lofi_curioso.mp3",
+ "duracao_s": 66.4,
+ "palavras": 181
+}
