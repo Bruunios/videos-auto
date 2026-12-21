@@ -1,0 +1,39 @@
+{
+ "canal": "anime",
+ "tema": "Frieren e a Jornada para o Além — resumo com spoiler (morte do Himmel, estátuas, anel, Aura, prova de mago)",
+ "origem_tema": "anime em alta: Frieren está nas listas de destaque da Crunchyroll em dezembro de 2026 (CriticalHits, 30/11/2026); clássico recente que ainda não tinha saído no canal",
+ "titulo": "Frieren resumido com spoiler",
+ "descricao": "Ela levou dez anos pra salvar o mundo, e só chorou cinquenta anos depois. Frieren resumido com spoiler, numa versão animada do Studio Anime Flash. Você prefere viver mil anos sozinho ou cem anos com quem ama?",
+ "hashtags": {
+  "youtube_instagram": "#anime #frieren #sousounofrieren #himmel #animebrasil",
+  "tiktok": "#anime #foryou #frieren #sousounofrieren #himmel"
+ },
+ "protagonista": "frieren_c",
+ "personagens_novos": [
+  "frieren_c",
+  "himmel_c",
+  "himmel_velho",
+  "fern_c",
+  "stark_a",
+  "aura_c",
+  "serie_c"
+ ],
+ "fontes": [
+  "https://criticalhits.com.br/anime/10-animes-para-assistir-na-crunchyroll-em-dezembro-de-2026/",
+  "https://comicbook.com/anime/list/10-great-anime-to-binge-on-crunchyroll-in-december-2026/"
+ ],
+ "obs": "visual original: Frieren de cabelo lilás e roupa verde-azulada, Himmel loiro de vermelho, Fern ruiva de verde, Stark de cabelo preto e roupa laranja, Aura de cabelo verde, Serie loira; Steins;Gate descartado (morte de personagem menor de idade)",
+ "data": "2026-12-21",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "palavras": 188,
+ "buffer": {
+  "asset": "6b28ba13d7eb602cef3f4403",
+  "youtube": "6b28ba33e5e3a1422b4fe7ec",
+  "instagram": "6b28ba33f2c012c1b7a82221",
+  "tiktok": "6b28ba341ade8fa540e9d497"
+ },
+ "duracao_s": 62.7,
+ "trilha": "01_emocional_piano.mp3"
+}

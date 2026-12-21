@@ -405,6 +405,32 @@ CHARS = {
                     pants="#f0ece4", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", label="Aizen (nosso)"),
     "yhwach_c": dict(skin="#e0c4a8", hair="#7a1e2e", hair_style="long", shirt="#1e1e26", shirt2="#141418",
                     pants="#1e1e26", shoes="#0a0a0c", armband=False, helmet=False, cap=None, age="adult", build="wide", beard=True, beard_c="#7a1e2e", label="Yhwach (nosso)"),
+    # Duna: Parte Três (visual original nosso)
+    "paul_imp": dict(skin="#efc6a2", hair="#4a2a16", hair_style="messy", shirt="#1e1a22", shirt2="#2e2414",
+                    pants="#1e1a22", shoes="#141016", armband=False, helmet=False, cap=None, age="adult", build="slim", stubble=True, label="Paul imperador (nosso)"),
+    "paul_cego": dict(skin="#e8bea0", hair="#4a2a16", hair_style="messy", shirt="#6a5a44", shirt2="#584a36",
+                    pants="#4a3e2e", shoes="#2a2018", armband=False, helmet=False, cap=None, age="adult", build="slim", stubble=True, scarf=True, label="Paul cego (nosso)"),
+    "alia_c": dict(skin="#f2d4bc", hair="#7a2e3a", hair_style="bob", shirt="#1a2a2e", shirt2="#14222a",
+                    pants=None, dress="#1a2a2e", shoes="#0e1416", armband=False, helmet=False, cap=None, age="adult", label="Alia (nossa)"),
+    "scytale_c": dict(skin="#c4c8d2", hair="#c4c8d2", hair_style="bald", shirt="#5a3a6a", shirt2="#4a2e5a",
+                    pants="#3a2a4a", shoes="#1e1424", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Scytale (nosso)"),
+    "hayt_c": dict(skin="#d8a880", hair="#b8b8c4", hair_style="buzz", shirt="#4a5260", shirt2="#3c4450",
+                    pants="#2e343e", shoes="#1a1e24", armband=False, helmet=False, cap=None, age="adult", build="wide", beard=True, beard_c="#9a9aa6", label="Hayt (nosso)"),
+    # Frieren (visual original nosso)
+    "frieren_c": dict(skin="#f5e0d0", hair="#b8a8e8", hair_style="long", shirt="#2e7a7a", shirt2="#246464",
+                    pants=None, dress="#2e7a7a", shoes="#5a3a2a", armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, label="Frieren (nossa)"),
+    "himmel_c": dict(skin="#efc6a2", hair="#e8b84a", hair_style="side", shirt="#8a2a3a", shirt2="#72222e",
+                    pants="#3a3040", shoes="#4a3020", armband=False, helmet=False, cap=None, age="adult", label="Himmel (nosso)"),
+    "himmel_velho": dict(skin="#ecc8aa", hair="#e8e4dc", hair_style="side", shirt="#8a2a3a", shirt2="#72222e",
+                    pants="#3a3040", shoes="#4a3020", armband=False, helmet=False, cap=None, age="old", mustache=True, label="Himmel idoso (nosso)"),
+    "fern_c": dict(skin="#f2d0b4", hair="#c8643a", hair_style="bun", shirt="#3a6a3a", shirt2="#2e562e",
+                    pants=None, dress="#3a6a3a", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", label="Fern (nossa)"),
+    "stark_a": dict(skin="#e8b896", hair="#1e1e24", hair_style="spiky", shirt="#c87a2a", shirt2="#a8621e",
+                    pants="#3a3a48", shoes="#2a2018", armband=False, helmet=False, cap=None, age="adult", build="wide", label="Stark guerreiro (nosso)"),
+    "aura_c": dict(skin="#e4dcec", hair="#5ab87a", hair_style="long", shirt="#3a1e4a", shirt2="#2c163a",
+                    pants=None, dress="#3a1e4a", shoes="#1a0e22", armband=False, helmet=False, cap=None, age="adult", label="Aura (nossa)"),
+    "serie_c": dict(skin="#f5dcc6", hair="#e8c060", hair_style="long_curly", shirt="#f0ece4", shirt2="#b8323a",
+                    pants=None, dress="#f0ece4", shoes="#b8323a", armband=False, helmet=False, cap=None, age="adult", label="Serie (nossa)"),
 }
 
 def _eyes(expr, cx, cy, sp, ghoul=None):

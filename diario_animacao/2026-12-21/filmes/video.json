@@ -1,0 +1,39 @@
+{
+ "canal": "filmes",
+ "tema": "Duna: Parte Três (2026) — resumo com spoiler (Scytale, Hayt, morte de Chani, Paul cego no deserto)",
+ "origem_tema": "Google Trends BR 20/12 (Florence Pugh, 'Dunesday' = recorde de bilheteria nos EUA no fim de semana de estreia de Duna: Parte Três e Vingadores: Doutor Destino) + estreia em cartaz no Brasil",
+ "titulo": "Duna: Parte Três resumido",
+ "descricao": "Ela morre, e quem ataca tem o rosto do homem que ela ama. Duna: Parte Três resumido com spoiler, do plano da Guilda ao final no deserto. Você aceitaria a cópia da Chani ou recusaria como o Paul?",
+ "hashtags": {
+  "youtube_instagram": "#filmes #duna #dunapartetres #timotheechalamet #resumodefilme",
+  "tiktok": "#filmes #foryou #duna #dunapartetres #resumodefilme"
+ },
+ "protagonista": "paul_imp",
+ "personagens_novos": [
+  "paul_imp",
+  "paul_cego",
+  "alia_c",
+  "scytale_c",
+  "hayt_c"
+ ],
+ "fontes": [
+  "https://observatoriodocinema.com.br/filmes/duna-parte-tres-final-explicado/",
+  "https://criticalhits.com.br/cinema-e-tv/duna-parte-3-define-quem-vive-e-quem-morre-no-final-da-saga/",
+  "https://www.looper.com/2344200/dune-part-three-ending-explained/",
+  "https://ovicio.com.br/duna-parte-3-qual-o-destino-de-paul-atreides-entenda-o-final-da-saga/"
+ ],
+ "obs": "só fatos em que as 4 fontes concordam (pontos divergentes, como a morte de Paul, Mohiam e Farok, ficaram de fora); voz regerada 1x para trocar 'marido' por 'amado' (Chani não é esposa oficial de Paul)",
+ "data": "2026-12-21",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "palavras": 189,
+ "buffer": {
+  "asset": "6b28ba10d7eb602cef3f43ff",
+  "youtube": "6b28ba321ade8fa540e9d46b",
+  "instagram": "6b28ba32544619e160622407",
+  "tiktok": "6b28ba33544619e160622416"
+ },
+ "duracao_s": 66.2,
+ "trilha": "01_suspense_pulsante.mp3"
+}

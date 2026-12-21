@@ -1,0 +1,145 @@
+from scene_base import *
+
+NOITE = "#141826"
+ROXO = "#1e1430"
+AREIA = "#3a2414"
+AM, VM, VD, AZ, RS = "#f2c94c", "#e5383b", "#5ad07a", "#6ad0ff", "#ff7ac8"
+
+
+def popstamp(text, c, cx, cy, fs=120, rot=-8, t_in=0.5):
+    return stamp(text, c, cx, cy, fs, rot)
+
+
+def anel(cx, cy, s=1.0, t_in=0.2):
+    return propP(atreides_ring(0, 0, s), cx, cy, 520 * s, 620 * s, "float", t_in=t_in)
+
+
+def lenco(cx, cy, s=1.0, t_in=0.2):
+    return propP(blue_scarf(0, 0, s), cx, cy, 620 * s, 460 * s, "drift", t_in=t_in)
+
+
+def nave(cx, cy, s=1.0, shield=True, broken=False, t_in=0.1):
+    return propP(guild_ship(0, 0, s, shield, broken), cx, cy, 900 * s, 560 * s, "drift", t_in=t_in)
+
+
+SCENES = [
+    # GANCHO — reviravolta logo de cara, nome do filme só escrito
+    dict(at="Ela morre,", bg=desert("dusk"), actors=[A("chani_c", "scared", 330, s=1.4, pose="scared"),
+         A("paul_imp", "evil", 780, s=1.4, flip=True, pose="reach")],
+         fg=label("ELA MORRE", 380, 140, VM) + label("DUNA: PARTE TRÊS", 1300, 64, AM), fg_delay=0, fg_enter=False,
+         cam="punch", flash=True, shake=True, tint="red", sfx=[("boom", 0.0, 0.5)]),
+    dict(at="e quem ataca", bg=desert("night"), actors=[A("paul_imp", "creepy", 540, 2050, 2.6, no_gesture=True)],
+         fg=qm(860, 560, 220, VM), fg_delay=0.2, cam="punch", tint="red", sfx=[("glitch", 0.0, 0.35), ("boing", 0.2, 0.3)]),
+    dict(at="tem o rosto do amado", bg=two_faces(), fg=label("O ROSTO", 300, 120, AM) + label("DO AMADO", 1330, 110),
+         fg_delay=0.1, cam="in", glow=True, sfx=[("glitch", 0.0, 0.4), ("impact", 0.7, 0.45)]),
+    dict(at="Anos depois de virar imperador", bg=throne_room(), actors=[A("paul_imp", "determined", 540, s=1.6, pose="hips")],
+         fg=label("IMPERADOR", 420, 140, AM), fg_delay=0.2, cam="out", sfx=[("riser", 0.0, 0.35), ("impact", 0.6, 0.4)]),
+    dict(at="Paul Atreides governa o universo", bg=throne_room(True), actors=[A("paul_imp", "evil", 540, 2050, 2.6, no_gesture=True)],
+         fg=label("PAUL ATREIDES", 470, 104, AM), fg_delay=0.1, cam="punch", sfx=[("impact", 0.1, 0.45)]),
+    dict(at="com mão de ferro", bg=throne_room(True), actors=[A("paul_imp", "angry", 540, s=1.6, pose="fist_up")],
+         fg=popstamp("MÃO DE FERRO", VM, 540, 520, 110, -8, 0.3), fg_delay=0.0, cam="in", shake=True, sfx=[("boom", 0.3, 0.45)]),
+    dict(at="Em nome dele,", bg=throne_room(True), actors=[A("paul_imp", "evil", 540, s=1.6, pose="point")],
+         fg=label("EM NOME DELE", 470, 100, AM), fg_delay=0.1, cam="in", sfx=[("impact", 0.1, 0.4)]),
+    dict(at="bilhões morreram", bg=world_dots(60, True), fg=label("BILHÕES", 520, 200, VM) + label("MORRERAM", 700, 110),
+         fg_delay=0.2, cam="drift", tint="red", sfx=[("heartbeat", 0.0, 0.45), ("swoosh_down", 0.8, 0.4)]),
+    dict(at="A princesa Irulan", bg=throne_room(), actors=[A("irulan_c", "evil", 540, 2050, 2.6, no_gesture=True)],
+         fg=label("IRULAN", 420, 170, AZ), fg_delay=0.1, cam="punch", sfx=[("pop", 0.1, 0.4)]),
+    dict(at="a Guilda", bg=desert("day"), actors=[nave(540, 760, 1.0, True, False, 0.0)], fg=label("A GUILDA", 470, 130, AM),
+         fg_delay=0.1, cam="punch", sfx=[("whoosh", 0.0, 0.4), ("impact", 0.3, 0.4)]),
+    dict(at="e as bruxas Bene Gesserit", bg=paper_bg(ROXO), actors=[A("irulan_c", "evil", 260, s=1.25, pose="cross"),
+         A("scytale_c", "creepy", 540, s=1.25, pose="hips"), A("jessica_c", "evil", 820, s=1.25, flip=True, pose="cross")],
+         fg=label("A GUILDA", 440, 100, AM) + label("BENE GESSERIT", 560, 86, RS), fg_delay=0.3, cam="out",
+         sfx=[("pop", 0.3, 0.35), ("pop", 0.8, 0.35)]),
+    dict(at="montam um plano", bg=hq_room(), actors=[A("scytale_c", "evil", 540, s=1.6, pose="point")],
+         fg=popstamp("CONSPIRAÇÃO", VM, 540, 520, 96, -6, 0.3), fg_delay=0.0, cam="in", sfx=[("impact", 0.3, 0.45)]),
+    dict(at="roubar um verme gigante de Arrakis", bg=desert("day") + sandworm(540, 1500, 1.0, True), fg=label("ROUBAR O VERME", 470, 92, AM),
+         fg_delay=0.2, cam="up", shake=True, fx="dust", sfx=[("boom", 0.2, 0.45), ("riser", 0.0, 0.3)]),
+    dict(at="e acabar com o monopólio", bg=paper_bg(AREIA), actors=[A("paul_imp", "evil", 300, s=1.2, pose="cross", t_in=0.15),
+         A("irulan_c", "angry", 800, s=1.2, flip=True, pose="point", t_in=0.55)],
+         fg=label("MONOPÓLIO", 470, 120, AM) + stamp("SÓ DO PAUL", VM, 540, 680, 100, -8),
+         fg_delay=0.1, cam="punch", sfx=[("impact", 0.1, 0.4), ("pop", 0.3, 0.3), ("pop", 0.9, 0.3)]),
+    dict(at="da especiaria", bg=desert("dusk"), actors=[A("irulan_c", "smile", 330, s=1.4, pose="point")],
+         fg=water_vial(780, 900, 1.2) + label("ESPECIARIA", 470, 110, AM) + stamp("SÓ DELE", VM, 780, 640, 90, 8), fg_delay=0.4,
+         cam="in", glow=True, fx="sparkle", sfx=[("sparkle", 0.2, 0.35), ("impact", 0.8, 0.4)]),
+    dict(at="Num atentado, Paul fica cego", bg=stone_flash(), actors=[A("paul_imp", "scared", 540, s=1.6, pose="head_hold")],
+         fg=popstamp("CEGO", VM, 540, 420, 170, -8, 0.4), fg_delay=0.0, cam="punch", flash=True, shake=True,
+         sfx=[("boom", 0.0, 0.5), ("impact", 0.5, 0.4)]),
+    dict(at="Mas continua enxergando", bg=paper_bg(NOITE), actors=[A("paul_cego", "closed", 540, 2050, 2.6, no_gesture=True)],
+         fg=label("MAS ENXERGA", 420, 120, AZ), fg_delay=0.2, cam="in", glow=True, tint="blue",
+         sfx=[("riser", 0.0, 0.4), ("sparkle", 0.5, 0.35)]),
+    dict(at="pelas visões do futuro", bg=visions(), actors=[A("paul_cego", "determined", 540, s=1.5, pose="point_up")],
+         fg=label("VISÕES", 400, 150, AZ), fg_delay=0.2, cam="drift", fx="sparkle", sfx=[("glitch", 0.2, 0.35), ("sparkle", 0.7, 0.3)]),
+    dict(at="De presente, ele ganha um homem", bg=capsule_lab(True), actors=[A("paul_cego", "neutral", 300, s=1.35, pose="stand"),
+         A("hayt_c", "neutral", 770, s=1.35, flip=True, pose="open")], fg=gift(540, 620, 1.1), fg_delay=0.2, cam="in",
+         sfx=[("pop", 0.2, 0.4), ("ding", 0.8, 0.3)]),
+    dict(at="trazido de volta dos mortos", bg=capsule_lab(True), actors=[A("hayt_c", "surprised", 540, 2050, 2.6, no_gesture=True)],
+         fg=popstamp("VOLTOU DOS MORTOS", AZ, 540, 460, 80, -6, 0.2), fg_delay=0.0, cam="punch", glow=True, fx="revival",
+         sfx=[("riser", 0.0, 0.35), ("impact", 0.4, 0.45)]),
+    dict(at="Hayt,", bg=sietch(), actors=[A("hayt_c", "smile", 540, s=1.6, pose="hips")],
+         fg=label("HAYT", 470, 170, AM), fg_delay=0.0, cam="in", sfx=[("pop", 0.0, 0.4)]),
+    dict(at="a cópia do velho amigo Duncan", bg=sietch(), actors=[A("hayt_c", "happy", 330, s=1.4, pose="wave"),
+         A("paul_cego", "smile", 770, s=1.4, flip=True, pose="open")], fg=label("CÓPIA DO DUNCAN", 470, 90, AZ) + heart(540, 650, 0.8),
+         fg_delay=0.3, cam="out", sfx=[("pop", 0.3, 0.35), ("sparkle", 0.9, 0.3)]),
+    # RE-GANCHO
+    dict(at="E aí tudo vira de cabeça pra baixo", bg=desert("night", True), actors=[A("paul_cego", "determined", 540, s=1.5, pose="both_up")],
+         fg=label("E AÍ TUDO", 450, 130, AM) + label("VIRA", 600, 160, VM), fg_delay=0.0, cam="down", shake=True, flash=True,
+         sfx=[("whoosh", 0.0, 0.4), ("boom", 0.5, 0.45)]),
+    dict(at="Paul monta outro verme", bg=desert("dusk") + sandworm(540, 1500, 1.0, False) + worm_rider(560, 980, 1.2),
+         fg=label("MONTA O VERME", 470, 96, AM), fg_delay=0.2, cam="up", fx="dust", shake=True,
+         sfx=[("boom", 0.1, 0.45), ("whoosh", 0.7, 0.35)]),
+    dict(at="derruba o escudo da nave da Guilda", bg=desert("day"), actors=[nave(540, 700, 1.1, True, False, 0.0)],
+         fg=popstamp("ESCUDO", AZ, 540, 1200, 120, 8, 0.6), fg_delay=0.0, cam="in", sfx=[("glitch", 0.0, 0.3), ("impact", 0.6, 0.45)]),
+    dict(at="e entrega Arrakis aos Fremen", bg=sietch(), actors=[A("stilgar_c", "happy", 260, s=1.3, pose="fist_up"),
+         A("paul_cego", "smile", 540, s=1.3, pose="open"), A("chani_c", "happy", 820, s=1.3, flip=True, pose="both_up")],
+         fg=label("ARRAKIS", 380, 140, AM) + label("É DOS FREMEN", 510, 90), fg_delay=0.2, cam="out", fx="sparkle",
+         sfx=[("sparkle", 0.2, 0.35), ("pop", 0.6, 0.35)]),
+    dict(at="Só que Chani é atacada", bg=desert("night"), actors=[A("chani_c", "scared", 540, 2050, 2.6, no_gesture=True)],
+         fg=label("CHANI", 400, 170, RS), fg_delay=0.0, cam="punch", flash=True, shake=True, tint="red",
+         sfx=[("boom", 0.0, 0.5), ("heartbeat", 0.7, 0.4)]),
+    dict(at="por alguém com o rosto do Paul", bg=desert("night"), actors=[A("chani_c", "cry", 300, s=1.4, pose="scared"),
+         A("paul_imp", "creepy", 780, s=1.4, flip=True, pose="reach")], fg=qm(780, 520, 260, VM), fg_delay=0.3, cam="in", tint="red",
+         sfx=[("boing", 0.3, 0.35)]),
+    dict(at="Era Scytale", bg=two_faces(), fg=popstamp("FALSO PAUL", VM, 540, 300, 110, -8, 0.2), fg_delay=0.0, cam="punch",
+         flash=True, sfx=[("glitch", 0.0, 0.4), ("impact", 0.2, 0.45)]),
+    dict(at="um dançarino facial", bg=paper_bg(ROXO), actors=[A("scytale_c", "evil", 540, 2050, 2.6, no_gesture=True)],
+         fg=label("SCYTALE", 400, 160, RS) + label("DANÇARINO FACIAL", 530, 70), fg_delay=0.1, cam="in", glow=True,
+         sfx=[("pop", 0.1, 0.4)]),
+    dict(at="que muda de rosto", bg=split_face_bg(), actors=[A("scytale_c", "creepy", 540, s=1.6, pose="shrug")],
+         fg=label("MUDA DE ROSTO", 420, 110, AM), fg_delay=0.3, cam="drift", sfx=[("glitch", 0.3, 0.35), ("glitch", 0.9, 0.3)]),
+    dict(at="Ele oferece uma troca", bg=capsule_lab(False), actors=[A("scytale_c", "evil", 330, s=1.4, pose="point"),
+         A("paul_cego", "sad", 770, s=1.4, flip=True, pose="stand")], fg=say(330, 560, "uma troca...", 420, 140, 56), fg_delay=0.2,
+         cam="in", sfx=[("pop", 0.2, 0.4)]),
+    dict(at="uma cópia de Chani viva", bg=capsule_lab(True), actors=[A("chani_c", "closed", 540, s=1.6, pose="stand")],
+         fg=label("CHANI DE VOLTA", 400, 110, RS) + heart(540, 560, 1.0), fg_delay=0.1, cam="punch", fx="revival", glow=True,
+         sfx=[("sparkle", 0.1, 0.35), ("riser", 0.5, 0.3)]),
+    dict(at="em troca do poder", bg=throne_room(True), actors=[A("scytale_c", "evil", 540, 2050, 2.6, no_gesture=True)],
+         fg=popstamp("O PODER", AM, 540, 480, 140, 6, 0.2), fg_delay=0.0, cam="in", sfx=[("impact", 0.2, 0.45)]),
+    dict(at="Paul recusa", bg=paper_bg(NOITE), actors=[A("paul_cego", "angry", 540, s=1.6, pose="fist_up")],
+         fg=popstamp("NÃO!", VM, 540, 440, 200, -8, 0.1), fg_delay=0.0, cam="punch", shake=True, flash=True,
+         sfx=[("boom", 0.1, 0.5)]),
+    dict(at="e acaba com o traidor", bg=paper_bg("#2a0e14"), actors=[A("paul_cego", "determined", 330, s=1.4, pose="reach"),
+         A("scytale_c", "scared", 780, s=1.4, flip=True, pose="scared")], fg=popstamp("FIM DO TRAIDOR", VM, 540, 420, 90, 6, 0.5),
+         fg_delay=0.0, cam="in", tint="red", flash=True, sfx=[("impact", 0.5, 0.45), ("swoosh_down", 0.9, 0.35)]),
+    dict(at="Os gêmeos recebem o anel da família", bg=sietch(), actors=[A("alia_c", "sad", 300, s=1.4, pose="reach"), anel(760, 900, 0.9, 0.3)],
+         fg=label("O ANEL", 400, 140, AM) + label("ALIA", 1300, 80, RS), fg_delay=0.3, cam="in", glow=True, fx="sparkle",
+         sfx=[("ding", 0.3, 0.4), ("sparkle", 0.6, 0.3)]),
+    dict(at="Você aceitaria a cópia", bg=paper_bg("#1e2232"), actors=[A("voce", "think", 540, s=1.6, pose="think")],
+         fg=label("VOCÊ ACEITARIA", 420, 110, AM) + label("A CÓPIA?", 560, 130), fg_delay=0.1, cam="in",
+         sfx=[("pop", 0.1, 0.4), ("tick", 0.7, 0.3)]),
+    dict(at="ou recusaria como o Paul", bg=paper_bg("#1e2232"), actors=[A("voce", "surprised", 540, 2050, 2.6, no_gesture=True)],
+         fg=label("SIM", 360, 150, VD) + label("OU NÃO?", 520, 150, VM), fg_delay=0.0, cam="punch", sfx=[("impact", 0.1, 0.4), ("pop", 0.6, 0.35)]),
+    dict(at="Porque Paul, cego", bg=desert("dusk"), actors=[A("paul_cego", "sad", 540, 2050, 2.6, no_gesture=True)],
+         cam="in", tint="blue", sfx=[("heartbeat", 0.0, 0.4)] , fg=label("CEGO", 420, 140, AZ), fg_delay=0.2),
+    dict(at="cobre os olhos", bg=desert("dusk"), actors=[A("paul_cego", "closed", 540, 2050, 2.6, no_gesture=True)],
+         fg=label("COBRE OS OLHOS", 470, 96, AZ), fg_delay=0.1, cam="punch", sfx=[("whoosh", 0.1, 0.35)]),
+    dict(at="com o lenço azul de Chani", bg=desert("dusk"), actors=[A("paul_cego", "closed", 330, s=1.45, pose="head_hold"),
+         lenco(780, 760, 1.0, 0.2)], fg=label("O LENÇO DELA", 470, 100, AZ), fg_delay=0.4, cam="in", fx="dust",
+         sfx=[("sparkle", 0.3, 0.3)]),
+    dict(at="entra sozinho no deserto", bg=desert("dusk", True), actors=[A("paul_cego", "closed", 540, s=1.2, pose="walk")],
+         fg=label("SOZINHO", 420, 140, AM), fg_delay=0.3, cam="out", fx="dust", sfx=[("whoosh", 0.1, 0.35), ("swoosh_down", 0.8, 0.35)]),
+    dict(at="e nunca esquece", bg=desert("night", True), actors=[A("paul_cego", "sad", 540, s=1.3, pose="walk")],
+         fg=label("NUNCA ESQUECE", 470, 100, RS), fg_delay=0.1, cam="out", fx="dust", sfx=[("heartbeat", 0.0, 0.4)]),
+    dict(at="o dia em que", bg=desert("night"), actors=[A("chani_c", "smile", 540, 2050, 2.6, no_gesture=True)],
+         fg=heart(540, 540, 1.2) + label("O DIA EM QUE...", 1300, 80, RS), fg_delay=0.1, cam="in", fx="hearts", tint="blue",
+         sfx=[("sparkle", 0.1, 0.35), ("riser", 0.6, 0.4)]),
+]

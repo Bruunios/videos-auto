@@ -1,0 +1,34 @@
+{
+ "canal": "curiosidades",
+ "tema": "E se o asteroide não tivesse matado os dinossauros?",
+ "origem_tema": "descoberta de novo dinossauro com penas na China ligada à origem das aves (notícias de dez/2026) + 'E se' clássico de ciência",
+ "titulo": "E se os dinossauros não sumissem?",
+ "descricao": "Se aquele asteroide tivesse errado a Terra, você provavelmente nem existiria. O que mudaria sem a queda de 66 milhões de anos atrás, e por que a galinha é parente do tiranossauro. Você preferia um mundo de dinossauros ou de humanos?",
+ "hashtags": {
+  "youtube_instagram": "#curiosidades #dinossauros #ese #ciencia #asteroide",
+  "tiktok": "#curiosidades #foryou #dinossauros #ese #ciencia"
+ },
+ "protagonista": "dra_ana",
+ "personagens_novos": [],
+ "fontes": [
+  "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+  "https://www.discoverwildlife.com/animal-facts/reptiles/facts-about-fifth-mass-extinction",
+  "https://www.nationalgeographic.com/science/article/troodon-sapiens-thoughts-on-the-dinosauroid",
+  "https://en.wikipedia.org/wiki/Dale_Russell",
+  "https://www.gazetasp.com.br/cotidiano/novo-dinossauro-de-57-cm-encontrado-na-china-ajuda-a-explicar-por-que-aves-e-seus-parentes-desenvolveram-estruturas-relacionadas-ao-voo/"
+ ],
+ "obs": "hipótese marcada como hipótese ('talvez', 'é só uma hipótese, ninguém sabe'); dinossauroide = Dale Russell, 1982",
+ "data": "2026-12-21",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "palavras": 188,
+ "buffer": {
+  "asset": "6b28ba15cbd811272168ee9a",
+  "youtube": "6b28ba341ade8fa540e9d498",
+  "instagram": "6b28ba34e5e3a1422b4fe7f4",
+  "tiktok": "6b28ba35544619e160622497"
+ },
+ "duracao_s": 66.3,
+ "trilha": "05_eletronico_divertido.mp3"
+}
