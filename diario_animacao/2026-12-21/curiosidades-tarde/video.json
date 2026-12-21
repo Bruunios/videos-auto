@@ -1,0 +1,35 @@
+{
+ "canal": "curiosidades",
+ "tema": "E se as baleias sumissem? (cocô de baleia adubando o fitoplâncton, oxigênio, 33 t de CO2 por baleia)",
+ "origem_tema": "notícia/Google Trends BR 21/12 ('baleia'): cachalote de 11 m encalhou e morreu em Itanhaém (SP) em 19/12 com plástico e corda no estômago",
+ "titulo": "E se as baleias sumissem?",
+ "descricao": "O cocô de uma baleia ajuda a fazer o ar que você respira. Depois da cachalote que morreu em Itanhaém com plástico no estômago: e se as baleias sumissem do oceano? Cocô de baleia é genial ou nojento?",
+ "hashtags": {
+  "youtube_instagram": "#curiosidades #baleia #ese #ciencia #oceano",
+  "tiktok": "#curiosidades #foryou #baleia #ese #ciencia"
+ },
+ "protagonista": "theo",
+ "personagens_novos": [],
+ "fontes": [
+  "https://urgentenews.org/sao-paulo/2026/12/20/baleia-cachalote-de-11-metros-morre-apos-encalhar-no-litoral-de-sao-paulo-animal-tinha-plastico-no-estomago.html",
+  "https://tvsimbrasil.com.br/sp/itanhaem/noticias/noticia/2026/12/20/baleia-encalhada-morre-itanhaem-plastico-estomago",
+  "https://www.96fm.com.br/post/baleia-morre-encalhada-animal-tinha-plasticos-e-corda-no-estomago",
+  "https://www.nationalgeographicbrasil.com/meio-ambiente/2019/10/baleia-jubarte-economia-carbono-mudancas-climaticas-oceano-morte-dolares",
+  "https://olhardigital.com.br/2026/01/23/curiosidades/o-motivo-fascinante-que-faz-as-baleias-serem-as-maiores-ajudantes-do-clima-no-planeta/",
+  "https://www.techno-science.net/pt/atualidades/veja-como-as-fezes-das-baleias-nos-permitem-respirar-27377"
+ ],
+ "obs": "causa da morte da cachalote não foi atribuída ao plástico (laudo pendente); efeito no clima marcado como hipótese; cenários novos em engine/bg23.py (cachalote, fundo do mar, cocô, fitoplâncton, praia de dia, plástico, corda, nuvem de CO2, termômetro)",
+ "data": "2026-12-21",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "palavras": 183,
+ "buffer": {
+  "asset": "6b296f955cbd0924b978ea96",
+  "youtube": "6b296fa7a56bea5a8032a325",
+  "instagram": "6b296fa77a792a6c59a10706",
+  "tiktok": "6b296fa8e64b62e1bd169a06"
+ },
+ "duracao_s": 66.8,
+ "trilha": "04_e_se_futurista.mp3"
+}

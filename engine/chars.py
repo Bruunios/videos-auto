@@ -431,6 +431,26 @@ CHARS = {
                     pants=None, dress="#3a1e4a", shoes="#1a0e22", armband=False, helmet=False, cap=None, age="adult", label="Aura (nossa)"),
     "serie_c": dict(skin="#f5dcc6", hair="#e8c060", hair_style="long_curly", shirt="#f0ece4", shirt2="#b8323a",
                     pants=None, dress="#f0ece4", shoes="#b8323a", armband=False, helmet=False, cap=None, age="adult", label="Serie (nossa)"),
+    # Vingadores: Ultimato (visual original nosso, só inspirado no papel)
+    "tony_c": dict(skin="#e8bc96", hair="#2a1e1a", hair_style="side", shirt="#3a5a7a", shirt2="#2e4a66",
+                    pants="#2e3a4a", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", beard=True, label="Tony de armadura azul (nosso)"),
+    "titan_c": dict(skin="#8a9a7a", hair="#8a9a7a", hair_style="bald", shirt="#6a2a2a", shirt2="#561e1e",
+                    pants="#3a2a2a", shoes="#1e1414", armband=False, helmet=False, cap=None, age="adult", build="wide", label="Titã louco (nosso)"),
+    "natasha_c": dict(skin="#f2d4bc", hair="#2a2a34", hair_style="bob", shirt="#2e4a3a", shirt2="#243c2e",
+                    pants="#1e2a22", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", label="Natasha (nossa)"),
+    "hulk_c": dict(skin="#7a9a6a", hair="#1e2418", hair_style="buzz", shirt="#5a3a6a", shirt2="#4a2e5a",
+                    pants="#5a3a6a", shoes="#7a9a6a", armband=False, helmet=False, cap=None, age="adult", build="wide", glasses=True, label="Hulk professor (nosso)"),
+    "formiga_c": dict(skin="#efc6a2", hair="#6a4a2a", hair_style="short", shirt="#d8a030", shirt2="#b8861e",
+                    pants="#2a2a34", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", label="Homem-Formiga (nosso)"),
+    # One Punch Man (visual original nosso)
+    "saitama_c": dict(skin="#f2d0b4", hair="#f2d0b4", hair_style="bald", shirt="#2a8a8a", shirt2="#1e7272",
+                    pants="#2a8a8a", shoes="#e5383b", armband=False, helmet=False, cap=None, age="adult", label="Saitama (nosso)"),
+    "genos_c": dict(skin="#e8d8cc", hair="#a83a2a", hair_style="spiky", shirt="#8a9aa8", shirt2="#74848f",
+                    pants="#2a2a34", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Genos ciborgue (nosso)"),
+    "boros_c": dict(skin="#c8a0d8", hair="#e8e4dc", hair_style="long", shirt="#5a4a1e", shirt2="#4a3c16",
+                    pants="#3a2e12", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="wide", label="Boros (nosso)"),
+    "monstro_c": dict(skin="#8ab04a", hair="#8ab04a", hair_style="bald", shirt="#4a6a2a", shirt2="#3a5a1e",
+                    pants="#3a4a1e", shoes="#2a3414", armband=False, helmet=False, cap=None, age="adult", build="wide", label="Monstro (nosso)"),
 }
 
 def _eyes(expr, cx, cy, sp, ghoul=None):

@@ -1,0 +1,33 @@
+{
+ "canal": "anime",
+ "tema": "One Punch Man — resumo com spoiler (treino do Saitama, tédio, Genos, Classe C, Boros e o Soco Sério)",
+ "origem_tema": "clássico muito querido que ainda não tinha saído no canal (fallback do CLAUDE.md); lista de animes em alta da semana não trouxe tema novo seguro (Diários de uma Apotecária e JJK 0 descartados: mortes de crianças na trama)",
+ "titulo": "One Punch Man resumido",
+ "descricao": "Ele é o herói mais forte do mundo, e isso virou o problema dele. One Punch Man resumido com spoiler, numa versão animada do Studio Anime Flash. Você preferia ser o mais forte e entediado, ou fraco e cheio de aventuras?",
+ "hashtags": {
+  "youtube_instagram": "#anime #onepunchman #saitama #genos #animebrasil",
+  "tiktok": "#anime #foryou #onepunchman #saitama #genos"
+ },
+ "protagonista": "saitama_c",
+ "personagens_novos": ["saitama_c", "genos_c", "boros_c", "monstro_c"],
+ "fontes": [
+  "https://www.legiaodosherois.com.br/2022/saitama-tudo-sobre-o-protagonista-de-one-punch-man.html",
+  "https://www.legiaodosherois.com.br/2022/por-que-saitama-one-punch-man-forte.html",
+  "https://tvtropes.org/pmwiki/pmwiki.php/Manga/OnePunchMan",
+  "https://criticalhits.com.br/anime/os-10-animes-e-os-10-filmes-de-anime-mais-assistidos-na-netflix-em-novembro-de-2026/"
+ ],
+ "obs": "visual original: Saitama de macacão verde-azulado e botas vermelhas (sem capa), Genos de cabelo vermelho e roupa cinza-metálica, Boros de pele lilás e cabelo branco, monstro verde; duração do treino (as fontes divergem: 1,5 ou 3 anos) ficou de fora; nome grande na 1ª aparição; 'versão animada do Studio Anime Flash' na tela e na descrição",
+ "data": "2026-12-21",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "palavras": 180,
+ "buffer": {
+  "asset": "6b296ecdb48bd89a2c4c441a",
+  "youtube": "6b296edb7a792a6c59a0a6eb",
+  "instagram": "6b296edce64b62e1bd164868",
+  "tiktok": "6b296edce64b62e1bd164871"
+ },
+ "duracao_s": 67.3,
+ "trilha": "02_acao_rock.mp3"
+}

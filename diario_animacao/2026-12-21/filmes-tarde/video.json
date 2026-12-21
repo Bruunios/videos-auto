@@ -1,0 +1,32 @@
+{
+ "canal": "filmes",
+ "tema": "Vingadores: Ultimato (2019) — resumo com spoiler (estalo, 5 anos depois, assalto no tempo, Vormir, Hulk traz todos de volta, Capitão com o martelo, 'eu sou o Homem de Ferro')",
+ "origem_tema": "em alta: Vingadores: Ultimato é o nº 1 do top 10 de filmes do Disney+ Brasil (FlixPatrol, 20/12/2026) + Avengers: Doomsday entre os mais lidos da Wikipédia PT em 20/12",
+ "titulo": "Vingadores: Ultimato resumido",
+ "descricao": "Para trazer metade do universo de volta, ele teve que morrer. Vingadores: Ultimato resumido com spoiler, do primeiro estalo de Thanos ao último. Você faria o sacrifício do Tony ou o da Natasha?",
+ "hashtags": {
+  "youtube_instagram": "#filmes #vingadores #ultimato #marvel #homemdeferro",
+  "tiktok": "#filmes #foryou #vingadores #ultimato #marvel"
+ },
+ "protagonista": "tony_c",
+ "personagens_novos": ["tony_c", "titan_c", "natasha_c", "hulk_c", "formiga_c"],
+ "fontes": [
+  "https://flixpatrol.com/top10/streaming/brazil/",
+  "https://www.legiaodosherois.com.br/lista/as-10-maiores-reviravoltas-de-vingadores-ultimato.html",
+  "https://criticalhits.com.br/cinema-e-tv/vingadores-ultimato-todas-as-mortes/"
+ ],
+ "obs": "visual original: Tony de armadura azul-aço, Thanos com pele verde-acinzentada e roupa vinho, Natasha de cabelo preto e roupa verde, Hulk professor de roupa roxa e óculos, Homem-Formiga de amarelo; gancho = o final (morte do Tony); loop: 'Porque, no fim das contas,' → 'Para trazer metade do universo de volta...'",
+ "data": "2026-12-21",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "palavras": 188,
+ "buffer": {
+  "asset": "6b296d1adb03e861abe3cda6",
+  "youtube": "6b296d287b445fa261097d15",
+  "instagram": "6b296d297b445fa261097e00",
+  "tiktok": "6b296d29a56bea5a80317a0b"
+ },
+ "duracao_s": 64.1,
+ "trilha": "03_aventura_epica.mp3"
+}
