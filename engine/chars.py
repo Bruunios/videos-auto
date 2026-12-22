@@ -473,6 +473,24 @@ CHARS = {
                     pants="#3a2e12", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="wide", label="Boros (nosso)"),
     "monstro_c": dict(skin="#8ab04a", hair="#8ab04a", hair_style="bald", shirt="#4a6a2a", shirt2="#3a5a1e",
                     pants="#3a4a1e", shoes="#2a3414", armband=False, helmet=False, cap=None, age="adult", build="wide", label="Monstro (nosso)"),
+    # Clube da Luta (visual original nosso)
+    "narrador_c": dict(skin="#efd2b8", hair="#6a4a30", hair_style="side", shirt="#a8c8e8", shirt2="#8ab0d4",
+                    pants="#4a4e5a", shoes="#2a2420", armband=False, helmet=False, cap=None, age="adult", tie=True, build="slim", label="Narrador (nosso)"),
+    "tyler_c": dict(skin="#e8bc96", hair="#1e1a1e", hair_style="mohawk", shirt="#e8a02a", shirt2="#2e7a4a",
+                    pants="#3a2a3a", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", stubble=True, label="Tyler (nosso)"),
+    "marla_c": dict(skin="#f2d0b4", hair="#6a3a8a", hair_style="curly", shirt="#2e4a3a", shirt2="#243a2e",
+                    pants=None, dress="#2e4a3a", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="adult", earrings=True, label="Marla (nossa)"),
+    # Code Geass (visual original nosso)
+    "lelouch_c": dict(skin="#f2d8c4", hair="#d8dce8", hair_style="side", shirt="#1e3a5a", shirt2="#c8a03a",
+                    pants="#1a2230", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Lelouch (nosso)"),
+    "suzaku_c": dict(skin="#e8bc96", hair="#b8442a", hair_style="buzz", shirt="#3a7a4a", shirt2="#2e6a3e",
+                    pants="#e8e4d8", shoes="#3a2a20", armband=False, helmet=False, cap=None, age="adult", label="Suzaku (nosso)"),
+    "cc_c": dict(skin="#f2d8c4", hair="#e88a3a", hair_style="long", shirt="#2a2e5a", shirt2="#22264e",
+                    pants=None, dress="#2a2e5a", shoes="#1e1e24", armband=False, helmet=False, cap=None, age="adult", label="C.C. (nossa)"),
+    "euphie_c": dict(skin="#f2d0b4", hair="#e8d06a", hair_style="bun", shirt="#8ac8e8", shirt2="#7ab8d8",
+                    pants=None, dress="#8ac8e8", shoes="#e8e4d8", armband=False, helmet=False, cap=None, age="adult", earrings=True, label="Euphemia (nossa)"),
+    "rei_c": dict(skin="#e8c4a4", hair="#e8e8ec", hair_style="long", shirt="#8a1e2a", shirt2="#c8a03a",
+                    pants="#3a1a20", shoes="#141418", armband=False, helmet=False, cap=None, age="old", beard=True, build="wide", label="Imperador (nosso)"),
 }
 
 def _eyes(expr, cx, cy, sp, ghoul=None):

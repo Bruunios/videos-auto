@@ -1,0 +1,39 @@
+{
+ "canal": "anime",
+ "tema": "Code Geass — resumo com spoiler (Lelouch, Área 11, C.C. e o Geass, Zero e os Cavaleiros Negros, Suzaku, Euphemia, imperador tirano, plano final com Suzaku de Zero)",
+ "origem_tema": "clássico querido em alta no catálogo: Code Geass está na lista '10 animes para assistir na Crunchyroll em dezembro de 2026' (Critical Hits, 30/11/2026); ainda não tinha saído no canal",
+ "titulo": "Code Geass: o final resumido",
+ "descricao": "No final, o herói faz o mundo inteiro odiar ele, de propósito. Code Geass resumido com spoiler, do Geass ao plano final, em versão animada do Studio Anime Flash. Quem errou mais, Lelouch ou Suzaku?",
+ "hashtags": {
+  "youtube_instagram": "#anime #codegeass #lelouch #animebr #otaku",
+  "tiktok": "#anime #foryou #codegeass #lelouch #animebr"
+ },
+ "protagonista": "lelouch_c",
+ "personagens_novos": [
+  "lelouch_c",
+  "suzaku_c",
+  "cc_c",
+  "euphie_c",
+  "rei_c"
+ ],
+ "fontes": [
+  "https://criticalhits.com.br/anime/10-animes-para-assistir-na-crunchyroll-em-dezembro-de-2026/",
+  "https://pt.wikipedia.org/wiki/Code_Geass",
+  "https://en.wikipedia.org/wiki/Code_Geass"
+ ],
+ "obs": "visual original: Lelouch de cabelo prateado e roupa azul-marinho com dourado, Suzaku ruivo de verde, C.C. de cabelo laranja e vestido azul-escuro, Euphemia loira de azul-claro, imperador de barba branca e vermelho; máscara de Zero = máscara original nossa; violência implícita (tela escura, tint); gancho = o final; loop: 'Porque, pra salvar todo mundo,' → 'No final, o herói faz o mundo inteiro odiar ele.'",
+ "data": "2026-12-22",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "palavras": 185,
+ "buffer": {
+  "asset": "6b2abcb16b418d2ee64d0602",
+  "youtube": "6b2abcbfc97acf3c10c7e470",
+  "instagram": "6b2abcc06fe4b730c8ea558f",
+  "tiktok": "6b2abcc06fe4b730c8ea5598"
+ },
+ "duracao_s": 67.0,
+ "trilha": "04_misterio_taiko.mp3",
+ "checa_parado": "1ª rodada acusou 2 trechos (1,3 s e 1,1 s); cenas divididas e renderizado de novo: ok"
+}

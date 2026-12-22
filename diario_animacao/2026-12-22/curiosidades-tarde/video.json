@@ -1,0 +1,34 @@
+{
+ "canal": "curiosidades",
+ "tema": "E se fizesse 50 graus aqui? (calor úmido, suor que não evapora, bulbo úmido: limite teórico 35 °C x medido ~31 °C pela Penn State em 2022, insolação)",
+ "origem_tema": "tendência Google BR 22/12: 'calor 4' (10 mil+ buscas: Rio entra no nível 4 de calor, previsão de 40 °C até sábado) e 'calor excessivo' (El Niño)",
+ "titulo": "E se fizesse 50 graus aqui?",
+ "descricao": "Com 50 graus e ar úmido, o suor para de funcionar e o corpo não consegue mais se resfriar. Um estudo da Penn State mostrou que o limite real é menor do que se pensava. Você aguentaria mais o calor seco do deserto ou o abafado do Rio?",
+ "hashtags": {
+  "youtube_instagram": "#curiosidades #calor #ondadecalor #ciencia #riodejaneiro",
+  "tiktok": "#curiosidades #foryou #calor #ondadecalor #ciencia"
+ },
+ "protagonista": "bia",
+ "personagens_novos": [],
+ "fontes": [
+  "https://psu.edu/news/research/story/humans-cant-endure-temperatures-and-humidities-high-previously-thought",
+  "https://canaltech.com.br/meio-ambiente/limite-de-calor-e-umidade-que-corpo-humano-suporta-e-menor-do-que-se-pensava-210855/",
+  "https://olhardigital.com.br/2025/09/28/ciencia-e-espaco/qual-o-limite-de-calor-que-o-corpo-humano-consegue-suportar/",
+  "Google Trends BR 22/12 (manchete: Rio entra no nível 4 de calor, previsão na casa dos 40 °C)"
+ ],
+ "obs": "hipótese marcada como hipótese ('E se fizesse cinquenta?'); 35 °C = limite teórico de bulbo úmido, ~31 °C = medido em jovens saudáveis (Penn State, Journal of Applied Physiology, 2022); loop: 'Porque com cinquenta graus e ar úmido,' → 'Com cinquenta graus e ar úmido, o seu corpo...'",
+ "data": "2026-12-22",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "palavras": 185,
+ "buffer": {
+  "asset": "6b2abd6f329c994a5618379f",
+  "youtube": "6b2abd7dc97acf3c10c82f07",
+  "instagram": "6b2abd7debb2a1830b5e377d",
+  "tiktok": "6b2abd7ec97acf3c10c82f26"
+ },
+ "duracao_s": 61.8,
+ "trilha": "02_lofi_curioso.mp3",
+ "checa_parado": "1ª rodada acusou 3 trechos (1,2–1,5 s); cenas divididas e renderizado de novo: ok"
+}

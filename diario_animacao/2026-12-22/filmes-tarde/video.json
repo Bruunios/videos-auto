@@ -1,0 +1,35 @@
+{
+ "canal": "filmes",
+ "tema": "Clube da Luta (Fight Club, 1999) — resumo com spoiler (insônia, grupos de apoio, Marla, Tyler Durden, clube da luta, Projeto Caos, Tyler é ele, prédios das empresas de cartão)",
+ "origem_tema": "clássico com plot twist forte (fallback do CLAUDE.md): os filmes em alta da semana (Avengers: Doomsday, Duna: Parte Três) já saíram no canal; Wikipédia PT de 21/12 com atores de filmes em alta (Bruce Willis, Lance Henriksen) mas sem estreia nova que rendesse",
+ "titulo": "Clube da Luta resumido",
+ "descricao": "O melhor amigo dele nunca existiu, e ele só descobre no final. Clube da Luta resumido com spoiler, da insônia ao Projeto Caos. Você teria descoberto antes ou caído igual?",
+ "hashtags": {
+  "youtube_instagram": "#filmes #clubedaluta #plottwist #resumodefilme #bradpitt",
+  "tiktok": "#filmes #foryou #clubedaluta #plottwist #resumodefilme"
+ },
+ "protagonista": "narrador_c",
+ "personagens_novos": [
+  "narrador_c",
+  "tyler_c",
+  "marla_c"
+ ],
+ "fontes": [
+  "https://pt.wikipedia.org/wiki/Fight_Club",
+  "https://en.wikipedia.org/wiki/Fight_Club"
+ ],
+ "obs": "visual original: narrador de camisa azul-clara e gravata, Tyler de moicano preto e jaqueta mostarda/verde, Marla de cabelo roxo cacheado e vestido verde-escuro; violência só implícita (estouro POW, tela escura); gancho = a reviravolta; loop: 'Porque, desde a primeira cena,' → 'No final, o melhor amigo dele nunca existiu.'",
+ "data": "2026-12-22",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "palavras": 188,
+ "buffer": {
+  "asset": "6b2abb5e7b99a7274b219352",
+  "youtube": "6b2abb6cebb2a1830b5cf8aa",
+  "instagram": "6b2abb6c6fe4b730c8e952be",
+  "tiktok": "6b2abb6d6fe4b730c8e952c7"
+ },
+ "duracao_s": 64.5,
+ "trilha": "04_comedia_sombria.mp3"
+}
