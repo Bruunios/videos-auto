@@ -1,0 +1,35 @@
+{
+ "canal": "curiosidades",
+ "tema": "E se nada quebrasse? (obsolescência programada: lâmpada centenária de Livermore, Cartel Phoebus, PL 805/2024 aprovado na Câmara)",
+ "origem_tema": "notícia/Google Trends BR 22/12: 'Câmara aprova regras para combater prática que reduz a vida útil de aparelhos eletrônicos' (PL 805/2024 aprovado em 21/12, vai à sanção)",
+ "titulo": "E se nada quebrasse?",
+ "descricao": "Existe uma lâmpada acesa desde 1901, e a sua queima em um ano. A Câmara aprovou ontem um projeto contra a obsolescência programada: e se nada mais quebrasse? Você pagaria o dobro por um celular eterno ou prefere trocar todo ano?",
+ "hashtags": {
+  "youtube_instagram": "#curiosidades #obsolescenciaprogramada #ese #tecnologia #celular",
+  "tiktok": "#curiosidades #foryou #obsolescenciaprogramada #ese #tecnologia"
+ },
+ "protagonista": "jorge",
+ "personagens_novos": [],
+ "fontes": [
+  "https://www.opovo.com.br/noticias/politica/2026/12/21/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva.html",
+  "https://acritica.net/economia/camara-aprova-projeto-obsolescencia-programada-direito-ao-reparo-pl-805/",
+  "https://www.opovo.com.br/trends/projeto-aprovado-em-comissao-quer-impedir-que-aparelhos-sejam-feitos-para-durar-menos-no-brasil/",
+  "https://en.wikipedia.org/wiki/Centennial_Light",
+  "https://en.wikipedia.org/wiki/Phoebus_cartel",
+  "Global E-waste Monitor 2024 (62 milhões de t em 2022)"
+ ],
+ "obs": "parte hipotética (empregos, preços) marcada como 'imagina'/'poderiam'; multas do PL ficaram de fora (fontes divergem: R$ 50 mil x R$ 50 milhões)",
+ "palavras": 185,
+ "trilha": "01_curioso_marimba.mp3",
+ "data": "2026-12-22",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "buffer": {
+  "asset": "6b2a0fb3d29141a98f4bf426",
+  "youtube": "6b2a0fc057f52dcb11019e84",
+  "instagram": "6b2a0fc0b3fbd43a63b8c35d",
+  "tiktok": "6b2a0fc057f52dcb11019e93"
+ },
+ "duracao_s": 65.8
+}

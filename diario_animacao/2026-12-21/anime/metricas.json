@@ -1,0 +1,25 @@
+{
+ "lido_em": "2026-12-22T02:0x -03:00 (Buffer get_post includeMetrics)",
+ "youtube": {
+  "views": 0,
+  "curtidas": 0,
+  "comentarios": 0,
+  "obs": "YouTube no Buffer vem zerado (não lido)"
+ },
+ "instagram": {
+  "views": 1382,
+  "alcance": 1110,
+  "curtidas": 122,
+  "comentarios": 0,
+  "compartilhamentos": 7,
+  "salvos": 5,
+  "tempo_medio_s": 25.04
+ },
+ "tiktok": {
+  "views": 302,
+  "curtidas": 33,
+  "comentarios": 1,
+  "compartilhamentos": 0,
+  "tempo_medio_s": 15.03
+ }
+}

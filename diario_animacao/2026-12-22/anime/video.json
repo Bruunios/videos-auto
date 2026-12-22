@@ -1,0 +1,37 @@
+{
+ "canal": "anime",
+ "tema": "Fullmetal Alchemist: Brotherhood — resumo com spoiler (transmutação humana, armadura, Pedra Filosofal, o Pai, Portão)",
+ "origem_tema": "clássico muito querido ainda não feito no canal (lista do CLAUDE.md) e na lista 'animes para assistir na Crunchyroll em dezembro de 2026' (Critical Hits, 30/11/2026)",
+ "titulo": "Fullmetal Alchemist resumido",
+ "descricao": "Dois irmãos tentaram trazer a mãe de volta, e o preço foi o corpo de um deles. Fullmetal Alchemist resumido com spoiler, numa versão animada do Studio Anime Flash. Ed ou Al: quem fez o sacrifício maior?",
+ "hashtags": {
+  "youtube_instagram": "#anime #fullmetalalchemist #fmab #edwardelric #animebrasil",
+  "tiktok": "#anime #foryou #fullmetalalchemist #fmab #edwardelric"
+ },
+ "protagonista": "ed_c",
+ "personagens_novos": [
+  "ed_c",
+  "al_c",
+  "mae_ed_c",
+  "pai_hom_c",
+  "mustang_c"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Fullmetal_Alchemist:_Brotherhood",
+  "https://criticalhits.com.br/anime/10-animes-para-assistir-na-crunchyroll-em-dezembro-de-2026/"
+ ],
+ "obs": "personagens com visual e cores originais (cabelo azul-marinho/castanho, roupas teal/mostarda, armadura própria); 'versão animada do Studio Anime Flash' na tela",
+ "palavras": 188,
+ "trilha": "03_lofi_noite.mp3",
+ "data": "2026-12-22",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "buffer": {
+  "asset": "6b2a0dc5622f07c97f561284",
+  "youtube": "6b2a0dde57f52dcb11012a6a",
+  "instagram": "6b2a0ddfb3fbd43a63b8303e",
+  "tiktok": "6b2a0ddf8ce2727aa1241859"
+ },
+ "duracao_s": 64.7
+}

@@ -1,5 +1,5 @@
 """Funções auxiliares para escrever scenes.py: from scene_base import *"""
-from bg23 import *
+from bg24 import *
 
 FEET = 1490
 KIDS = ()

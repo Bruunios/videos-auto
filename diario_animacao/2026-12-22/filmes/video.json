@@ -1,0 +1,38 @@
+{
+ "canal": "filmes",
+ "tema": "O Grande Truque (The Prestige, 2006) — resumo com spoiler (rivalidade Angier x Borden, máquina de Tesla, cópias afogadas, gêmeos)",
+ "origem_tema": "clássico de reviravolta forte (sem estreia nova que rendesse: Doutor Destino e Duna 3 já saíram no canal); Scarlett Johansson (Olivia no filme) em alta no Google Trends BR em 21-22/12",
+ "titulo": "O Grande Truque resumido",
+ "descricao": "Toda noite, ele morria afogado embaixo do palco, e voltava aplaudido do outro lado. O Grande Truque resumido com spoiler, da rivalidade ao segredo de Borden. Quem foi pior: Angier ou Borden?",
+ "hashtags": {
+  "youtube_instagram": "#filmes #ograndetruque #christophernolan #plottwist #resumodefilme",
+  "tiktok": "#filmes #foryou #ograndetruque #christophernolan #resumodefilme"
+ },
+ "protagonista": "angier_c",
+ "personagens_novos": [
+  "angier_c",
+  "borden_c",
+  "borden_gemeo",
+  "julia_c",
+  "tesla_c"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/The_Prestige_(film)",
+  "https://pt.wikipedia.org/wiki/The_Prestige",
+  "Google Trends BR (colagem/tendencias.py) 22/12"
+ ],
+ "obs": "voz tratada com RITMO=1.09 (a 1,05 dava 67,9 s; meta 61–65 s)",
+ "palavras": 188,
+ "trilha": "02_misterio_pizzicato.mp3",
+ "data": "2026-12-22",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "buffer": {
+  "asset": "6b2a0dc3d29141a98f4bf24c",
+  "youtube": "6b2a0ddd63db521ce126c4e1",
+  "instagram": "6b2a0dde63db521ce126c4e2",
+  "tiktok": "6b2a0ddeb3b57be55d2068e1"
+ },
+ "duracao_s": 66.1
+}
