@@ -491,6 +491,28 @@ CHARS = {
                     pants=None, dress="#8ac8e8", shoes="#e8e4d8", armband=False, helmet=False, cap=None, age="adult", earrings=True, label="Euphemia (nossa)"),
     "rei_c": dict(skin="#e8c4a4", hair="#e8e8ec", hair_style="long", shirt="#8a1e2a", shirt2="#c8a03a",
                     pants="#3a1a20", shoes="#141418", armband=False, helmet=False, cap=None, age="old", beard=True, build="wide", label="Imperador (nosso)"),
+    # Gremlins (visual original nosso)
+    "billy_c": dict(skin="#f2d0b4", hair="#c8903a", hair_style="curly", shirt="#3a8a6a", shirt2="#2e7258",
+                    pants="#3a4a6a", shoes="#5a3a2a", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Billy (nosso)"),
+    "pai_rand_c": dict(skin="#efc6a2", hair="#8a6a4a", hair_style="side", shirt="#a8743a", shirt2="#8e5e2c",
+                    pants="#4a3a2e", shoes="#2a1e18", armband=False, helmet=False, cap=None, age="old", mustache=True, glasses=True, tie=True, label="Pai inventor (nosso)"),
+    "mae_billy_c": dict(skin="#f2d0b4", hair="#8a3a2a", hair_style="bun", shirt="#e8a8b8", shirt2="#d494a4",
+                    pants=None, dress="#e8a8b8", shoes="#5a3a2a", armband=False, helmet=False, cap=None, age="adult", label="Mãe do Billy (nossa)"),
+    "velho_loja_c": dict(skin="#e8c49a", hair="#e8e4dc", hair_style="bald", shirt="#5a2a4a", shirt2="#4a2240",
+                    pants="#3a2a34", shoes="#141418", armband=False, helmet=False, cap=None, age="old", beard=True, label="Velho da loja (nosso)"),
+    # Jujutsu Kaisen (visual original nosso)
+    "yuji_c": dict(skin="#efc6a2", hair="#2e9a8a", hair_style="spiky", shirt="#c8902a", shirt2="#2a2a3a",
+                    pants="#2a2a3a", shoes="#e8e4d8", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Yuji (nosso)"),
+    "sukuna_c": dict(skin="#efc6a2", hair="#2a1a2e", hair_style="spiky", shirt="#c8902a", shirt2="#2a2a3a",
+                    pants="#2a2a3a", shoes="#e8e4d8", armband=False, helmet=False, cap=None, age="adult", build="slim", marks="#e02a3a", label="Sukuna no Yuji (nosso)"),
+    "gojo_c": dict(skin="#f2d8c4", hair="#e8c84a", hair_style="messy", shirt="#6a1e3a", shirt2="#561830",
+                    pants="#2a1a24", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", blindfold="#5a2a8a", label="Gojo (nosso)"),
+    "kenjaku_c": dict(skin="#efd2b8", hair="#4a2a6a", hair_style="long", shirt="#6a6a3a", shirt2="#5a5a30",
+                    pants="#4a4a2a", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", stitch=True, label="Feiticeiro de mil anos (nosso)"),
+    "megumi_c": dict(skin="#efd2b8", hair="#3a4a8a", hair_style="fringe", shirt="#2a2a3a", shirt2="#22222e",
+                    pants="#2a2a3a", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Amigo feiticeiro (nosso)"),
+    "nobara_c": dict(skin="#f2d0b4", hair="#e8783a", hair_style="short", shirt="#2a2a3a", shirt2="#22222e",
+                    pants=None, dress="#2a2a3a", shoes="#5a3a2a", armband=False, helmet=False, cap=None, age="adult", earrings=True, label="Amiga feiticeira (nossa)"),
 }
 
 def _eyes(expr, cx, cy, sp, ghoul=None):
@@ -901,6 +923,18 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
         for sx in (-1, 1):
             g.append(f'<circle cx="{cx+sx*38}" cy="{eye_y}" r="34" fill="none" stroke="{OL}" stroke-width="5"/>')
         g.append(f'<path d="M{cx-4},{eye_y} H{cx+4}" stroke="{OL}" stroke-width="5"/>')
+    if c.get("blindfold"):
+        g.append(f'<path d="M{cx-rx-6},{eye_y-34} Q{cx},{eye_y-46} {cx+rx+6},{eye_y-34} L{cx+rx+4},{eye_y+30} Q{cx},{eye_y+20} {cx-rx-4},{eye_y+30} Z" fill="{c["blindfold"]}" stroke="{OL}" stroke-width="5"/>')
+    if c.get("marks"):
+        mk = c["marks"]
+        for sx in (-1, 1):
+            g.append(f'<path d="M{cx+sx*30},{eye_y+34} q{sx*14},10 {sx*34},4" fill="none" stroke="{mk}" stroke-width="7" stroke-linecap="round"/>'
+                     f'<path d="M{cx+sx*24},{eye_y-46} q{sx*20},-8 {sx*40},2" fill="none" stroke="{mk}" stroke-width="7" stroke-linecap="round"/>')
+    if c.get("stitch"):
+        g.append(f'<path d="M{cx-rx+20},{cy-50} H{cx+rx-20}" stroke="{OL}" stroke-width="5"/>')
+        for k in range(7):
+            X = cx - rx + 30 + k * (2*rx - 60) / 6
+            g.append(f'<path d="M{X},{cy-60} V{cy-40}" stroke="{OL}" stroke-width="4"/>')
     if bandage:
         g.append(f'<path d="M{cx-rx+4},{cy-40} Q{cx},{cy-62} {cx+rx-4},{cy-40} L{cx+rx-2},{cy-14} Q{cx},{cy-36} {cx-rx+2},{cy-14} Z" fill="#fafafa" stroke="{OL}" stroke-width="4"/>'
                  f'<circle cx="{cx+40}" cy="{cy-34}" r="7" fill="#d9534f" opacity="0.8"/>')

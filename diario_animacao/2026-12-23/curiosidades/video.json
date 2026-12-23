@@ -1,0 +1,45 @@
+{
+ "tema": "Por que a ceia de Natal dá sono? (mito do triptofano do peru; prato cheio, doces/insulina, bebida, meia-noite)",
+ "origem_tema": "data: véspera de Natal (24/12) — curiosidade do dia a dia",
+ "titulo": "Por que a ceia de Natal dá sono?",
+ "protagonista": "dona_cida",
+ "elenco": [
+  "dona_cida",
+  "seu_ze",
+  "rafa",
+  "dra_ana",
+  "voce"
+ ],
+ "descricao": "O peru leva a culpa pelo sono da ceia, mas tem tanto triptofano quanto frango, carne e queijo. O sono vem da mesa inteira: prato cheio, doces, bebida e a hora de dormir. Panetone ou rabanada: qual te derruba primeiro?",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#natal",
+   "#ceiadenatal",
+   "#ciencia",
+   "#sono"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#natal",
+   "#ceiadenatal",
+   "#ciencia"
+  ]
+ },
+ "fontes": [
+  "https://www.scientificamerican.com/article/fact-or-fiction-does-turkey-make-you-sleepy",
+  "https://revistaoeste.com/variedades/por-que-da-sono-depois-de-comer-a-ciencia-explica/"
+ ],
+ "buffer": {
+  "asset": "6b2b5dbb39293001c1636cdc",
+  "youtube": "6b2b5ddbe4cc67a486ebb6da",
+  "instagram": "6b2b5ddbe4cc67a486ebb6db",
+  "tiktok": "6b2b5ddc26d3a0dbe56b36e3"
+ },
+ "canal": "curiosidades",
+ "data": "2026-12-23",
+ "rodada": "manhã",
+ "post": "2026-12-23T09:00:00-03:00",
+ "duracao_s": 64.2
+}
