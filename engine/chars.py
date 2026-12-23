@@ -513,6 +513,31 @@ CHARS = {
                     pants="#2a2a3a", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Amigo feiticeiro (nosso)"),
     "nobara_c": dict(skin="#f2d0b4", hair="#e8783a", hair_style="short", shirt="#2a2a3a", shirt2="#22222e",
                     pants=None, dress="#2a2a3a", shoes="#5a3a2a", armband=False, helmet=False, cap=None, age="adult", earrings=True, label="Amiga feiticeira (nossa)"),
+    # Esqueceram de Mim (visual original nosso)
+    "kevin_c": dict(skin="#f2d0b4", hair="#3a2a1e", hair_style="fringe", shirt="#2e8a5a", shirt2="#267a4e",
+                    pants="#3a4a6a", shoes="#5a3a2a", armband=False, helmet=False, cap=None, age="kid", label="Kevin (nosso)"),
+    "harry_c": dict(skin="#e8bc96", hair="#b8442a", hair_style="buzz", shirt="#5a3a6a", shirt2="#4a2e5a",
+                    pants="#3a3a44", shoes="#2a1e18", armband=False, helmet=False, cap="beanie", age="adult", build="wide", mustache=True, label="Harry ladrão (nosso)"),
+    "marv_c": dict(skin="#f2d0b4", hair="#e8c84a", hair_style="curly", shirt="#c86a2a", shirt2="#a8581e",
+                    pants="#4a3a2a", shoes="#2a1e18", armband=False, helmet=False, cap=None, age="adult", build="slim", stubble=True, label="Marv ladrão (nosso)"),
+    "marley_c": dict(skin="#e8c49a", hair="#e8e4dc", hair_style="bald", shirt="#2e5a4a", shirt2="#244a3c",
+                    pants="#3a3a34", shoes="#141418", armband=False, helmet=False, cap=None, age="old", beard=True, scarf=True, label="Velho Marley (nosso)"),
+    "kate_c": dict(skin="#f2d0b4", hair="#1e1a1e", hair_style="long", shirt="#3a6ab8", shirt2="#2e5aa0",
+                    pants=None, dress="#3a6ab8", shoes="#2a1e18", armband=False, helmet=False, cap=None, age="adult", earrings=True, label="Mãe do Kevin (nossa)"),
+    # Solo Leveling (visual original nosso)
+    "jinwoo_c": dict(skin="#efd2b8", hair="#3a5a8a", hair_style="fringe", shirt="#2a6a6a", shirt2="#22585a",
+                    pants="#1e2a30", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="slim", label="Jinwoo (nosso)"),
+    "jinwoo_sombra_c": dict(skin="#e8ccb4", hair="#5a3a8a", hair_style="fringe", shirt="#14101e", shirt2="#7a4ad8",
+                    pants="#14101e", shoes="#141418", armband=False, helmet=False, cap=None, age="adult", build="slim", marks="#7a4ad8", label="Jinwoo Monarca (nosso)"),
+    "igris_c": dict(skin="#c8ccd4", hair="#e8e4dc", hair_style="long", shirt="#5a6a8a", shirt2="#c8a03a",
+                    pants="#3a4458", shoes="#2a2e3a", armband=False, helmet=False, cap=None, age="adult", build="wide", label="Igris cavaleiro (nosso)"),
+    "mae_jinwoo_c": dict(skin="#efd2b8", hair="#4a3a3a", hair_style="bun", shirt="#e8e4dc", shirt2="#d8d4cc",
+                    pants=None, dress="#e8e4dc", shoes="#e8e4dc", armband=False, helmet=False, cap=None, age="old", label="Mãe do Jinwoo (nossa)"),
+    "cacador_c": dict(skin="#e8bc96", hair="#2a2a2e", hair_style="buzz", shirt="#8a5a2a", shirt2="#74481e",
+                    pants="#3a3a34", shoes="#2a1e18", armband=False, helmet=False, cap=None, age="adult", build="wide", label="Caçador do grupo (nosso)"),
+    # Marte
+    "nina_astro": dict(skin="#d9a27c", hair="#3a2a20", hair_style="pony", shirt="#e8e8ec", shirt2="#e8783a",
+                    pants="#d8d8e0", shoes="#8a8a94", armband=False, helmet=False, cap="astro", age="adult", label="Nina astronauta"),
 }
 
 def _eyes(expr, cx, cy, sp, ghoul=None):

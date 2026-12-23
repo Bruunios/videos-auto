@@ -1,0 +1,51 @@
+{
+ "tema": "E se você morasse em Marte? (gravidade 38%, viagem de ~7 meses, radiação, -60 °C, ar de CO2 rarefeito, mensagem até 22 min, janela a cada ~2 anos, dia de 24h40)",
+ "origem_tema": "notícia: SpaceX adiou o Voo 16 da Starship por vazamento de propelente em solo (O Povo/AFP, 21/12/2026); 'SpaceX Starship' entre os mais lidos da Wikipédia PT em 22/12",
+ "titulo": "E se você morasse em Marte?",
+ "protagonista": "nina_astro",
+ "elenco": [
+  "nina_astro",
+  "nina",
+  "dona_cida"
+ ],
+ "descricao": "Em Marte você pesaria menos da metade, mas esse é só o começo do problema. Frio médio de 60 graus negativos, ar quase todo de gás carbônico e mensagem que leva até 22 minutos pra chegar. Você ia na primeira viagem ou esperava a segunda?",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#marte",
+   "#espaco",
+   "#spacex",
+   "#ciencia"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#marte",
+   "#espaco",
+   "#spacex"
+  ]
+ },
+ "fontes": [
+  "https://www.opovo.com.br/noticias/mundo/2026/12/21/spacex-adia-lancamento-do-megafoguete-starship-por-problema-tecnico.html",
+  "https://ciencia.nasa.gov/sistema-solar/datos-sobre-marte/",
+  "https://www.planetary.org/worlds/mars",
+  "https://canaltech.com.br/espaco/elon-musk-recua-e-diz-que-chance-de-starship-ir-a-marte-em-2026-e-de-5050/"
+ ],
+ "obs": "Conferidos nas páginas: 38% da gravidade e 95% CO2 (Planetary Society), dia de ~24,6 h (NASA) / 25 h (Planetary Society), atmosfera muito fina (NASA). Média ~-60 °C, atraso de até ~22 min por trecho, viagem ~7 meses e janela a cada ~26 meses são valores de referência da NASA não presentes nessas duas páginas. Hipótese marcada no vídeo ('vamos imaginar').",
+ "buffer": {
+  "asset": "6b2c13406d82882614280812",
+  "youtube": "6b2c134d921883d3dff3b82e",
+  "instagram": "6b2c134d76b44d5886968543",
+  "tiktok": "6b2c134e921883d3dff3bcbf"
+ },
+ "canal": "curiosidades",
+ "data": "2026-12-23",
+ "rodada": "tarde",
+ "post": "2026-12-23T18:00:00-03:00",
+ "duracao_s": 62.1,
+ "capa": [
+  "SEM TRAJE",
+  "VOCÊ APAGA",
+  "EM SEGUNDOS"
+ ]
+}
