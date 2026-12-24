@@ -128,7 +128,10 @@ teste arrasta no 1º segundo (nossos Reels de ~130–160 views são isso).
 - **Monetização (conferido no blog oficial do YouTube, 10/08/2026)**: a partir de 1º/02/2027, canal novo entra no YPP
   com 8.000 horas em 365 dias OU 20 milhões de views de Shorts em 90 dias; canal já monetizado precisa de 10 milhões de
   views de Shorts em 90 dias para receber a parte de anúncios dos Shorts; aceitar os termos novos no YouTube Studio até
-  31/01/2027 (Canaltech). Vídeo longo é o caminho mais seguro para receita no YouTube.
+  31/01/2027 (Canaltech). **Decisão do Bruno (24/12): SÓ Shorts** — não fazer nem sugerir vídeo longo.
+- **Análise diária**: o scheduled task "Análise diária dos vídeos" (~22:07) analisa os números e manda recomendações ao
+  Bruno até as 23:00, gravando `diario_animacao/AAAA-MM-DD/analise.md`. Recomendação só vira regra aqui quando o Bruno
+  aprovar; as rodadas podem ler a última análise para contexto.
 
 **Preparação:** `pip install --break-system-packages -q librosa scipy`; `export E=/home/claude/videos-auto/engine`.
 
