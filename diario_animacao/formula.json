@@ -1,0 +1,121 @@
+{
+ "anime": {
+  "padrao_mediana": {
+   "youtube": 1482.0,
+   "instagram": 165.5,
+   "tiktok": 155.5
+  },
+  "acertos": [
+   {
+    "data": "2026-12-18",
+    "titulo": "Attack on Titan resumido até o final",
+    "x": {
+     "youtube": 1.18,
+     "instagram": 7.17,
+     "tiktok": 0.87
+    }
+   },
+   {
+    "data": "2026-12-19",
+    "titulo": "Spy x Family: a família de mentira",
+    "x": {
+     "youtube": 1.32,
+     "instagram": 8.05,
+     "tiktok": 2.78
+    }
+   },
+   {
+    "data": "2026-12-21",
+    "titulo": "One Punch Man resumido",
+    "x": {
+     "youtube": 1.47,
+     "instagram": 8.59,
+     "tiktok": 1.0
+    }
+   },
+   {
+    "data": "2026-12-21",
+    "titulo": "Frieren resumido com spoiler",
+    "x": {
+     "youtube": 0.92,
+     "instagram": 8.37,
+     "tiktok": 2.1
+    }
+   },
+   {
+    "data": "2026-12-22",
+    "titulo": "Code Geass: o final resumido",
+    "x": {
+     "youtube": 0.84,
+     "instagram": 0.84,
+     "tiktok": 3.94
+    }
+   }
+  ],
+  "ultimo_acerto": {
+   "data": "2026-12-22",
+   "titulo": "Code Geass: o final resumido",
+   "tema": "Code Geass — resumo com spoiler (Lelouch, Área 11, C.C. e o Geass, Zero e os Cavaleiros Negros, Suzaku, Euphemia, imperador tirano, plano final com Suzaku de Zero)",
+   "x": {
+    "youtube": 0.84,
+    "instagram": 0.84,
+    "tiktok": 3.94
+   }
+  },
+  "videos_depois_do_acerto": 2,
+  "fracassos_seguidos": 0,
+  "acao": "REPETIR A FÓRMULA de \"Code Geass: o final resumido\" (2026-12-22) — faltam 3 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
+ },
+ "curiosidades": {
+  "padrao_mediana": {
+   "youtube": 1282.5,
+   "instagram": 493.5,
+   "tiktok": 406.0
+  },
+  "acertos": [
+   {
+    "data": "2026-12-19",
+    "titulo": "E se o Papai Noel existisse de verdade?",
+    "x": {
+     "youtube": 1.03,
+     "instagram": 3.34,
+     "tiktok": 0.97
+    }
+   },
+   {
+    "data": "2026-12-20",
+    "titulo": "E se a Terra não fosse inclinada?",
+    "x": {
+     "youtube": 1.0,
+     "instagram": 5.39,
+     "tiktok": 8.07
+    }
+   }
+  ],
+  "ultimo_acerto": {
+   "data": "2026-12-20",
+   "titulo": "E se a Terra não fosse inclinada?",
+   "tema": "E se a Terra não fosse inclinada? (solstício de verão 21/12)",
+   "x": {
+    "youtube": 1.0,
+    "instagram": 5.39,
+    "tiktok": 8.07
+   }
+  },
+  "videos_depois_do_acerto": 7,
+  "fracassos_seguidos": 0,
+  "acao": "Sem acerto recente: siga o formato do canal e as listas de temas que mais renderam."
+ },
+ "filmes": {
+  "padrao_mediana": {
+   "youtube": 1246.0,
+   "instagram": 876.5,
+   "tiktok": 0
+  },
+  "acertos": [],
+  "ultimo_acerto": null,
+  "videos_depois_do_acerto": 0,
+  "fracassos_seguidos": 0,
+  "acao": "Sem acerto recente: siga o formato do canal e as listas de temas que mais renderam."
+ }
+}

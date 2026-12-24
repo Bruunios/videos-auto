@@ -65,7 +65,8 @@ Semana: ~72 mil views em 27 vídeos (YouTube ~55%). Retenção média 12–23 s 
 - **Primeiros 5 s (o mais importante):** quadro 0 = a imagem mais forte do vídeo, JÁ em movimento; frase 1 com no
   máx. 8 palavras; 4–5 cenas curtas (~1 s cada) nos primeiros 5 s. Mantenha 61–65 s no total (TikTok paga ≥ 60 s).
 - **VARIAR BASTANTE (pedido do Bruno: "varie bastante, mais personagens, mais cenários") — em TODO vídeo:**
-  - **Estrutura**: escolha 1 diferente das últimas 3 do canal e anote `estrutura` no video.json: narrativa linear,
+  - **Estrutura (ferramenta DENTRO do formato do canal, nunca troca o formato)**: anote `estrutura` no video.json;
+    varie quando ajudar a história (exceto durante uma sequência de acerto, ver VIRALIZAR): narrativa linear,
     ranking/contagem regressiva (`ranking_card`), lista "3 coisas que..." (`lista_card`), linha do tempo
     (`timeline_card`), versus (`versus_card`), mito ou verdade (`mito_verdade_card`), antes/depois
     (`antes_depois_card`), números (`contador_card`). Os cartões são cenários de `bg28.py`: use 2–4 por vídeo, até
@@ -93,6 +94,41 @@ Semana: ~72 mil views em 27 vídeos (YouTube ~55%). Retenção média 12–23 s 
     cenário existente combina de verdade com o trecho da história, faça um novo em vez de adaptar um genérico. Capriche:
     camadas (fundo, meio, frente), luz/sombra, detalhes do lugar, cores próprias. Personagens novos sempre com visual
     original (filme/anime: nunca cópia do design oficial). Olhe a prévia antes de usar e commite junto com o vídeo.
+
+**VIRALIZAR — método do vídeo "3.098 Shorts de 47 canais" (Bruno mandou em 24/12; vale acima das regras de variedade
+quando conflitar).** Achados do vídeo: 77% da diferença de views é O QUE o canal faz (a ideia/formato); horário,
+dia, frequência e duração mexem só poucos %. 9,3% dos Shorts morrem entre 1.000 e 1.778 views porque o grupo de
+teste arrasta no 1º segundo (nossos Reels de ~130–160 views são isso).
+- **Formato fixo por canal, entendido em 1 segundo, repetido com ideia nova toda vez** (nada de "um estilo novo toda
+  semana", tema aleatório ou história que todo mundo já ouviu 100 vezes sem um ângulo novo):
+  - *Filme em Minutos*: "o FINAL/a reviravolta de <filme> em 1 minuto" — quadro 0 = o momento mais chocante do
+    final, nome do filme escrito e selo SPOILER.
+  - *ImaginaSó*: "E SE <algo do planeta, do corpo ou do dia a dia> mudasse?" — quadro 0 = a consequência mais absurda
+    já acontecendo na tela + "E SE...?".
+  - *Studio Anime Flash*: "<anime>: a reviravolta" — quadro 0 = o personagem no momento da virada, com o nome do anime.
+  A variedade (cenários, personagens, câmera, look, cartões) fica DENTRO desse formato.
+- **Teste do 1º quadro SEM SOM (obrigatório, passo 7):** extraia o quadro de 0,4 s (`ffmpeg -ss 0.4 -i out/render.mp4
+  -frames:v 1 /tmp/q0.jpg`) e olhe: dá para entender o que está acontecendo e por que é estranho/interessante sem
+  ouvir nada? Se não, refaça a cena 0 (o momento mais maluco primeiro, explicação depois).
+- **Sequência de acerto**: acerto = vídeo com ≥ 3x o padrão do canal (mediana dos últimos 20) em alguma plataforma.
+  Depois de um acerto, os PRÓXIMOS 5 vídeos do canal repetem a fórmula dele (mesmo formato, mesmo tipo de 1º segundo,
+  mesmo tipo de ideia, com reviravolta nova) — no vídeo, isso dobrou a chance de outro acerto (19% → 38%). Depois de
+  3+ fracassos seguidos, troque o TIPO de ideia (não o horário). Rodada da manhã, no passo Medir: `list_posts` (status
+  sent, últimos 10 dias, first 100, includeMetrics, `_save_result_to_file`) e `python3 $E/formula.py <arquivo> --grava`
+  → `diario_animacao/formula.json` (a rodada da tarde só lê). Siga a `acao` de cada canal e cite no aviso.
+- **Não julgue uma ideia antes de 10 vídeos**; 20–30 vídeos sem acerto → troque a ideia, postar mais não resolve.
+- **Hashtag no título** (+~5% no vídeo): termine o título do YouTube e do TikTok com 1 hashtag do tema
+  (ex.: "Solo Leveling: do pior ao mais forte #anime"), mantendo título curto.
+- **Duração**: "o tamanho que a história pede e nenhum segundo a mais" — nada de enchimento; seguimos 61–65 s só por
+  causa do pagamento do TikTok (≥ 60 s). Horário, dia e 2 posts/dia não precisam mudar (efeito de poucos %).
+- **Originalidade = monetização**: "o YouTube não paga por conteúdo que parece produzido em massa num template" —
+  personagens, cenários e roteiro nossos, voz própria; formato é receita, não cópia.
+- **Comentários**: na descrição, depois da pergunta de 2 opções, convide "comenta qual <filme/anime/E se> você quer no
+  próximo" (gera ideia e engajamento); avise o Bruno no resumo se algum comentário pedir tema.
+- **Monetização (conferido no blog oficial do YouTube, 10/08/2026)**: a partir de 1º/02/2027, canal novo entra no YPP
+  com 8.000 horas em 365 dias OU 20 milhões de views de Shorts em 90 dias; canal já monetizado precisa de 10 milhões de
+  views de Shorts em 90 dias para receber a parte de anúncios dos Shorts; aceitar os termos novos no YouTube Studio até
+  31/01/2027 (Canaltech). Vídeo longo é o caminho mais seguro para receita no YouTube.
 
 **Preparação:** `pip install --break-system-packages -q librosa scipy`; `export E=/home/claude/videos-auto/engine`.
 
@@ -147,14 +183,14 @@ Para CADA canal:
    (curiosidade sem mentir, ≠ do título), personagem com expressão forte, badge opcional ("SPOILER", "E SE?",
    "FINAL"). OLHE a capa. `stamp_first_frame("out/render.mp4", "out/capa.jpg", "out/final_raw.mp4")` e comprima:
    `ffmpeg -i out/final_raw.mp4 -c:v libx264 -preset veryfast -crf 24 -c:a copy -movflags +faststart out/final.mp4`
-   (< 100 MB). Confira duração (60–75 s) e uma tira de quadros.
+   (< 100 MB). Confira duração (60–75 s), uma tira de quadros e o TESTE DO 1º QUADRO SEM SOM (seção VIRALIZAR).
 8. **Arquivo público**: branch `videos` (órfão, force-push): apague tudo que não seja dos últimos 2 dias, adicione
    `<canal>-AAAA-MM-DD.mp4` e `-capa.jpg`; URL `https://raw.githubusercontent.com/Bruunios/videos-auto/videos/<arquivo>`
    (curl -I = 200).
 9. **Buffer** (org 6b1755cd729451c1a87c434a): `upload_asset` (URL) → "ready". 3 posts `customScheduled`,
    `schedulingType: automatic`, **`dueAt` = HOJE 09:00 -03:00 (rodada da manhã) ou 18:00 -03:00 (rodada da tarde) nas 3 plataformas** (se já passou: agora + 15 min),
    asset `{video: {id, metadata: {thumbnailOffset: 0}}}`. Título CURTO (≤ ~50 caracteres, palavra buscada no começo:
-   nome do filme/anime, "E se..."). YouTube `{type: "short", title, categoryId, privacy: "public", madeForKids: false}`;
+   nome do filme/anime, "E se...") + 1 hashtag do tema no fim (YouTube e TikTok). YouTube `{type: "short", title, categoryId, privacy: "public", madeForKids: false}`;
    Instagram `{type: "reel", shouldShareToFeed: true}`; TikTok `{title}`. Descrição: 2–3 frases que reforçam o gancho
    + pergunta para comentar + 5 hashtags de alcance em português (TikTok: base + #foryou + 3 do tema; YouTube/Instagram:
    base + 4 do tema), nunca o nome do canal.
