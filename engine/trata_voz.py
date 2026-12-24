@@ -34,7 +34,16 @@ def trata(ent, sai, ritmo=1.05):
         "loudnorm=I=-15:TP=-1.5:LRA=9",
         "aresample=44100",
     ])
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", ent, "-af", cadeia, "-ac", "1", sai], check=True)
+    # stdin/stdout fechados: com eles abertos o ffmpeg às vezes gerava um wav mudo (24/12)
+    for _ in range(3):
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", ent, "-af", cadeia, "-ac", "1", sai], check=True,
+                       stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL)
+        vol = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", sai, "-af", "volumedetect", "-f", "null", "-"],
+                             stdin=subprocess.DEVNULL, capture_output=True, text=True).stderr
+        if "mean_volume: -91" not in vol:
+            return
+        print("voz tratada saiu muda, refazendo...")
+    raise RuntimeError("trata_voz: saída muda")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,61 @@
+{
+ "tema": "Jurado Nº 2 (Juror #2, 2024) — resumo com spoiler (Justin Kemp jurado num julgamento de assassinato descobre que ele mesmo atropelou a vítima na ponte achando que era um cervo; tenta salvar o acusado sem se entregar; James condenado à prisão perpétua; promotora bate na porta)",
+ "origem_tema": "notícia: morte do Clint Eastwood aos 96 anos (Wikipédia PT mais lido de 23/12: Clint Eastwood 92 mil acessos; Jurado Nº 2 também na lista) — último filme dirigido por ele, de 2024 (sucesso recente, HBO Max)",
+ "titulo": "Jurado Nº 2: o final #clinteastwood",
+ "protagonista": "justin_c",
+ "elenco": [
+  "justin_c",
+  "allison_c",
+  "james_c",
+  "promotora_c",
+  "jurado_tira_c",
+  "juiz_toga",
+  "policial2",
+  "pri",
+  "ravi"
+ ],
+ "descricao": "O jurado descobre, no meio do julgamento, que o culpado pode ser ele mesmo. Jurado Nº 2, o último filme do Clint Eastwood, resumido com spoiler. Você confessava ou ficava calado? Comenta qual filme você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#filmes",
+   "#clinteastwood",
+   "#juradono2",
+   "#resumodefilme",
+   "#hbomax"
+  ],
+  "tiktok": [
+   "#filmes",
+   "#foryou",
+   "#clinteastwood",
+   "#juradono2",
+   "#resumodefilme"
+  ]
+ },
+ "estrutura": "narrativa linear de tribunal com cartões (linha do tempo da noite, contador 23h, mito ou verdade do cervo, antes/depois, versus culpado x inocente) e final em loop",
+ "look": "noir",
+ "cenarios_novos": [
+  "tribunal_juri",
+  "estrada_chuva",
+  "porta_casa",
+  "cervo",
+  "cela_contencao (bg30.py)"
+ ],
+ "fontes": [
+  "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+  "https://www.slashfilm.com/1758370/juror-no-2-ending-explained",
+  "https://nofilmschool.com/juror-2-ending-explained",
+  "https://www.adorocinema.com/noticias/filmes/noticia-1000121196/"
+ ],
+ "obs": "personagens com visual original nosso; tribunal neutro (sem bandeira)",
+ "canal": "filmes",
+ "data": "2026-12-24",
+ "rodada": "tarde",
+ "post": "2026-12-24T18:00:00-03:00",
+ "buffer": {
+  "asset": "6b2d62754a8aa49aaa035603",
+  "youtube": "6b2d629017c09749fe113617",
+  "instagram": "6b2d6290a2e9933895fc7023",
+  "tiktok": "6b2d6290780f48bf2a76c21e"
+ },
+ "duracao_s": 63.4
+}

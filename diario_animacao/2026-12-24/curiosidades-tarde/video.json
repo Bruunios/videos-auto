@@ -1,0 +1,63 @@
+{
+ "tema": "E se a Terra tivesse um anel? (estudo da Monash 2024: 21 crateras perto do Equador, anel de asteroide despedaçado há ~466 milhões de anos, chuva de meteoros, sombra e era do gelo como hipótese)",
+ "origem_tema": "ciência/planeta: estudo da Universidade Monash (Earth and Planetary Science Letters, 2024) — formato 'E se' sobre o planeta, tipo de tema que mais rendeu (Terra inclinada 7,2 mil)",
+ "titulo": "E se a Terra tivesse anel? #ciencia",
+ "protagonista": "fe",
+ "elenco": [
+  "fe",
+  "bela_astro",
+  "prof_zeca",
+  "joana",
+  "ravi",
+  "surfista",
+  "tiago_kid",
+  "dani",
+  "vovo_lu",
+  "seu_tonho",
+  "nanda",
+  "caio"
+ ],
+ "descricao": "Um anel gigante atravessando o céu da sua cidade: cientistas acham que a Terra já teve um, há 466 milhões de anos. A pista são 21 crateras, todas perto do Equador. Você queria esse anel no céu ou prefere o céu de sempre? Comenta qual E se você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#ciencia",
+   "#espaco",
+   "#astronomia",
+   "#saturno"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#ciencia",
+   "#espaco",
+   "#astronomia"
+  ]
+ },
+ "estrutura": "hipótese com prova científica: pista (mapa de crateras), contador e linha do tempo, versus Terra x Saturno, de dia/de noite, mito ou verdade (hipótese) e final em loop",
+ "look": "pastel",
+ "cenarios_novos": [
+  "ceu_anel (dia/noite/entardecer)",
+  "terra_anel",
+  "mapa_crateras",
+  "asteroide_quebrando",
+  "meteoros_grandes (bg30.py)"
+ ],
+ "fontes": [
+  "https://lens.monash.edu/@science/2024/09/26/1387020/hidden-craters-reveal-earth-may-once-have-had-a-ring-like-saturn",
+  "https://canaltech.com.br/espaco/evidencias-sugerem-que-terra-ja-teve-aneis-como-saturno/",
+  "https://www.cnnbrasil.com.br/tecnologia/teoria-de-anel-da-terra-pode-desvendar-evento-climatico-inexplicavel-entenda/"
+ ],
+ "obs": "hipótese marcada como hipótese no roteiro e no vídeo; personagem novo bela_astro",
+ "canal": "curiosidades",
+ "data": "2026-12-24",
+ "rodada": "tarde",
+ "post": "2026-12-24T18:00:00-03:00",
+ "buffer": {
+  "asset": "6b2d63524a8aa49aaa035718",
+  "youtube": "6b2d63617d6a8c0c22873e22",
+  "instagram": "6b2d636117c09749fe117803",
+  "tiktok": "6b2d6362799bc4be8f2eea35"
+ },
+ "duracao_s": 62.0
+}
