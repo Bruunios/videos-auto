@@ -88,6 +88,11 @@ Semana: ~72 mil views em 27 vídeos (YouTube ~55%). Retenção média 12–23 s 
   - Os gestos agora têm antecipação e acomodação automáticas (squash & stretch) e os textos do primeiro plano
     "respiram" (`fg_float=False` desliga numa cena). No scenes.py use `from scene_base import *` e `from bg28 import *`.
   - Exemplo com tudo isso: `engine/scenes_exemplo_v3.py`.
+  - **LIBERDADE PARA CRIAR (Bruno, 24/12: "ficou muito bom"):** sempre que o tema pedir, CRIE cenário novo
+    (`bg29.py`, `bg30.py`... importando o anterior) e personagem novo (em `chars.py`), sem pedir permissão. Se nenhum
+    cenário existente combina de verdade com o trecho da história, faça um novo em vez de adaptar um genérico. Capriche:
+    camadas (fundo, meio, frente), luz/sombra, detalhes do lugar, cores próprias. Personagens novos sempre com visual
+    original (filme/anime: nunca cópia do design oficial). Olhe a prévia antes de usar e commite junto com o vídeo.
 
 **Preparação:** `pip install --break-system-packages -q librosa scipy`; `export E=/home/claude/videos-auto/engine`.
 
