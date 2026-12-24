@@ -49,7 +49,45 @@ de 19/12 tiveram média de 11–33 s assistidos de ~65 s → o problema é reten
 - **Medir**: no começo da rotina, leia no Buffer (`get_post` com `includeMetrics: true`, ids no video.json de ontem) os
   números dos posts do dia anterior e grave em `diario_animacao/<ontem>/<canal>/metricas.json` (views, curtidas,
   comentários, tempo médio assistido por plataforma). Use isso para escolher o tema (o que rendeu mais) e cite no aviso.
-  (YouTube no Buffer costuma vir zerado: não tire conclusão dele.)
+  (Desde 23/12 o YouTube vem com views no Buffer, mas sem tempo assistido. O TikTok do Filme em Minutos deu 0 views em
+  todos os vídeos de 18–23/12: problema da conta, avise o Bruno enquanto continuar zerado.)
+
+**TEMAS, PRIMEIROS 5 s E VARIEDADE — regras novas (Bruno aprovou em 24/12, a partir dos números de 18–23/12).**
+Semana: ~72 mil views em 27 vídeos (YouTube ~55%). Retenção média 12–23 s de ~63 s → o público sai no COMEÇO.
+- **Temas pelo que rendeu:**
+  - *Filmes*: estreias e sucessos recentes rendem muito mais que clássicos antigos (Instagram: Marvel/Duna
+    ~1.300–1.600 views; Duro de Matar, Clube da Luta, O Grande Truque ~130–150). Priorize estreia, sucesso dos
+    últimos anos e top 10 do streaming; clássico antigo só em data especial.
+  - *ImaginaSó*: "E se...?" sobre o planeta, o corpo ou o dia a dia, que qualquer um entende em 1 s (Terra inclinada
+    7,2 mil; dinossauros 3,5 mil; Papai Noel 3,4 mil). Evite temas técnicos (obsolescência programada rendeu pouco).
+  - *Anime*: os populares e leves primeiro (Spy x Family, One Punch Man, Frieren, Attack on Titan foram melhor que
+    Fullmetal, Jujutsu, Bleach).
+- **Primeiros 5 s (o mais importante):** quadro 0 = a imagem mais forte do vídeo, JÁ em movimento; frase 1 com no
+  máx. 8 palavras; 4–5 cenas curtas (~1 s cada) nos primeiros 5 s. Mantenha 61–65 s no total (TikTok paga ≥ 60 s).
+- **VARIAR BASTANTE (pedido do Bruno: "varie bastante, mais personagens, mais cenários") — em TODO vídeo:**
+  - **Estrutura**: escolha 1 diferente das últimas 3 do canal e anote `estrutura` no video.json: narrativa linear,
+    ranking/contagem regressiva (`ranking_card`), lista "3 coisas que..." (`lista_card`), linha do tempo
+    (`timeline_card`), versus (`versus_card`), mito ou verdade (`mito_verdade_card`), antes/depois
+    (`antes_depois_card`), números (`contador_card`). Os cartões são cenários de `bg28.py`: use 2–4 por vídeo, até
+    1,5 s cada (ou com personagem/carimbo por cima, para não ficar parado).
+  - **Look de cor**: `LOOK = "quente" | "frio" | "pastel" | "neon" | "vintage" | "vivo" | "noir"` no topo do
+    scenes.py (ou `look=` numa cena); nunca o mesmo do vídeo anterior do canal; anote `look` no video.json.
+  - **Câmera**: pelo menos 5 tipos por vídeo, incluindo os novos `pan_l`, `pan_r`, `dolly`, `orbit`, `zoom_out_fast`.
+  - **Transições**: agora variam sozinhas (chicote horizontal/vertical, zoom, glitch); force com `trans="flash"`,
+    `"cut"`, `"zoom"`, `"glitch"`, `"whip_v"` na cena, ou uma lista `TRANS = [...]` no scenes.py.
+  - **Partículas novas**: `confetti`, `leaves`, `fireflies`, `stars`, `speed` (além das antigas).
+  - **Cenários**: pelo menos 3 que o canal não usou nos últimos 3 vídeos. 20 novos em `bg28.py` (folha
+    `engine/cenarios_novos.jpg`): praca, supermercado, metro, estadio, palco_show, montanha_neve, castelo, fundo_mar,
+    escritorio, quarto_gamer, festa, sala_aula_futuro, rua_chuva_neon, praia_noite, fazenda_dia, deserto_noite,
+    laboratorio, cozinha_retro, onibus_espacial, floresta_magica. Continue criando novos (bg29.py+) e commite.
+  - **Elenco**: pelo menos 1 personagem que o canal não usou nos últimos 5 vídeos. 18 novos (folha
+    `engine/elenco_novo.jpg`): leo, carla, beto, fe, gui, vovo_lu, seu_tonho, dani, pri, caio, joana, ravi, malu,
+    tiago_kid, rock_star, surfista, prof_zeca, nanda. Cabelos novos `braids`, `pigtails`, `waves`, `topknot`,
+    `undercut`; acessórios `cap="bone"`/`"headband"` (+ `cap_c`), `sunglasses`, `headphones`; poses novas (folha
+    `engine/poses_novas.jpg`): salute, arms_wide, victory, point_down, shy, flex, lean, tired, count.
+  - Os gestos agora têm antecipação e acomodação automáticas (squash & stretch) e os textos do primeiro plano
+    "respiram" (`fg_float=False` desliga numa cena). No scenes.py use `from scene_base import *` e `from bg28 import *`.
+  - Exemplo com tudo isso: `engine/scenes_exemplo_v3.py`.
 
 **Preparação:** `pip install --break-system-packages -q librosa scipy`; `export E=/home/claude/videos-auto/engine`.
 
@@ -116,7 +154,7 @@ Para CADA canal:
    + pergunta para comentar + 5 hashtags de alcance em português (TikTok: base + #foryou + 3 do tema; YouTube/Instagram:
    base + 4 do tema), nunca o nome do canal.
 10. **Registro**: `diario_animacao/AAAA-MM-DD/<canal>/` (roteiro.txt, scenes.py, video.json com tema, origem_tema,
-    título, descrição, hashtags, protagonista, fontes, ids do Buffer); acrescente em `historico_animacao.json`
+    título, descrição, hashtags, protagonista, estrutura, look, fontes, ids do Buffer); acrescente em `historico_animacao.json`
     (data, tema, protagonista); personagens/cenários novos e `engine/trilhas/uso.json` vão junto. Commit no `main` e push.
 11. **Aviso ao Bruno**: SendUserMessage + SendUserFile (3 final.mp4 + 3 capas) e PushNotification com o resumo:
     tema e título de cada canal, horário (09:00), créditos do Higgsfield restantes (`balance`) e qualquer problema.

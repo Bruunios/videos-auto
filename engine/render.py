@@ -5,6 +5,9 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 from chars import character, PAPER_DEFS
 from scenes import SCENES
+import scenes as _SCN
+LOOK = os.environ.get("LOOK") or getattr(_SCN, "LOOK", None)
+TRANS = getattr(_SCN, "TRANS", None)   # lista de transições a revezar (opcional)
 from collections import OrderedDict
 import motion as MO
 
@@ -220,8 +223,32 @@ def ease(x):
     return x * x * (3 - 2 * x)
 
 
+LOOKS = {  # (multiplicador RGB, soma RGB, saturação) — muda o "clima" do vídeo inteiro
+    "quente": ((1.06, 1.0, 0.90), (12, 4, -6), 1.05),
+    "frio": ((0.92, 1.0, 1.08), (-6, 2, 14), 0.95),
+    "pastel": ((0.92, 0.92, 0.92), (26, 24, 30), 0.80),
+    "noir": ((1.0, 1.0, 1.0), (0, 0, 0), 0.25),
+    "neon": ((1.04, 0.92, 1.10), (6, -4, 16), 1.30),
+    "vintage": ((1.04, 0.98, 0.84), (14, 8, -4), 0.75),
+    "vivo": ((1.0, 1.0, 1.0), (0, 0, 0), 1.25),
+}
+
+
+def aplica_look(im, look=None):
+    look = look or LOOK
+    if not look or look not in LOOKS:
+        return im
+    (mr, mg, mb), (ar, ag, ab), sat = LOOKS[look]
+    a = np.asarray(im.convert("RGB")).astype(np.float32)
+    g = a.mean(axis=2, keepdims=True)
+    a = g + (a - g) * sat
+    a = a * np.array([mr, mg, mb]) + np.array([ar, ag, ab])
+    out = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
+    return out
+
+
 def prepare(sc):
-    sc["bg_img"] = gradua(rsvg(full_svg(sc["bg"]), CW, CH))
+    sc["bg_img"] = aplica_look(gradua(rsvg(full_svg(sc["bg"]), CW, CH)), sc.get("look"))
     sc["fg_img"] = rsvg(full_svg(sc["fg"]), CW, CH) if sc.get("fg") else None
     acts = []
     for a in sc.get("actors", []):
@@ -350,6 +377,37 @@ def particles(frame, sc, t):
             col = (120, 200, 255, 200)
             d.ellipse([x - wv - 2, y - p["sz"], x - 2, y + p["sz"] * 0.5], fill=col)
             d.ellipse([x + 2, y - p["sz"], x + wv + 2, y + p["sz"] * 0.5], fill=col)
+        elif fx == "confetti":
+            y = (p["y"] + t * p["v"] * 3.0) % OH
+            x = (p["x"] + math.sin(t * 2.2 + p["ph"]) * 40) % OW
+            ang = t * 5 + p["ph"]
+            w_, h_ = p["sz"] * 1.6, p["sz"] * 0.8 * abs(math.cos(ang))
+            col = [(229, 86, 107), (242, 201, 76), (90, 208, 122), (106, 208, 255), (200, 138, 232)][int(p["ph"] * 10) % 5]
+            d.rectangle([x - w_, y - h_ - 1, x + w_, y + h_ + 1], fill=col + (230,))
+        elif fx == "leaves":
+            y = (p["y"] + t * p["v"] * 1.6) % OH
+            x = (p["x"] + math.sin(t * 1.4 + p["ph"]) * 60 + t * 30) % OW
+            r_ = p["sz"] * 1.4
+            col = [(200, 134, 42), (180, 80, 40), (220, 170, 60)][int(p["ph"] * 10) % 3]
+            d.ellipse([x - r_, y - r_ * 0.55, x + r_, y + r_ * 0.55], fill=col + (220,))
+        elif fx == "fireflies":
+            x = p["x"] + math.sin(t * 0.9 + p["ph"]) * 50
+            y = p["y"] + math.cos(t * 0.7 + p["ph"] * 1.3) * 40
+            tw = (math.sin(t * 4 + p["ph"] * 5) + 1) / 2
+            r_ = 3 + 3 * tw
+            d.ellipse([x - r_ * 4, y - r_ * 4, x + r_ * 4, y + r_ * 4], fill=(200, 255, 140, int(30 * tw)))
+            d.ellipse([x - r_, y - r_, x + r_, y + r_], fill=(220, 255, 160, int(120 + 130 * tw)))
+        elif fx == "stars":
+            y = (p["y"] + t * p["v"] * 0.3) % OH
+            tw = (math.sin(t * 5 + p["ph"] * 4) + 1) / 2
+            r_ = 1.5 + 2.5 * tw
+            d.ellipse([p["x"] - r_, y - r_, p["x"] + r_, y + r_], fill=(255, 255, 255, int(100 + 150 * tw)))
+        elif fx == "speed":
+            ang = p["ph"] * 1.05 + t * 0.2
+            r1 = 420 + ((t * 1200 + p["v"] * 30) % 700)
+            cx_, cy_ = OW / 2, OH * 0.45
+            d.line([cx_ + math.cos(ang) * r1, cy_ + math.sin(ang) * r1, cx_ + math.cos(ang) * (r1 + 160), cy_ + math.sin(ang) * (r1 + 160)],
+                   fill=(255, 255, 255, 120), width=5)
         elif fx in ("sparkle", "hearts"):
             y = (p["y"] - t * p["v"] * 0.8) % OH
             x = p["x"] + math.sin(t + p["ph"]) * 15
@@ -436,6 +494,73 @@ def chicote(fr, desloc, borrao):
     return Image.fromarray(a)
 
 
+def chicote_v(fr, desloc, borrao):
+    import numpy as _np, cv2 as _cv
+    a = _np.asarray(fr.convert("RGB"))
+    a = _np.roll(a, int(desloc), axis=0)
+    if borrao > 2:
+        a = _cv.blur(a, (1, int(borrao)))
+    return Image.fromarray(a)
+
+
+def zoom_trans(fr, p_):
+    """zoom com borrão radial simples: p_ 0..1"""
+    if p_ <= 0.01:
+        return fr
+    z = 1 + 0.45 * p_
+    w, h = int(OW / z), int(OH / z)
+    x0, y0 = (OW - w) // 2, (OH - h) // 2
+    big = fr.crop((x0, y0, x0 + w, y0 + h)).resize((OW, OH), Image.BILINEAR)
+    z2 = 1 + 0.25 * p_
+    w2, h2 = int(OW / z2), int(OH / z2)
+    mid = fr.crop(((OW - w2) // 2, (OH - h2) // 2, (OW - w2) // 2 + w2, (OH - h2) // 2 + h2)).resize((OW, OH), Image.BILINEAR)
+    out = Image.blend(big, mid, 0.5)
+    return quick_blur(out.convert("RGBA"), p_ * 0.6).convert("RGB")
+
+
+def glitch_trans(fr, p_):
+    import numpy as _np
+    if p_ <= 0.02:
+        return fr
+    a = _np.asarray(fr.convert("RGB")).copy()
+    sh = int(40 * p_)
+    a[:, :, 0] = _np.roll(a[:, :, 0], sh, axis=1)
+    a[:, :, 2] = _np.roll(a[:, :, 2], -sh, axis=1)
+    r = random.Random(int(p_ * 1000))
+    for _ in range(int(10 * p_)):
+        y = r.randint(0, OH - 80); hh = r.randint(20, 80)
+        a[y:y + hh] = _np.roll(a[y:y + hh], r.randint(-120, 120), axis=1)
+    return Image.fromarray(a)
+
+
+TRANS_AUTO = ["whip_h", "zoom", "whip_v", "whip_h", "glitch", "zoom", "whip_v"]
+
+
+def trans_of(i):
+    """transição na entrada da cena i (cena pode pedir com trans=...)"""
+    sc = SCENES[i]
+    if sc.get("trans"):
+        return sc["trans"]
+    lst = TRANS or TRANS_AUTO
+    return lst[(i * 5 + 3) % len(lst)] if i > 0 else "whip_h"
+
+
+def aplica_trans(fr, kind, p_, saindo):
+    """p_ 0..1 = intensidade; saindo = fim da cena anterior"""
+    sgn = -1 if saindo else 1
+    if kind == "whip_v":
+        return chicote_v(fr, sgn * p_ * 600, p_ * 300)
+    if kind == "zoom":
+        return zoom_trans(fr, p_)
+    if kind == "glitch":
+        return glitch_trans(fr, p_)
+    if kind == "flash":
+        f2 = fr.convert("RGBA"); f2.alpha_composite(Image.new("RGBA", (OW, OH), (255, 255, 255, int(255 * p_)))); return f2.convert("RGB")
+    if kind == "cut":
+        return fr
+    return chicote(fr, sgn * p_ * 420, p_ * 260)
+
+
 def render_frame(sc, t, leg=True):
     lt = t - sc["t0"]
     dur = sc["t1"] - sc["t0"]
@@ -478,6 +603,11 @@ def render_frame(sc, t, leg=True):
         im = ac["im"]
         blink_im = ac["blink"]
         pose_bounce = 0.0
+        if "keys" in ac and len(ac["keys"]) > 1 and not a.get("lying"):
+            tk_ = max((tq for tq, _ in ac["keys"] if tq <= lt), default=0.0)
+            dk = lt - tk_
+            if tk_ > 0 and 0 <= dk < 0.26:
+                pose_bounce = 0.045 * math.sin(math.pi * dk / 0.26) * (1 if dk > 0.07 else -0.6)
         blinking = any(bb <= lt < bb + 0.12 for bb in ac["blinks"])
         en = ac.get("enter")
         walk_w = 0.0; walk_ph = 0.0; walk_dx = 0.0
@@ -536,9 +666,9 @@ def render_frame(sc, t, leg=True):
                 y += (1 - e) * 1100 * SC
             elif en == "drop":
                 y -= (1 - e) * 1400 * SC
-        elif pose_bounce > 0.004:
+        elif abs(pose_bounce) > 0.004:
             w0, h0 = im.width, im.height
-            im = scaled(im, 1 + pose_bounce * 0.5, 1 + pose_bounce)
+            im = scaled(im, 1 - pose_bounce * 0.45, 1 + pose_bounce)
             x += (w0 - im.width) / 2
             y += h0 - im.height
         # "bounce" no ritmo das palavras (ator principal)
@@ -578,7 +708,10 @@ def render_frame(sc, t, leg=True):
                 fx_, fy_ = sc["focus_fg"] if "focus_fg" in sc else (CW / 2, CH * 0.47)
                 base.alpha_composite(fim, (int(fx_ - fim.width * fx_ / CW), int(fy_ - fim.height * fy_ / CH)))
         else:
-            base.alpha_composite(sc["fg_img"])
+            if sc.get("fg_float", True):
+                base.alpha_composite(sc["fg_img"], (0, int(math.sin(lt * 2.6) * 5 * SC)))
+            else:
+                base.alpha_composite(sc["fg_img"])
     # câmera
     cam = sc.get("cam", "in")
     cx, cy = CW / 2, CH / 2
@@ -588,6 +721,20 @@ def render_frame(sc, t, leg=True):
         z = 1.12 - 0.12 * ease(u)
     elif cam == "punch":
         z = 1.0 + 0.16 * (1 - ease(lt / 0.35)) + 0.05 * u
+    elif cam in ("pan_l", "pan_r"):
+        z = 1.2
+        span = (CW - CW / z) / 2
+        k = ease(u)
+        cx = CW / 2 + (span * (1 - 2 * k) if cam == "pan_l" else span * (2 * k - 1)) * 0.95
+    elif cam == "dolly":
+        z = 1.0 + 0.24 * ease(u)
+        cx = CW / 2 + CW * 0.03 * math.sin(u * math.pi)
+    elif cam == "zoom_out_fast":
+        z = 1.0 + 0.30 * (1 - ease(lt / 0.5))
+    elif cam == "orbit":
+        z = 1.14
+        cx = CW / 2 + (CW - CW / z) / 2 * 0.6 * math.sin(u * math.pi * 1.2 - 0.6)
+        cy = CH / 2 + (CH - CH / z) / 2 * 0.5 * math.cos(u * math.pi * 1.2)
     elif cam in ("up", "down"):
         z = 1.18
         span = (CH - CH / z) / 2
@@ -675,7 +822,8 @@ def sfx_events():
     for i, sc in enumerate(SCENES):
         t0 = sc["t0"]
         if i > 0 and not sc.get("no_whoosh"):
-            ev.append(("whoosh", t0 - 0.12, 0.22))
+            tk = trans_of(i)
+            ev.append(({"glitch": "glitch", "zoom": "swoosh_down"}.get(tk, "whoosh"), t0 - 0.12, 0.22))
         if sc.get("beat") is not None:
             ev.append(("whoosh", t0 + sc["beat"] - 0.08, 0.14))
         for ac in sc["acts"]:
@@ -733,11 +881,11 @@ def main():
         sc_ = SCENES[si]
         if si + 1 < len(SCENES) and t > sc_["t1"] - WT:
             p_ = ((t - (sc_["t1"] - WT)) / WT) ** 3
-            fr = chicote(fr, -p_ * 420, p_ * 260)
+            fr = aplica_trans(fr, trans_of(si + 1), p_, True)
         elif si > 0 and t < sc_["t0"] + WT:
             p_ = 1 - (1 - (t - sc_["t0"]) / WT) ** 3
             p_ = 1 - p_
-            fr = chicote(fr, p_ * 420, p_ * 260)
+            fr = aplica_trans(fr, trans_of(si), p_, False)
         fr = fr.convert("RGBA"); desenha_legenda(fr, t); fr = fr.convert("RGB")
         ff.stdin.write(fr.tobytes())
         if f % 300 == 0:
