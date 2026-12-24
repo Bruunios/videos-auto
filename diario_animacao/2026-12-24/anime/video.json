@@ -1,0 +1,59 @@
+{
+ "tema": "Dragon Ball Z — saga do Cell, resumo com spoiler (Jogos de Cell, Goku desiste e manda Gohan, mini Cells, Androide 16, Gohan vira Super Saiyajin 2, Cell tenta se explodir, Goku se sacrifica, Cell volta, Kamehameha de um braço com o pai do lado)",
+ "origem_tema": "fórmula do canal (repetir 'Code Geass: o final resumido', acerto de 22/12: reviravolta de anime clássico muito querido); Dragon Ball Super: Beerus no top 10 de animes da Netflix em novembro/2026 (Critical Hits); ainda não feito no canal",
+ "titulo": "Dragon Ball Z: o pai desiste #anime",
+ "protagonista": "gohan_c",
+ "elenco": [
+  "gohan_c",
+  "gohan_super_c",
+  "goku_c",
+  "goku_super_c",
+  "cell_c",
+  "cell_jr_c",
+  "androide_c",
+  "kenji",
+  "dani",
+  "rocky"
+ ],
+ "descricao": "No meio da luta que valia a Terra, Goku desiste e manda o filho lutar no lugar dele. Dragon Ball Z, a saga do Cell, resumida com spoiler numa versão animada do Studio Anime Flash. Goku ou Gohan: quem é o mais forte de verdade? Comenta qual anime você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#anime",
+   "#dragonballz",
+   "#dragonball",
+   "#goku",
+   "#animebrasil"
+  ],
+  "tiktok": [
+   "#anime",
+   "#foryou",
+   "#dragonballz",
+   "#goku",
+   "#animebrasil"
+  ]
+ },
+ "estrutura": "narrativa linear da reviravolta (mesma fórmula de Code Geass) com cartões lista e versus; nomes grandes na 1ª aparição; final em loop",
+ "look": "vivo",
+ "cenarios_novos": [
+  "ringue_torneio",
+  "planetinha",
+  "raio_energia",
+  "aura (bg29.py)"
+ ],
+ "fontes": [
+  "https://criticalhits.com.br/anime/os-10-animes-mais-assistidos-da-netflix-em-novembro-de-2026/",
+  "enredo da saga do Cell (Dragon Ball Z, episódios dos Jogos de Cell)"
+ ],
+ "obs": "visual original nosso: Goku de agasalho azul e cabelo azul-escuro, forma máxima com cabelo branco; Gohan de verde; Cell lilás com laranja; nada da paleta oficial",
+ "buffer": {
+  "asset": "6b2cafd86d3bd61a1126d571",
+  "youtube": "6b2cafe72880381f1937d581",
+  "instagram": "6b2cafe8a67e7d5caa71ed66",
+  "tiktok": "6b2cafe8f3f624c49fbde69c"
+ },
+ "canal": "anime",
+ "data": "2026-12-24",
+ "rodada": "manhã",
+ "post": "2026-12-24T09:00:00-03:00",
+ "duracao_s": 64.1
+}

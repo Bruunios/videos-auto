@@ -1,0 +1,56 @@
+{
+ "tema": "Top Gun: Maverick (2022) — resumo com spoiler (Maverick capitão há 30 anos, treino para destruir usina de urânio no cânion, Rooster filho do Goose, percurso em 2:15, Maverick abatido salvando Rooster, Rooster volta e cai, os dois roubam um caça velho na base inimiga)",
+ "origem_tema": "estreia no streaming: Top Gun: Maverick entra no catálogo da Netflix em 24/12 (Olhar Digital, lançamentos da semana 21–27/12); sucesso dos últimos anos; nos cinemas, Doutor Destino e Duna 3 já saíram no canal e Jogos Vorazes evitado (morte de adolescentes)",
+ "titulo": "Top Gun Maverick: o caça roubado #topgun",
+ "protagonista": "maverick_c",
+ "elenco": [
+  "maverick_c",
+  "maverick_sem_oculos_c",
+  "rooster_c",
+  "hangman_c",
+  "almirante_c",
+  "piloto_c"
+ ],
+ "descricao": "Abatidos em território inimigo, Maverick e Rooster só têm uma saída: roubar um caça velho. Top Gun: Maverick resumido com spoiler, o filme que chega hoje à Netflix. Maverick ou Rooster: quem você queria do seu lado? Comenta qual filme você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#filmes",
+   "#topgun",
+   "#topgunmaverick",
+   "#tomcruise",
+   "#resumodefilme"
+  ],
+  "tiktok": [
+   "#filmes",
+   "#foryou",
+   "#topgun",
+   "#topgunmaverick",
+   "#resumodefilme"
+  ]
+ },
+ "estrutura": "narrativa linear com cartões (contador 30 anos / 2:30 / 2:15, mito ou verdade, versus) e final em loop",
+ "look": "quente",
+ "cenarios_novos": [
+  "ceu_voo",
+  "porta_avioes",
+  "canion",
+  "cockpit_jato",
+  "base_inimiga (bg29.py)"
+ ],
+ "fontes": [
+  "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/netflix-lancamentos-da-semana-21-a-27-de-dezembro/",
+  "https://www.ingresso.com/noticias/filme-vingadores-doutor-destino-lider-bilheteria-ingressocom-top-5-cinema-17-a-20-de-dezembro-2026"
+ ],
+ "obs": "personagens com visual original nosso (macacão azul-petróleo, Rooster de jaqueta marrom); caças desenhados genéricos, sem marcas",
+ "buffer": {
+  "asset": "6b2cacbd2549fc126c0d0d63",
+  "youtube": "6b2caccdb187c1e57c9d5435",
+  "instagram": "6b2caccecf4001168b57ccf5",
+  "tiktok": "6b2caccef3f624c49fbd0c2d"
+ },
+ "canal": "filmes",
+ "data": "2026-12-24",
+ "rodada": "manhã",
+ "post": "2026-12-24T09:00:00-03:00",
+ "duracao_s": 63.1
+}

@@ -1,0 +1,30 @@
+{
+ "lido_em": "2026-12-24T02:0x -03:00 (Buffer list_posts includeMetrics)",
+ "titulo": "E se você morasse em Marte?",
+ "youtube": {
+  "views": 8,
+  "curtidas": 0,
+  "comentarios": 0,
+  "metrics_atualizadas": "2026-12-23T21:47:04.170Z",
+  "obs": "Buffer não traz tempo assistido do YouTube"
+ },
+ "instagram": {
+  "views": 156,
+  "curtidas": 3,
+  "comentarios": 0,
+  "metrics_atualizadas": "2026-12-24T03:22:02.238Z",
+  "compartilhamentos": 0,
+  "salvos": 0,
+  "alcance": 122,
+  "tempo_medio_s": 20.68
+ },
+ "tiktok": {
+  "views": 27,
+  "curtidas": 1,
+  "comentarios": 0,
+  "metrics_atualizadas": "2026-12-23T22:27:13.894Z",
+  "compartilhamentos": 0,
+  "alcance": 0,
+  "tempo_medio_s": 13.73
+ }
+}

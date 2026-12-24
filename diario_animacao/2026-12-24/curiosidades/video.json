@@ -1,0 +1,59 @@
+{
+ "tema": "E se a Terra parasse de girar? (chão a ~1.500 km/h no Brasil, parada brusca: tudo voa pro leste e ventos acima da velocidade do som; parada lenta: oceanos vão pros polos, continente no meio, 1 dia = 1 ano, Natal de 6 meses)",
+ "origem_tema": "fórmula do canal: 'E se' sobre o planeta (o acerto 'E se a Terra não fosse inclinada?' deu 7,2 mil views); gancho de véspera de Natal (Papai Noel)",
+ "titulo": "E se a Terra parasse de girar? #ciencia",
+ "protagonista": "caio",
+ "elenco": [
+  "caio",
+  "leo",
+  "pri",
+  "gui",
+  "vovo_lu",
+  "surfista",
+  "malu",
+  "prof_zeca",
+  "noel_c"
+ ],
+ "descricao": "Se a Terra parasse de girar agora, você sairia voando a uns 1.500 km/h sem dar um passo. E se ela parasse devagar, um dia ia durar um ano inteiro. Lado do sol ou lado da noite: onde você ia morar? Comenta qual E se você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#ciencia",
+   "#planetaterra",
+   "#espaco",
+   "#fisica"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#ciencia",
+   "#planetaterra",
+   "#espaco"
+  ]
+ },
+ "estrutura": "duas hipóteses (parada brusca x parada lenta) com cartões: contador, lista, versus, ranking, mito ou verdade; final em loop",
+ "look": "frio",
+ "cenarios_novos": [
+  "terra_parada (normal/parada/dia_noite)",
+  "cidade_vento (bg29.py)"
+ ],
+ "fontes": [
+  "https://canaltech.com.br/espaco/o-que-aconteceria-se-a-terra-parasse-de-girar-165155/ (atmosfera a ~1,7 mil km/h no equador; ESRI: oceanos nos polos e megacontinente no equador; 6 meses de luz e 6 de escuridão)",
+  "https://www.tecmundo.com.br/ciencia/276989-aconteceria-terra-parasse-girar.htm (rotação 1.674 km/h; você voaria pro leste a ~1,6 mil km/h; dia iluminado de 6 meses)",
+  "https://www.esri.com/news/arcuser/0610/nospin.html (simulação citada pelo Canaltech)",
+  "velocidade do som ~1.235 km/h ao nível do mar (comparação nossa)"
+ ],
+ "obs": "hipóteses marcadas no roteiro ('segundo simulações')",
+ "buffer": {
+  "asset": "6b2caef7a2e584b19b54fe0d",
+  "youtube": "6b2caf04fbf01ead73f12c3d",
+  "instagram": "6b2caf0519ced2050a9479c0",
+  "tiktok": "6b2caf05cf4001168b583596"
+ },
+ "checa_parado": "5 trechos de 1,1–1,4 s (cartões) após 2 rodadas; nada acima de 1,5 s",
+ "canal": "curiosidades",
+ "data": "2026-12-24",
+ "rodada": "manhã",
+ "post": "2026-12-24T09:00:00-03:00",
+ "duracao_s": 64.9
+}

@@ -1,0 +1,31 @@
+{
+ "lido_em": "2026-12-24T02:0x -03:00 (Buffer list_posts includeMetrics)",
+ "titulo": "Gremlins: o presente de Natal maldito",
+ "youtube": {
+  "views": 1276,
+  "curtidas": 26,
+  "comentarios": 0,
+  "metrics_atualizadas": "2026-12-23T22:14:08.893Z",
+  "obs": "Buffer não traz tempo assistido do YouTube"
+ },
+ "instagram": {
+  "views": 457,
+  "curtidas": 11,
+  "comentarios": 0,
+  "metrics_atualizadas": "2026-12-24T03:15:55.352Z",
+  "compartilhamentos": 0,
+  "salvos": 1,
+  "alcance": 386,
+  "tempo_medio_s": 19.33
+ },
+ "tiktok": {
+  "views": 0,
+  "curtidas": 0,
+  "comentarios": 0,
+  "metrics_atualizadas": "2026-12-23T22:51:29.662Z",
+  "compartilhamentos": 0,
+  "alcance": 0,
+  "tempo_medio_s": 0,
+  "obs": "TikTok do Filme em Minutos segue zerado"
+ }
+}
