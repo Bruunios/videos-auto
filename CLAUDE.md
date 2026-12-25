@@ -136,6 +136,13 @@ Semana: ~72 mil views em 27 vídeos (YouTube ~55%). Retenção média 12–23 s 
     não cita. Transformação: mostre com brilho, energia, expressão e movimento, sem depender de cor de cabelo;
   - deixe claro que é versão nossa: "versão animada do <canal>" na tela no começo e na descrição;
   - na folha de prévia, confira cor por cor antes do render.
+- **AVISO NA DESCRIÇÃO (Bruno, 25/12: é uma das principais reclamações do público) — OBRIGATÓRIO em todo vídeo de filme ou anime**,
+  no YouTube, no Instagram e no TikTok (Filme em Minutos e Studio Anime Flash; no ImaginaSó, só se aparecer personagem de obra):
+  depois da pergunta e antes das hashtags, uma linha própria:
+  `🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.`
+  Pode variar um pouco as palavras, mas sempre com os dois pontos: é de propósito e é por direitos autorais. Não escreva
+  "sem violação de direitos", "uso justo" nem nada que prometa proteção legal. Confira a linha nas 3 descrições antes de agendar
+  no Buffer. Comentário reclamando das cores: responda com a mesma explicação, com educação.
 - **QUEM É QUEM (Bruno, 25/12: gostou da máscara rachada no vídeo do Naruto; quer entender na hora qual personagem é)**:
   - **nome na tela** na 1ª vez que cada personagem aparece (`label`, 1–1,5 s) e de novo quando ele volta depois de várias cenas;
   - **1 marca própria por personagem, criada por nós** a partir do PAPEL dele na história (capitão, médica, caçador, traidor...) ou de um
