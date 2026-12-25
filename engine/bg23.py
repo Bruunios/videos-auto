@@ -263,3 +263,8 @@ def gym():
     out = wall("#d8c8a8", 1400) + floor("#8a6a4a", 1400)
     out += window(250, 500, 300, 360) + window(800, 500, 300, 360)
     return out
+
+
+# desenhos novos (25/12/2026): substituem as versões acima, mesma assinatura
+from bichos import sperm_whale
+from bg33 import beach_day

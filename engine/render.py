@@ -111,8 +111,9 @@ def rsvg(svg, w, h):
     hsh = hashlib.md5((svg + f"{w}x{h}").encode()).hexdigest()
     p = f"cache/{hsh}.png"
     if not os.path.exists(p):
-        open("cache/tmp.svg", "w").write(svg)
-        subprocess.run(["rsvg-convert", "-w", str(w), "-h", str(h), "cache/tmp.svg", "-o", p], check=True)
+        p_ = f"{p}.{os.getpid()}.tmp"      # grava à parte e troca de uma vez: 2 processos não se atropelam
+        subprocess.run(["rsvg-convert", "-w", str(w), "-h", str(h), "-o", p_], input=svg.encode(), check=True)
+        os.replace(p_, p)
     return Image.open(p).convert("RGBA")
 
 
@@ -121,35 +122,34 @@ def full_svg(body, transparent=False):
             + ("" if transparent else "") + body + "</svg>")
 
 
-PADX, PADY = 30, 60
+PADX, PADY = 90, 60
+
+
+def rsvg_mem(svg, w, h):
+    """como rsvg(), sem gravar em disco (poses que mudam a cada quadro)"""
+    import io
+    p = subprocess.run(["rsvg-convert", "-w", str(w), "-h", str(h)], input=svg.encode(), stdout=subprocess.PIPE, check=True).stdout
+    return Image.open(io.BytesIO(p)).convert("RGBA")
 
 
 def sombreia(im):
-    """cel shading + luz de recorte: sombra fria embaixo/direita, brilho quente em cima/esquerda"""
-    import numpy as _np
-    from PIL import ImageFilter as _IF
-    a = _np.asarray(im).astype(_np.float32)
-    al = a[:, :, 3] / 255.0
-    if al.max() == 0:
+    """cel shading + luz de recorte: sombra fria embaixo/direita, brilho quente em cima/esquerda (OpenCV, meia resolução)"""
+    import cv2
+    a = np.asarray(im)
+    h, w = a.shape[:2]
+    if a[:, :, 3].max() == 0:
         return im
     d = max(4, int(im.width / 40))
-    def sh(x, dx, dy):
-        o = _np.zeros_like(x)
-        h, w = x.shape
-        o[max(0, dy):h + min(0, dy), max(0, dx):w + min(0, dx)] = x[max(0, -dy):h - max(0, dy), max(0, -dx):w - max(0, dx)]
-        return o
-    lado_luz = _np.clip(al - sh(al, d, d), 0, 1)            # borda virada para a luz (cima/esquerda)
-    lado_sombra = _np.clip(al - sh(al, -2 * d, -2 * d), 0, 1)  # borda oposta
-    blur = lambda x, r: _np.asarray(Image.fromarray((x * 255).astype(_np.uint8)).filter(_IF.GaussianBlur(r))) / 255.0
-    ls = blur(lado_sombra, d * 0.8) * al
-    ll = blur(lado_luz, d * 0.4) * al
-    yy = _np.linspace(0, 1, im.height)[:, None]
-    grad = 1 - 0.10 * yy                                      # um pouco mais escuro embaixo
-    rgb = a[:, :, :3] * grad[:, :, None]
-    rgb = rgb * (1 - 0.30 * ls[:, :, None]) + _np.array([40, 30, 90]) * 0.30 * ls[:, :, None]
-    rgb = rgb + _np.array([255, 236, 200]) * 0.22 * ll[:, :, None]
-    a[:, :, :3] = _np.clip(rgb, 0, 255)
-    return Image.fromarray(a.astype(_np.uint8), "RGBA")
+    al = a[:, :, 3].astype(np.float32) / 255.0
+    q = cv2.resize(al, (max(1, w // 2), max(1, h // 2)), interpolation=cv2.INTER_AREA)
+    mv = lambda dx, dy: cv2.warpAffine(q, np.float32([[1, 0, dx / 2], [0, 1, dy / 2]]), (q.shape[1], q.shape[0]))
+    luz = cv2.GaussianBlur(np.clip(q - mv(d, d), 0, 1), (0, 0), max(.5, d * 0.2))
+    som = cv2.GaussianBlur(np.clip(q - mv(-2 * d, -2 * d), 0, 1), (0, 0), max(.5, d * 0.4))
+    luz = (cv2.resize(luz, (w, h)) * al * 0.22)[:, :, None]
+    som = (cv2.resize(som, (w, h)) * al * 0.30)[:, :, None]
+    rgb = a[:, :, :3].astype(np.float32) * (1 - 0.10 * np.linspace(0, 1, h, dtype=np.float32)[:, None, None])
+    rgb = rgb * (1 - som) + np.float32([40, 30, 90]) * som + np.float32([255, 236, 200]) * luz
+    return Image.fromarray(np.dstack([np.clip(rgb, 0, 255).astype(np.uint8), a[:, :, 3]]), "RGBA")
 
 
 def gradua(im):
@@ -164,6 +164,31 @@ def gradua(im):
     a = a * (1 - 0.10 * nev[:, :, None]) + _np.array([230, 235, 245]) * 0.10 * nev[:, :, None]
     a = a * (1 - 0.18 * _np.clip(yy / h - 0.7, 0, 1)[:, :, None] * 3.3)
     return Image.fromarray(_np.clip(a, 0, 255).astype(_np.uint8)).convert("RGBA")
+
+
+MX, MY = 150, 70      # sobra das camadas do cenário (para o parallax não mostrar borda)
+
+
+def _com_alfa(im, f):
+    al = im.split()[3]
+    out = f(im).convert("RGBA")
+    out.putalpha(al)
+    return out
+
+
+def camadas_de(sc):
+    """camadas do cenário (bg33.Cen) rasterizadas sob demanda: [(img, profundidade, anim)], frente"""
+    if "_cam" in sc:
+        return sc["_cam"]
+    w, h = OW + 2 * MX, OH + 2 * MY
+    def rz(b, luz=True):
+        im = rsvg(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="{-MX} {-MY} {w} {h}">{b}</svg>', int(w * SC), int(h * SC))
+        return _com_alfa(_com_alfa(im, gradua) if luz else im, lambda x: aplica_look(x, sc.get("look")))
+    bg = sc["bg"]
+    m = sc.get("main")
+    fr = bg.frente if (m is None or m["a"]["s"] <= 2.0) else ""     # close: sem folhagem na frente
+    sc["_cam"] = ([(rz(b), d, an) for b, d, an in bg.camadas if b], rz(fr) if fr else None)
+    return sc["_cam"]
 
 
 def actor_img(a, expr):
@@ -192,19 +217,25 @@ def actor_dyn(a, expr, p, blink=False, talk=0.0):
     s = a["s"] * SC
     vb = f"{-PADX} {-PADY} {300+2*PADX} {520+2*PADY}"
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{(300+2*PADX)*s:.0f}" height="{(520+2*PADY)*s:.0f}" viewBox="{vb}">{body}</svg>'
-    im = sombreia(rsvg(svg, int((300 + 2 * PADX) * s), int((520 + 2 * PADY) * s)))
+    im = sombreia(rsvg_mem(svg, int((300 + 2 * PADX) * s), int((520 + 2 * PADY) * s)))
     _DYN[key] = im
-    if len(_DYN) > 300:
+    if len(_DYN) > 40:
         _DYN.popitem(last=False)
     return im
 
 
-OPEN = {"neutral", "smile", "surprised", "sad", "angry", "determined", "creepy", "cry", "evil"}
+OPEN = {"neutral", "smile", "surprised", "sad", "angry", "determined", "creepy", "cry", "evil",
+        "piscadinha", "desconfiado", "entediado", "pensativo", "confuso", "apavorado", "gritando", "furioso", "envergonhado", "nojo", "convencido", "suplicante"}
 
 GEST = {"smile": ["stand", "point", "open", "wave"], "happy": ["both_up", "wave", "open", "stand"],
         "surprised": ["scared", "stand", "head_hold"], "sad": ["stand", "head_hold", "shrug"],
         "angry": ["hips", "cross", "fist_up", "point"], "determined": ["fist_up", "hips", "point", "cross"],
-        "neutral": ["stand", "think", "point", "shrug"], "creepy": ["stand", "open", "hips"], "cry": ["head_hold", "stand", "shrug"], "evil": ["cross", "point", "hips", "fist_up"]}
+        "neutral": ["stand", "think", "point", "shrug"], "creepy": ["stand", "open", "hips"], "cry": ["head_hold", "stand", "shrug"], "evil": ["cross", "point", "hips", "fist_up"],
+        "apaixonado": ["open", "both_up", "stand"], "encantado": ["both_up", "open", "wave"], "rindo": ["open", "hips", "both_up"], "gargalhada": ["head_hold", "both_up", "open"],
+        "piscadinha": ["point", "wave", "hips"], "desconfiado": ["cross", "think", "hips"], "entediado": ["cross", "stand", "shrug"], "pensativo": ["think", "stand", "cross"],
+        "confuso": ["shrug", "think", "head_hold"], "tonto": ["head_hold", "open", "stand"], "apavorado": ["scared", "head_hold", "both_up"], "gritando": ["head_hold", "both_up", "scared"],
+        "furioso": ["fist_up", "hips", "point", "both_up"], "envergonhado": ["stand", "think", "shrug"], "orgulhoso": ["hips", "cross", "fist_up"], "nojo": ["scared", "open", "stand"],
+        "dormindo": ["stand"], "aliviado": ["stand", "open", "hips"], "convencido": ["cross", "hips", "point"], "suplicante": ["stand", "open", "think"]}
 
 
 def pose_frames(a, pose):
@@ -248,7 +279,8 @@ def aplica_look(im, look=None):
 
 
 def prepare(sc):
-    sc["bg_img"] = aplica_look(gradua(rsvg(full_svg(sc["bg"]), CW, CH)), sc.get("look"))
+    sc["cen"] = hasattr(sc["bg"], "camadas")
+    sc["bg_img"] = None if sc["cen"] else aplica_look(gradua(rsvg(full_svg(sc["bg"]), CW, CH)), sc.get("look"))
     sc["fg_img"] = rsvg(full_svg(sc["fg"]), CW, CH) if sc.get("fg") else None
     acts = []
     for a in sc.get("actors", []):
@@ -274,7 +306,13 @@ def prepare(sc):
     rnd = random.Random(hash(sc["at"]) & 0xfff)
     for ac in chars_:
         a = ac["a"]
-        if a.get("lying") or a.get("pose") == "pray" or a.get("no_gesture"):
+        if a.get("anim") in MO.CORPO:
+            continue
+        if a.get("lying") or a.get("pose") == "pray":
+            continue
+        if a.get("no_gesture"):      # sem gestos, mas respira, pisca e olha em volta
+            if a.get("pose") != "pray":
+                ac["keys"] = [(0.0, MO.resolve(a.get("pose") or "stand"))]
             continue
         if a.get("anim") in ("run_left", "run_right"):
             ac["run"] = True
@@ -302,7 +340,7 @@ def prepare(sc):
         a = ac["a"]
         if "enter" in a:
             ac["enter"] = a["enter"]
-        elif a.get("anim") in ("run_left", "run_right", "fall", "rise", "drift", "lower", "down"):
+        elif a.get("anim") in ("run_left", "run_right", "fall", "rise", "drift", "lower", "down") + MO.CORPO:
             ac["enter"] = None
         elif len(acts) == 1 or a.get("lying") or a.get("s", 1) > 2.0:
             ac["enter"] = "pop"
@@ -561,11 +599,79 @@ def aplica_trans(fr, kind, p_, saindo):
     return chicote(fr, sgn * p_ * 420, p_ * 260)
 
 
+def cola(base, im, x, y):
+    """alpha_composite que aceita posição negativa (personagem saindo do quadro)"""
+    x, y = int(x), int(y)
+    sx, sy = max(0, -x), max(0, -y)
+    if sx < im.width and sy < im.height and x < base.width and y < base.height:
+        base.alpha_composite(im, (max(0, x), max(0, y)), (sx, sy))
+
+
+def camera(sc, lt, u, dur):
+    # câmera
+    cam = sc.get("cam", "in")
+    cx, cy = CW / 2, CH / 2
+    if cam == "in":
+        z = 1.0 + 0.10 * ease(u)
+    elif cam == "out":
+        z = 1.12 - 0.12 * ease(u)
+    elif cam == "punch":
+        z = 1.0 + 0.16 * (1 - ease(lt / 0.35)) + 0.05 * u
+    elif cam in ("pan_l", "pan_r"):
+        z = 1.2
+        span = (CW - CW / z) / 2
+        k = ease(u)
+        cx = CW / 2 + (span * (1 - 2 * k) if cam == "pan_l" else span * (2 * k - 1)) * 0.95
+    elif cam == "dolly":
+        z = 1.0 + 0.24 * ease(u)
+        cx = CW / 2 + CW * 0.03 * math.sin(u * math.pi)
+    elif cam == "zoom_out_fast":
+        z = 1.0 + 0.30 * (1 - ease(lt / 0.5))
+    elif cam == "orbit":
+        z = 1.14
+        cx = CW / 2 + (CW - CW / z) / 2 * 0.6 * math.sin(u * math.pi * 1.2 - 0.6)
+        cy = CH / 2 + (CH - CH / z) / 2 * 0.5 * math.cos(u * math.pi * 1.2)
+    elif cam in ("up", "down"):
+        z = 1.18
+        span = (CH - CH / z) / 2
+        k = ease(u)
+        cy = CH / 2 + (span * (1 - 2 * k) if cam == "up" else span * (2 * k - 1)) * 0.95
+    else:
+        z = 1.0
+    beat = sc.get("beat")
+    if beat is not None and lt >= beat:
+        # segundo enquadramento: câmera desliza suave até o close (sem corte seco)
+        ub = (lt - beat) / max(dur - beat, 0.01)
+        z1 = 1.30 + 0.05 * ease(ub)
+        fx_, fy_ = sc["focus"]
+        fy_ = min(fy_ + CH * 0.08, CH)
+        kb = ease((lt - beat) / 0.55)
+        z = z + (z1 - z) * kb
+        cx = cx + (fx_ - cx) * kb
+        cy = cy + (fy_ - cy) * kb
+    return z, cx, cy
+
+
 def render_frame(sc, t, leg=True):
     lt = t - sc["t0"]
     dur = sc["t1"] - sc["t0"]
     u = lt / max(dur, 0.01)
-    base = sc["bg_img"].copy()
+    cam_z, cam_x, cam_y = camera(sc, lt, u, dur)
+    if sc["cen"]:
+        cams, frente = camadas_de(sc)
+        base = Image.new("RGBA", (CW, CH), (0, 0, 0, 255))
+        for im_, d_, an_ in cams:
+            ox = (cam_x - CW / 2 + 26 * SC * math.sin(t * 0.8)) * (1 - d_)
+            oy = (cam_y - CH / 2) * (1 - d_) * 0.5
+            if an_ == "nuvem":
+                ox += 16 * SC * lt
+            elif an_ == "balanco":
+                oy += 14 * SC * math.sin(t * 1.5)
+            ox = max(-MX * SC, min(MX * SC, ox)); oy = max(-MY * SC, min(MY * SC, oy))
+            sx0, sy0 = int(MX * SC - ox), int(MY * SC - oy)
+            base.alpha_composite(im_, (0, 0), (sx0, sy0, sx0 + CW, sy0 + CH))
+    else:
+        base = sc["bg_img"].copy()
     for ac in sc["acts"]:
         a = ac["a"]
         dx = dy = 0.0
@@ -602,6 +708,10 @@ def render_frame(sc, t, leg=True):
             dy = math.sin(lt * 2.4 + ac["ph"]) * 5 * SC   # respiração
         im = ac["im"]
         blink_im = ac["blink"]
+        giro_ = 0.0
+        if "fn" in a:                       # B(): animal/objeto redesenhado a cada quadro
+            w_, h_ = a["w"], a["h"]
+            im = ac["im"] = sombreia(rsvg_mem(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w_*SC:.0f}" height="{h_*SC:.0f}" viewBox="0 0 {w_} {h_}"><g transform="translate({w_/2},{h_/2})">{a["fn"](lt)}</g></svg>', int(w_ * SC), int(h_ * SC)))
         pose_bounce = 0.0
         if "keys" in ac and len(ac["keys"]) > 1 and not a.get("lying"):
             tk_ = max((tq for tq, _ in ac["keys"] if tq <= lt), default=0.0)
@@ -637,7 +747,7 @@ def render_frame(sc, t, leg=True):
             if a.get("expr2") and sc.get("beat") and lt >= sc["beat"]:
                 expr = a["expr2"]
             tk = 0.0
-            if ac is sc.get("main") and a.get("talk", True) and expr not in ("closed", "pray") and walk_w == 0:
+            if ac is sc.get("main") and a.get("talk", True) and expr not in ("closed", "pray", "dormindo", "gritando") and walk_w == 0:
                 tk = MO.talk_k(sc["wspans"], lq)
             im = ac["im"] = actor_dyn(a, expr, p, blinking and expr in OPEN, tk)
         else:
@@ -645,6 +755,16 @@ def render_frame(sc, t, leg=True):
                 im = ac["im2"]
             elif blink_im is not None and blinking:
                 im = blink_im
+        if anim in MO.CORPO and "svg" not in a:
+            p, giro_, dx, dy = MO.corpo(anim, lt, ac["ph"], a.get("ang", 0))
+            vx_, vy_ = a.get("vel", (0, 0))          # deslocamento em px/s
+            dx, dy = (dx + vx_ * lt) * SC, (dy + vy_ * lt) * SC
+            tk = MO.talk_k(sc["wspans"], lt) if ac is sc.get("main") and a["expr"] not in ("closed", "pray", "dormindo", "gritando") else 0.0
+            im = actor_dyn(a, a["expr"], MO.quant(p), blinking and a["expr"] in OPEN, tk)
+            if abs(giro_) > 0.5:
+                w0, h0 = im.width, im.height
+                im = im.rotate(-giro_, expand=True, resample=Image.BICUBIC)
+                dx -= (im.width - w0) / 2; dy -= (im.height - h0) / 2
         x, y = ac["x"] + dx + walk_dx, ac["y"] + dy
         # entrada
         te = (lt - ac["delay"]) / 0.32
@@ -690,15 +810,19 @@ def render_frame(sc, t, leg=True):
             ghost = im.copy()
             ghost.putalpha(ghost.split()[3].point(lambda p: p * 0.28))
             for g in (2, 1):
-                base.alpha_composite(ghost, (int(x - vx * g * 40 * SC), int(y - vy * g * 40 * SC)))
-        if "svg" not in a and not a.get("lying") and anim not in ("float", "fall", "rise", "drift"):
+                cola(base, ghost, x - vx * g * 40 * SC, y - vy * g * 40 * SC)
+        if "svg" not in a and not a.get("lying") and anim not in ("float", "fall", "rise", "drift", "flutua", "panico", "cai", "gira"):
             sw_ = 150 * a["s"] * SC
             fx_ = x + im.width / 2
             fy_ = ac["y"] + (PADY + 438) * a["s"] * SC
             if fy_ < CH:
                 sh_ = _sombra_contato(int(sw_ * 2), int(sw_ * 0.32))
                 base.alpha_composite(sh_, (int(fx_ - sh_.width / 2), int(fy_ - sh_.height / 2)))
-        base.alpha_composite(im, (int(x), int(y)))
+        cola(base, im, x, y)
+    if sc["cen"] and frente is not None:
+        ox = (cam_x - CW / 2 + 26 * SC * math.sin(t * 0.8)) * -0.3
+        ox = max(-MX * SC, min(MX * SC, ox)); sx0, sy0 = int(MX * SC - ox), int(MY * SC)
+        base.alpha_composite(frente, (0, 0), (sx0, sy0, sx0 + CW, sy0 + CH))
     if sc["fg_img"] is not None:
         tf = (lt - sc.get("fg_delay", 0.05)) / 0.3
         if tf < 1 and sc.get("fg_enter", True):
@@ -712,47 +836,7 @@ def render_frame(sc, t, leg=True):
                 base.alpha_composite(sc["fg_img"], (0, int(math.sin(lt * 2.6) * 5 * SC)))
             else:
                 base.alpha_composite(sc["fg_img"])
-    # câmera
-    cam = sc.get("cam", "in")
-    cx, cy = CW / 2, CH / 2
-    if cam == "in":
-        z = 1.0 + 0.10 * ease(u)
-    elif cam == "out":
-        z = 1.12 - 0.12 * ease(u)
-    elif cam == "punch":
-        z = 1.0 + 0.16 * (1 - ease(lt / 0.35)) + 0.05 * u
-    elif cam in ("pan_l", "pan_r"):
-        z = 1.2
-        span = (CW - CW / z) / 2
-        k = ease(u)
-        cx = CW / 2 + (span * (1 - 2 * k) if cam == "pan_l" else span * (2 * k - 1)) * 0.95
-    elif cam == "dolly":
-        z = 1.0 + 0.24 * ease(u)
-        cx = CW / 2 + CW * 0.03 * math.sin(u * math.pi)
-    elif cam == "zoom_out_fast":
-        z = 1.0 + 0.30 * (1 - ease(lt / 0.5))
-    elif cam == "orbit":
-        z = 1.14
-        cx = CW / 2 + (CW - CW / z) / 2 * 0.6 * math.sin(u * math.pi * 1.2 - 0.6)
-        cy = CH / 2 + (CH - CH / z) / 2 * 0.5 * math.cos(u * math.pi * 1.2)
-    elif cam in ("up", "down"):
-        z = 1.18
-        span = (CH - CH / z) / 2
-        k = ease(u)
-        cy = CH / 2 + (span * (1 - 2 * k) if cam == "up" else span * (2 * k - 1)) * 0.95
-    else:
-        z = 1.0
-    beat = sc.get("beat")
-    if beat is not None and lt >= beat:
-        # segundo enquadramento: câmera desliza suave até o close (sem corte seco)
-        ub = (lt - beat) / max(dur - beat, 0.01)
-        z1 = 1.30 + 0.05 * ease(ub)
-        fx_, fy_ = sc["focus"]
-        fy_ = min(fy_ + CH * 0.08, CH)
-        kb = ease((lt - beat) / 0.55)
-        z = z + (z1 - z) * kb
-        cx = cx + (fx_ - cx) * kb
-        cy = cy + (fy_ - cy) * kb
+    z, cx, cy = cam_z, cam_x, cam_y
     vw, vh = CW / z, CH / z
     # mostra 1/1.0 do canvas em z=1 (canvas inteiro); zoom recorta
     sx = sy = 0.0
@@ -840,6 +924,31 @@ def sfx_events():
     return ev
 
 
+_ULT = []
+
+
+def _quadro(f):
+    """um quadro final (rgb24), independente dos outros: roda em paralelo"""
+    t = f / FPS
+    random.seed(f)
+    si = max([i for i, q in enumerate(SCENES) if q["t0"] <= t], default=0)
+    if si not in _ULT:                       # guarda só as camadas das 2 últimas cenas
+        _ULT.append(si)
+        if len(_ULT) > 2:
+            SCENES[_ULT.pop(0)].pop("_cam", None)
+    fr = render_frame(SCENES[si], t, leg=False).convert("RGB")
+    WT = 0.2
+    sc_ = SCENES[si]
+    if si + 1 < len(SCENES) and t > sc_["t1"] - WT:
+        p_ = ((t - (sc_["t1"] - WT)) / WT) ** 3
+        fr = aplica_trans(fr, trans_of(si + 1), p_, True)
+    elif si > 0 and t < sc_["t0"] + WT:
+        p_ = (1 - (t - sc_["t0"]) / WT) ** 3
+        fr = aplica_trans(fr, trans_of(si), p_, False)
+    fr = fr.convert("RGBA"); desenha_legenda(fr, t)
+    return fr.convert("RGB").tobytes()
+
+
 def main():
     random.seed(7)
     for sc in SCENES:
@@ -862,6 +971,7 @@ def main():
         for i, sc in enumerate(SCENES):
             t = sc["t0"] + (sc["t1"] - sc["t0"]) * 0.6
             render_frame(sc, t).convert("RGB").resize((360, 640)).save(f"preview/{i:02d}.jpg", quality=85)
+            sc.pop("_cam", None)
         print("preview ok")
         return
     n = int(TOTAL * FPS)
@@ -871,25 +981,12 @@ def main():
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{OW}x{OH}", "-r", str(FPS), "-i", "-",
                            "-i", "audio/mix.wav", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
                            "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", os.environ.get("OUT", "out/video.mp4")], stdin=subprocess.PIPE)
-    si = 0
-    for f in range(n):
-        t = f / FPS
-        while si + 1 < len(SCENES) and t >= SCENES[si + 1]["t0"]:
-            si += 1
-        fr = render_frame(SCENES[si], t, leg=False).convert("RGB")
-        WT = 0.2
-        sc_ = SCENES[si]
-        if si + 1 < len(SCENES) and t > sc_["t1"] - WT:
-            p_ = ((t - (sc_["t1"] - WT)) / WT) ** 3
-            fr = aplica_trans(fr, trans_of(si + 1), p_, True)
-        elif si > 0 and t < sc_["t0"] + WT:
-            p_ = 1 - (1 - (t - sc_["t0"]) / WT) ** 3
-            p_ = 1 - p_
-            fr = aplica_trans(fr, trans_of(si), p_, False)
-        fr = fr.convert("RGBA"); desenha_legenda(fr, t); fr = fr.convert("RGB")
-        ff.stdin.write(fr.tobytes())
-        if f % 300 == 0:
-            print(f"{f}/{n}", flush=True)
+    import multiprocessing as mp
+    with mp.get_context("fork").Pool(max(1, min(4, os.cpu_count() or 1))) as pool:
+        for f, b in enumerate(pool.imap(_quadro, range(n), chunksize=12)):
+            ff.stdin.write(b)
+            if f % 300 == 0:
+                print(f"{f}/{n}", flush=True)
     ff.stdin.close(); ff.wait()
     print("done")
 

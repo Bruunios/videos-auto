@@ -144,3 +144,8 @@ def flag_br(x, y, s=1.0):
             f'<path d="M0,-96 L150,0 L0,96 L-150,0 Z" fill="#f2d24a" stroke="{OL}" stroke-width="5"/>'
             f'<circle cx="0" cy="0" r="58" fill="#2a4a9a" stroke="{OL}" stroke-width="5"/>'
             f'<path d="M-56,-10 Q0,-30 56,10" fill="none" stroke="#f8f4ec" stroke-width="10"/></g>')
+
+
+# desenhos novos (25/12/2026): substituem as versões acima, mesma assinatura
+from bichos import cow, car_p
+from comidas import food

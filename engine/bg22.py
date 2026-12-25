@@ -278,3 +278,7 @@ def dino_city():
     out += buildings(1350, False, 0.0, 9)
     out += ground("#8a9a8a", 1350)
     return out
+
+
+# desenhos novos (25/12/2026): substituem as versões acima, mesma assinatura
+from bichos import mouse_mammal, chicken, trex

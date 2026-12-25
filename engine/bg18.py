@@ -267,3 +267,7 @@ def stairs_city():
 
 def red_thread(x1, y1, x2, y2):
     return f'<path d="M{x1},{y1} Q{(x1+x2)/2},{min(y1,y2)-260} {x2},{y2}" fill="none" stroke="#e5383b" stroke-width="10" stroke-linecap="round"/>'
+
+
+# desenhos novos (25/12/2026): substituem as versões acima, mesma assinatura
+from bichos import flying_car

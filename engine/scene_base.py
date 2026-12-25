@@ -1,5 +1,8 @@
 """Funções auxiliares para escrever scenes.py: from scene_base import *"""
 from bg24 import *
+from bg33 import *        # cenários em camadas (parallax)
+from bichos import *      # animais e carros novos
+from comidas import *     # comidas novas
 
 FEET = 1490
 KIDS = ()
@@ -47,3 +50,9 @@ def billP(x, y, rot, t_in, dist=900):
 
 def propP(svg, cx, cy, w, h, anim="float", enter="pop", t_in=0.1, **kw):
     return P(f'<g transform="translate({w/2},{h/2})">{svg}</g>', cx - w / 2, cy - h / 2, w, h, anim, enter=enter, t_in=t_in, **kw)
+
+
+# ---------- animais/objetos vivos: B(lambda t: dog(0, 0, 1, t=t, run=1), 540, 1300) redesenha a cada quadro
+def B(fn, x, y, w=520, h=420, **kw):
+    """fn(t) devolve SVG centrado em (0,0); x, y = centro na tela. Ex.: B(lambda t: cat(0,0,1.2,t=t), 760, 1380)"""
+    return dict(fn=fn, svg=f'<g transform="translate({w/2},{h/2})">{fn(0.0)}</g>', x=x - w / 2, y=y - h / 2, w=w, h=h, anim=kw.pop("anim", "still"), **kw)

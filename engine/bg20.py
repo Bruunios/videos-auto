@@ -300,3 +300,7 @@ def wave_santas(n=5):
         y = 380 + k * 300
         out += f'<path d="M0,{y} q135,-60 270,0 t270,0 t270,0 t270,0" stroke="#7ad8ff" stroke-width="6" fill="none" opacity="0.5"/>'
     return out
+
+
+# desenhos novos (25/12/2026): substituem as versões acima, mesma assinatura
+from comidas import cookies

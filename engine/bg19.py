@@ -244,3 +244,7 @@ def season_split():
     out += sun(270, 500, 120, "#ffe27a") + f'<path d="M540,0 V{H}" stroke="{OL}" stroke-width="10"/>'
     out += "".join(f'<circle cx="{620+ (i*97)%400}" cy="{300+ (i*211)%1100}" r="10" fill="#ffffff"/>' for i in range(24))
     return out
+
+
+# desenhos novos (25/12/2026): substituem as versões acima, mesma assinatura
+from bichos import turtle

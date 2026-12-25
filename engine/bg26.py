@@ -405,3 +405,7 @@ def sofa(x, y, s=1.0, c="#5a6a9a"):
 
 def zzz(x, y, s=1.0, c="#f8f4ec"):
     return "".join(f'<text x="{x + k*60*s}" y="{y - k*70*s}" font-family="Poppins" font-weight="800" font-size="{int((90 + k*30)*s)}" fill="{c}" stroke="{OL}" stroke-width="8" paint-order="stroke">Z</text>' for k in range(3))
+
+
+# desenhos novos (25/12/2026): substituem as versões acima, mesma assinatura
+from comidas import cheese, sandwich, turkey, panettone, rabanada, wine_glass, beer_mug, steak, drumstick, water_glass

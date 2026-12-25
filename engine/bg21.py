@@ -151,3 +151,7 @@ def ash_burst(x, y, s=1.0, c="#3a2a30"):
     r = random.Random(11)
     return "".join(f'<circle cx="{x + r.uniform(-260,260)*s:.0f}" cy="{y + r.uniform(-300,200)*s:.0f}" r="{r.uniform(6,22)*s:.0f}" '
                    f'fill="{c}" opacity="{r.uniform(0.4,0.9):.2f}"/>' for _ in range(60))
+
+
+# desenhos novos (25/12/2026): substituem as versões acima, mesma assinatura
+from bichos import butterfly

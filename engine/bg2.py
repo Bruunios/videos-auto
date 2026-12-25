@@ -289,3 +289,9 @@ def curtain_room(closed=True, sunny=True):
 
 def shadow_people():
     return f'<ellipse cx="380" cy="1520" rx="240" ry="40" fill="#2a2230" opacity="0.35"/>'
+
+
+# desenhos novos (25/12/2026): substituem as versões acima, mesma assinatura
+from bichos import fox, rabbit, fish, shrimp
+from comidas import coffee
+from bg33 import city, kitchen

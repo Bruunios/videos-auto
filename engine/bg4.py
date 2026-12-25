@@ -151,3 +151,7 @@ def pit_top_view():
         out += f'<rect x="{540-w/2:.0f}" y="{960-h/2:.0f}" width="{w:.0f}" height="{h:.0f}" fill="rgb({sh},{sh-4},{sh-10})" stroke="{OL}" stroke-width="4"/>'
     out += f'<rect x="490" y="890" width="100" height="140" fill="#ffd86a" opacity="0.5"/>'
     return out
+
+
+# desenhos novos (25/12/2026): substituem as versões acima, mesma assinatura
+from bichos import dog

@@ -394,3 +394,7 @@ def contador_card(valor, unidade="", cor="#f2c94c", bgc="#141826", sub=""):
     if sub:
         g += _T(540, 1400, sub, 64)
     return g
+
+
+# desenhos novos (25/12/2026): substituem as versões acima, mesma assinatura
+from bg33 import praca, fundo_mar, montanha_neve, cozinha_retro

@@ -129,3 +129,7 @@ def courtroom():
     return (wall("#c89a6a", 1400, "#8a5a36") + flag_stripes(120, 300, 300, 200)
             + f'<rect x="80" y="1050" width="920" height="400" fill="#8a5a36" stroke="{OL}" stroke-width="6"/>'
             + f'<rect x="80" y="1050" width="920" height="40" fill="#6e4628" stroke="{OL}" stroke-width="5"/>' + floor("#7a5a40", 1450))
+
+
+# desenhos novos (25/12/2026): substituem as versões acima, mesma assinatura
+from comidas import icon_food

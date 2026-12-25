@@ -1,3 +1,4 @@
+import math as _m
 import zlib as _zl
 """Personagens chibi em vetor (SVG), parametrizados por tipo e expressão.
 Cada personagem cabe numa caixa 300x520, origem no canto superior esquerdo."""
@@ -5,6 +6,7 @@ Cada personagem cabe numa caixa 300x520, origem no canto superior esquerdo."""
 OL = "#221c22"   # contorno
 SW = 6           # espessura do contorno
 
+import re as _re
 CHARS = {
     "desmond": dict(skin="#f2c6a0", hair="#7a4a2a", hair_style="spiky", shirt="#6f7f45",
                     shirt2="#5c6a38", pants="#5c6a38", shoes="#4a3324", armband=True,
@@ -568,6 +570,51 @@ CHARS = {
                     pants="#d8d8e0", shoes="#8a8a94", armband=False, helmet=False, cap="astro", age="adult", label="Nina astronauta"),
 }
 
+LK = [0.0, 0.0]
+
+# ---------- volume (25/12/2026): sombra e luz seguindo cada forma. Mesmo traço, mais acabamento.
+_VR = _re.compile(r'<(path|ellipse|circle|rect) ([^<>]*?)/>')
+_LUZ = [1]        # 1 = luz vem da esquerda da tela; -1 quando o personagem está espelhado
+
+
+def _vol(svg):
+    """em toda forma grande com contorno: sombra em lua crescente no lado oposto da luz + brilho do lado da luz"""
+    def f(m):
+        tag, at = m.group(1), m.group(2)
+        fm = _re.search(r'fill="(#[0-9a-fA-F]{3,6})"', at)
+        if not fm or f'stroke="{OL}" stroke-width="{SW}"' not in at or "transform" in at or "opacity" in at:
+            return m.group(0)
+        c = fm.group(1)
+        if tag == "ellipse" and c in ("#fff", "#0c0a10"):      # olhos
+            return m.group(0)
+        geo = _re.sub(r'\s*(fill|stroke|stroke-width|stroke-linejoin|stroke-linecap)="[^"]*"', "", at)
+        nums = [abs(float(v)) for v in _re.findall(r'(?:rx|ry|r|width|height)="(-?[\d.]+)"', at)]
+        k = 0.5 if tag != "path" and nums and min(nums) < (30 if tag != "rect" else 40) else 1.0
+        h = c[1:] if len(c) == 7 else "".join(q * 2 for q in c[1:])
+        lum = sum(int(h[i:i + 2], 16) for i in (0, 2, 4)) / 765
+        i_ = "v%08x" % _zl.crc32((tag + geo).encode())
+        L = _LUZ[0]
+        b = f'<{tag} {geo} fill="none" '
+        return (f'<clipPath id="{i_}"><{tag} {geo}/></clipPath><{tag} {geo} fill="{c}"/><g clip-path="url(#{i_})">'
+                f'<g transform="translate({-9*k*L:.1f},{-9*k:.1f})">{b}stroke="#1c0f4a" stroke-width="{26*k:.0f}" opacity="{0.17 if lum > .25 else 0.34}"/></g>'
+                f'<g transform="translate({7*k*L:.1f},{8*k:.1f})">{b}stroke="#fff4dc" stroke-width="{9*k:.0f}" opacity="{0.34 if lum > .25 else 0.20}"/></g></g>'
+                f'<{tag} {at.replace(fm.group(0), chr(102) + "ill=" + chr(34) + "none" + chr(34))}/>')
+    return _VR.sub(f, svg)
+
+
+def _silhueta(svg):
+    """a mesma forma, toda em uma cor só (para projetar sombra)"""
+    return _re.sub(r'(fill|stroke)="#[0-9a-fA-F]{3,6}"', r'\1="#2a1040"', svg)
+
+
+def _membro(d, w):
+    """sombra e luz ao longo de braço/perna"""
+    L = _LUZ[0]
+    a = 'fill="none" stroke-linecap="round" stroke-linejoin="round"'
+    return (f'<path d="{d}" transform="translate({w*.27*L:.1f},{w*.12:.1f})" stroke="#1c0f4a" stroke-width="{w*.34:.1f}" opacity="0.20" {a}/>'
+            f'<path d="{d}" transform="translate({-w*.27*L:.1f},{-w*.10:.1f})" stroke="#fff4dc" stroke-width="{w*.12:.1f}" opacity="0.30" {a}/>')
+
+
 def _eyes(expr, cx, cy, sp, ghoul=None):
     out = []
     for s in (-1, 1):
@@ -581,12 +628,15 @@ def _eyes(expr, cx, cy, sp, ghoul=None):
             r = 30 if expr in ("surprised", "creepy") else 27
             pr = 13 if expr == "surprised" else (7 if expr == "creepy" else 17)
             out.append(f'<ellipse cx="{x}" cy="{cy}" rx="{r-4}" ry="{r}" fill="{"#0c0a10" if g_on else "#fff"}" stroke="{OL}" stroke-width="{SW}"/>')
-            out.append(f'<circle cx="{x}" cy="{cy+3}" r="{pr}" fill="{"#e8202a" if g_on or expr == "evil" else "#4a7fbf"}"/>')
-            out.append(f'<circle cx="{x}" cy="{cy+3}" r="{pr*0.55:.1f}" fill="{"#5a0008" if g_on else OL}"/>')
+            out.append(f'<circle cx="{x+LK[0]:.1f}" cy="{cy+3+LK[1]:.1f}" r="{pr}" fill="{"#e8202a" if g_on or expr == "evil" else "#4a7fbf"}"/>')
+            if not g_on:
+                out.append(f'<path d="M{x-pr*.72+LK[0]:.1f},{cy+3+pr*.42+LK[1]:.1f} A{pr*.84:.1f},{pr*.84:.1f} 0 0 0 {x+pr*.72+LK[0]:.1f},{cy+3+pr*.42+LK[1]:.1f}" fill="none" stroke="{"#ff8a6a" if expr == "evil" else "#9fd4ff"}" stroke-width="4" stroke-linecap="round" opacity="0.8"/>')
+                out.append(f'<path d="M{x-r+7},{cy-6} A{r-7},{r-3} 0 0 1 {x+r-7},{cy-6} Q{x},{cy-r*.62:.1f} {x-r+7},{cy-6} Z" fill="#2a1a5a" opacity="0.20"/>')
+            out.append(f'<circle cx="{x+LK[0]:.1f}" cy="{cy+3+LK[1]:.1f}" r="{pr*0.55:.1f}" fill="{"#5a0008" if g_on else OL}"/>')
             if g_on:
                 out.append(f'<path d="M{x+r-6},{cy+4} q18,8 30,30 M{x+r-8},{cy-6} q22,0 36,12" fill="none" stroke="#c81a24" stroke-width="3"/>')
-            out.append(f'<circle cx="{x-6}" cy="{cy-5}" r="6" fill="#fff"/>')
-            out.append(f'<circle cx="{x+6}" cy="{cy+9}" r="2.6" fill="#fff"/>')
+            out.append(f'<circle cx="{x-6+LK[0]*.7:.1f}" cy="{cy-5+LK[1]*.7:.1f}" r="6" fill="#fff"/>')
+            out.append(f'<circle cx="{x+6+LK[0]*.7:.1f}" cy="{cy+9+LK[1]*.7:.1f}" r="2.6" fill="#fff"/>')
             if expr == "evil":
                 out.append(f'<path d="M{x-r+3},{cy-2 + s*7} Q{x-r+2},{cy-r-6} {x},{cy-r-2} Q{x+r-2},{cy-r-6} {x+r-3},{cy-2 - s*7} Z" fill="#e8b89a" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/>')
             if expr == "cry":
@@ -829,7 +879,8 @@ def _arm(c, s, sh, a1, a2, U, F, fist=False):
     hx, hy = ex + F * fx, ey + F * fy
     d = f"M{sh[0]:.1f},{sh[1]:.1f} L{ex:.1f},{ey:.1f} L{hx:.1f},{hy:.1f}"
     out = (f'<path d="{d}" fill="none" stroke="{OL}" stroke-width="{34+2*SW}" stroke-linecap="round" stroke-linejoin="round"/>'
-           f'<path d="{d}" fill="none" stroke="{c["shirt"]}" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>')
+           f'<path d="{d}" fill="none" stroke="{c["shirt"]}" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>' + _membro(d, 34)
+           + f'<path d="M{hx-fx*20:.1f},{hy-fy*20:.1f} L{hx-fx*14:.1f},{hy-fy*14:.1f}" stroke="{c["shirt2"]}" stroke-width="33"/>')
     hand = f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="{21 if fist else 17}" fill="{c["skin"]}" stroke="{OL}" stroke-width="{SW}"/>'
     return out, hand, (ex, ey), (hx, hy)
 
@@ -840,6 +891,118 @@ def _mouth_talk(expr, cx, cy, k):
     rx = 13 + 4 * k if expr not in ("happy", "smile") else 20
     return (f'<ellipse cx="{cx}" cy="{cy+8}" rx="{rx:.1f}" ry="{ry:.1f}" fill="#a8323a" stroke="{OL}" stroke-width="5"/>'
             + (f'<ellipse cx="{cx}" cy="{cy+8+ry*0.45:.1f}" rx="{rx*0.55:.1f}" ry="{ry*0.35:.1f}" fill="#e66a6a"/>' if k > 0.4 else ""))
+
+
+# ---------- expressões novas (25/12/2026): usar como qualquer outra em A(kind, "apaixonado", ...)
+EXPR_NOVAS = ("apaixonado", "encantado", "rindo", "gargalhada", "piscadinha", "desconfiado", "entediado", "pensativo", "confuso", "tonto",
+              "apavorado", "gritando", "furioso", "envergonhado", "orgulhoso", "nojo", "dormindo", "aliviado", "convencido", "suplicante")
+_olhos0, _sobr0, _boca0, _bocaf0 = _eyes, _brows, _mouth, _mouth_talk
+
+
+def _tr(d, w=7, c=OL):
+    return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+
+
+def _olho(x, cy, r=27, pr=17, dx=0, dy=0, palp=0.0, baixo=0.0, pele="#e8b89a"):
+    """um olho aberto; palp = quanto a pálpebra de cima fecha (0..1); baixo = idem de baixo"""
+    k = "o%08x" % _zl.crc32(f"{x}{cy}{r}{pr}{dx}{dy}{palp}{baixo}{LK}".encode())
+    ix, iy = x + dx + LK[0], cy + 3 + dy + LK[1]
+    o = (f'<clipPath id="{k}"><ellipse cx="{x}" cy="{cy}" rx="{r-4}" ry="{r}"/></clipPath><ellipse cx="{x}" cy="{cy}" rx="{r-4}" ry="{r}" fill="#fff"/><g clip-path="url(#{k})">'
+         f'<circle cx="{ix:.1f}" cy="{iy:.1f}" r="{pr}" fill="#4a7fbf"/><path d="M{ix-pr*.72:.1f},{iy+pr*.42:.1f} A{pr*.84:.1f},{pr*.84:.1f} 0 0 0 {ix+pr*.72:.1f},{iy+pr*.42:.1f}" fill="none" stroke="#9fd4ff" stroke-width="4" opacity="0.8"/>'
+         f'<circle cx="{ix:.1f}" cy="{iy:.1f}" r="{pr*.55:.1f}" fill="{OL}"/><circle cx="{ix-6:.1f}" cy="{iy-8:.1f}" r="{max(2.5, pr*.35):.1f}" fill="#fff"/><circle cx="{ix+6:.1f}" cy="{iy+6:.1f}" r="2.6" fill="#fff"/>')
+    if palp:
+        y = cy - r + 2 * r * palp
+        o += f'<rect x="{x-r}" y="{cy-r-4}" width="{2*r}" height="{y-(cy-r)+4:.1f}" fill="{pele}"/><path d="M{x-r},{y:.1f} H{x+r}" stroke="{OL}" stroke-width="6"/>'
+    if baixo:
+        y = cy + r - 2 * r * baixo
+        o += f'<rect x="{x-r}" y="{y:.1f}" width="{2*r}" height="{2*r}" fill="{pele}"/><path d="M{x-r},{y:.1f} H{x+r}" stroke="{OL}" stroke-width="5"/>'
+    return o + f'</g><ellipse cx="{x}" cy="{cy}" rx="{r-4}" ry="{r}" fill="none" stroke="{OL}" stroke-width="{SW}"/>'
+
+
+def _coracao(x, y, r, c="#f0354f"):
+    return (f'<path d="M{x},{y+r} C{x-r*1.9:.1f},{y-r*.1:.1f} {x-r:.1f},{y-r*1.35:.1f} {x},{y-r*.35:.1f} C{x+r:.1f},{y-r*1.35:.1f} {x+r*1.9:.1f},{y-r*.1:.1f} {x},{y+r} Z" fill="{c}" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/>'
+            f'<ellipse cx="{x-r*.5:.1f}" cy="{y-r*.42:.1f}" rx="{r*.2:.1f}" ry="{r*.14:.1f}" fill="#fff" opacity="0.8"/>')
+
+
+def _estrela(x, y, r, c="#ffd23a"):
+    p = " ".join(f"{x + (r if i % 2 == 0 else r*.48) * _m.sin(i*_m.pi/5):.1f},{y - (r if i % 2 == 0 else r*.48) * _m.cos(i*_m.pi/5):.1f}" for i in range(10))
+    return f'<polygon points="{p}" fill="{c}" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/><circle cx="{x-r*.25:.1f}" cy="{y-r*.2:.1f}" r="{r*.13:.1f}" fill="#fff"/>'
+
+
+def _eyes(expr, cx, cy, sp, ghoul=None):
+    if expr not in EXPR_NOVAS:
+        return _olhos0(expr, cx, cy, sp, ghoul)
+    o, pele = "", _PELE[0]
+    for s in (-1, 1):
+        x = cx + s * sp
+        arco = _tr(f"M{x-20},{cy+4} Q{x},{cy-18} {x+20},{cy+4}")
+        if expr == "apaixonado": o += _coracao(x, cy, 24)
+        elif expr == "encantado": o += _estrela(x, cy, 31)
+        elif expr in ("rindo", "gargalhada"):
+            o += _tr(f"M{x-s*-16},{cy-14} L{x-s*14},{cy} L{x+s*16},{cy+12}") if expr == "gargalhada" else arco
+            o += f'<path d="M{x+s*22},{cy+4} q{s*20},8 {s*14},26 q{s*-18},0 {s*-14},-26 Z" fill="#7fd0ff" stroke="{OL}" stroke-width="4" stroke-linejoin="round"/>'
+        elif expr == "piscadinha": o += arco if s == 1 else _olho(x, cy)
+        elif expr == "desconfiado": o += _olho(x, cy, pr=14, dx=9, palp=.36, baixo=.2, pele=pele)
+        elif expr == "entediado": o += _olho(x, cy, pr=15, dy=5, palp=.5, pele=pele)
+        elif expr == "pensativo": o += _olho(x, cy, pr=15, dx=7, dy=-11)
+        elif expr == "confuso": o += _olho(x, cy, r=30 if s == 1 else 23, pr=12)
+        elif expr == "tonto":
+            o += f'<ellipse cx="{x}" cy="{cy}" rx="25" ry="29" fill="#fff"/><ellipse cx="{x}" cy="{cy}" rx="25" ry="29" fill="none" stroke="{OL}" stroke-width="{SW}"/>'
+            o += _tr("M" + " L".join(f"{x + s*(1+a*.95)*_m.cos(a*.62):.1f},{cy + (1+a*.95)*_m.sin(a*.62):.1f}" for a in range(0, 20)), 4)
+        elif expr in ("apavorado", "gritando"): o += _olho(x, cy, r=32, pr=8 if expr == "apavorado" else 10)
+        elif expr == "furioso":
+            o += _olho(x, cy, pr=11, dy=4) + (f'<clipPath id="fu{int(x)}{int(cy)}"><ellipse cx="{x}" cy="{cy}" rx="27" ry="31"/></clipPath><path d="M{x-s*34},{cy} L{x+s*32},{cy-26} V{cy-40} H{x-s*34} Z" fill="{pele}" clip-path="url(#fu{int(x)}{int(cy)})"/>')
+            o += _tr(f"M{x-s*30},{cy-2} L{x+s*28},{cy-30}", 11)
+        elif expr == "envergonhado": o += _olho(x, cy, pr=14, dx=-9, dy=8)
+        elif expr in ("orgulhoso", "aliviado", "dormindo"): o += arco if expr == "orgulhoso" else _tr(f"M{x-20},{cy} Q{x},{cy+15} {x+20},{cy}")
+        elif expr == "nojo": o += _olho(x, cy, pr=12, dx=-6, palp=.34, baixo=.3, pele=pele)
+        elif expr == "convencido": o += _olho(x, cy, pr=15, palp=.42 if s == 1 else .3, pele=pele)
+        elif expr == "suplicante": o += _olho(x, cy, r=32, pr=23, dy=2) + f'<circle cx="{x+8}" cy="{cy+13}" r="5" fill="#fff"/>'
+    return o
+
+
+def _brows(expr, cx, cy, sp):
+    if expr not in EXPR_NOVAS:
+        return _sobr0(expr, cx, cy, sp)
+    base = {"apaixonado": "neutral", "encantado": "surprised", "rindo": "neutral", "gargalhada": "surprised", "piscadinha": "neutral", "entediado": None, "tonto": "sad", "apavorado": "sad", "gritando": "sad",
+            "furioso": None, "envergonhado": "sad", "orgulhoso": "surprised", "nojo": "angry", "dormindo": "neutral", "aliviado": "sad", "suplicante": "sad"}.get(expr, "um")
+    if expr == "furioso":
+        return ""
+    if base is None:
+        return "".join(_tr(f"M{cx+s*sp-20},{cy-40} H{cx+s*sp+20}") for s in (-1, 1))
+    if base == "um":     # uma sobrancelha erguida
+        return _tr(f"M{cx-sp-20},{cy-36} L{cx-sp+20},{cy-32}") + _tr(f"M{cx+sp-18},{cy-50} Q{cx+sp},{cy-64} {cx+sp+20},{cy-48}")
+    return _sobr0(base, cx, cy - (6 if expr in ("apavorado", "gritando", "suplicante") else 0), sp)
+
+
+def _mouth(expr, cx, cy):
+    if expr not in EXPR_NOVAS:
+        return _boca0(expr, cx, cy)
+    def aberta(w, h, y=0, dentes=True):
+        k = f"b{w}{h}{y}{int(cx)}{int(cy)}"
+        d = f"M{cx-w},{cy+y} Q{cx},{cy+y+6} {cx+w},{cy+y} Q{cx+w*.8:.0f},{cy+y+h} {cx},{cy+y+h} Q{cx-w*.8:.0f},{cy+y+h} {cx-w},{cy+y} Z"
+        return (f'<clipPath id="{k}"><path d="{d}"/></clipPath><path d="{d}" fill="#7a1a2a"/><g clip-path="url(#{k})"><ellipse cx="{cx}" cy="{cy+y+h}" rx="{w*.62:.0f}" ry="{h*.42:.0f}" fill="#f0707a"/>'
+                + (f'<rect x="{cx-w}" y="{cy+y-4}" width="{2*w}" height="{h*.32+5:.0f}" fill="#fff"/>' if dentes else "") + f'</g><path d="{d}" fill="none" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/>')
+    suor = f'<path d="M{cx+84},{cy-96} q-15,24 0,32 q15,-8 0,-32 Z" fill="#7fd0ff" stroke="{OL}" stroke-width="4"/>'
+    return {
+        "apaixonado": lambda: aberta(24, 26), "encantado": lambda: aberta(26, 30), "rindo": lambda: aberta(32, 32, -4), "gargalhada": lambda: aberta(36, 40, -8),
+        "piscadinha": lambda: aberta(24, 22), "desconfiado": lambda: _tr(f"M{cx-16},{cy+10} Q{cx},{cy+2} {cx+18},{cy+8}", 6), "entediado": lambda: _tr(f"M{cx-18},{cy+8} H{cx+18}", 6),
+        "pensativo": lambda: _tr(f"M{cx+2},{cy+8} Q{cx+12},{cy+2} {cx+22},{cy+6}", 6), "confuso": lambda: _tr(f"M{cx-22},{cy+8} q8,-10 15,0 t15,0 t15,0", 6),
+        "tonto": lambda: _tr(f"M{cx-24},{cy+8} q8,-10 16,0 t16,0 t16,0", 6), "apavorado": lambda: _tr(f"M{cx-30},{cy+10} l10,-9 l10,9 l10,-9 l10,9 l10,-9 l10,9", 6) + suor,
+        "gritando": lambda: f'<ellipse cx="{cx}" cy="{cy+18}" rx="26" ry="28" fill="#7a1a2a" stroke="{OL}" stroke-width="5"/><ellipse cx="{cx}" cy="{cy+34}" rx="15" ry="9" fill="#f0707a"/>',
+        "furioso": lambda: f'<rect x="{cx-28}" y="{cy-4}" width="56" height="26" rx="10" fill="#fff" stroke="{OL}" stroke-width="5"/>' + _tr(f"M{cx-26},{cy+9} H{cx+26} M{cx-10},{cy-2} V{cy+20} M{cx+10},{cy-2} V{cy+20}", 3)
+                   + _tr(f"M{cx+58},{cy-116} q2,12 -10,12 M{cx+66},{cy-116} q-2,12 10,12 M{cx+58},{cy-88} q2,-12 -10,-12 M{cx+66},{cy-88} q-2,-12 10,-12", 6, "#e02a3a"),
+        "envergonhado": lambda: _tr(f"M{cx-14},{cy+6} q7,7 14,0 t14,0", 6) + "".join(f'<ellipse cx="{cx+s*62}" cy="{cy-12}" rx="24" ry="13" fill="#f04858" opacity="0.5"/>' for s in (-1, 1)),
+        "orgulhoso": lambda: _tr(f"M{cx-26},{cy} Q{cx},{cy+24} {cx+26},{cy}", 7), "nojo": lambda: _tr(f"M{cx-24},{cy+12} Q{cx-6},{cy-4} {cx+22},{cy+12}", 6) + f'<path d="M{cx-4},{cy+5} q-2,24 12,22 q10,-4 4,-20 Z" fill="#7ec850" stroke="{OL}" stroke-width="4"/>',
+        "dormindo": lambda: f'<ellipse cx="{cx}" cy="{cy+10}" rx="9" ry="8" fill="#7a1a2a" stroke="{OL}" stroke-width="5"/>', "aliviado": lambda: _tr(f"M{cx-18},{cy+4} Q{cx},{cy+18} {cx+18},{cy+4}", 6) + suor,
+        "convencido": lambda: _tr(f"M{cx-18},{cy+10} Q{cx+12},{cy+14} {cx+28},{cy-6}", 7), "suplicante": lambda: _tr(f"M{cx-12},{cy+12} Q{cx},{cy+2} {cx+12},{cy+12}", 6)}[expr]()
+
+
+def _mouth_talk(expr, cx, cy, k):
+    return _bocaf0("happy" if expr in ("rindo", "gargalhada", "apaixonado", "encantado", "piscadinha", "orgulhoso") else expr, cx, cy, k)
+
+
+_PELE = ["#e8b89a"]
 
 
 def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=False, bandage=False, medal=False, hold=None, ghoul=None, blink=False, talk=0.0):
@@ -853,6 +1016,8 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
     leg_top = body_top + body_h - 10
     leg_h = 132 if not kid else 70
     g = []
+    _LUZ[0] = -1 if flip else 1
+    _PELE[0] = c["skin"]
     if c["hair_style"] == "long":
         g.append(_hair_back(dict(c, hair_style="long_back"), cx, cy, rx, ry))
     if c["hair_style"] == "long_curly":
@@ -863,16 +1028,21 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
     else:
         P_ = POSES.get(pose, POSES["stand"]) if pose != "pray" else POSES["stand"]
     legs = P_.get("legs", "stand")
+    LK[:] = P_.get("look", (0, 0)) if isinstance(pose, dict) else (0, 0)
     leg_rot = legs if isinstance(legs, tuple) else LEG_ROT.get(legs, (0, 0))
-    for (lx, sx), rot in zip(((cx - 44, cx - 50), (cx + 6, cx + 2)), leg_rot):
-        hip_x, hip_y = lx + 19, leg_top
-        lg = ""
-        if c.get("dress"):
-            lg += f'<rect x="{lx+14}" y="{leg_top}" width="22" height="{leg_h-10}" rx="10" fill="{c["skin"]}" stroke="{OL}" stroke-width="{SW}"/>'
-        else:
-            lg += f'<rect x="{lx}" y="{leg_top}" width="38" height="{leg_h}" rx="16" fill="{c["pants"]}" stroke="{OL}" stroke-width="{SW}"/>'
-        lg += f'<rect x="{sx}" y="{leg_top+leg_h-16}" width="50" height="24" rx="12" fill="{c["shoes"]}" stroke="{OL}" stroke-width="{SW}"/>'
-        g.append(f'<g transform="rotate({rot} {hip_x} {hip_y})">{lg}</g>')
+    kn = P_.get("knees", (0, 0)); ft = P_.get("foot", (0, 0))
+    for (lx, sx), rot, k_, f_ in zip(((cx - 44, cx - 50), (cx + 6, cx + 2)), leg_rot, kn, ft):
+        hx_, hy_ = lx + 19, leg_top + 14
+        l1, l2 = (leg_h - 14) * 0.5, (leg_h - 14) * 0.5
+        r1, r2 = _m.radians(rot), _m.radians(rot + k_)
+        kx, ky = hx_ - l1 * _m.sin(r1), hy_ + l1 * _m.cos(r1)
+        ex_, ey_ = kx - l2 * _m.sin(r2), ky + l2 * _m.cos(r2)
+        wo, wi, col_ = (28, 16, c["skin"]) if c.get("dress") else (44, 32, c["pants"])
+        d_ = f"M{hx_:.1f},{hy_:.1f} L{kx:.1f},{ky:.1f} L{ex_:.1f},{ey_-12*_m.cos(r2):.1f}"
+        g.append(f'<path d="{d_}" fill="none" stroke="{OL}" stroke-width="{wo}" stroke-linecap="round" stroke-linejoin="round"/>'
+                 f'<path d="{d_}" fill="none" stroke="{col_}" stroke-width="{wi}" stroke-linecap="round" stroke-linejoin="round"/>' + _membro(d_, wi) +
+                 f'<g transform="translate({ex_:.1f},{ey_:.1f}) rotate({rot + k_ + f_:.1f})"><rect x="{sx-lx-19}" y="-16" width="50" height="24" rx="12" fill="{c["shoes"]}" stroke="{OL}" stroke-width="{SW}"/>'
+                 f'<path d="M{sx-lx-10},3.5 h32" stroke="#fff" stroke-width="4" opacity="0.55" stroke-linecap="round"/></g>')
     # braços
     arm_y = body_top + 14
     U, F = (76, 68) if not kid else (50, 46)
@@ -908,6 +1078,9 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
         g.append(f'<rect x="{cx-bw/2}" y="{body_top}" width="{bw}" height="{body_h}" rx="34" fill="{c["shirt"]}" stroke="{OL}" stroke-width="{SW}"/>')
         g.append(f'<path d="M{cx},{body_top+6} V{body_top+body_h-8}" stroke="{c["shirt2"]}" stroke-width="5"/>')
         g.append(f'<rect x="{cx-bw/2+4}" y="{body_top+body_h-34}" width="{bw-8}" height="14" fill="{c["shirt2"]}"/>')
+        g.append(f'<path d="M{cx-bw/2+12},{body_top+body_h-52} q14,8 26,2 M{cx+bw/2-12},{body_top+body_h-58} q-14,8 -24,3" fill="none" stroke="#1c0f4a" stroke-width="4" opacity="0.25" stroke-linecap="round"/>')
+    g.append(f'<clipPath id="tr{int(bw)}{int(kid)}"><rect x="{cx-bw/2+3}" y="{body_top}" width="{bw-6}" height="{body_h}" rx="32"/></clipPath>'
+             f'<ellipse cx="{cx+6*_LUZ[0]}" cy="{body_top+8}" rx="{bw*.52:.0f}" ry="34" fill="#1c0f4a" opacity="0.26" clip-path="url(#tr{int(bw)}{int(kid)})"/>')
     g.append(arms)
     if c.get("armband") and pose != "pray" and left_upper:
         (sx0, sy0), (ex0, ey0), a1l = left_upper
@@ -947,15 +1120,18 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
         g.append(f'<path d="M{cx-50},{cy-58} H{cx-20} M{cx+20},{cy-58} H{cx+50}" stroke="{OL}" stroke-width="3" opacity="0.5"/>')
     # bochechas
     for s in (-1, 1):
-        g.append(f'<ellipse cx="{cx + s*62}" cy="{cy+34}" rx="16" ry="9" fill="#f08a8a" opacity="0.45"/>')
+        g.append(f'<ellipse cx="{cx + s*62}" cy="{cy+34}" rx="19" ry="11" fill="#f0686e" opacity="0.38"/><ellipse cx="{cx + s*62 - 6}" cy="{cy+30}" rx="5" ry="3" fill="#fff" opacity="0.45"/>')
     if not c.get("helmet"):
-        g.append(_hair_front(c, cx, cy, rx, ry))
+        _hf = _hair_front(c, cx, cy, rx, ry)
+        g.append(f'<clipPath id="rosto{int(kid)}"><ellipse cx="{cx}" cy="{cy}" rx="{rx-3}" ry="{ry-3}"/></clipPath>'
+                 f'<g clip-path="url(#rosto{int(kid)})"><g transform="translate({5*_LUZ[0]},13)" opacity="0.18">{_silhueta(_hf)}</g></g>')
+        g.append(_hf)
     eye_y = cy + 6
     g.append(_brows(expr, cx, eye_y, _sp))
     if c.get("bags"):
         for sx in (-1, 1):
             g.append(f'<path d="M{cx+sx*38-22},{eye_y+30} Q{cx+sx*38},{eye_y+42} {cx+sx*38+22},{eye_y+30}" fill="none" stroke="#7a5a6a" stroke-width="6" stroke-linecap="round"/>')
-    g.append(_eyes("closed" if blink and expr not in ("happy",) else expr, cx, eye_y, _sp, ghoul))
+    g.append(_eyes("closed" if blink and expr not in ("happy", "rindo", "gargalhada", "orgulhoso", "aliviado", "dormindo", "apaixonado", "encantado", "tonto") else expr, cx, eye_y, _sp, ghoul))
     if not kid:
         _ny = eye_y + 26
         if _nose == 0:
@@ -1020,7 +1196,7 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
     if flip:
         tr = f"translate({x + 300*scale},{y}) scale({-scale},{scale})"
     _up = 0 if kid else -80
-    return f'<g transform="{tr}"><g transform="translate(0,{_up})">' + "".join(g) + "</g></g>"
+    return f'<g transform="{tr}"><g transform="translate(0,{_up})">' + _vol("".join(g)) + "</g></g>"
 
 
 PAPER_DEFS = """
@@ -1097,7 +1273,7 @@ def _hair_front(c, cx, cy, rx, ry):
                 f'Q{cx+rx-14},{top+40} {cx+30},{top+30} Q{cx+10},{top+52} {cx-24},{top+36} Q{cx-60},{top+56} {cx-rx-4},{cy+16} Z" '
                 f'fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
     if st == "undercut":
-        return (f'<path d="M{cx-rx+6},{cy-20} Q{cx-rx+2},{top+4} {cx-rx+20},{top+4}" fill="none" stroke="{h}" stroke-width="12" opacity="0.6"/>'
+        return (f'<path d="M{cx-rx+11},{cy-20} Q{cx-rx+14},{cy-48} {cx-rx+34},{top+30}" fill="none" stroke="{h}" stroke-width="13" opacity="0.6"/>'
                 f'<path d="M{cx-rx+16},{top+20} Q{cx-60},{top-46} {cx+20},{top-40} Q{cx+rx+20},{top-30} {cx+rx-6},{cy-24} '
                 f'Q{cx+60},{top+10} {cx+10},{top+14} Q{cx-40},{top+24} {cx-rx+16},{top+20} Z" fill="{h}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
     if st == "topknot":

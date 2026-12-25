@@ -95,6 +95,34 @@ Semana: ~72 mil views em 27 vídeos (YouTube ~55%). Retenção média 12–23 s 
     camadas (fundo, meio, frente), luz/sombra, detalhes do lugar, cores próprias. Personagens novos sempre com visual
     original (filme/anime: nunca cópia do design oficial). Olhe a prévia antes de usar e commite junto com o vídeo.
 
+**ANIMAÇÃO v3 (25/12 — o Bruno viu e aprovou o estilo: "ficou muito bom", "ficou muito lindo"). USAR EM TODO VÍDEO:**
+- Já é automático no motor: 30 poses por segundo, joelhos, pés e olhar vivos, sombra e luz nos personagens, cenário em
+  camadas com profundidade (parallax). O estilo dos personagens (traço, proporção, rosto) NÃO muda.
+- **Cenários em camadas** (`bg33.py`, folha `engine/folha_cenarios.jpg`): praca(t), city(t, snow), rua_bairro(t),
+  beach_day(), floresta(t), fundo_mar(), espaco(), montanha_neve(), parque_diversoes(), cozinha_retro(), kitchen(),
+  sala_estar(noite), quarto(noite), lanchonete(), sala_aula(); `t="day"|"night"`. Chão: pés em y≈1490. Prefira estes aos
+  antigos. Ao juntar algo no cenário use `bg() + svg` (mantém as camadas).
+- **Animais e carros** (`bichos.py`, folhas `folha_animais.jpg`, `folha_carros.jpg`): dog, cat, cow, fox, rabbit,
+  mouse_mammal, chicken, fish, sperm_whale, turtle, shrimp, butterfly, trex, car_p, bus, flying_car. **Vivos na cena com `B()`**
+  (redesenha a cada quadro; t = segundos da cena): `B(lambda t: dog(0,0,1.5,t=t,run=1,expr="feliz"), 620, 1330, w=700, h=560)`,
+  `B(lambda t: car_p(-500+t*620,0,1.5,giro=t*700), 540, 1420, w=1300, h=420)`. Veja os parâmetros na assinatura de cada um.
+- **Comidas** (`comidas.py`, folha `folha_comidas.jpg`): hamburguer, pizza, coxinha, brigadeiro, pastel, acai, sorvete, bolo,
+  prato_feito, batata_frita, hot_dog, melancia, banana, churrasco, suco, coffee, cheese, sandwich... (uso igual aos objetos).
+- **Movimentos de corpo inteiro**: `A(kind, expr, cx, pés, s, anim="flutua"|"panico"|"corre"|"cai"|"gira"|"danca"|"pula")`, com
+  `vel=(px/s, px/s)` para atravessar a tela e `ang=` para inclinar. Use pelo menos 5 cenas com eles por vídeo (quando couber).
+- **20 expressões novas** (folha `folha_expressoes.jpg`): apaixonado, encantado, rindo, gargalhada, piscadinha, desconfiado,
+  entediado, pensativo, confuso, tonto, apavorado, gritando, furioso, envergonhado, orgulhoso, nojo, dormindo, aliviado,
+  convencido, suplicante. Use pelo menos 5 diferentes por vídeo, combinando com a fala; `expr2=` troca no meio da cena.
+- **Nunca parado**: segue a regra de algo novo na tela a cada 1 segundo ou menos (trava `checa`), agora misturando movimento,
+  expressão, cenário e personagem novos.
+- **LIBERDADE PARA CRIAR (Bruno, 25/12)**: se a cena pedir cenário, animal, carro, comida, personagem ou EXPRESSÃO que não existe,
+  crie sem pedir permissão, sempre NESTE estilo: contorno escuro grosso, cor viva, sombra e brilho, detalhes do lugar. Cenário:
+  `bg34.py`+ devolvendo `Cen` (copie o padrão de `bg33.py`); animal/carro em `bichos.py`; comida em `comidas.py`; expressão em
+  `EXPR_NOVAS` de `chars.py`. Visual sempre original. Olhe a prévia antes de usar e commite.
+- Render: ~5 min por vídeo de 65 s em 2 núcleos (rode com timeout de 10 min ou em segundo plano). **Plano B**: se o motor novo der erro
+  que você não resolva em 2 tentativas, use o anterior: `git fetch origin antes-animacao-v3 && git archive FETCH_HEAD engine | tar -x -C /tmp/velho`
+  (crie a pasta antes) e siga com ele; avise o Bruno.
+
 **VIRALIZAR — método do vídeo "3.098 Shorts de 47 canais" (Bruno mandou em 24/12; vale acima das regras de variedade
 quando conflitar).** Achados do vídeo: 77% da diferença de views é O QUE o canal faz (a ideia/formato); horário,
 dia, frequência e duração mexem só poucos %. 9,3% dos Shorts morrem entre 1.000 e 1.778 views porque o grupo de
@@ -179,7 +207,7 @@ Para CADA canal:
    `python3 render.py --preview` → folha (`ffmpeg -pattern_type glob -i 'preview/*.jpg' -vf scale=180:-1,tile=10x5
    -frames:v 1 /tmp/pv_<canal>.jpg`) e OLHE: texto cortado, personagem fora do quadro, cena vazia, ordem errada.
 6. **Som + render**: `python3 pipeline.py mix <canal>` (efeitos + trilha original revezando) →
-   `OUT=out/render.mp4 python3 render.py` (~3 min) → **trava**: `python3 pipeline.py checa out/render.mp4` — trecho
+   `OUT=out/render.mp4 python3 render.py` (~5 min) → **trava**: `python3 pipeline.py checa out/render.mp4` — trecho
    parado > 1 s: divida a cena ou ponha um evento ali, renderize de novo (máx. 2 rodadas; nada acima de 1,5 s vai ao ar).
 7. **Capa**: `from thumb import make_thumb, stamp_first_frame`; `make_thumb("out/capa.jpg", <cenário>, ["LINHA 1",
    "LINHA 2", "LINHA 3"], actors=[(kind, expr, pose), ...], accent, badge)` — 2–3 linhas CURTAS em maiúsculas
