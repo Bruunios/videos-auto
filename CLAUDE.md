@@ -136,6 +136,14 @@ Semana: ~72 mil views em 27 vídeos (YouTube ~55%). Retenção média 12–23 s 
     não cita. Transformação: mostre com brilho, energia, expressão e movimento, sem depender de cor de cabelo;
   - deixe claro que é versão nossa: "versão animada do <canal>" na tela no começo e na descrição;
   - na folha de prévia, confira cor por cor antes do render.
+- **QUEM É QUEM (Bruno, 25/12: gostou da máscara rachada no vídeo do Naruto; quer entender na hora qual personagem é)**:
+  - **nome na tela** na 1ª vez que cada personagem aparece (`label`, 1–1,5 s) e de novo quando ele volta depois de várias cenas;
+  - **1 marca própria por personagem, criada por nós** a partir do PAPEL dele na história (capitão, médica, caçador, traidor...) ou de um
+    objeto que a narração cita (uma máscara, uma carta, um caderno), sempre com desenho, forma e cor nossos. A marca fica com
+    ele o vídeo inteiro e nos próximos da mesma obra. Não reproduzir símbolo, roupa, penteado, arma ou acessório oficial;
+  - silhuetas diferentes entre os personagens da mesma cena (altura, corpo, cabelo, acessório) e expressão que combine com a
+    personalidade (o convencido, o medroso, o furioso);
+  - teste: olhando a prévia sem som, dá para saber quem é quem? Se não, ajuste o nome ou a marca.
 - **LIBERDADE PARA CRIAR (Bruno, 25/12)**: se a cena pedir cenário, animal, carro, comida, personagem ou EXPRESSÃO que não existe,
   crie sem pedir permissão, sempre NESTE estilo: contorno escuro grosso, cor viva, sombra e brilho, detalhes do lugar. Cenário:
   `bg34.py`+ devolvendo `Cen` (copie o padrão de `bg33.py`); animal/carro em `bichos.py`; comida em `comidas.py`; expressão em
