@@ -128,6 +128,14 @@ Semana: ~72 mil views em 27 vídeos (YouTube ~55%). Retenção média 12–23 s 
     `python3 musica.py <canal> <estilo> <nome>` (estilos: `python3 musica.py estilos`; cada semente dá uma música diferente). Pode criar
     estilo novo no dicionário `E`. Se a instalação falhar, use as que já existem. Efeito novo: função em `sfx_banco.py`. Commite.
   - A voz vem sempre em primeiro lugar: música e efeitos já abaixam sozinhos quando ela fala; não aumente os volumes gerais.
+- **CORES SEM ERRO (Bruno, 25/12: "evite nos futuros sair com as cores erradas"; não refazer os já postados)**. O design dos
+  personagens continua ORIGINAL nosso (não copiar cabelo, roupa nem paleta oficiais de anime/filme). O que não pode é parecer erro:
+  - antes das cenas, defina a ficha de cada personagem (pele, cabelo, roupa, acessório) e use a MESMA do início ao fim do vídeo e
+    em vídeos futuros da mesma obra; personagens da mesma cena com cores bem diferentes entre si;
+  - a imagem nunca contradiz a narração: se a fala cita uma cor, um objeto ou uma mudança visual, a cena mostra isso ou o roteiro
+    não cita. Transformação: mostre com brilho, energia, expressão e movimento, sem depender de cor de cabelo;
+  - deixe claro que é versão nossa: "versão animada do <canal>" na tela no começo e na descrição;
+  - na folha de prévia, confira cor por cor antes do render.
 - **LIBERDADE PARA CRIAR (Bruno, 25/12)**: se a cena pedir cenário, animal, carro, comida, personagem ou EXPRESSÃO que não existe,
   crie sem pedir permissão, sempre NESTE estilo: contorno escuro grosso, cor viva, sombra e brilho, detalhes do lugar. Cenário:
   `bg34.py`+ devolvendo `Cen` (copie o padrão de `bg33.py`); animal/carro em `bichos.py`; comida em `comidas.py`; expressão em
