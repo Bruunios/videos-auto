@@ -1,0 +1,61 @@
+{
+ "tema": "E se você ficasse 11 dias sem dormir? (Randy Gardner, 17 anos, San Diego, dez/1963–jan/1964, 264 horas, feira de ciências, William Dement de Stanford, humor, foco, paranoia, alucinações, contar de 7 em 7, dormiu 14 h, insônia décadas depois, Guinness parou de aceitar)",
+ "origem_tema": "fórmula do acerto 'E se fizesse 50 graus aqui?' (formula.py: repetir, falta 1) — limite do corpo no dia a dia; caso real verificável; tema diferente do da manhã (neve no Brasil)",
+ "titulo": "11 dias sem dormir: o que acontece? #sono",
+ "descricao": "No 11º dia sem dormir, ele esqueceu como contar — e isso aconteceu de verdade, em 1963. Randy Gardner ficou 264 horas acordado num teste acompanhado por um pesquisador de Stanford. Você aguentaria 1 dia ou 3 dias sem dormir? Comenta qual \"E se\" você quer no próximo!",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#sono",
+   "#ciencia",
+   "#corpohumano",
+   "#vocesabia"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#sono",
+   "#ciencia",
+   "#vocesabia"
+  ]
+ },
+ "protagonista": "randy_c",
+ "elenco": [
+  "randy_c",
+  "randy_zumbi_c",
+  "dement_c",
+  "colega1_c",
+  "colega2_c",
+  "nanda",
+  "leo",
+  "pri",
+  "seu_tonho",
+  "seu_ze",
+  "prof_zeca",
+  "dra_ana",
+  "gui"
+ ],
+ "estrutura": "caso real em linha do tempo (dia 1, 2, 4, 11) com cartões (contador 264 h, mito ou verdade, linha do tempo, contador -7, antes/depois, versus 1 x 3 dias) e final em loop",
+ "look": "vintage",
+ "cenarios_novos": [
+  "quarto_anos60",
+  "fliperama",
+  "feira_ciencias"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+  "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record"
+ ],
+ "buffer": {
+  "asset": "6b2eb83e1f019993af965597",
+  "youtube": "6b2eb8693b7750b7eaa947a9",
+  "instagram": "6b2eb8699150bd720a5ab81d",
+  "tiktok": "6b2eb86ab153ef714d47041f"
+ },
+ "duracao_s": 67.1,
+ "canal": "curiosidades",
+ "rodada": "tarde",
+ "data": "2026-12-25",
+ "post": "2026-12-25T18:00:00-03:00",
+ "arquivo": "curiosidades-2026-12-25-tarde.mp4"
+}

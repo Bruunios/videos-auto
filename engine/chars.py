@@ -1133,6 +1133,20 @@ def _headwear(c, cx, cy, rx, ry):
             for k, r in enumerate((26, 48, 70)):
                 out += f'<path d="M{cx+38+r},{ey} A{r},{r} 0 1 0 {cx+38},{ey+r}" fill="none" stroke="{m2}" stroke-width="9" opacity="{0.9-k*0.15}"/>'
             out += f'<circle cx="{cx+38}" cy="{ey}" r="15" fill="#140c14" stroke="{OL}" stroke-width="4"/><circle cx="{cx+38}" cy="{ey}" r="6" fill="#e5383b"/>'
+    if c.get("hero_mask"):
+        # máscara de herói ORIGINAL nossa (25/12): cor lisa + 2 faixas diagonais + olhos brancos angulosos
+        hm, h2 = c["hero_mask"], c.get("hero_mask2", "#f29a3a")
+        ey = cy + 6
+        out += f'<ellipse cx="{cx}" cy="{cy+2}" rx="{rx}" ry="{ry-2}" fill="{hm}" stroke="{OL}" stroke-width="{SW}"/>'
+        out += (f'<path d="M{cx-rx+16},{cy-ry*0.45} L{cx+rx-30},{cy+ry*0.55}" stroke="{h2}" stroke-width="16" stroke-linecap="round" opacity="0.9"/>'
+                f'<path d="M{cx-rx+40},{cy-ry*0.75} L{cx+rx-10},{cy+ry*0.2}" stroke="{h2}" stroke-width="10" stroke-linecap="round" opacity="0.7"/>')
+        for sx in (-1, 1):
+            out += (f'<path d="M{cx+sx*12},{ey-6} L{cx+sx*70},{ey-30} L{cx+sx*62},{ey+20} Z" fill="#f8f4ec" stroke="{OL}" stroke-width="6" stroke-linejoin="round"/>')
+    if c.get("cat_ears"):
+        ce = c["cat_ears"]
+        for sx in (-1, 1):
+            out += (f'<path d="M{cx+sx*(rx-40)},{top+26} L{cx+sx*(rx+6)},{top-62} L{cx+sx*(rx-2)},{top+44} Z" fill="{ce}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                    f'<path d="M{cx+sx*(rx-30)},{top+22} L{cx+sx*(rx-2)},{top-34} L{cx+sx*(rx-8)},{top+32} Z" fill="#f2a0b8"/>')
     if c.get("sunglasses"):
         ey = cy + 6
         for sx in (-1, 1):
@@ -1258,4 +1272,63 @@ CHARS.update({
                      armband=False, helmet=False, cap=None, age="adult", label="Minato (nosso, cabelo azul)"),
     "kushina_c": dict(skin="#f2d0b4", hair="#6a3a8a", hair_style="long", shirt="#e8a8b8", shirt2="#d494a4", pants=None, dress="#e8a8b8", shoes="#5a3a2a",
                       armband=False, helmet=False, cap=None, age="adult", label="Kushina (nossa, cabelo roxo)"),
+})
+
+# 25/12 tarde — Homem-Aranha: Sem Volta Para Casa, Randy Gardner (11 dias sem dormir), Hunter x Hunter (Gon)
+# Visuais ORIGINAIS nossos: herói de máscara verde-água com faixas laranja (nunca o uniforme oficial), feiticeiro esmeralda e dourado etc.
+CHARS.update({
+    "peter_c": dict(skin="#f0c6a2", hair="#5a3a22", hair_style="messy", shirt="#f29a3a", shirt2="#d8802a", pants="#3a4a6a", shoes="#e8e4dc",
+                    armband=False, helmet=False, cap=None, age="adult", build="slim", label="Peter (nosso, moletom laranja)"),
+    "aranha_c": dict(skin="#f0c6a2", hair="#5a3a22", hair_style="short", shirt="#1fa39a", shirt2="#f29a3a", pants="#1a5a5a", shoes="#f29a3a",
+                     armband=False, helmet=False, cap=None, hero_mask="#1fa39a", hero_mask2="#f29a3a", age="adult", build="slim", label="Herói aranha (nosso, verde-água e laranja)"),
+    "aranha2_c": dict(skin="#f0c6a2", hair="#3a2a1e", hair_style="short", shirt="#6a3a9a", shirt2="#f8f4ec", pants="#4a2a7a", shoes="#f8f4ec",
+                      armband=False, helmet=False, cap=None, hero_mask="#6a3a9a", hero_mask2="#f8f4ec", age="adult", label="Aranha de outro universo (nosso, roxo e branco)"),
+    "aranha3_c": dict(skin="#f0c6a2", hair="#3a2a1e", hair_style="short", shirt="#2a2a34", shirt2="#f2c94c", pants="#1e1e26", shoes="#f2c94c",
+                      armband=False, helmet=False, cap=None, hero_mask="#2a2a34", hero_mask2="#f2c94c", age="adult", build="wide", label="Aranha de outro universo (nosso, preto e dourado)"),
+    "mj_c": dict(skin="#b87a52", hair="#2a1a14", hair_style="long_curly", shirt="#5ad07a", shirt2="#3ab05a", pants="#2a2a34", shoes="#e5383b",
+                 armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, label="MJ (nossa, jaqueta verde)"),
+    "ned_c": dict(skin="#d9a27c", hair="#1e1410", hair_style="buzz", shirt="#e5566b", shirt2="#c8445a", pants="#3a3a44", shoes="#f0f0f0",
+                  armband=False, helmet=False, cap=None, age="adult", build="wide", glasses=True, label="Ned (nosso, camisa coral)"),
+    "tia_may_c": dict(skin="#efc6a2", hair="#3a2a22", hair_style="bob", shirt="#b89ad8", shirt2="#9a7ac0", pants="#4a3a5a", shoes="#5a3a2a",
+                      armband=False, helmet=False, cap=None, age="adult", glasses=True, earrings=True, label="Tia May (nossa, cardigã lilás)"),
+    "estranho_c": dict(skin="#e8bc96", hair="#4a4a52", hair_style="side", shirt="#1e6a4a", shirt2="#f2c94c", pants="#1e3a2a", shoes="#2a1e18",
+                       armband=False, helmet=False, cap=None, age="adult", beard=True, beard_c="#8a8a92", label="Feiticeiro (nosso, manto esmeralda e dourado)"),
+    "polvo_c": dict(skin="#e0aa86", hair="#2a1e1a", hair_style="side", shirt="#6a4a2a", shirt2="#4a3a2a", pants="#3a2e24", shoes="#1e1e24",
+                    armband=False, helmet=False, cap=None, age="adult", build="wide", sunglasses=True, label="Cientista dos braços (nosso, sobretudo marrom)"),
+    "duende_c": dict(skin="#e8bc96", hair="#c8c4cc", hair_style="messy", shirt="#5a2a7a", shirt2="#e5383b", pants="#3a1e4a", shoes="#141418",
+                     armband=False, helmet=False, cap=None, age="old", marks="#e5383b", label="Duende (nosso, roxo e vermelho)"),
+    "eletro_c": dict(skin="#6ad0ff", hair="#f2c94c", hair_style="spiky", shirt="#1e2a4a", shirt2="#f2c94c", pants="#1e2a4a", shoes="#141418",
+                     armband=False, helmet=False, cap=None, age="adult", build="slim", marks="#f2c94c", label="Elétrico (nosso, azul e amarelo)"),
+    "areia_c": dict(skin="#d8b87a", hair="#b8985a", hair_style="buzz", shirt="#5a8a4a", shirt2="#d8b87a", pants="#4a4a3a", shoes="#2a1e18",
+                    armband=False, helmet=False, cap=None, age="adult", build="wide", marks="#b8985a", label="Homem de areia (nosso, camisa verde e areia)"),
+    "lagarto_c": dict(skin="#7aa84a", hair="#4a6a2a", hair_style="bald", shirt="#f4f4f0", shirt2="#5a8a3a", pants="#3a4a3a", shoes="#141418",
+                      armband=False, helmet=False, cap=None, age="adult", build="wide", marks="#4a6a2a", label="Lagarto (nosso, jaleco rasgado)"),
+    "randy_c": dict(skin="#f0c6a2", hair="#a8782a", hair_style="side", shirt="#e8e4dc", shirt2="#3a6aa8", pants="#4a4a5a", shoes="#2a1e18",
+                    armband=False, helmet=False, cap=None, age="adult", build="slim", label="Randy (nosso, 17 anos, camisa clara anos 60)"),
+    "randy_zumbi_c": dict(skin="#e0c4a8", hair="#a8782a", hair_style="messy", shirt="#c8c0b0", shirt2="#3a6aa8", pants="#4a4a5a", shoes="#2a1e18",
+                          armband=False, helmet=False, cap=None, age="adult", build="slim", bags=True, stubble=True, label="Randy sem dormir (olheiras)"),
+    "dement_c": dict(skin="#efc6a2", hair="#3a2a22", hair_style="short", shirt="#f4f4f0", shirt2="#3a3a44", pants="#3a3a44", shoes="#1e1e24",
+                     armband=False, helmet=False, cap=None, age="adult", glasses=True, tie=True, label="Pesquisador de Stanford (nosso, jaleco)"),
+    "colega1_c": dict(skin="#d9a27c", hair="#1e1410", hair_style="short", shirt="#e5383b", shirt2="#c82a2e", pants="#2a3a5a", shoes="#f0f0f0",
+                      armband=False, helmet=False, cap=None, age="adult", build="slim", label="Colega de escola (nosso, anos 60)"),
+    "colega2_c": dict(skin="#f2d0b4", hair="#c8702a", hair_style="buzz", shirt="#5ad07a", shirt2="#3ab05a", pants="#3a3a44", shoes="#2a1e18",
+                      armband=False, helmet=False, cap=None, age="adult", freckles=True, label="Colega de escola 2 (nosso)"),
+    "gon_c": dict(skin="#e8b896", hair="#1e2a1a", hair_style="spiky", shirt="#3a7ab8", shirt2="#2a5a8a", pants="#e8e4dc", shoes="#e5383b",
+                  armband=False, helmet=False, cap=None, age="kid", label="Gon (nosso, camiseta azul, shorts claros)"),
+    "gon_adulto_c": dict(skin="#e8b896", hair="#1e2a1a", hair_style="spiky", stubble=True, shirt="#3a7ab8", shirt2="#2a5a8a", pants="#e8e4dc", shoes="#e5383b",
+                         armband=False, helmet=False, cap=None, age="adult", build="wide", marks="#f2c94c", label="Gon adulto (nosso, cabelo comprido)"),
+    "killua_c": dict(skin="#f2d8c4", hair="#a8c8e8", hair_style="messy", shirt="#5a3a7a", shirt2="#f8f4ec", pants="#2a2a3a", shoes="#5a3a7a",
+                     armband=False, helmet=False, cap=None, age="kid", label="Killua (nosso, cabelo azul-gelo, roxo)"),
+    "kite_c": dict(skin="#efc6a2", hair="#d8d4cc", hair_style="long", shirt="#2a5a4a", shirt2="#f2c94c", pants="#2a3a34", shoes="#2a1e18",
+                   armband=False, helmet=False, cap="fedora", cap_c="#2a5a4a", age="adult", build="slim", label="Kite (nosso, chapéu e casaco verde-escuro)"),
+    "kite_formiga_c": dict(skin="#f2d0b4", hair="#e5383b", hair_style="long", shirt="#e8e4dc", shirt2="#f2c94c", pants="#4a4a52", shoes="#2a1e18",
+                           armband=False, helmet=False, cap=None, age="kid", cat_ears="#e5383b", label="Kite renascida (nossa)"),
+    "pitou_c": dict(skin="#e8e4f0", hair="#7ab0a0", hair_style="messy", shirt="#3a3a5a", shirt2="#7ab0a0", pants="#2a2a3a", shoes="#141418",
+                    armband=False, helmet=False, cap=None, age="adult", build="slim", cat_ears="#7ab0a0", marks="#7ab0a0", label="Pitou (nossa, felina verde-azulada)"),
+    "alluka_c": dict(skin="#f2d8c4", hair="#2a1e2a", hair_style="long", shirt="#e8a8b8", shirt2="#d494a4", pants=None, dress="#e8a8b8", shoes="#5a3a2a",
+                     armband=False, helmet=False, cap=None, age="kid", label="Alluka (nossa, vestido rosa)"),
+    "komugi_c": dict(skin="#efc6a2", hair="#5a8ac8", hair_style="bob", shirt="#e8e4dc", shirt2="#c8c0b0", pants=None, dress="#e8e4dc", shoes="#5a3a2a",
+                     armband=False, helmet=False, cap=None, age="kid", bandage=False, label="Menina cega do jogo (nossa)"),
+    "rei_formiga_c": dict(skin="#6a8a5a", hair="#2a3a2a", hair_style="bald", shirt="#2a3a2a", shirt2="#9ad07a", pants="#2a3a2a", shoes="#141418",
+                          armband=False, helmet=False, cap=None, age="adult", build="wide", marks="#9ad07a", label="Rei formiga (nosso, verde)"),
 })

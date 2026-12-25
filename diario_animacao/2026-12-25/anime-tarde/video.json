@@ -1,0 +1,57 @@
+{
+ "tema": "Hunter x Hunter — a reviravolta do Gon: o herói criança vira monstro por vingança (Kite mestre, Formigas Quimera, Kite fica para trás contra Pitou, corpo vira boneco de treino, Gon espera Pitou curar a menina, pacto troca todo o potencial por um momento, vira adulto, derrota Pitou, perde um braço e quase morre, Alluka salva)",
+ "origem_tema": "fórmula do acerto 'Code Geass: o final resumido' (formula.py: repetir, falta 1) — herói que faz algo terrível; anime muito popular que ainda não saiu no canal",
+ "titulo": "Hunter x Hunter: o herói virou monstro #anime",
+ "descricao": "O herói criança virou um monstro por vingança — e pagou com o próprio futuro. Em Hunter x Hunter, o Gon faz um pacto que troca a vida inteira de poder por um único momento. Versão animada do Studio Anime Flash. Você faria o pacto ou deixaria pra lá? Comenta qual anime você quer no próximo!",
+ "hashtags": {
+  "youtube_instagram": [
+   "#anime",
+   "#hunterxhunter",
+   "#gon",
+   "#killua",
+   "#animebrasil"
+  ],
+  "tiktok": [
+   "#anime",
+   "#foryou",
+   "#hunterxhunter",
+   "#gon",
+   "#killua"
+  ]
+ },
+ "protagonista": "gon_c",
+ "elenco": [
+  "gon_c",
+  "gon_adulto_c",
+  "killua_c",
+  "kite_c",
+  "pitou_c",
+  "rei_formiga_c",
+  "komugi_c",
+  "alluka_c"
+ ],
+ "estrutura": "narrativa linear (mestre → perda → vingança → preço) com cartões (antes/depois, contador 0 emoção, versus vida toda x 1 momento, contador 1 momento, versus pacto x deixar) e final em loop",
+ "look": "quente",
+ "cenarios_novos": [
+  "floresta_quimera",
+  "palacio_formigas",
+  "quarto_tabuleiro"
+ ],
+ "fontes": [
+  "https://criticalhits.com.br/anime/entenda-como-realmente-funciona-a-forma-adulta-do-gon-em-hunter-x-hunter/",
+  "https://hunterxhunter.fandom.com/wiki/Kite",
+  "https://www.tvtropes.org/pmwiki/pmwiki.php/Recap/HunterXHunterChimeraAntArc"
+ ],
+ "buffer": {
+  "asset": "6b2eb8417a06cb8c3980543e",
+  "youtube": "6b2eb86a73b72b98a4c8eaf1",
+  "instagram": "6b2eb86a9150bd720a5ab85e",
+  "tiktok": "6b2eb86b3b7750b7eaa947b6"
+ },
+ "duracao_s": 64.1,
+ "canal": "anime",
+ "rodada": "tarde",
+ "data": "2026-12-25",
+ "post": "2026-12-25T18:00:00-03:00",
+ "arquivo": "anime-2026-12-25-tarde.mp4"
+}
