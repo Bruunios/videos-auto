@@ -113,13 +113,15 @@ Semana: ~72 mil views em 27 vídeos (YouTube ~55%). Retenção média 12–23 s 
 - **20 expressões novas** (folha `folha_expressoes.jpg`): apaixonado, encantado, rindo, gargalhada, piscadinha, desconfiado,
   entediado, pensativo, confuso, tonto, apavorado, gritando, furioso, envergonhado, orgulhoso, nojo, dormindo, aliviado,
   convencido, suplicante. Use pelo menos 5 diferentes por vídeo, combinando com a fala; `expr2=` troca no meio da cena.
+- Exemplo completo com tudo isso (vídeo de teste de 30 s): `engine/scenes_exemplo_v4.py`. Copie o PADRÃO, não o conteúdo.
 - **Nunca parado**: segue a regra de algo novo na tela a cada 1 segundo ou menos (trava `checa`), agora misturando movimento,
   expressão, cenário e personagem novos.
 - **LIBERDADE PARA CRIAR (Bruno, 25/12)**: se a cena pedir cenário, animal, carro, comida, personagem ou EXPRESSÃO que não existe,
   crie sem pedir permissão, sempre NESTE estilo: contorno escuro grosso, cor viva, sombra e brilho, detalhes do lugar. Cenário:
   `bg34.py`+ devolvendo `Cen` (copie o padrão de `bg33.py`); animal/carro em `bichos.py`; comida em `comidas.py`; expressão em
   `EXPR_NOVAS` de `chars.py`. Visual sempre original. Olhe a prévia antes de usar e commite.
-- Render: ~5 min por vídeo de 65 s em 2 núcleos (rode com timeout de 10 min ou em segundo plano). **Plano B**: se o motor novo der erro
+- Render: 5 a 8 min por vídeo de 65 s em 2 núcleos. Rode em SEGUNDO PLANO (timeout de 20 min) e espere terminar, um vídeo por vez.
+  Texto grande: até ~10 letras por linha (fs 130–150); mais que isso, quebre em 2 linhas com `label(...)+label(...)`. **Plano B**: se o motor novo der erro
   que você não resolva em 2 tentativas, use o anterior: `git fetch origin antes-animacao-v3 && git archive FETCH_HEAD engine | tar -x -C /tmp/velho`
   (crie a pasta antes) e siga com ele; avise o Bruno.
 
@@ -207,13 +209,13 @@ Para CADA canal:
    `python3 render.py --preview` → folha (`ffmpeg -pattern_type glob -i 'preview/*.jpg' -vf scale=180:-1,tile=10x5
    -frames:v 1 /tmp/pv_<canal>.jpg`) e OLHE: texto cortado, personagem fora do quadro, cena vazia, ordem errada.
 6. **Som + render**: `python3 pipeline.py mix <canal>` (efeitos + trilha original revezando) →
-   `OUT=out/render.mp4 python3 render.py` (~5 min) → **trava**: `python3 pipeline.py checa out/render.mp4` — trecho
+   `OUT=out/render.mp4 python3 render.py` (5 a 8 min: em segundo plano, com timeout de 20 min) → **trava**: `python3 pipeline.py checa out/render.mp4` — trecho
    parado > 1 s: divida a cena ou ponha um evento ali, renderize de novo (máx. 2 rodadas; nada acima de 1,5 s vai ao ar).
 7. **Capa**: `from thumb import make_thumb, stamp_first_frame`; `make_thumb("out/capa.jpg", <cenário>, ["LINHA 1",
    "LINHA 2", "LINHA 3"], actors=[(kind, expr, pose), ...], accent, badge)` — 2–3 linhas CURTAS em maiúsculas
    (curiosidade sem mentir, ≠ do título), personagem com expressão forte, badge opcional ("SPOILER", "E SE?",
    "FINAL"). OLHE a capa. `stamp_first_frame("out/render.mp4", "out/capa.jpg", "out/final_raw.mp4")` e comprima:
-   `ffmpeg -i out/final_raw.mp4 -c:v libx264 -preset veryfast -crf 24 -c:a copy -movflags +faststart out/final.mp4`
+   `ffmpeg -i out/final_raw.mp4 -c:v libx264 -preset veryfast -crf 24 -maxrate 9M -bufsize 18M -c:a copy -movflags +faststart out/final.mp4`
    (< 100 MB). Confira duração (60–75 s), uma tira de quadros e o TESTE DO 1º QUADRO SEM SOM (seção VIRALIZAR).
 8. **Arquivo público**: branch `videos` (órfão, force-push): apague tudo que não seja dos últimos 2 dias, adicione
    `<canal>-AAAA-MM-DD.mp4` e `-capa.jpg`; URL `https://raw.githubusercontent.com/Bruunios/videos-auto/videos/<arquivo>`

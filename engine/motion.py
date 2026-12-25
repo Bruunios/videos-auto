@@ -125,7 +125,7 @@ def corpo(anim, t, ph=0.0, ang=0.0):
         r = {"panico": 5 * math.sin(a * .5), "cai": 172 + 16 * math.sin(t * 11), "gira": t * 300}[anim]
         return p, ang + r, 8 * math.sin(t * 17), (-10 * abs(s) if anim == "panico" else 10 * math.sin(t * 9))
     if anim == "corre":    # corrida no lugar (a câmera/cenário anda)
-        return dict(b, L=(10 + 46 * s, -70), R=(10 - 46 * s, -70), legs=(34 * s, -34 * s), knees=(28 + 30 * c, 28 - 30 * c), tilt=5 * s), ang + 5, 0, -20 * abs(s)
+        return dict(b, L=(40 + 32 * s, 72 + 14 * s), R=(40 - 32 * s, 72 - 14 * s), legs=(34 * s, -34 * s), knees=(28 + 30 * c, 28 - 30 * c), tilt=5 * s), ang + 5, 0, -20 * abs(s)
     if anim == "danca":
         return dict(b, L=(70 + 60 * s, 40 + 40 * c), R=(70 - 60 * s, 40 - 40 * c), legs=(14 * s, 14 * s), knees=(14 + 14 * c, 14 - 14 * c), tilt=12 * s), ang + 5 * s, 22 * s, -14 * abs(c)
     h = abs(s)             # pula
