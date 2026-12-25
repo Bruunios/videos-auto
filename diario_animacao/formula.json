@@ -21,7 +21,7 @@
     "x": {
      "youtube": 1.32,
      "instagram": 8.05,
-     "tiktok": 2.78
+     "tiktok": 2.8
     }
    },
    {
@@ -48,7 +48,7 @@
     "x": {
      "youtube": 0.84,
      "instagram": 0.84,
-     "tiktok": 3.94
+     "tiktok": 4.1
     }
    }
   ],
@@ -59,7 +59,7 @@
    "x": {
     "youtube": 0.84,
     "instagram": 0.84,
-    "tiktok": 3.94
+    "tiktok": 4.1
    }
   },
   "videos_depois_do_acerto": 2,
@@ -70,7 +70,7 @@
   "padrao_mediana": {
    "youtube": 1282.5,
    "instagram": 493.5,
-   "tiktok": 406.0
+   "tiktok": 408.0
   },
   "acertos": [
    {
@@ -87,8 +87,8 @@
     "titulo": "E se a Terra não fosse inclinada?",
     "x": {
      "youtube": 1.0,
-     "instagram": 5.39,
-     "tiktok": 8.07
+     "instagram": 5.4,
+     "tiktok": 8.04
     }
    }
   ],
@@ -98,8 +98,8 @@
    "tema": "E se a Terra não fosse inclinada? (solstício de verão 21/12)",
    "x": {
     "youtube": 1.0,
-    "instagram": 5.39,
-    "tiktok": 8.07
+    "instagram": 5.4,
+    "tiktok": 8.04
    }
   },
   "videos_depois_do_acerto": 7,
@@ -109,7 +109,7 @@
  "filmes": {
   "padrao_mediana": {
    "youtube": 1246.0,
-   "instagram": 876.5,
+   "instagram": 880.0,
    "tiktok": 0
   },
   "acertos": [],
