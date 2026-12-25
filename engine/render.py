@@ -901,6 +901,45 @@ def desenha_legenda(frame, t):
     return frame
 
 
+# ---------- som automático (25/12/2026): cada bicho, movimento, expressão e clima tem o seu
+SOM_BICHO = dict(dog="latido", cat="miado", cow="mugido", chicken="galo", trex="rugido", sperm_whale="baleia", car_p="motor", bus="buzina", flying_car="motor", fish="bolhas", shrimp="bolhas", turtle="bolhas",
+                 butterfly="sininhos", fox="pizz", rabbit="mola", mouse_mammal="pizz")
+SOM_ANIM = dict(corre="passos", run_left="passos", run_right="passos", danca="marimba", pula="mola", cai="queda", gira="queda", flutua="harpa", panico="tontura")
+SOM_EXPR = dict(apaixonado="harpa", encantado="magia", rindo="risadinha", gargalhada="risadinha", piscadinha="triangulo", desconfiado="duvida", pensativo="duvida", confuso="duvida", tonto="tontura", apavorado="susto",
+                gritando="susto", furioso="timpano", envergonhado="pizz", orgulhoso="fanfarra", nojo="fracasso", dormindo="ronco", aliviado="sininhos", convencido="marimba", suplicante="pizz", cry="fracasso")
+SOM_FX = dict(rain="chuva", snow="vento", confetti="aplauso", hearts="harpa", stars="magia", sparkle="sininhos", speed="whoosh", embers="fogo", leaves="vento")
+
+
+def sfx_auto():
+    """no máx. 3 por cena; nunca por cima de um efeito escolhido na cena; sem repetir o mesmo som em menos de 2,5 s.
+    Cena com auto_sfx=False desliga. (nome, tempo, volume, duração máxima)"""
+    ev, ult = [], {}
+    for sc in SCENES:
+        if sc.get("auto_sfx") is False:
+            continue
+        t0, d = sc["t0"], sc["t1"] - sc["t0"]
+        usados = {n for n, _, _ in sc.get("sfx", [])}
+        c = []
+        for a in sc.get("actors", []):
+            if "fn" in a:
+                c += [(SOM_BICHO[n], .12, .30) for n in a["fn"].__code__.co_names if n in SOM_BICHO]
+            elif a.get("anim") in SOM_ANIM:
+                c.append((SOM_ANIM[a["anim"]], .05, .22))
+            if a.get("expr") in SOM_EXPR:
+                c.append((SOM_EXPR[a["expr"]], min(.35, d * .25), .20))
+            if a.get("expr2") in SOM_EXPR:
+                c.append((SOM_EXPR[a["expr2"]], d * .5, .20))
+        if sc.get("fx") in SOM_FX:
+            c.append((SOM_FX[sc["fx"]], 0, .13))
+        n = 0
+        for nome, off, vol in c:
+            t = t0 + off
+            if n >= 3 or nome in usados or t - ult.get(nome, -9) < 2.5:
+                continue
+            ev.append((nome, t + n * .12, vol, max(.5, d - off + .25))); ult[nome] = t; usados.add(nome); n += 1
+    return ev
+
+
 def sfx_events():
     ev = []
     for i, sc in enumerate(SCENES):
@@ -921,7 +960,7 @@ def sfx_events():
             ev.append(("boom", t0, 0.6))
         for name, off, vol in sc.get("sfx", []):
             ev.append((name, t0 + off, vol))
-    return ev
+    return ev + sfx_auto()
 
 
 _ULT = []
@@ -958,13 +997,21 @@ def main():
         from sfx import make, save, SR
         out = np.zeros(int((TOTAL + 2) * SR), np.float32)
         cache = {}
-        for name, t, vol in sfx_events():
+        evs = sfx_events()
+        rv = random.Random(5)
+        for name, t, vol, *mx in evs:
             x = cache.setdefault(name, make(name))
+            k = rv.uniform(0.94, 1.07)                     # leve variação de tom: o mesmo efeito nunca soa idêntico
+            x = np.interp(np.arange(0, len(x) - 1, k), np.arange(len(x)), x).astype(np.float32)
+            if mx and len(x) > mx[0] * SR:                 # não invade a próxima cena
+                x = x[:int(mx[0] * SR)]; f_ = min(len(x), int(.15 * SR)); x[-f_:] *= np.linspace(1, 0, f_)
             i0 = max(0, int(t * SR))
             seg = x[: len(out) - i0] * vol
             out[i0:i0 + len(seg)] += seg
+        import json
+        json.dump([(sc["t0"], sc["musica"]) for sc in SCENES if sc.get("musica")], open("audio/musicas.json", "w"))
         save(np.clip(out, -1, 1), "audio/sfx.wav")
-        print("sfx ok", len(sfx_events()))
+        print("sfx ok", len(evs), "efeitos,", len({e[0] for e in evs}), "tipos")
         return
     if PREVIEW:
         os.makedirs("preview", exist_ok=True)

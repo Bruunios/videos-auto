@@ -116,6 +116,18 @@ Semana: ~72 mil views em 27 vídeos (YouTube ~55%). Retenção média 12–23 s 
 - Exemplo completo com tudo isso (vídeo de teste de 30 s): `engine/scenes_exemplo_v4.py`. Copie o PADRÃO, não o conteúdo.
 - **Nunca parado**: segue a regra de algo novo na tela a cada 1 segundo ou menos (trava `checa`), agora misturando movimento,
   expressão, cenário e personagem novos.
+- **SOM (Bruno, 25/12: "coloque mais efeitos sonoros, mais músicas de fundo, crie músicas de fundo, tem essa liberdade")**:
+  - Efeitos: 63 disponíveis (`python3 pipeline.py sons <canal>` lista efeitos e músicas). O motor já põe sozinho o som de
+    bichos em `B()`, movimentos (`anim=`), expressões e `fx`; some a isso 1–2 por cena com `sfx=[("nome", atraso, volume)]`
+    (volume 0,2–0,5) no que aparece: despertador, buzina, splash, carimbo, mordida, trovao, aplauso, moeda, rufo antes da
+    revelação, fanfarra, fracasso... `auto_sfx=False` desliga o automático numa cena séria (ex.: morte de personagem).
+  - Músicas: 11 por canal. **Use 2 a 4 por vídeo, trocando conforme o clima da história**: `musica="nome"` na 1ª cena (sempre) e na cena
+    em que o clima muda (ex.: `musica="tensao"` na virada, `musica="heroico"` no final). Vale nome de outro canal. Prefira as menos
+    usadas (primeiras da lista). Não troque a cada cena: cada música fica pelo menos ~8 s.
+  - **Criar música nova** (sem crédito): `apt-get install -y fluidsynth fluid-soundfont-gm; pip install --break-system-packages mido` e
+    `python3 musica.py <canal> <estilo> <nome>` (estilos: `python3 musica.py estilos`; cada semente dá uma música diferente). Pode criar
+    estilo novo no dicionário `E`. Se a instalação falhar, use as que já existem. Efeito novo: função em `sfx_banco.py`. Commite.
+  - A voz vem sempre em primeiro lugar: música e efeitos já abaixam sozinhos quando ela fala; não aumente os volumes gerais.
 - **LIBERDADE PARA CRIAR (Bruno, 25/12)**: se a cena pedir cenário, animal, carro, comida, personagem ou EXPRESSÃO que não existe,
   crie sem pedir permissão, sempre NESTE estilo: contorno escuro grosso, cor viva, sombra e brilho, detalhes do lugar. Cenário:
   `bg34.py`+ devolvendo `Cen` (copie o padrão de `bg33.py`); animal/carro em `bichos.py`; comida em `comidas.py`; expressão em

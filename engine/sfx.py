@@ -147,7 +147,28 @@ SOUNDS = dict(whoosh=whoosh, pop=pop, boing=boing, impact=impact, ding=ding, spa
               glitch=glitch, swoosh_down=swoosh_down, camera=camera)
 
 
+def _banco(name):
+    import os
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sfx_banco", name + ".ogg")
+    return p if os.path.exists(p) else None
+
+
+def nomes():
+    """todos os efeitos disponíveis (sintetizados + sfx_banco/)"""
+    import glob, os
+    return sorted(set(SOUNDS) | {os.path.basename(f)[:-4] for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sfx_banco", "*.ogg"))})
+
+
 def make(name):
+    p = _banco(name)
+    if p:       # banco (47 sons, 25/12): volume igualado pelo trecho mais forte de 0,1 s
+        import subprocess
+        r = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+        x = np.frombuffer(r, np.float32).copy()
+        q = np.sqrt(np.convolve(x ** 2, np.ones(4410) / 4410, "same").max()) + 1e-9
+        return (x * min(0.32 / q, 0.95 / (np.abs(x).max() + 1e-9))).astype(np.float32)
+    if name not in SOUNDS:
+        print("AVISO: efeito desconhecido:", name, "- opções:", ", ".join(nomes())); name = "pop"
     x = SOUNDS[name]()
     x = x / (np.abs(x).max() + 1e-9) * 0.9
     return x.astype(np.float32)
