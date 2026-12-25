@@ -1,0 +1,60 @@
+{
+ "tema": "O Grinch (2018, Illumination/Universal) — resumo com spoiler (Grinch na caverna com o cão Max, odeia o Natal, Cindy Lou quer pedir ajuda ao Papai Noel pela mãe Donna e monta armadilha, Grinch vestido de Papai Noel rouba a cidade, cai na armadilha, os Quem cantam mesmo sem presentes, coração cresce, trenó quase cai, devolve tudo e vai à ceia)",
+ "origem_tema": "dia de Natal + top 10 de filmes da Netflix Brasil (semana 14–20/12/2026, 'O Grinch' em 6º); data especial (Natal) — nos cinemas, Doutor Destino e Duna 3 já saíram no canal e Jogos Vorazes evitado",
+ "titulo": "O Grinch: o Natal roubado #natal",
+ "protagonista": "rabugento_c",
+ "elenco": [
+  "rabugento_c",
+  "rabugento_noel_c",
+  "cindy_c",
+  "donna_c",
+  "leo",
+  "malu",
+  "tiago_kid",
+  "nanda",
+  "seu_tonho",
+  "vovo_lu"
+ ],
+ "descricao": "Ele roubou o Natal de uma cidade inteira, e quem pegou ele foi uma menina de seis anos. O Grinch (2018) resumido com spoiler, o filme que está no top 10 da Netflix neste Natal. Você convidava o Grinch pra ceia ou deixava ele na caverna? Comenta qual filme você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#filmes",
+   "#ogrinch",
+   "#natal",
+   "#filmedenatal",
+   "#resumodefilme"
+  ],
+  "tiktok": [
+   "#filmes",
+   "#foryou",
+   "#ogrinch",
+   "#filmedenatal",
+   "#resumodefilme"
+  ]
+ },
+ "estrutura": "narrativa linear com cartões (lista 'ele odeia', contador 3 filhos, lista do plano, mito ou verdade, versus ceia x caverna) e final em loop",
+ "look": "quente",
+ "cenarios_novos": [
+  "caverna_rabugento",
+  "vila_natal",
+  "penhasco_treno",
+  "arvore_pelada (bg31.py)"
+ ],
+ "fontes": [
+  "https://www.netflix.com/tudum/top10/es/brazil",
+  "https://www.wikiwand.com/en/articles/The_Grinch_(film)"
+ ],
+ "obs": "personagem principal com visual original nosso (homem rabugento de suéter ameixa e barba cinza, NÃO o design verde do filme); Cindy de casaco azul e cabelo ruivo; cachorro genérico",
+ "buffer": {
+  "asset": "6b2e054b514d5c2662e2bfd1",
+  "youtube": "6b2e057020526577bb37997f",
+  "instagram": "6b2e057120526577bb379980",
+  "tiktok": "6b2e05713b7750b7ea6cf656"
+ },
+ "canal": "filmes",
+ "data": "2026-12-25",
+ "rodada": "manhã",
+ "post": "2026-12-25T09:00:00-03:00",
+ "duracao_s": 66.1,
+ "trilha": "filmes/01_suspense_pulsante.mp3"
+}

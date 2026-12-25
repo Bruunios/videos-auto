@@ -1,0 +1,68 @@
+{
+ "tema": "E se nevasse no Brasil inteiro no Natal? (neve já caiu em pelo menos 8 estados; recorde oficial -14 °C em Caçador-SC, 1952; hipótese: casas sem aquecimento, caixa d'água congelada, chuveiro elétrico e apagão, estradas, geada negra de 1975 no café do Paraná, café/laranja/cana, Amazônia)",
+ "origem_tema": "dia de Natal (Papai Noel de casaco no verão brasileiro) + fórmula do acerto 'E se fizesse 50 graus aqui?' (formula.py: repetir, falta 1 vídeo) — mesmo tipo de ideia: temperatura extrema no dia a dia do Brasil",
+ "titulo": "E se nevasse no Brasil? #neve",
+ "protagonista": "kaua_c",
+ "elenco": [
+  "kaua_c",
+  "kaua_frio_c",
+  "noel_c",
+  "beto",
+  "carla",
+  "fazendeiro",
+  "gui",
+  "joana",
+  "ravi",
+  "dani",
+  "caio",
+  "marcao",
+  "kenji",
+  "yumi",
+  "vovo_lu",
+  "pri"
+ ],
+ "descricao": "Copacabana coberta de neve na manhã de Natal: parece filme, mas o Brasil não aguentaria nem um dia. Neve aqui já caiu em pelo menos 8 estados, e o recorde oficial de frio é de -14 °C em Caçador (SC), em 1952; o resto é hipótese. Você prefere Natal com neve ou com piscina? Comenta qual \"E se\" você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#neve",
+   "#natal",
+   "#brasil",
+   "#ciencia"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#neve",
+   "#natal",
+   "#ciencia"
+  ]
+ },
+ "estrutura": "hipótese em sequência de consequências com cartões (contador 0 dias / 8 estados / -14 °C, linha do tempo, mito ou verdade, lista, antes/depois, versus) e final em loop",
+ "look": "vivo",
+ "cenarios_novos": [
+  "copacabana_neve",
+  "cafezal_geada",
+  "banheiro_frio",
+  "telhado_caixa",
+  "floresta_tropical_neve",
+  "estrada_neve (bg31.py)"
+ ],
+ "fontes": [
+  "https://www.metropoles.com/ciencia/neve-no-brasil-e-recorde-de-frio",
+  "https://www.climatempo.com.br/noticia/frio/urupema-registra-recorde-brasileiro-de-frio-com-82c"
+ ],
+ "obs": "fatos: 8 estados e -14 °C em Caçador (1952, Inmet) pelo Metrópoles; -8,2 °C Urupema 2025 pelo Climatempo; geada negra de 1975 no Paraná (fato histórico conhecido); consequências marcadas como hipótese ('imagina')",
+ "buffer": {
+  "asset": "6b2e054e1f019993af958026",
+  "youtube": "6b2e057120526577bb379981",
+  "instagram": "6b2e057220526577bb379982",
+  "tiktok": "6b2e05723b7750b7ea6cf666"
+ },
+ "canal": "curiosidades",
+ "data": "2026-12-25",
+ "rodada": "manhã",
+ "post": "2026-12-25T09:00:00-03:00",
+ "duracao_s": 63.9,
+ "trilha": "curiosidades/01_curioso_marimba.mp3"
+}

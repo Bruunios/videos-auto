@@ -1,35 +1,26 @@
 {
  "anime": {
   "padrao_mediana": {
-   "youtube": 1482.0,
-   "instagram": 165.5,
-   "tiktok": 155.5
+   "youtube": 1375,
+   "instagram": 161,
+   "tiktok": 155
   },
   "acertos": [
-   {
-    "data": "2026-12-18",
-    "titulo": "Attack on Titan resumido até o final",
-    "x": {
-     "youtube": 1.18,
-     "instagram": 7.17,
-     "tiktok": 0.87
-    }
-   },
    {
     "data": "2026-12-19",
     "titulo": "Spy x Family: a família de mentira",
     "x": {
-     "youtube": 1.32,
-     "instagram": 8.05,
-     "tiktok": 2.8
+     "youtube": 1.42,
+     "instagram": 8.29,
+     "tiktok": 2.81
     }
    },
    {
     "data": "2026-12-21",
     "titulo": "One Punch Man resumido",
     "x": {
-     "youtube": 1.47,
-     "instagram": 8.59,
+     "youtube": 1.61,
+     "instagram": 8.83,
      "tiktok": 1.0
     }
    },
@@ -37,18 +28,18 @@
     "data": "2026-12-21",
     "titulo": "Frieren resumido com spoiler",
     "x": {
-     "youtube": 0.92,
-     "instagram": 8.37,
-     "tiktok": 2.1
+     "youtube": 1.0,
+     "instagram": 8.6,
+     "tiktok": 2.11
     }
    },
    {
     "data": "2026-12-22",
     "titulo": "Code Geass: o final resumido",
     "x": {
-     "youtube": 0.84,
-     "instagram": 0.84,
-     "tiktok": 4.1
+     "youtube": 0.94,
+     "instagram": 0.86,
+     "tiktok": 4.12
     }
    }
   ],
@@ -57,20 +48,20 @@
    "titulo": "Code Geass: o final resumido",
    "tema": "Code Geass — resumo com spoiler (Lelouch, Área 11, C.C. e o Geass, Zero e os Cavaleiros Negros, Suzaku, Euphemia, imperador tirano, plano final com Suzaku de Zero)",
    "x": {
-    "youtube": 0.84,
-    "instagram": 0.84,
-    "tiktok": 4.1
+    "youtube": 0.94,
+    "instagram": 0.86,
+    "tiktok": 4.12
    }
   },
-  "videos_depois_do_acerto": 2,
+  "videos_depois_do_acerto": 4,
   "fracassos_seguidos": 0,
-  "acao": "REPETIR A FÓRMULA de \"Code Geass: o final resumido\" (2026-12-22) — faltam 3 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
+  "acao": "REPETIR A FÓRMULA de \"Code Geass: o final resumido\" (2026-12-22) — faltam 1 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  },
  "curiosidades": {
   "padrao_mediana": {
-   "youtube": 1282.5,
-   "instagram": 493.5,
-   "tiktok": 408.0
+   "youtube": 1288,
+   "instagram": 172,
+   "tiktok": 389.5
   },
   "acertos": [
    {
@@ -78,8 +69,8 @@
     "titulo": "E se o Papai Noel existisse de verdade?",
     "x": {
      "youtube": 1.03,
-     "instagram": 3.34,
-     "tiktok": 0.97
+     "instagram": 9.59,
+     "tiktok": 1.01
     }
    },
    {
@@ -87,34 +78,94 @@
     "titulo": "E se a Terra não fosse inclinada?",
     "x": {
      "youtube": 1.0,
-     "instagram": 5.4,
-     "tiktok": 8.04
+     "instagram": 15.5,
+     "tiktok": 8.43
+    }
+   },
+   {
+    "data": "2026-12-21",
+    "titulo": "E se as baleias sumissem?",
+    "x": {
+     "youtube": 0.99,
+     "instagram": 7.91,
+     "tiktok": 0.98
+    }
+   },
+   {
+    "data": "2026-12-21",
+    "titulo": "E se os dinossauros não sumissem?",
+    "x": {
+     "youtube": 1.85,
+     "instagram": 4.02,
+     "tiktok": 1.08
+    }
+   },
+   {
+    "data": "2026-12-22",
+    "titulo": "E se fizesse 50 graus aqui?",
+    "x": {
+     "youtube": 0.99,
+     "instagram": 7.52,
+     "tiktok": 1.18
     }
    }
   ],
   "ultimo_acerto": {
-   "data": "2026-12-20",
-   "titulo": "E se a Terra não fosse inclinada?",
-   "tema": "E se a Terra não fosse inclinada? (solstício de verão 21/12)",
+   "data": "2026-12-22",
+   "titulo": "E se fizesse 50 graus aqui?",
+   "tema": "E se fizesse 50 graus aqui? (calor úmido, suor que não evapora, bulbo úmido: limite teórico 35 °C x medido ~31 °C pela Penn State em 2022, insolação)",
    "x": {
-    "youtube": 1.0,
-    "instagram": 5.4,
-    "tiktok": 8.04
+    "youtube": 0.99,
+    "instagram": 7.52,
+    "tiktok": 1.18
    }
   },
-  "videos_depois_do_acerto": 7,
+  "videos_depois_do_acerto": 4,
   "fracassos_seguidos": 0,
-  "acao": "Sem acerto recente: siga o formato do canal e as listas de temas que mais renderam."
+  "acao": "REPETIR A FÓRMULA de \"E se fizesse 50 graus aqui?\" (2026-12-22) — faltam 1 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  },
  "filmes": {
   "padrao_mediana": {
-   "youtube": 1246.0,
-   "instagram": 880.0,
+   "youtube": 1225,
+   "instagram": 464,
    "tiktok": 0
   },
-  "acertos": [],
-  "ultimo_acerto": null,
-  "videos_depois_do_acerto": 0,
+  "acertos": [
+   {
+    "data": "2026-12-19",
+    "titulo": "Duna 2 resumido antes de Duna 3",
+    "x": {
+     "youtube": 1.24,
+     "instagram": 3.37
+    }
+   },
+   {
+    "data": "2026-12-20",
+    "titulo": "Vingadores: Doutor Destino resumido",
+    "x": {
+     "youtube": 0.07,
+     "instagram": 3.37
+    }
+   },
+   {
+    "data": "2026-12-21",
+    "titulo": "Duna: Parte Três resumido",
+    "x": {
+     "youtube": 1.29,
+     "instagram": 3.22
+    }
+   }
+  ],
+  "ultimo_acerto": {
+   "data": "2026-12-21",
+   "titulo": "Duna: Parte Três resumido",
+   "tema": "Duna: Parte Três (2026) — resumo com spoiler (Scytale, Hayt, morte de Chani, Paul cego no deserto)",
+   "x": {
+    "youtube": 1.29,
+    "instagram": 3.22
+   }
+  },
+  "videos_depois_do_acerto": 7,
   "fracassos_seguidos": 0,
   "acao": "Sem acerto recente: siga o formato do canal e as listas de temas que mais renderam."
  }

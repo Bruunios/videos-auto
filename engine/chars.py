@@ -1120,6 +1120,19 @@ def _headwear(c, cx, cy, rx, ry):
                f'<path d="M{cx-rx+2},{top+44} Q{cx},{top+14} {cx+rx-2},{top+44}" fill="none" stroke="{col}" stroke-width="20" stroke-linecap="round"/>'
     else:
         out += _headwear_v1(c, cx, cy, rx, ry)
+    if c.get("mask"):
+        # máscara de rosto inteiro (original: espiral + 1 furo de olho); mask_half = rachada, só metade esquerda
+        mc, m2 = c["mask"], c.get("mask2", "#5a3a7a")
+        ey = cy + 6
+        if c.get("mask_half"):
+            out += (f'<path d="M{cx+6},{cy-ry+8} L{cx-10},{cy-30} L{cx+12},{cy} L{cx-8},{cy+30} L{cx+8},{cy+ry-10} '
+                    f'Q{cx-rx+4},{cy+ry-6} {cx-rx+2},{cy} Q{cx-rx+4},{cy-ry+8} {cx+6},{cy-ry+8} Z" fill="{mc}" stroke="{OL}" stroke-width="{SW}"/>')
+            out += f'<path d="M{cx-26},{ey-50} q-40,20 -40,56" fill="none" stroke="{m2}" stroke-width="9"/>'
+        else:
+            out += f'<ellipse cx="{cx}" cy="{cy+4}" rx="{rx-2}" ry="{ry-4}" fill="{mc}" stroke="{OL}" stroke-width="{SW}"/>'
+            for k, r in enumerate((26, 48, 70)):
+                out += f'<path d="M{cx+38+r},{ey} A{r},{r} 0 1 0 {cx+38},{ey+r}" fill="none" stroke="{m2}" stroke-width="9" opacity="{0.9-k*0.15}"/>'
+            out += f'<circle cx="{cx+38}" cy="{ey}" r="15" fill="#140c14" stroke="{OL}" stroke-width="4"/><circle cx="{cx+38}" cy="{ey}" r="6" fill="#e5383b"/>'
     if c.get("sunglasses"):
         ey = cy + 6
         for sx in (-1, 1):
@@ -1207,4 +1220,42 @@ CHARS.update({
                    armband=False, helmet=False, cap=None, age="adult", build="slim", label="Reno (nosso, cabelo azul)"),
     "chefe_forca_c": dict(skin="#e0aa86", hair="#c8c4cc", hair_style="bald", shirt="#1e1e24", shirt2="#b8323a", pants="#1e1e24", shoes="#141418",
                           armband=False, helmet=False, cap=None, age="old", build="wide", beard=True, beard_c="#c8c4cc", label="Chefe da Força (nosso)"),
+})
+
+# 25/12 manhã — O Grinch (papel), neve no Brasil, Naruto/Obito (visuais ORIGINAIS nossos, nunca o design oficial)
+CHARS.update({
+    "rabugento_c": dict(skin="#e8c0a0", hair="#5a5a62", hair_style="messy", shirt="#8a3a6a", shirt2="#6a2a4a", pants="#3a3a44", shoes="#2a1e18",
+                        armband=False, helmet=False, cap=None, age="adult", build="slim", beard=True, beard_c="#5a5a62", bags=True, label="Rabugento (nosso, suéter ameixa)"),
+    "rabugento_noel_c": dict(skin="#e8c0a0", hair="#5a5a62", hair_style="messy", shirt="#c8323a", shirt2="#a8262e", pants="#c8323a", shoes="#1e1e24",
+                             armband=False, helmet=False, cap="santa", age="adult", build="slim", beard=True, beard_c="#5a5a62", bags=True, label="Rabugento de Noel (nosso)"),
+    "cindy_c": dict(skin="#f2d0b4", hair="#c8702a", hair_style="pigtails", shirt="#6ad0ff", shirt2="#4ab0e0", pants="#e5566b", shoes="#f8f4ec",
+                    armband=False, helmet=False, cap=None, age="kid", freckles=True, label="Cindy (nossa, casaco azul)"),
+    "donna_c": dict(skin="#efc6a2", hair="#3a2a1e", hair_style="bun", shirt="#5a9a8a", shirt2="#4a8a7a", pants="#4a8a7a", shoes="#f0f0f0",
+                    armband=False, helmet=False, cap=None, age="adult", bags=True, label="Donna (nossa, uniforme verde-água)"),
+    "kaua_c": dict(skin="#b87a52", hair="#1e1410", hair_style="curly", shirt="#f2c94c", shirt2="#e8b83a", pants="#3a8ab8", shoes="#e5383b",
+                   armband=False, helmet=False, cap=None, age="adult", build="slim", label="Kauã (carioca de bermuda)"),
+    "kaua_frio_c": dict(skin="#b87a52", hair="#1e1410", hair_style="curly", shirt="#3a5a8a", shirt2="#e5383b", pants="#3a8ab8", shoes="#e5383b",
+                        armband=False, helmet=False, cap="beanie", scarf=True, age="adult", build="slim", label="Kauã de casaco"),
+    "obito_kid_c": dict(skin="#efc6a2", hair="#2a1e1a", hair_style="spiky", shirt="#4a6a3a", shirt2="#3a5a2a", pants="#2a2a34", shoes="#141418",
+                        armband=False, helmet=False, cap="headband", cap_c="#8a8e98", age="kid", label="Obito garoto (nosso, verde-oliva)"),
+    "kakashi_kid_c": dict(skin="#f2d8c4", hair="#9ab0d0", hair_style="spiky", shirt="#6a2a3a", shirt2="#5a1e2e", pants="#2a2a34", shoes="#141418",
+                          armband=False, helmet=False, cap="headband", cap_c="#8a8e98", age="kid", label="Kakashi garoto (nosso, vinho)"),
+    "kakashi_c": dict(skin="#f2d8c4", hair="#9ab0d0", hair_style="spiky", shirt="#3a5a4a", shirt2="#2a4a3a", pants="#2a2a34", shoes="#141418",
+                      armband=False, helmet=False, cap="headband", cap_c="#8a8e98", age="adult", build="slim", label="Kakashi (nosso, colete verde-escuro)"),
+    "tobi_c": dict(skin="#efc6a2", hair="#1a1418", hair_style="spiky", shirt="#2a2234", shirt2="#7a4a9a", pants="#2a2234", shoes="#141418",
+                   armband=False, helmet=False, cap=None, mask="#d8d4cc", mask2="#7a4a9a", age="adult", build="wide", label="Tobi mascarado (nosso, máscara cinza)"),
+    "obito_racha_c": dict(skin="#efc6a2", hair="#1a1418", hair_style="spiky", shirt="#2a2234", shirt2="#7a4a9a", pants="#2a2234", shoes="#141418",
+                          armband=False, helmet=False, cap=None, mask="#d8d4cc", mask2="#7a4a9a", mask_half=True, stubble=True, age="adult", build="wide", label="Obito de máscara rachada (nosso)"),
+    "obito_c": dict(skin="#efc6a2", hair="#1a1418", hair_style="spiky", shirt="#2a2234", shirt2="#7a4a9a", pants="#2a2234", shoes="#141418",
+                    armband=False, helmet=False, cap=None, stubble=True, age="adult", build="wide", label="Obito sem máscara (nosso)"),
+    "naruto_c": dict(skin="#f2c6a0", hair="#e8783a", hair_style="spiky", shirt="#2a4a8a", shirt2="#f2c94c", pants="#2a3a5a", shoes="#141418",
+                     armband=False, helmet=False, cap="headband", cap_c="#8a8e98", age="adult", build="slim", label="Naruto (nosso, cabelo laranja-ferrugem, jaqueta azul)"),
+    "madara_c": dict(skin="#e0c4a8", hair="#d8d4cc", hair_style="long", shirt="#3a4a3a", shirt2="#2a3a2a", pants="#2a3a2a", shoes="#141418",
+                     armband=False, helmet=False, cap=None, age="old", build="slim", label="Madara velho (nosso, manto verde-escuro)"),
+    "madara_jovem_c": dict(skin="#e0c4a8", hair="#2a1e2a", hair_style="long", shirt="#5a2a2a", shirt2="#3a1e1e", pants="#2a1e1e", shoes="#141418",
+                           armband=False, helmet=False, cap=None, age="adult", build="wide", label="Madara (nosso, manto vinho)"),
+    "minato_c": dict(skin="#f2d8c4", hair="#5a8ac8", hair_style="spiky", shirt="#e8e4dc", shirt2="#3a6a8a", pants="#2a2a34", shoes="#141418",
+                     armband=False, helmet=False, cap=None, age="adult", label="Minato (nosso, cabelo azul)"),
+    "kushina_c": dict(skin="#f2d0b4", hair="#6a3a8a", hair_style="long", shirt="#e8a8b8", shirt2="#d494a4", pants=None, dress="#e8a8b8", shoes="#5a3a2a",
+                      armband=False, helmet=False, cap=None, age="adult", label="Kushina (nossa, cabelo roxo)"),
 })

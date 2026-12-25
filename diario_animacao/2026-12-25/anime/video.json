@@ -1,0 +1,63 @@
+{
+ "tema": "Naruto (Shippuden) — a reviravolta do Obito: o mascarado Tobi era o amigo dado como morto (equipe Minato com Kakashi, esmagado na caverna, dá o olho ao Kakashi, salvo por Madara, se diz Madara, solta a Raposa de Nove Caudas no nascimento do Naruto, Quarta Guerra Ninja, sonho sem fim, máscara racha, muda de lado e morre protegendo Naruto e Kakashi)",
+ "origem_tema": "fórmula do acerto 'Code Geass: o final resumido' (formula.py: repetir, falta 1 vídeo) — herói/amigo que vira vilão; clássico muito popular que ainda não saiu no canal",
+ "titulo": "Naruto: o vilão era o amigo #naruto",
+ "protagonista": "obito_kid_c",
+ "elenco": [
+  "obito_kid_c",
+  "tobi_c",
+  "obito_racha_c",
+  "obito_c",
+  "kakashi_kid_c",
+  "kakashi_c",
+  "minato_c",
+  "kushina_c",
+  "madara_c",
+  "madara_jovem_c",
+  "naruto_c"
+ ],
+ "descricao": "O vilão da máscara era o amigo que todos achavam morto, e foi ele quem destruiu a infância do Naruto. A reviravolta do Obito, versão animada do Studio Anime Flash. Obito merecia perdão ou não? Comenta qual anime você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#anime",
+   "#naruto",
+   "#narutoshippuden",
+   "#obito",
+   "#otaku"
+  ],
+  "tiktok": [
+   "#anime",
+   "#foryou",
+   "#naruto",
+   "#narutoshippuden",
+   "#obito"
+  ]
+ },
+ "estrutura": "narrativa linear (flashback do amigo até a revelação) com cartões (mito ou verdade, contador 9 caudas, linha do tempo, lista do plano, antes/depois, versus) e final em loop",
+ "look": "frio",
+ "cenarios_novos": [
+  "vila_ninja",
+  "caverna_desaba",
+  "esconderijo_raiz",
+  "campo_guerra_ninja",
+  "lua_sonho",
+  "raposa_gigante (bg31.py)"
+ ],
+ "fontes": [
+  "https://wikiwand.com/en/Obito_Uchiha",
+  "https://criticalhits.com.br/anime/entenda-quem-conhecia-a-real-identidade-de-tobi-em-naruto-shippuden"
+ ],
+ "obs": "todos com visual e cores ORIGINAIS nossos (Naruto de cabelo laranja-ferrugem e jaqueta azul, máscara cinza com espiral roxa, Kakashi de cabelo azul-acinzentado, Minato de cabelo azul); recurso novo em chars.py: mask / mask_half; a morte da colega Rin (criança) foi deixada de fora",
+ "buffer": {
+  "asset": "6b2e05516744d51de744981a",
+  "youtube": "6b2e05736a8dfd2bf7a55eea",
+  "instagram": "6b2e05733b7750b7ea6cf667",
+  "tiktok": "6b2e05742b0a871074b103c1"
+ },
+ "canal": "anime",
+ "data": "2026-12-25",
+ "rodada": "manhã",
+ "post": "2026-12-25T09:00:00-03:00",
+ "duracao_s": 62.7,
+ "trilha": "anime/05_cotidiano_flauta.mp3"
+}
