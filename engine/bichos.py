@@ -221,3 +221,50 @@ def flying_car(x,y,s=1.0,c="#5ab8e0",t=0,flip=False):
     o+=forma("M-168,0 C-160,-34 -96,-36 0,-34 C90,-36 156,-26 172,4 C160,36 90,44 0,44 C-90,44 -160,34 -168,0 Z",c,f'<path d="M-180,8 Q0,24 180,6 V60 H-180 Z" fill="{esc(c,.25)}"/><path d="M-130,-18 Q0,-28 120,-18" stroke="#fff" stroke-width="7" opacity=".55" fill="none" stroke-linecap="round"/>',7)
     o+=E_(152,0,13,10,"#fff3b0",5)+E_(-86,40,34,11,"#4a4654",5)+E_(86,40,34,11,"#4a4654",5)+f'<rect x="-164" y="-8" width="15" height="15" rx="5" fill="#ff4b3e" stroke="{OL}" stroke-width="4"/>'
     return G_(o,x,y,s,0,flip)
+# ---------------------------------------------------------------- lince e cobra (26/12, Zootopia 2 — visual nosso)
+__all__ += ["lince", "cobra", "quepe", "gravata_b"]
+def quepe(x, y, s=1.0, c="#2a4a9a", aba="#1e1e2a"):
+    """quepe de policial nosso (azul, estrela dourada)"""
+    o = forma("M-62,-6 C-60,-46 -30,-60 0,-60 C30,-60 60,-46 62,-6 Z", c, '<path d="M-60,-30 Q0,-50 60,-30" stroke="#fff" stroke-width="7" opacity=".25" fill="none"/>')
+    o += forma("M-58,-8 H58 V14 H-58 Z", "#f2f0ea", "", 5) + forma("M-70,12 Q0,34 70,12 Q60,28 0,32 Q-60,28 -70,12 Z", aba, "", 5)
+    o += f'<path d="M0,-44 l7,14 15,2 -11,10 3,15 -14,-7 -14,7 3,-15 -11,-10 15,-2 Z" fill="#f2c94c" stroke="{OL}" stroke-width="3"/>'
+    return G_(o, x, y, s)
+def gravata_b(x, y, s=1.0, c="#8a4ac8"):
+    """gravata-borboleta (marca nossa da raposa)"""
+    o = forma("M0,0 L-34,-20 L-34,20 Z", c) + forma("M0,0 L34,-20 L34,20 Z", c) + E_(0, 0, 10, 12, cla(c, .2), 5)
+    return G_(o, x, y, s)
+def lince(x, y, s=1.0, cor="#d9b27a", expr="normal", t=0, run=0, look=(0, 0), flip=False, rot=0, cachecol="#3ab0c8", mau=False):
+    """lince: gato grande com tufos nas orelhas, pintas, rabo curto e cachecol (marca nossa)"""
+    m = cla(cor, .6); li = esc(cor, .4)
+    w = 6 * sin(2 * pi * 1.1 * t) if t else 0
+    rabo = forma(f"M-84,-30 C-110,-40 -122,{-60 + w:.0f} -112,{-74 + w:.0f} C-100,-80 -92,-60 -76,-44 Z", cor, f'<circle cx="-114" cy="{-74 + w:.0f}" r="14" fill="{OL}"/>')
+    det = "".join(f'<circle cx="{a}" cy="{b}" r="8" fill="{li}" opacity=".7"/>' for a, b in ((-60, -30), (-30, -12), (-4, -34), (24, -14), (50, -30), (-46, 8), (8, 6)))
+    H = "M22,-84 C20,-126 56,-140 96,-140 C136,-140 172,-126 170,-84 C168,-40 134,-20 96,-20 C58,-20 24,-40 22,-84 Z"
+    ore = forma("M32,-106 C24,-138 28,-166 38,-176 C56,-166 76,-148 82,-132 Z", cor, '<path d="M42,-112 C38,-136 42,-150 46,-156 C56,-148 64,-138 70,-128 Z" fill="#3a2a30"/>') + P_("M38,-176 L30,-214", w=7) + P_("M38,-176 L44,-206", w=5)
+    cab = ore + f'<g transform="translate(192,0) scale(-1,1)">{ore}</g>'
+    cab += forma(H, cor, f'<path d="M20,-40 L-6,-6 L40,-30 Z M172,-40 L198,-6 L152,-30 Z" fill="{m}"/><ellipse cx="96" cy="-44" rx="40" ry="26" fill="{m}"/><path d="M96,-140 v22 M74,-136 v14 M118,-136 v14" stroke="{li}" stroke-width="8" stroke-linecap="round"/>')
+    cab += P_("M18,-46 L-8,-14 L24,-32 M174,-46 L200,-14 L168,-32", "#fff8ec", 5)
+    cab += olhos(96, -82, 33, 18, "#c8a020" if not mau else "#e5383b", expr, look) + (P_("M56,-112 L80,-100 M136,-112 L112,-100", w=7) if mau else "") + boch(96, -54, 50)
+    cab += f'<path d="M86,-60 h20 l-10,11 Z" fill="#c86a6a" stroke="{OL}" stroke-width="4" stroke-linejoin="round"/>' + P_("M96,-49 V-44 M78,-44 Q87,-34 96,-44 Q105,-34 114,-44", w=4.5)
+    pesc = P_("M40,-34 Q80,4 124,-24", w=26) + P_("M40,-34 Q80,4 124,-24", w=16, c=cachecol) + forma("M60,-10 l-10,46 h22 l6,-40 Z", cachecol, "", 5)
+    return G_(quad(cor, m, cab, det, rabo, t, run, m, pescoco=pesc, w=18, lp=50), x, y, s, rot, flip)
+def cobra(x, y, s=1.0, cor="#6ac84a", barriga="#f2e27a", expr="normal", t=0, look=(0, 0), flip=False, rot=0, mancha="#3a8a3a", lingua=True):
+    """cobra: corpo em S que ondula com t, cabeça larga simpática, língua que sai e entra"""
+    ph = 2 * pi * 0.9 * t
+    pts = []
+    for i in range(15):
+        u = i / 14
+        pts.append((-220 + 300 * u, 60 - 40 * u + 34 * sin(ph + u * 5.5) * (1 - u * .6)))
+    d = "M" + " L".join(f"{a:.1f},{b:.1f}" for a, b in pts)
+    o = P_(d, w=78) + P_(d, w=64, c=cor) + P_(d, w=20, c=barriga, x='opacity=".8" transform="translate(0,14)"')
+    o += "".join(f'<circle cx="{a:.1f}" cy="{b - 10:.1f}" r="9" fill="{mancha}"/>' for a, b in pts[1:-1:2])
+    hx, hy = pts[-1][0] + 40, pts[-1][1] - 60
+    nk = f"M{pts[-1][0]:.1f},{pts[-1][1]:.1f} Q{hx - 30:.1f},{hy + 40:.1f} {hx:.1f},{hy + 20:.1f}"
+    o += P_(nk, w=72) + P_(nk, w=58, c=cor)
+    lg = 26 * max(0, sin(2 * pi * 1.6 * t)) if (lingua and t) else 0
+    if lg > 3: o += P_(f"M{hx + 58},{hy + 26} h{lg:.0f} l10,-8 M{hx + 58 + lg:.0f},{hy + 26} l10,8", w=5, c="#e5383b")
+    H = f"M{hx - 60},{hy} C{hx - 62},{hy - 46} {hx - 24},{hy - 62} {hx + 10},{hy - 60} C{hx + 52},{hy - 58} {hx + 70},{hy - 26} {hx + 66},{hy + 6} C{hx + 62},{hy + 34} {hx + 30},{hy + 44} {hx},{hy + 42} C{hx - 34},{hy + 40} {hx - 58},{hy + 26} {hx - 60},{hy} Z"
+    o += forma(H, cor, f'<ellipse cx="{hx + 6}" cy="{hy + 30}" rx="46" ry="16" fill="{barriga}" opacity=".9"/><path d="M{hx - 40},{hy - 40} Q{hx},{hy - 56} {hx + 30},{hy - 46}" stroke="#fff" stroke-width="8" opacity=".3" fill="none" stroke-linecap="round"/>')
+    o += olhos(hx + 4, hy - 18, 26, 16, "#e0a020", expr, look) + boch(hx + 4, hy + 8, 36, 9)
+    o += P_(f"M{hx - 14},{hy + 22} Q{hx + 6},{hy + 32} {hx + 26},{hy + 22}", w=4.5)
+    return G_(o, x, y, s, rot, flip)

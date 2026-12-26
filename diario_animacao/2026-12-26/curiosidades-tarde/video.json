@@ -1,0 +1,55 @@
+{
+ "tema": "E se todo o gelo do mundo derretesse? (hipótese; mar subiria ~70 m segundo o USGS — ~65 m na Scientific American; orla do Rio, Recife, Belém, Santos e Porto Alegre debaixo d'água; êxodo pro interior; água salgada nos rios e na água potável; plantações do litoral; sem gelo branco o planeta esquenta mais; São Paulo >700 m e Brasília >1.000 m a salvo; Cristo continua no alto; levaria mais de 5 mil anos)",
+ "origem_tema": "fórmula do acerto 'E se nevasse no Brasil?' (formula.py: repetir) — mesmo tipo: clima extremo num lugar que todo brasileiro conhece, consequência absurda (Copacabana debaixo d'água) já no quadro 0",
+ "titulo": "E se todo o gelo derretesse? #clima",
+ "descricao": "Copacabana virou fundo do mar. É hipótese, mas se todo o gelo do planeta derretesse, o mar subiria uns 70 metros, segundo o serviço geológico dos EUA (USGS): orla do Rio, Recife, Belém, Santos e Porto Alegre debaixo d'água. Calma: levaria mais de 5 mil anos. Você iria pra montanha ou moraria num barco? Comenta qual \"E se\" você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#clima",
+   "#aquecimentoglobal",
+   "#oceano",
+   "#ciencia"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#clima",
+   "#aquecimentoglobal",
+   "#ciencia"
+  ]
+ },
+ "protagonista": "surfista_br_c",
+ "elenco": [
+  "surfista_br_c",
+  "prof_zeca",
+  "nanda",
+  "vovo_lu",
+  "seu_tonho",
+  "tiago_kid"
+ ],
+ "estrutura": "'E SE <clima> mudasse?' — gancho com a cidade já alagada, contagem 1-2-3 (areia, avenida, prédio), lista_card das cidades, contador_card (70 m, +1.000 m, 5.000+ anos), mito_verdade, versus; final em loop",
+ "look": "frio",
+ "fontes": [
+  "https://www.usgs.gov/faqs/how-would-sea-level-change-if-glaciers-melted",
+  "https://www.scientificamerican.com/blog/plugged-in/what-if-all-the-ice-melted/"
+ ],
+ "marcas": {
+  "surfista_br_c": "regata azul, bermuda laranja, cabelo loiro ondulado; barco vermelho"
+ },
+ "cenarios_novos": [
+  "orla_alagada(nivel)",
+  "cristo_mar (bg35.py)"
+ ],
+ "canal": "curiosidades",
+ "data": "2026-12-26",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00",
+ "buffer": {
+  "asset": "6b3006656744d51de74702b6",
+  "youtube": "6b3006736a8dfd2bf755bce3",
+  "instagram": "6b30067e6a8dfd2bf755bea2",
+  "tiktok": "6b30067fb240e18b870f2520"
+ },
+ "duracao_s": 66.3
+}

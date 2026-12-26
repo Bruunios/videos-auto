@@ -1534,3 +1534,25 @@ CHARS.update({
     "chefe_garra_c": dict(skin="#e0b894", hair="#d8d4cc", hair_style="side", shirt="#1e1e24", shirt2="#e5383b", pants="#1e1e24", shoes="#141418",
                           armband=False, helmet=False, cap=None, age="adult", build="wide", sunglasses=True, label="Chefe da organização (nosso, terno preto, óculos escuros)"),
 })
+
+# 26/12 tarde — Sakamoto Days (versão NOSSA: cores, cabelo e roupas próprios; marca = faixa vermelha na testa do Sakamoto)
+CHARS.update({
+    "sakamoto_c": dict(skin="#f0c8a0", hair="#3a2a22", hair_style="buzz", shirt="#f29a3a", shirt2="#e07a2a", pants="#4a5a7a", shoes="#2a2220",
+                       armband=False, helmet=False, cap="headband", cap_c="#e5383b", age="adult", build="wide", label="Sakamoto gordo (nosso, avental laranja, faixa vermelha)"),
+    "sakamoto_lenda_c": dict(skin="#f0c8a0", hair="#3a2a22", hair_style="undercut", shirt="#5a1e2e", shirt2="#3a121e", pants="#2a1e24", shoes="#141418",
+                             armband=False, helmet=False, cap="headband", cap_c="#e5383b", age="adult", build="slim", tie=True, label="Sakamoto lendário (nosso, terno vinho, faixa vermelha)"),
+    "aoi_c": dict(skin="#f4d2b8", hair="#b8582a", hair_style="waves", shirt="#3ab0a0", shirt2="#2a8a80", pants="#3a3a4a", shoes="#e8e4dc",
+                  armband=False, helmet=False, cap=None, age="adult", earrings=True, label="Aoi (nossa, ruiva, uniforme verde-água do caixa)"),
+    "hana_c": dict(skin="#f4d2b8", hair="#5a3a22", hair_style="pigtails", shirt="#f2c94c", shirt2="#e0b030", pants="#e5566b", shoes="#e5566b",
+                   armband=False, helmet=False, cap=None, age="kid", dress=True, label="Hana (nossa, vestido amarelo)"),
+    "shin_c": dict(skin="#f2d4bc", hair="#2a2a3a", hair_style="fringe", shirt="#6ad0ff", shirt2="#4ab0e0", pants="#2a2a3a", shoes="#f4f4f0",
+                   armband=False, helmet=False, cap=None, age="adult", build="slim", headphones=True, label="Shin (nosso, camisa azul-céu, fone = lê mentes)"),
+    "lu_c": dict(skin="#f6dcc8", hair="#7a3a9a", hair_style="topknot", shirt="#e5566b", shirt2="#c83a50", pants="#2a2a3a", shoes="#141418",
+                 armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, label="Lu (nossa, coque roxo, roupa coral)"),
+    "rion_c": dict(skin="#e8c4a8", hair="#1e1418", hair_style="long", shirt="#2a2a34", shirt2="#e5383b", pants="#1e1e24", shoes="#141418",
+                   armband=False, helmet=False, cap="fedora", age="adult", build="slim", sunglasses=True, label="Velha amiga misteriosa (nossa, chapéu e casaco escuro)"),
+    "matador_c": dict(skin="#d8a888", hair="#d8d4cc", hair_style="mohawk", shirt="#3a3a44", shirt2="#2a2a30", pants="#1e1e24", shoes="#141418",
+                      armband=False, helmet=False, cap=None, age="adult", build="wide", sunglasses=True, label="Assassino caçador de prêmio (nosso)"),
+    "surfista_br_c": dict(skin="#c89068", hair="#e8c050", hair_style="waves", shirt="#3ab0c8", shirt2="#2a90a8", pants="#f29a3a", shoes="#f4f4f0",
+                          armband=False, helmet=False, cap=None, age="adult", build="slim", label="Duda Surf (nosso, regata azul, bermuda laranja)"),
+})

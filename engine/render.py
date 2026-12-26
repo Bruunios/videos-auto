@@ -1029,7 +1029,7 @@ def main():
                            "-i", "audio/mix.wav", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
                            "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", os.environ.get("OUT", "out/video.mp4")], stdin=subprocess.PIPE)
     import multiprocessing as mp
-    with mp.get_context("fork").Pool(max(1, min(4, os.cpu_count() or 1))) as pool:
+    with mp.get_context("fork").Pool(max(1, min(4, os.cpu_count() or 1)), maxtasksperchild=25) as pool:
         for f, b in enumerate(pool.imap(_quadro, range(n), chunksize=12)):
             ff.stdin.write(b)
             if f % 300 == 0:
