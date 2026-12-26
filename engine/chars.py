@@ -1508,3 +1508,29 @@ CHARS.update({
     "rei_formiga_c": dict(skin="#6a8a5a", hair="#2a3a2a", hair_style="bald", shirt="#2a3a2a", shirt2="#9ad07a", pants="#2a3a2a", shoes="#141418",
                           armband=False, helmet=False, cap=None, age="adult", build="wide", marks="#9ad07a", label="Rei formiga (nosso, verde)"),
 })
+
+# 26/12 manhã — Pecadores (versão nossa), Amazônia, Mob Psycho 100 (versão nossa). Visuais ORIGINAIS.
+CHARS.update({
+    "smoke_c": dict(skin="#7a4a2e", hair="#1e1410", hair_style="buzz", shirt="#2a5a8a", shirt2="#1e3a5a", pants="#3a3a44", shoes="#2a1e18",
+                    armband=False, helmet=False, cap="fedora", cap_c="#2a2a30", age="adult", build="wide", stubble=True, label="Smoke (nosso, chapéu escuro, camisa azul-petróleo)"),
+    "stack_c": dict(skin="#7a4a2e", hair="#1e1410", hair_style="buzz", shirt="#8a2a3a", shirt2="#6a1e2a", pants="#4a3a2a", shoes="#e8e4dc",
+                    armband=False, helmet=False, cap="fedora", cap_c="#e8d8b0", age="adult", build="slim", earrings=True, label="Stack (nosso, chapéu creme, camisa vinho, brinco)"),
+    "stack_vamp_c": dict(skin="#6a4a40", hair="#1e1410", hair_style="buzz", shirt="#8a2a3a", shirt2="#6a1e2a", pants="#4a3a2a", shoes="#e8e4dc",
+                         armband=False, helmet=False, cap="fedora", cap_c="#e8d8b0", age="adult", build="slim", earrings=True, marks="#e5383b", label="Stack vampiro (nosso)"),
+    "sammie_c": dict(skin="#8a5a3a", hair="#1e1410", hair_style="short", shirt="#f4f4f0", shirt2="#d8d4cc", pants="#5a4a3a", shoes="#2a1e18",
+                     armband=False, helmet=False, cap=None, age="adult", build="slim", label="Sammie (nosso, camisa branca, violão)"),
+    "sammie_velho_c": dict(skin="#7a4e32", hair="#e8e4dc", hair_style="short", shirt="#5a3a7a", shirt2="#4a2a6a", pants="#2a2a34", shoes="#141418",
+                           armband=False, helmet=False, cap=None, age="old", beard=True, beard_c="#e8e4dc", glasses=True, label="Sammie velho (nosso, 1992)"),
+    "remmick_c": dict(skin="#f2dcc8", hair="#c8702a", hair_style="side", shirt="#1e4a3a", shirt2="#3a2a22", pants="#2a2a30", shoes="#141418",
+                      armband=False, helmet=False, cap=None, age="adult", build="slim", scarf=True, marks="#8a2a3a", label="Remmick (nosso, ruivo, casaco verde, cachecol)"),
+    "iara_c": dict(skin="#9a6a48", hair="#1e1410", hair_style="braids", shirt="#3ab07a", shirt2="#2a8a5a", pants="#5a4a3a", shoes="#e8a84a",
+                   armband=False, helmet=False, cap=None, age="adult", glasses=True, earrings=True, label="Iara (nossa, cientista da floresta)"),
+    "mob_c": dict(skin="#f2d0b4", hair="#5a3a22", hair_style="short", shirt="#5a8a4a", shirt2="#4a7a3a", pants="#3a3a44", shoes="#e8e4dc",
+                  armband=False, helmet=False, cap=None, age="kid", label="Mob (nosso, moletom verde-musgo)"),
+    "mob_furia_c": dict(skin="#e8d0f0", hair="#5a3a22", hair_style="messy", shirt="#5a8a4a", shirt2="#4a7a3a", pants="#3a3a44", shoes="#e8e4dc",
+                        armband=False, helmet=False, cap=None, age="kid", marks="#c08aff", label="Mob fora de controle (nosso, marcas roxas)"),
+    "reigen_c": dict(skin="#efc6a2", hair="#2a1e1a", hair_style="side", shirt="#2a3a7a", shirt2="#1e2a5a", pants="#2a2a3a", shoes="#5a3a22",
+                     armband=False, helmet=False, cap=None, age="adult", build="slim", mustache=True, scarf=True, label="Reigen (nosso, blazer azul-marinho, cachecol amarelo)"),
+    "chefe_garra_c": dict(skin="#e0b894", hair="#d8d4cc", hair_style="side", shirt="#1e1e24", shirt2="#e5383b", pants="#1e1e24", shoes="#141418",
+                          armband=False, helmet=False, cap=None, age="adult", build="wide", sunglasses=True, label="Chefe da organização (nosso, terno preto, óculos escuros)"),
+})

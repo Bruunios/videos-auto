@@ -2,8 +2,8 @@
  "anime": {
   "padrao_mediana": {
    "youtube": 1460.0,
-   "instagram": 162.0,
-   "tiktok": 156.0
+   "instagram": 161.0,
+   "tiktok": 157
   },
   "acertos": [
    {
@@ -11,7 +11,7 @@
     "titulo": "Attack on Titan resumido até o final",
     "x": {
      "youtube": 1.2,
-     "instagram": 7.34,
+     "instagram": 7.39,
      "tiktok": 0.87
     }
    },
@@ -20,8 +20,8 @@
     "titulo": "Spy x Family: a família de mentira",
     "x": {
      "youtube": 1.34,
-     "instagram": 8.24,
-     "tiktok": 2.81
+     "instagram": 8.32,
+     "tiktok": 2.79
     }
    },
    {
@@ -29,7 +29,7 @@
     "titulo": "One Punch Man resumido",
     "x": {
      "youtube": 1.52,
-     "instagram": 8.77,
+     "instagram": 8.83,
      "tiktok": 0.99
     }
    },
@@ -38,8 +38,8 @@
     "titulo": "Frieren resumido com spoiler",
     "x": {
      "youtube": 0.94,
-     "instagram": 8.55,
-     "tiktok": 2.1
+     "instagram": 8.61,
+     "tiktok": 2.09
     }
    },
    {
@@ -47,8 +47,8 @@
     "titulo": "Code Geass: o final resumido",
     "x": {
      "youtube": 0.88,
-     "instagram": 0.86,
-     "tiktok": 4.13
+     "instagram": 0.87,
+     "tiktok": 4.11
     }
    }
   ],
@@ -58,19 +58,19 @@
    "tema": "Code Geass — resumo com spoiler (Lelouch, Área 11, C.C. e o Geass, Zero e os Cavaleiros Negros, Suzaku, Euphemia, imperador tirano, plano final com Suzaku de Zero)",
    "x": {
     "youtube": 0.88,
-    "instagram": 0.86,
-    "tiktok": 4.13
+    "instagram": 0.87,
+    "tiktok": 4.11
    }
   },
-  "videos_depois_do_acerto": 4,
+  "videos_depois_do_acerto": 6,
   "fracassos_seguidos": 0,
-  "acao": "REPETIR A FÓRMULA de \"Code Geass: o final resumido\" (2026-12-22) — faltam 1 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
+  "acao": "Sem acerto recente: siga o formato do canal e as listas de temas que mais renderam."
  },
  "curiosidades": {
   "padrao_mediana": {
    "youtube": 1290.0,
    "instagram": 233.5,
-   "tiktok": 389.5
+   "tiktok": 390
   },
   "acertos": [
    {
@@ -88,7 +88,7 @@
     "x": {
      "youtube": 1.0,
      "instagram": 11.43,
-     "tiktok": 8.43
+     "tiktok": 8.42
     }
    },
    {
@@ -106,34 +106,84 @@
     "x": {
      "youtube": 0.99,
      "instagram": 5.55,
-     "tiktok": 1.18
+     "tiktok": 1.17
+    }
+   },
+   {
+    "data": "2026-12-25",
+    "titulo": "E se nevasse no Brasil? #neve",
+    "x": {
+     "youtube": 0.0,
+     "instagram": 5.56,
+     "tiktok": 1.0
     }
    }
   ],
   "ultimo_acerto": {
-   "data": "2026-12-22",
-   "titulo": "E se fizesse 50 graus aqui?",
-   "tema": "E se fizesse 50 graus aqui? (calor úmido, suor que não evapora, bulbo úmido: limite teórico 35 °C x medido ~31 °C pela Penn State em 2022, insolação)",
+   "data": "2026-12-25",
+   "titulo": "E se nevasse no Brasil? #neve",
+   "tema": "E se nevasse no Brasil inteiro no Natal? (neve já caiu em pelo menos 8 estados; recorde oficial -14 °C em Caçador-SC, 1952; hipótese: casas sem aquecimento, caixa d'água congelada, chuveiro elétrico e apagão, estradas, geada negra de 1975 no café do Paraná, café/laranja/cana, Amazônia)",
    "x": {
-    "youtube": 0.99,
-    "instagram": 5.55,
-    "tiktok": 1.18
+    "youtube": 0.0,
+    "instagram": 5.56,
+    "tiktok": 1.0
    }
   },
-  "videos_depois_do_acerto": 4,
+  "videos_depois_do_acerto": 1,
   "fracassos_seguidos": 0,
-  "acao": "REPETIR A FÓRMULA de \"E se fizesse 50 graus aqui?\" (2026-12-22) — faltam 1 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
+  "acao": "REPETIR A FÓRMULA de \"E se nevasse no Brasil? #neve\" (2026-12-25) — faltam 4 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  },
  "filmes": {
   "padrao_mediana": {
    "youtube": 1348.5,
-   "instagram": 882.0,
+   "instagram": 457.5,
    "tiktok": 0
   },
-  "acertos": [],
-  "ultimo_acerto": null,
-  "videos_depois_do_acerto": 0,
-  "fracassos_seguidos": 0,
+  "acertos": [
+   {
+    "data": "2026-12-18",
+    "titulo": "Thunderbolts: os anti-heróis enganados",
+    "x": {
+     "youtube": 1.92,
+     "instagram": 3.26
+    }
+   },
+   {
+    "data": "2026-12-19",
+    "titulo": "Duna 2 resumido antes de Duna 3",
+    "x": {
+     "youtube": 1.12,
+     "instagram": 3.42
+    }
+   },
+   {
+    "data": "2026-12-20",
+    "titulo": "Vingadores: Doutor Destino resumido",
+    "x": {
+     "youtube": 0.06,
+     "instagram": 3.42
+    }
+   },
+   {
+    "data": "2026-12-21",
+    "titulo": "Duna: Parte Três resumido",
+    "x": {
+     "youtube": 1.17,
+     "instagram": 3.26
+    }
+   }
+  ],
+  "ultimo_acerto": {
+   "data": "2026-12-21",
+   "titulo": "Duna: Parte Três resumido",
+   "tema": "Duna: Parte Três (2026) — resumo com spoiler (Scytale, Hayt, morte de Chani, Paul cego no deserto)",
+   "x": {
+    "youtube": 1.17,
+    "instagram": 3.26
+   }
+  },
+  "videos_depois_do_acerto": 9,
+  "fracassos_seguidos": 2,
   "acao": "Sem acerto recente: siga o formato do canal e as listas de temas que mais renderam."
  }
 }

@@ -1,0 +1,60 @@
+{
+ "tema": "E se a Amazônia secasse? (hipótese; árvores lançam ~20 bilhões de toneladas de vapor/dia, mais que os ~17 bi que o rio Amazonas despeja; rios voadores levam chuva ao Centro-Oeste, Sudeste e Sul; ponto de não retorno com 20–24% de desmatamento + aquecimento → savana; represas de SP, soja do MT, café de MG, calor)",
+ "origem_tema": "fórmula do acerto 'E se nevasse no Brasil?' (formula.py: repetir, faltam 4) — mesmo tipo de ideia: clima extremo num lugar que todo brasileiro conhece, consequência absurda já no quadro 0",
+ "titulo": "E se a Amazônia secasse? #amazonia",
+ "descricao": "A Amazônia secou, e a sua torneira também. É hipótese, mas as árvores jogam no céu uns 20 bilhões de toneladas de água por dia: os rios voadores que viram chuva no Centro-Oeste, no Sudeste e no Sul. Você prefere mais floresta ou mais pasto? Comenta qual \"E se\" você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#amazonia",
+   "#riosvoadores",
+   "#meioambiente",
+   "#ciencia"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#amazonia",
+   "#riosvoadores",
+   "#ciencia"
+  ]
+ },
+ "protagonista": "iara_c",
+ "elenco": [
+  "iara_c",
+  "seu_tonho",
+  "prof_zeca",
+  "tiago_kid",
+  "vovo_lu",
+  "surfista",
+  "joana",
+  "fazendeiro",
+  "dani",
+  "leo",
+  "malu",
+  "caio"
+ ],
+ "estrutura": "hipótese em sequência de consequências (como o da neve) com cartões contador/versus/linha do tempo/lista/antes-depois/mito ou verdade e final em loop",
+ "look": "quente",
+ "fontes": [
+  "https://www.oliberal.com/amazoniaviva/rios-voadores-da-amazonia-1.1016456",
+  "https://dialogue.earth/pt-br/florestas/carlos-nobre-amazonia-proxima-ponto-nao-retorno-precisamos-solucoes-natureza/"
+ ],
+ "cenarios_novos": [
+  "amazonia(seca)",
+  "rios_voadores",
+  "represa",
+  "soja (bg34.py)"
+ ],
+ "canal": "curiosidades",
+ "data": "2026-12-26",
+ "rodada": "manha",
+ "horario": "09:00 -03:00",
+ "buffer": {
+  "asset": "6b2f58eb7a06cb8c398101d5",
+  "youtube": "6b2f590573b72b98a4fc0189",
+  "instagram": "6b2f59069150bd720a8dad9f",
+  "tiktok": "6b2f590673b72b98a4fc0199"
+ },
+ "duracao_s": 61.6
+}

@@ -1,0 +1,61 @@
+{
+ "tema": "Mob Psycho 100 — a reviravolta: o mestre do garoto mais forte (Reigen) não tem poder nenhum; contador de emoções até 100%, organização de psíquicos, Mob perde o controle (???%) e Reigen confessa que mentiu",
+ "origem_tema": "análise de 25/12: voltar ao tipo de anime popular e leve de 18–21/12 (4/4 acima de 1.385 no IG); Mob Psycho 100 está na lista da Crunchyroll de dezembro/2026; inédito no canal",
+ "titulo": "Mob Psycho 100: o mestre falso #anime",
+ "descricao": "O mestre do garoto mais forte é falso. Mob Psycho 100 resumido com spoiler até o final, numa versão animada do Studio Anime Flash. Quem é o mais forte de verdade: Mob ou Reigen? Comenta qual anime você quer no próximo.\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#anime",
+   "#mobpsycho100",
+   "#mobpsycho",
+   "#reigen",
+   "#animebrasil"
+  ],
+  "tiktok": [
+   "#anime",
+   "#foryou",
+   "#mobpsycho100",
+   "#mobpsycho",
+   "#reigen"
+  ]
+ },
+ "protagonista": "mob_c",
+ "elenco": [
+  "mob_c",
+  "mob_furia_c",
+  "reigen_c",
+  "chefe_garra_c",
+  "dona_cida",
+  "leo",
+  "pri",
+  "gui"
+ ],
+ "estrutura": "'<anime>: a reviravolta' — gancho com a virada (mestre falso diante do garoto fora de controle), contador de emoção como marca, cartões contador/mito ou verdade/lista/versus; final em loop",
+ "look": "pastel",
+ "fontes": [
+  "https://en.wikipedia.org/wiki/List_of_Mob_Psycho_100_characters",
+  "https://comicbook.com/anime/news/mob-psycho-100-season-3-finale-explained",
+  "https://criticalhits.com.br/anime/10-animes-para-assistir-na-crunchyroll-em-dezembro-de-2026/"
+ ],
+ "marcas": {
+  "mob_c": "moletom verde-musgo + medidor de emoção (%) + aura roxa",
+  "reigen_c": "blazer azul-marinho, cachecol amarelo, bigodinho, saleiro",
+  "chefe_garra_c": "terno preto e óculos escuros"
+ },
+ "cenarios_novos": [
+  "escritorio_consultas",
+  "cidade_psiquica",
+  "escola_patio (bg34.py)"
+ ],
+ "canal": "anime",
+ "data": "2026-12-26",
+ "rodada": "manha",
+ "horario": "09:00 -03:00",
+ "buffer": {
+  "asset": "6b2f5c9b6744d51de7461f00",
+  "youtube": "6b2f5ca873b72b98a4fd3c7a",
+  "instagram": "6b2f5ca873b72b98a4fd3c7b",
+  "tiktok": "6b2f5ca91190b2fe84e6dbf9"
+ },
+ "duracao_s": 65.9
+}
