@@ -23,7 +23,7 @@ def carrega_posts(path):
     for b in blocos:
         for e in b.get("edges", []):
             n = e["node"]
-            posts[n["id"]] = {m["type"]: m["value"] for m in n.get("metrics", [])}
+            posts[n["id"]] = {m["type"]: m["value"] for m in (n.get("metrics") or [])}
     return posts
 
 
