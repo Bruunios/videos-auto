@@ -1,0 +1,62 @@
+{
+ "tema": "E se um furacão atingisse Copacabana? (hipótese) — o Catarina (março de 2004), primeiro furacão registrado no Atlântico Sul, chegou ao litoral de SC e RS com ventos de até ~160 km/h e danificou dezenas de milhares de casas; furacão precisa de mar ~26 °C e pouco cisalhamento do vento no alto; mar esquentando, cientistas ainda discutem se ficará mais comum",
+ "origem_tema": "formula.py: repetir a fórmula de 'E se a Amazônia secasse?' / 'E se nevasse no Brasil?' (clima extremo num lugar que todo brasileiro conhece; análise de 26/12: nomear o lugar + consequência na vida da pessoa na frase 1); verão e temporada de tempestades",
+ "titulo": "E se um furacão chegasse ao Rio? #furacao",
+ "descricao": "Um furacão acaba de entrar em Copacabana e arranca o telhado da sua casa. Parece ficção, mas o Brasil já levou um furacão de verdade: o Catarina, em 2004. Você ficaria pra ver ou fugiria pra serra? Comenta qual \"e se\" você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#furacao",
+   "#ese",
+   "#ciencia",
+   "#riodejaneiro"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#furacao",
+   "#ese",
+   "#ciencia"
+  ]
+ },
+ "protagonista": "meteoro_c",
+ "elenco": [
+  "meteoro_c",
+  "carla",
+  "leo",
+  "dona_cida",
+  "beto",
+  "seu_tonho",
+  "pri",
+  "dra_ana"
+ ],
+ "estrutura": "'E SE <algo> mudasse?' — quadro 0 = furacão na orla com telhado voando; fato real (Catarina) + hipótese marcada; cartões mito ou verdade/contador/antes-depois/lista/versus; final em loop",
+ "look": "vivo",
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Hurricane_Catarina",
+  "https://revistapesquisa.fapesp.br/de-olho-no-furacao/",
+  "https://www.canalrural.com.br/network/unico-furacao-registrado-no-brasil-deixou-mortos-e-milhares-de-desabrigados-relembre-o-caso/"
+ ],
+ "marcas": {
+  "meteoro_c": "Lu Tempo: coque, óculos, brincos, blazer azul"
+ },
+ "cenarios_novos": [
+  "orla_tempestade",
+  "satelite_sul (bg36.py)"
+ ],
+ "objetos_novos": [
+  "furacao (girando com B())",
+  "telhado_voando"
+ ],
+ "canal": "curiosidades",
+ "data": "2026-12-27",
+ "rodada": "manha",
+ "horario": "09:00 -03:00",
+ "buffer": {
+  "asset": "6b30b3086744d51de747d9f2",
+  "youtube": "6b30b31708ffecf39ece23e1",
+  "instagram": "6b30b31737f76de5f0ccac16",
+  "tiktok": "6b30b318b240e18b8748e95f"
+ },
+ "duracao_s": 61.3
+}

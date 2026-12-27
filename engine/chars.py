@@ -1556,3 +1556,45 @@ CHARS.update({
     "surfista_br_c": dict(skin="#c89068", hair="#e8c050", hair_style="waves", shirt="#3ab0c8", shirt2="#2a90a8", pants="#f29a3a", shoes="#f4f4f0",
                           armband=False, helmet=False, cap=None, age="adult", build="slim", label="Duda Surf (nosso, regata azul, bermuda laranja)"),
 })
+
+# 27/12 manhã — Dandadan (versão NOSSA: cores, cabelo e roupa próprios; marcas criadas por nós:
+# Momo = jaqueta coral + brincos, aura DOURADA nas mãos; Okarun = óculos redondos + suéter mostarda;
+# Okarun turbo = cabelo branco arrepiado + marcas vermelhas; Vovó Turbo = espírito lilás de coque, xale roxo)
+CHARS.update({
+    "momo_c": dict(skin="#f4d2b8", hair="#c8502a", hair_style="waves", shirt="#e5566b", shirt2="#c83a50", pants="#2a3a6a", shoes="#f4f4f0",
+                   armband=False, helmet=False, cap=None, age="kid", earrings=True, label="Momo (nossa, ruiva, jaqueta coral)"),
+    "okarun_c": dict(skin="#f2d4bc", hair="#1e2a4a", hair_style="fringe", shirt="#d8a83a", shirt2="#b8882a", pants="#3a3a44", shoes="#e8e4dc",
+                     armband=False, helmet=False, cap=None, age="kid", build="slim", glasses=True, label="Okarun (nosso, óculos redondos, suéter mostarda)"),
+    "okarun_turbo_c": dict(skin="#e8d8e8", hair="#f4f4f0", hair_style="messy", shirt="#d8a83a", shirt2="#b8882a", pants="#3a3a44", shoes="#e8e4dc",
+                           armband=False, helmet=False, cap=None, age="kid", build="slim", marks="#e5383b", label="Okarun turbo (nosso, cabelo branco, marcas vermelhas)"),
+    "vovo_turbo_c": dict(skin="#d8d0f0", hair="#f4f4f0", hair_style="bun", shirt="#6a4ac8", shirt2="#4a2a9a", pants="#3a2a6a", shoes="#2a1e3a",
+                         armband=False, helmet=False, cap=None, age="old", marks="#c08aff", label="Vovó Turbo (nossa, espírito lilás, xale roxo)"),
+    "vovo_momo_c": dict(skin="#efc6a8", hair="#d8d4cc", hair_style="bun", shirt="#3a8a6a", shirt2="#2a6a4a", pants="#4a3a2a", shoes="#2a1e18",
+                        armband=False, helmet=False, cap=None, age="old", glasses=True, label="Avó da Momo (nossa, médium, roupa verde)"),
+})
+
+# 27/12 manhã — As Novas Desventuras de Cliff Booth (versão NOSSA; marcas criadas por nós:
+# Cliff = camisa de flanela vermelha + medalha (herói de guerra); Charlie = terno lilás de astro + óculos escuros;
+# Toni = vestido verde-água; irmãos = jaquetas pretas iguais, um alto (bigode) e um baixo (careca); Hot Rod = jaqueta laranja)
+CHARS.update({
+    "cliff_c": dict(skin="#e8b48c", hair="#d8b060", hair_style="side", shirt="#c0392b", shirt2="#8a2a1e", pants="#3a4a6a", shoes="#5a3a22",
+                    armband=False, helmet=False, cap=None, age="adult", build="wide", medal=True, stubble=True, label="Cliff (nosso, flanela vermelha, medalha)"),
+    "charlie_c": dict(skin="#f0c8a8", hair="#3a2a22", hair_style="short", shirt="#9a7ac8", shirt2="#7a5aa8", pants="#5a4a8a", shoes="#f4f4f0",
+                      armband=False, helmet=False, cap=None, age="adult", sunglasses=True, label="Charlie (nosso, terno lilás de astro de TV)"),
+    "toni_c": dict(skin="#f4d2b8", hair="#1e1410", hair_style="long_curly", shirt="#3ab0a0", shirt2="#2a8a80", pants=None, dress="#3ab0a0", shoes="#e5566b",
+                   armband=False, helmet=False, cap=None, age="adult", earrings=True, label="Toni (nossa, vestido verde-água)"),
+    "irmao_alto_c": dict(skin="#d8a080", hair="#1e1410", hair_style="buzz", shirt="#1e1e24", shirt2="#3a3a44", pants="#2a2a30", shoes="#141418",
+                         armband=False, helmet=False, cap=None, age="adult", build="slim", mustache=True, label="Irmão alto (nosso, jaqueta preta, bigode)"),
+    "irmao_baixo_c": dict(skin="#d8a080", hair="#1e1410", hair_style="bald", shirt="#1e1e24", shirt2="#3a3a44", pants="#2a2a30", shoes="#141418",
+                          armband=False, helmet=False, cap=None, age="adult", build="wide", stubble=True, label="Irmão baixo (nosso, careca, jaqueta preta)"),
+    "hotrod_c": dict(skin="#6a4a3a", hair="#1e1410", hair_style="afro", shirt="#f29a3a", shirt2="#d87a2a", pants="#3a2a22", shoes="#e8e4dc",
+                     armband=False, helmet=False, cap=None, age="adult", build="slim", label="Hot Rod (nosso, jaqueta laranja)"),
+    "pai_cliff_c": dict(skin="#e8b48c", hair="#e8e4dc", hair_style="short", shirt="#6a7a5a", shirt2="#4a5a3a", pants="#4a3a2a", shoes="#2a1e18",
+                        armband=False, helmet=False, cap=None, age="old", glasses=True, label="Pai do Cliff (nosso)"),
+})
+
+# 27/12 manhã — ImaginaSó: meteorologista nova
+CHARS.update({
+    "meteoro_c": dict(skin="#b07850", hair="#2a1e1a", hair_style="topknot", shirt="#3a7ad8", shirt2="#2a5aa8", pants="#2a2a3a", shoes="#f4f4f0",
+                      armband=False, helmet=False, cap=None, age="adult", glasses=True, earrings=True, label="Lu Tempo (nossa, meteorologista, blazer azul)"),
+})

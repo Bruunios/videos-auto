@@ -2,8 +2,8 @@
  "anime": {
   "padrao_mediana": {
    "youtube": 1518.5,
-   "instagram": 162.0,
-   "tiktok": 156.0
+   "instagram": 163.0,
+   "tiktok": 157
   },
   "acertos": [
    {
@@ -11,7 +11,7 @@
     "titulo": "Attack on Titan resumido até o final",
     "x": {
      "youtube": 1.16,
-     "instagram": 7.35,
+     "instagram": 7.31,
      "tiktok": 0.87
     }
    },
@@ -20,8 +20,8 @@
     "titulo": "Spy x Family: a família de mentira",
     "x": {
      "youtube": 1.29,
-     "instagram": 8.29,
-     "tiktok": 2.85
+     "instagram": 8.24,
+     "tiktok": 2.83
     }
    },
    {
@@ -29,7 +29,7 @@
     "titulo": "One Punch Man resumido",
     "x": {
      "youtube": 1.47,
-     "instagram": 8.78,
+     "instagram": 8.73,
      "tiktok": 0.99
     }
    },
@@ -38,8 +38,8 @@
     "titulo": "Frieren resumido com spoiler",
     "x": {
      "youtube": 0.91,
-     "instagram": 8.57,
-     "tiktok": 2.11
+     "instagram": 8.52,
+     "tiktok": 2.1
     }
    },
    {
@@ -48,29 +48,47 @@
     "x": {
      "youtube": 0.87,
      "instagram": 0.87,
-     "tiktok": 4.26
+     "tiktok": 4.24
+    }
+   },
+   {
+    "data": "2026-12-26",
+    "titulo": "Sakamoto Days: o assassino virou caixa #anime",
+    "x": {
+     "youtube": 0.0,
+     "instagram": 3.94,
+     "tiktok": 0.0
+    }
+   },
+   {
+    "data": "2026-12-26",
+    "titulo": "Mob Psycho 100: o mestre falso #anime",
+    "x": {
+     "youtube": 0.0,
+     "instagram": 8.27,
+     "tiktok": 1.35
     }
    }
   ],
   "ultimo_acerto": {
-   "data": "2026-12-22",
-   "titulo": "Code Geass: o final resumido",
-   "tema": "Code Geass — resumo com spoiler (Lelouch, Área 11, C.C. e o Geass, Zero e os Cavaleiros Negros, Suzaku, Euphemia, imperador tirano, plano final com Suzaku de Zero)",
+   "data": "2026-12-26",
+   "titulo": "Mob Psycho 100: o mestre falso #anime",
+   "tema": "Mob Psycho 100 — a reviravolta: o mestre do garoto mais forte (Reigen) não tem poder nenhum; contador de emoções até 100%, organização de psíquicos, Mob perde o controle (???%) e Reigen confessa que mentiu",
    "x": {
-    "youtube": 0.87,
-    "instagram": 0.87,
-    "tiktok": 4.26
+    "youtube": 0.0,
+    "instagram": 8.27,
+    "tiktok": 1.35
    }
   },
-  "videos_depois_do_acerto": 6,
+  "videos_depois_do_acerto": 1,
   "fracassos_seguidos": 0,
-  "acao": "Sem acerto recente: siga o formato do canal e as listas de temas que mais renderam."
+  "acao": "REPETIR A FÓRMULA de \"Mob Psycho 100: o mestre falso #anime\" (2026-12-26) — faltam 4 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  },
  "curiosidades": {
   "padrao_mediana": {
    "youtube": 1295.5,
    "instagram": 233.5,
-   "tiktok": 389.0
+   "tiktok": 384
   },
   "acertos": [
    {
@@ -79,7 +97,7 @@
     "x": {
      "youtube": 1.02,
      "instagram": 7.07,
-     "tiktok": 1.02
+     "tiktok": 1.03
     }
    },
    {
@@ -88,7 +106,7 @@
     "x": {
      "youtube": 0.99,
      "instagram": 11.43,
-     "tiktok": 8.45
+     "tiktok": 8.56
     }
    },
    {
@@ -97,7 +115,7 @@
     "x": {
      "youtube": 0.98,
      "instagram": 5.82,
-     "tiktok": 0.98
+     "tiktok": 0.99
     }
    },
    {
@@ -106,7 +124,7 @@
     "x": {
      "youtube": 0.98,
      "instagram": 5.55,
-     "tiktok": 1.18
+     "tiktok": 1.19
     }
    },
    {
@@ -114,75 +132,43 @@
     "titulo": "E se nevasse no Brasil? #neve",
     "x": {
      "youtube": 0.93,
-     "instagram": 5.56,
-     "tiktok": 1.01
+     "instagram": 5.57,
+     "tiktok": 1.03
+    }
+   },
+   {
+    "data": "2026-12-26",
+    "titulo": "E se a Amazônia secasse? #amazonia",
+    "x": {
+     "youtube": 0.0,
+     "instagram": 6.0,
+     "tiktok": 0.83
     }
    }
   ],
   "ultimo_acerto": {
-   "data": "2026-12-25",
-   "titulo": "E se nevasse no Brasil? #neve",
-   "tema": "E se nevasse no Brasil inteiro no Natal? (neve já caiu em pelo menos 8 estados; recorde oficial -14 °C em Caçador-SC, 1952; hipótese: casas sem aquecimento, caixa d'água congelada, chuveiro elétrico e apagão, estradas, geada negra de 1975 no café do Paraná, café/laranja/cana, Amazônia)",
+   "data": "2026-12-26",
+   "titulo": "E se a Amazônia secasse? #amazonia",
+   "tema": "E se a Amazônia secasse? (hipótese; árvores lançam ~20 bilhões de toneladas de vapor/dia, mais que os ~17 bi que o rio Amazonas despeja; rios voadores levam chuva ao Centro-Oeste, Sudeste e Sul; ponto de não retorno com 20–24% de desmatamento + aquecimento → savana; represas de SP, soja do MT, café de MG, calor)",
    "x": {
-    "youtube": 0.93,
-    "instagram": 5.56,
-    "tiktok": 1.01
+    "youtube": 0.0,
+    "instagram": 6.0,
+    "tiktok": 0.83
    }
   },
   "videos_depois_do_acerto": 1,
   "fracassos_seguidos": 0,
-  "acao": "REPETIR A FÓRMULA de \"E se nevasse no Brasil? #neve\" (2026-12-25) — faltam 4 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
+  "acao": "REPETIR A FÓRMULA de \"E se a Amazônia secasse? #amazonia\" (2026-12-26) — faltam 4 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  },
  "filmes": {
   "padrao_mediana": {
    "youtube": 1466.5,
-   "instagram": 457.5,
+   "instagram": 616.0,
    "tiktok": 0
   },
-  "acertos": [
-   {
-    "data": "2026-12-18",
-    "titulo": "Thunderbolts: os anti-heróis enganados",
-    "x": {
-     "youtube": 1.77,
-     "instagram": 3.26
-    }
-   },
-   {
-    "data": "2026-12-19",
-    "titulo": "Duna 2 resumido antes de Duna 3",
-    "x": {
-     "youtube": 1.04,
-     "instagram": 3.42
-    }
-   },
-   {
-    "data": "2026-12-20",
-    "titulo": "Vingadores: Doutor Destino resumido",
-    "x": {
-     "youtube": 0.06,
-     "instagram": 3.42
-    }
-   },
-   {
-    "data": "2026-12-21",
-    "titulo": "Duna: Parte Três resumido",
-    "x": {
-     "youtube": 1.11,
-     "instagram": 3.26
-    }
-   }
-  ],
-  "ultimo_acerto": {
-   "data": "2026-12-21",
-   "titulo": "Duna: Parte Três resumido",
-   "tema": "Duna: Parte Três (2026) — resumo com spoiler (Scytale, Hayt, morte de Chani, Paul cego no deserto)",
-   "x": {
-    "youtube": 1.11,
-    "instagram": 3.26
-   }
-  },
-  "videos_depois_do_acerto": 9,
+  "acertos": [],
+  "ultimo_acerto": null,
+  "videos_depois_do_acerto": 0,
   "fracassos_seguidos": 0,
   "acao": "Sem acerto recente: siga o formato do canal e as listas de temas que mais renderam."
  }

@@ -1,0 +1,65 @@
+{
+ "tema": "Dandadan — a reviravolta: a Vovó Turbo, o fantasma mais rápido do Japão, acaba presa num boneco de gato da sorte; aposta Momo (fantasma) x Okarun (alienígena), os dois estavam certos, maldição, poder espiritual da Momo herdado da avó, Okarun possuído e com o poder turbo, plano do talismã",
+ "origem_tema": "formula.py: repetir a fórmula de Mob Psycho 100 (acerto 8,3x no IG em 26/12) — anime popular e leve com revelação sobre quem é o quê; recomendação 1 da análise de 26/12 (Dandadan na lista); inédito no canal",
+ "titulo": "Dandadan: a vovó virou gato #anime",
+ "descricao": "O fantasma mais rápido do Japão virou um gatinho da sorte. Dandadan resumido com spoiler, da aposta entre a Momo e o Okarun até o talismã, numa versão animada do Studio Anime Flash. Quem você chamaria pra uma briga: Momo ou Okarun? Comenta qual anime você quer no próximo.\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#anime",
+   "#dandadan",
+   "#okarun",
+   "#momo",
+   "#animebrasil"
+  ],
+  "tiktok": [
+   "#anime",
+   "#foryou",
+   "#dandadan",
+   "#okarun",
+   "#momo"
+  ]
+ },
+ "protagonista": "momo_c",
+ "elenco": [
+  "momo_c",
+  "okarun_c",
+  "okarun_turbo_c",
+  "vovo_turbo_c",
+  "vovo_momo_c"
+ ],
+ "estrutura": "'<anime>: a reviravolta' — quadro 0 = o espírito preso no gato da sorte com a Momo e o talismã; cartões versus/lista/mito ou verdade/contador; re-gancho; final em loop",
+ "look": "neon",
+ "fontes": [
+  "https://criticalhits.com.br/anime/okarun-dandadan/",
+  "https://sportskeeda.com/anime/dandadan-episode-1-protagonists-okarun-momo-start-adventure-meeting-aliens-ghosts",
+  "https://criticalhits.com.br/anime/tudo-sobre-a-transformacao-da-vovo-turbo-em-maneki-neko-em-dandadan/"
+ ],
+ "marcas": {
+  "momo_c": "ruiva ondulada, jaqueta coral, brincos, aura DOURADA",
+  "okarun_c": "óculos redondos, suéter mostarda",
+  "okarun_turbo_c": "cabelo branco arrepiado, marcas vermelhas, máscara de dentes nossa",
+  "vovo_turbo_c": "espírito lilás, coque branco, xale roxo, aura lilás"
+ },
+ "cenarios_novos": [
+  "tunel_assombrado",
+  "predio_ovni (bg36.py)"
+ ],
+ "objetos_novos": [
+  "gato_sorte",
+  "talisma",
+  "alien",
+  "disco_voador",
+  "mascara_dentes"
+ ],
+ "canal": "anime",
+ "data": "2026-12-27",
+ "rodada": "manha",
+ "horario": "09:00 -03:00",
+ "buffer": {
+  "asset": "6b30a6224875339418daa73a",
+  "youtube": "6b30a6396a8dfd2bf78c87b3",
+  "instagram": "6b30a639b240e18b87448ca4",
+  "tiktok": "6b30a63a3b7750b7ea519b09"
+ },
+ "duracao_s": 63.1
+}

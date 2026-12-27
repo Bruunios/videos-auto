@@ -1,0 +1,69 @@
+{
+ "tema": "As Novas Desventuras de Cliff Booth (Netflix, 23/12/2026; David Fincher, roteiro de Tarantino, Brad Pitt) — resumo com spoiler: Charlie (astro de TV) bêbado nas Filipinas encomenda a morte da esposa Toni a dois irmãos por US$ 200 mil, tenta cancelar, irmãos quebram os ossos de Hot Rod, Cliff esconde o dinheiro com bilhete pro pai, encontro no bar com margarita de banana, briga com incêndio e aquário, imagem congela, Cliff vivo nos créditos",
+ "origem_tema": "estreia da Netflix da semana (23/12) em alta: 'As Novas Desventuras de Cliff Booth' e Elizabeth Debicki no Google Trends BR e entre os mais lidos da Wikipédia PT em 26/12; filme recente (linha da análise de 26/12)",
+ "titulo": "Cliff Booth: o final explicado #bradpitt",
+ "descricao": "Bêbado, ele encomendou a morte da esposa, e depois quis cancelar. As Novas Desventuras de Cliff Booth, o filme novo da Netflix com Brad Pitt, resumido com spoiler até os créditos, numa versão animada do Filme em Minutos. E você: pagava ou enfrentava como o Cliff? Comenta qual filme você quer no próximo.\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#filmes",
+   "#cliffbooth",
+   "#bradpitt",
+   "#netflix",
+   "#resumodefilme"
+  ],
+  "tiktok": [
+   "#filmes",
+   "#foryou",
+   "#cliffbooth",
+   "#bradpitt",
+   "#netflix"
+  ]
+ },
+ "protagonista": "cliff_c",
+ "elenco": [
+  "cliff_c",
+  "charlie_c",
+  "toni_c",
+  "irmao_alto_c",
+  "irmao_baixo_c",
+  "hotrod_c",
+  "pai_cliff_c"
+ ],
+ "estrutura": "'o FINAL de <filme> em 1 minuto' — narrativa linear com gancho no pedido do Charlie, re-gancho 'mas o pior ainda vem', cartões contador/mito ou verdade/lista/versus; final em loop",
+ "look": "vintage",
+ "fontes": [
+  "https://en.wikipedia.org/wiki/The_Adventures_of_Cliff_Booth",
+  "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ending-explained/",
+  "https://www.thereviewgeek.com/thefurthermisadventuresofcliffbooth-endingexplained/",
+  "https://observatoriodocinema.com.br/filmes/as-novas-desventuras-de-cliff-booth-final-explicado/"
+ ],
+ "marcas": {
+  "cliff_c": "loiro, flanela vermelha, medalha de herói de guerra",
+  "charlie_c": "terno lilás de astro, óculos escuros",
+  "toni_c": "vestido verde-água, cabelo preto cacheado",
+  "irmao_alto_c": "jaqueta preta, bigode",
+  "irmao_baixo_c": "jaqueta preta, careca",
+  "hotrod_c": "afro, jaqueta laranja"
+ },
+ "cenarios_novos": [
+  "set_tv",
+  "bar_noturno (bg36.py)"
+ ],
+ "objetos_novos": [
+  "margarita",
+  "bilhete",
+  "maleta_dinheiro",
+  "aquario"
+ ],
+ "canal": "filmes",
+ "data": "2026-12-27",
+ "rodada": "manha",
+ "horario": "09:00 -03:00",
+ "buffer": {
+  "asset": "6b30adbd04d8e9986d98c5c5",
+  "youtube": "6b30adcf08ffecf39ecc5a21",
+  "instagram": "6b30add0c0bef71c6915f303",
+  "tiktok": "6b30add037f76de5f0cb076a"
+ },
+ "duracao_s": 64.6
+}
