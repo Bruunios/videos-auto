@@ -43,7 +43,7 @@ Fonte: Buffer `list_posts` (sent, 16–26/12, 144 posts em 2 páginas, includeMe
 
 ## Números que importam
 
-1. **Manhã de hoje foi 3 de 3 no Instagram**: Pecadores 1.423 (3,1x, 25,1 s, 73 curtidas — recorde de curtidas no IG), Amazônia 1.392 (6,0x), Mob Psycho 1.341 (8,3x, quebrou 8 vídeos seguidos de anime travado em 139–170). Primeiro dia com 3 IG ≥ 600 desde 21/12 (22/12: 1/6, 23/12: 0/6, 24/12: 1/6, 25/12: 1/6).
+1. **Manhã de hoje foi 3 de 3 no Instagram**: Pecadores 1.423 (3,1x, 25,1 s, 73 curtidas — o maior do canal de filmes desde 21/12), Amazônia 1.392 (6,0x), Mob Psycho 1.341 (8,3x, quebrou 8 vídeos seguidos de anime travado em 139–170). Primeiro dia com 3 IG ≥ 600 desde 21/12 (22/12: 1/6, 23/12: 0/6, 24/12: 1/6, 25/12: 1/6).
 2. **IG continua "tudo ou nada"**: tempo médio no IG ≥ 22 s → mediana **1.374 views** (16 vídeos); < 22 s → **154** (29 vídeos). Os vídeos ficam em ~130–170 ou em ~1.300–1.650, quase nada no meio.
 3. **Frase 1 curta e concreta funciona; "No final," não**: os 4 roteiros que abriram com "No final," desde 22/12 deram 130–145 no IG (0/4). Hoje os 6 roteiros já abriram sem ele, com 3–8 palavras ("A Amazônia secou." / "O irmão virou vampiro e nunca mais envelheceu." / "O mestre do garoto mais forte é falso.").
 4. **Manhã > tarde no IG** (vídeos já maduros, 18–25/12): manhã 13 de 27 com ≥ 1.000; tarde 5 de 18. Mediana 20–25/12: filmes 458 x 139, ImaginaSó 428 x 168, anime 162 x 145. YouTube e TikTok quase iguais nos dois turnos.
