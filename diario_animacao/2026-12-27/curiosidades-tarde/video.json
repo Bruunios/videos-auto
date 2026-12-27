@@ -1,0 +1,69 @@
+{
+ "tema": "E se o Brasil tivesse um vulcão ativo? (hipótese em Poços de Caldas, cidade construída na cratera de um vulcão extinto com dezenas de km; Brasil no meio da placa Sul-Americana, sem vulcão ativo; cinza = pó de pedra e vidro; Eyjafjallajökull 2010 fechou o céu da Europa; Pinatubo 1991 esfriou a Terra ~0,5 °C; vulcão mais antigo já achado, 1,89 bilhão de anos, na Amazônia) (rodada da tarde)",
+ "origem_tema": "fórmula do acerto 'E se a Amazônia secasse?' / 'E se nevasse no Brasil?' (algo do Brasil que muda); inédito no canal",
+ "titulo": "E se o Brasil tivesse um vulcão? #vulcao",
+ "descricao": "Um vulcão acordou no meio de Minas Gerais. É hipótese, mas Poços de Caldas foi mesmo construída na cratera de um vulcão extinto. O que a cinza faria com os voos, o verão e o café, e o vulcão mais antigo já achado no mundo, que é brasileiro. Você moraria perto de um vulcão ou nem pensar? Comenta qual E se você quer no próximo.",
+ "texto_youtube_instagram": "Um vulcão acordou no meio de Minas Gerais. É hipótese, mas Poços de Caldas foi mesmo construída na cratera de um vulcão extinto. O que a cinza faria com os voos, o verão e o café, e o vulcão mais antigo já achado no mundo, que é brasileiro. Você moraria perto de um vulcão ou nem pensar? Comenta qual E se você quer no próximo.\n\n#curiosidades #vulcao #ciencia #brasil #geografia",
+ "texto_tiktok": "Um vulcão acordou no meio de Minas Gerais. É hipótese, mas Poços de Caldas foi mesmo construída na cratera de um vulcão extinto. O que a cinza faria com os voos, o verão e o café, e o vulcão mais antigo já achado no mundo, que é brasileiro. Você moraria perto de um vulcão ou nem pensar? Comenta qual E se você quer no próximo.\n\n#curiosidades #foryou #vulcao #ciencia #brasil",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#vulcao",
+   "#ciencia",
+   "#brasil",
+   "#geografia"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#vulcao",
+   "#ciencia",
+   "#brasil"
+  ]
+ },
+ "protagonista": "geo_c",
+ "elenco": [
+  "geo_c",
+  "vovo_lu",
+  "gui",
+  "joana",
+  "fazendeiro",
+  "tiago_kid",
+  "surfista",
+  "nanda",
+  "prof_zeca",
+  "malu",
+  "caio",
+  "pri",
+  "ravi"
+ ],
+ "estrutura": "'E SE <algo> mudasse?' — quadro 0 = vulcão em erupção atrás da igrejinha mineira; fato real (Poços de Caldas, Islândia 2010, Pinatubo 1991, vulcão da Amazônia) + hipótese marcada; cartões mito ou verdade, contador, lista, versus, mapa da placa; re-gancho; final em loop",
+ "look": "quente",
+ "fontes": [
+  "https://canaltech.com.br/ciencia/existem-vulcoes-no-brasil-201413/",
+  "https://www.tecmundo.com.br/ciencia/234135-existe-existiu-vulcao-brasil.htm",
+  "https://olhardigital.com.br/2026/05/10/curiosidades/a-cidade-brasileira-construida-sobre-a-boca-de-um-vulcao/"
+ ],
+ "marcas": {
+  "geo_c": "Bia Rocha, geóloga: tranças, faixa vermelha, colete laranja"
+ },
+ "cenarios_novos": [
+  "vulcao_minas, cafezal, aeroporto, mapa_placa (bg37.py)"
+ ],
+ "musicas": [
+  "06_tensao (filmes)",
+  "02_lofi_curioso",
+  "11_terror (filmes)",
+  "07_maravilha"
+ ],
+ "canal": "curiosidades",
+ "data": "2026-12-27",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00",
+ "buffer": {
+  "asset": "6b315e7b071a350043b8bf9c",
+  "youtube": "6b315e8b4276e63d63a7978e",
+  "instagram": "6b315e8c463a1e3678824bf2",
+  "tiktok": "6b315e8c463a1e3678824c01"
+ }
+}

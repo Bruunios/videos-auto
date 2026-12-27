@@ -1598,3 +1598,46 @@ CHARS.update({
     "meteoro_c": dict(skin="#b07850", hair="#2a1e1a", hair_style="topknot", shirt="#3a7ad8", shirt2="#2a5aa8", pants="#2a2a3a", shoes="#f4f4f0",
                       armband=False, helmet=False, cap=None, age="adult", glasses=True, earrings=True, label="Lu Tempo (nossa, meteorologista, blazer azul)"),
 })
+
+# 27/12 tarde — Guerreiras do K-Pop (versão NOSSA: cores, cabelo e roupa próprios; marcas criadas por nós:
+# Rumi = jaqueta branca com faixa lilás + microfone lilás; quando o segredo aparece: marcas lilás na pele (rumi_marcas_c)
+# Mira = alta, cabelo loiro platinado, jaqueta verde-limão; Zoey = baixinha, cachos castanhos, fone laranja
+# Jinu = cabelo prateado, jaqueta vinho, brinco; Gwi-Ma = rei demônio grandão, pele vinho, chamas laranja; mentora = coque grisalho, azul-marinho)
+CHARS.update({
+    "rumi_c": dict(skin="#f2d0b4", hair="#1e1a2e", hair_style="pony", shirt="#f4f4f0", shirt2="#b07aff", pants="#3a2a5a", shoes="#b07aff",
+                   armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, acc="#b07aff", label="Rumi (nossa, jaqueta branca e lilás)"),
+    "rumi_marcas_c": dict(skin="#f2d0b4", hair="#1e1a2e", hair_style="pony", shirt="#f4f4f0", shirt2="#b07aff", pants="#3a2a5a", shoes="#b07aff",
+                          armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, acc="#b07aff", marks="#b07aff", label="Rumi com as marcas (nossa)"),
+    "mira_c": dict(skin="#f4dcc8", hair="#f0e0a0", hair_style="long", shirt="#a8d83a", shirt2="#7ab02a", pants="#2a2a34", shoes="#f4f4f0",
+                   armband=False, helmet=False, cap=None, age="adult", build="slim", label="Mira (nossa, loira platinada, jaqueta verde-limão)"),
+    "zoey_c": dict(skin="#e8bc98", hair="#7a4a2a", hair_style="curly", shirt="#f29a3a", shirt2="#d87a2a", pants="#3a5a8a", shoes="#f4f4f0",
+                   armband=False, helmet=False, cap=None, age="adult", headphones=True, label="Zoey (nossa, cachos, fone laranja)"),
+    "jinu_c": dict(skin="#e8d4c8", hair="#c8ccd8", hair_style="undercut", shirt="#7a1a3a", shirt2="#5a0e2a", pants="#1e1e2a", shoes="#141418",
+                   armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, acc="#e5383b", label="Jinu (nosso, cabelo prateado, jaqueta vinho)"),
+    "jinu_demonio_c": dict(skin="#b8a0c8", hair="#c8ccd8", hair_style="undercut", shirt="#7a1a3a", shirt2="#5a0e2a", pants="#1e1e2a", shoes="#141418",
+                           armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, acc="#e5383b", marks="#e5383b", label="Jinu demônio (nosso)"),
+    "gwima_c": dict(skin="#6a1a2a", hair="#ff7a1a", hair_style="spiky", shirt="#2a0e14", shirt2="#1a0a0e", pants="#1a0a0e", shoes="#0e0608",
+                    armband=False, helmet=False, cap=None, age="adult", build="wide", marks="#ffb03a", label="Gwi-Ma (nosso, rei demônio de chamas)"),
+    "mentora_c": dict(skin="#e8c4a8", hair="#b8b4ac", hair_style="bun", shirt="#2a3a6a", shirt2="#1e2a4a", pants="#2a2a3a", shoes="#1e1e24",
+                      armband=False, helmet=False, cap=None, age="old", glasses=True, label="Mentora da Rumi (nossa)"),
+})
+
+# 27/12 tarde — Diários de uma Apotecária (versão NOSSA; marcas criadas por nós:
+# Maomao = cabelo preto em coque, roupa azul-petróleo com avental creme + potinho de ervas; Jinshi = cabelo castanho-claro longo,
+# roupa branca com faixa dourada; Gyokuyou = vestido verde-esmeralda, brincos dourados; Lakan = monóculo (óculos), farda cinza, barba por fazer)
+CHARS.update({
+    "maomao_c": dict(skin="#f2d6bc", hair="#1a1418", hair_style="bun", shirt="#2a7a8a", shirt2="#f0e4c8", pants="#2a5a6a", shoes="#3a2a22",
+                     armband=False, helmet=False, cap=None, age="adult", build="slim", label="Maomao (nossa, azul-petróleo, avental creme)"),
+    "jinshi_c": dict(skin="#f4dcc8", hair="#b08a5a", hair_style="long", shirt="#f4f4f0", shirt2="#f2c94c", pants="#e8e0d0", shoes="#8a6a3a",
+                     armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, acc="#f2c94c", label="Jinshi (nosso, roupa branca e dourada)"),
+    "gyokuyou_c": dict(skin="#e8c0a0", hair="#2a1a14", hair_style="waves", shirt="#1a9a6a", shirt2="#127a52", pants=None, dress="#1a9a6a", shoes="#f2c94c",
+                       armband=False, helmet=False, cap=None, age="adult", earrings=True, acc="#f2c94c", label="Gyokuyou (nossa, vestido esmeralda)"),
+    "lakan_c": dict(skin="#e0b494", hair="#6a6058", hair_style="messy", shirt="#6a6a74", shirt2="#4a4a54", pants="#3a3a44", shoes="#1e1e24",
+                    armband=False, helmet=False, cap=None, age="adult", glasses=True, stubble=True, label="Lakan (nosso, monóculo, farda cinza)"),
+})
+
+# 27/12 tarde — ImaginaSó: geóloga nova
+CHARS.update({
+    "geo_c": dict(skin="#c08a60", hair="#2a1a14", hair_style="braids", shirt="#f29a3a", shirt2="#d87a2a", pants="#5a6a3a", shoes="#6a4a2a",
+                  armband=False, helmet=False, cap="headband", cap_c="#e5383b", age="adult", acc="#e5383b", label="Bia Rocha (nossa, geóloga, colete laranja)"),
+})
