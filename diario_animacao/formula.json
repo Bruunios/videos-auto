@@ -1,17 +1,17 @@
 {
  "anime": {
   "padrao_mediana": {
-   "youtube": 1518.5,
-   "instagram": 163.0,
-   "tiktok": 157
+   "youtube": 1433.0,
+   "instagram": 163.5,
+   "tiktok": 157.0
   },
   "acertos": [
    {
     "data": "2026-12-18",
     "titulo": "Attack on Titan resumido até o final",
     "x": {
-     "youtube": 1.16,
-     "instagram": 7.31,
+     "youtube": 1.25,
+     "instagram": 7.28,
      "tiktok": 0.87
     }
    },
@@ -19,17 +19,17 @@
     "data": "2026-12-19",
     "titulo": "Spy x Family: a família de mentira",
     "x": {
-     "youtube": 1.29,
-     "instagram": 8.24,
-     "tiktok": 2.83
+     "youtube": 1.37,
+     "instagram": 8.22,
+     "tiktok": 2.87
     }
    },
    {
     "data": "2026-12-21",
     "titulo": "One Punch Man resumido",
     "x": {
-     "youtube": 1.47,
-     "instagram": 8.73,
+     "youtube": 1.56,
+     "instagram": 8.7,
      "tiktok": 0.99
     }
    },
@@ -37,36 +37,36 @@
     "data": "2026-12-21",
     "titulo": "Frieren resumido com spoiler",
     "x": {
-     "youtube": 0.91,
-     "instagram": 8.52,
-     "tiktok": 2.1
+     "youtube": 0.96,
+     "instagram": 8.49,
+     "tiktok": 2.11
     }
    },
    {
     "data": "2026-12-22",
     "titulo": "Code Geass: o final resumido",
     "x": {
-     "youtube": 0.87,
-     "instagram": 0.87,
-     "tiktok": 4.24
+     "youtube": 0.93,
+     "instagram": 0.86,
+     "tiktok": 4.32
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "Sakamoto Days: o assassino virou caixa #anime",
     "x": {
-     "youtube": 0.0,
-     "instagram": 3.94,
-     "tiktok": 0.0
+     "youtube": 0.87,
+     "instagram": 8.73,
+     "tiktok": 0.76
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "Mob Psycho 100: o mestre falso #anime",
     "x": {
-     "youtube": 0.0,
-     "instagram": 8.27,
-     "tiktok": 1.35
+     "youtube": 0.69,
+     "instagram": 8.26,
+     "tiktok": 1.89
     }
    }
   ],
@@ -75,9 +75,9 @@
    "titulo": "Mob Psycho 100: o mestre falso #anime",
    "tema": "Mob Psycho 100 — a reviravolta: o mestre do garoto mais forte (Reigen) não tem poder nenhum; contador de emoções até 100%, organização de psíquicos, Mob perde o controle (???%) e Reigen confessa que mentiu",
    "x": {
-    "youtube": 0.0,
-    "instagram": 8.27,
-    "tiktok": 1.35
+    "youtube": 0.69,
+    "instagram": 8.26,
+    "tiktok": 1.89
    }
   },
   "videos_depois_do_acerto": 1,
@@ -86,16 +86,16 @@
  },
  "curiosidades": {
   "padrao_mediana": {
-   "youtube": 1295.5,
+   "youtube": 1292.0,
    "instagram": 233.5,
-   "tiktok": 384
+   "tiktok": 384.0
   },
   "acertos": [
    {
     "data": "2026-12-19",
     "titulo": "E se o Papai Noel existisse de verdade?",
     "x": {
-     "youtube": 1.02,
+     "youtube": 1.03,
      "instagram": 7.07,
      "tiktok": 1.03
     }
@@ -104,16 +104,16 @@
     "data": "2026-12-20",
     "titulo": "E se a Terra não fosse inclinada?",
     "x": {
-     "youtube": 0.99,
+     "youtube": 1.0,
      "instagram": 11.43,
-     "tiktok": 8.56
+     "tiktok": 8.57
     }
    },
    {
     "data": "2026-12-21",
     "titulo": "E se as baleias sumissem?",
     "x": {
-     "youtube": 0.98,
+     "youtube": 0.99,
      "instagram": 5.82,
      "tiktok": 0.99
     }
@@ -122,7 +122,7 @@
     "data": "2026-12-22",
     "titulo": "E se fizesse 50 graus aqui?",
     "x": {
-     "youtube": 0.98,
+     "youtube": 0.99,
      "instagram": 5.55,
      "tiktok": 1.19
     }
@@ -140,9 +140,9 @@
     "data": "2026-12-26",
     "titulo": "E se a Amazônia secasse? #amazonia",
     "x": {
-     "youtube": 0.0,
+     "youtube": 0.85,
      "instagram": 6.0,
-     "tiktok": 0.83
+     "tiktok": 0.89
     }
    }
   ],
@@ -151,9 +151,9 @@
    "titulo": "E se a Amazônia secasse? #amazonia",
    "tema": "E se a Amazônia secasse? (hipótese; árvores lançam ~20 bilhões de toneladas de vapor/dia, mais que os ~17 bi que o rio Amazonas despeja; rios voadores levam chuva ao Centro-Oeste, Sudeste e Sul; ponto de não retorno com 20–24% de desmatamento + aquecimento → savana; represas de SP, soja do MT, café de MG, calor)",
    "x": {
-    "youtube": 0.0,
+    "youtube": 0.85,
     "instagram": 6.0,
-    "tiktok": 0.83
+    "tiktok": 0.89
    }
   },
   "videos_depois_do_acerto": 1,
@@ -162,8 +162,8 @@
  },
  "filmes": {
   "padrao_mediana": {
-   "youtube": 1466.5,
-   "instagram": 616.0,
+   "youtube": 1519.5,
+   "instagram": 859.5,
    "tiktok": 0
   },
   "acertos": [],
