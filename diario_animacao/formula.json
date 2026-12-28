@@ -1,148 +1,157 @@
 {
  "anime": {
   "padrao_mediana": {
-   "youtube": 1433.0,
-   "instagram": 163.5,
-   "tiktok": 157.0
+   "youtube": 1327,
+   "instagram": 165,
+   "tiktok": 155.0
   },
   "acertos": [
-   {
-    "data": "2026-12-18",
-    "titulo": "Attack on Titan resumido até o final",
-    "x": {
-     "youtube": 1.25,
-     "instagram": 7.28,
-     "tiktok": 0.87
-    }
-   },
    {
     "data": "2026-12-19",
     "titulo": "Spy x Family: a família de mentira",
     "x": {
-     "youtube": 1.37,
-     "instagram": 8.22,
-     "tiktok": 2.87
+     "youtube": 0.0,
+     "instagram": 7.14,
+     "tiktok": 2.13
     }
    },
    {
     "data": "2026-12-21",
     "titulo": "One Punch Man resumido",
     "x": {
-     "youtube": 1.56,
-     "instagram": 8.7,
-     "tiktok": 0.99
+     "youtube": 0.0,
+     "instagram": 8.55,
+     "tiktok": 0.88
     }
    },
    {
     "data": "2026-12-21",
     "titulo": "Frieren resumido com spoiler",
     "x": {
-     "youtube": 0.96,
-     "instagram": 8.49,
-     "tiktok": 2.11
+     "youtube": 0.0,
+     "instagram": 8.38,
+     "tiktok": 1.95
     }
    },
    {
     "data": "2026-12-22",
     "titulo": "Code Geass: o final resumido",
     "x": {
-     "youtube": 0.93,
-     "instagram": 0.86,
-     "tiktok": 4.32
+     "youtube": 1.01,
+     "instagram": 0.85,
+     "tiktok": 4.37
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "Sakamoto Days: o assassino virou caixa #anime",
     "x": {
-     "youtube": 0.87,
-     "instagram": 8.73,
-     "tiktok": 0.76
+     "youtube": 0.94,
+     "instagram": 8.69,
+     "tiktok": 0.77
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "Mob Psycho 100: o mestre falso #anime",
     "x": {
-     "youtube": 0.69,
-     "instagram": 8.26,
-     "tiktok": 1.89
+     "youtube": 0.74,
+     "instagram": 8.18,
+     "tiktok": 1.92
+    }
+   },
+   {
+    "data": "2026-12-27",
+    "titulo": "Diários de uma Apotecária: o segredo #anime",
+    "x": {
+     "youtube": 0.0,
+     "instagram": 7.64,
+     "tiktok": 0.0
+    }
+   },
+   {
+    "data": "2026-12-27",
+    "titulo": "Dandadan: a vovó virou gato #anime",
+    "x": {
+     "youtube": 0.0,
+     "instagram": 8.54,
+     "tiktok": 0.46
     }
    }
   ],
   "ultimo_acerto": {
-   "data": "2026-12-26",
-   "titulo": "Mob Psycho 100: o mestre falso #anime",
-   "tema": "Mob Psycho 100 — a reviravolta: o mestre do garoto mais forte (Reigen) não tem poder nenhum; contador de emoções até 100%, organização de psíquicos, Mob perde o controle (???%) e Reigen confessa que mentiu",
+   "data": "2026-12-27",
+   "titulo": "Dandadan: a vovó virou gato #anime",
+   "tema": "Dandadan — a reviravolta: a Vovó Turbo, o fantasma mais rápido do Japão, acaba presa num boneco de gato da sorte; aposta Momo (fantasma) x Okarun (alienígena), os dois estavam certos, maldição, poder espiritual da Momo herdado da avó, Okarun possuído e com o poder turbo, plano do talismã",
    "x": {
-    "youtube": 0.69,
-    "instagram": 8.26,
-    "tiktok": 1.89
+    "youtube": 0.0,
+    "instagram": 8.54,
+    "tiktok": 0.46
    }
   },
   "videos_depois_do_acerto": 1,
   "fracassos_seguidos": 0,
-  "acao": "REPETIR A FÓRMULA de \"Mob Psycho 100: o mestre falso #anime\" (2026-12-26) — faltam 4 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
+  "acao": "REPETIR A FÓRMULA de \"Dandadan: a vovó virou gato #anime\" (2026-12-27) — faltam 4 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  },
  "curiosidades": {
   "padrao_mediana": {
-   "youtube": 1292.0,
-   "instagram": 233.5,
-   "tiktok": 384.0
+   "youtube": 1265,
+   "instagram": 272,
+   "tiktok": 376.5
   },
   "acertos": [
    {
     "data": "2026-12-19",
     "titulo": "E se o Papai Noel existisse de verdade?",
     "x": {
-     "youtube": 1.03,
-     "instagram": 7.07,
-     "tiktok": 1.03
+     "youtube": 0.0,
+     "instagram": 6.03,
+     "tiktok": 0.74
     }
    },
    {
     "data": "2026-12-20",
     "titulo": "E se a Terra não fosse inclinada?",
     "x": {
-     "youtube": 1.0,
-     "instagram": 11.43,
-     "tiktok": 8.57
+     "youtube": 0.0,
+     "instagram": 8.98,
+     "tiktok": 8.49
     }
    },
    {
     "data": "2026-12-21",
     "titulo": "E se as baleias sumissem?",
     "x": {
-     "youtube": 0.99,
-     "instagram": 5.82,
-     "tiktok": 0.99
+     "youtube": 0.0,
+     "instagram": 4.88,
+     "tiktok": 0.25
     }
    },
    {
     "data": "2026-12-22",
     "titulo": "E se fizesse 50 graus aqui?",
     "x": {
-     "youtube": 0.99,
-     "instagram": 5.55,
-     "tiktok": 1.19
+     "youtube": 1.01,
+     "instagram": 4.77,
+     "tiktok": 1.22
     }
    },
    {
     "data": "2026-12-25",
     "titulo": "E se nevasse no Brasil? #neve",
     "x": {
-     "youtube": 0.93,
-     "instagram": 5.57,
-     "tiktok": 1.03
+     "youtube": 0.95,
+     "instagram": 4.78,
+     "tiktok": 1.05
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "E se a Amazônia secasse? #amazonia",
     "x": {
-     "youtube": 0.85,
-     "instagram": 6.0,
-     "tiktok": 0.89
+     "youtube": 0.87,
+     "instagram": 5.15,
+     "tiktok": 0.9
     }
    }
   ],
@@ -151,25 +160,74 @@
    "titulo": "E se a Amazônia secasse? #amazonia",
    "tema": "E se a Amazônia secasse? (hipótese; árvores lançam ~20 bilhões de toneladas de vapor/dia, mais que os ~17 bi que o rio Amazonas despeja; rios voadores levam chuva ao Centro-Oeste, Sudeste e Sul; ponto de não retorno com 20–24% de desmatamento + aquecimento → savana; represas de SP, soja do MT, café de MG, calor)",
    "x": {
-    "youtube": 0.85,
-    "instagram": 6.0,
-    "tiktok": 0.89
+    "youtube": 0.87,
+    "instagram": 5.15,
+    "tiktok": 0.9
+   }
+  },
+  "videos_depois_do_acerto": 3,
+  "fracassos_seguidos": 0,
+  "acao": "REPETIR A FÓRMULA de \"E se a Amazônia secasse? #amazonia\" (2026-12-26) — faltam 2 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
+ },
+ "filmes": {
+  "padrao_mediana": {
+   "youtube": 1489,
+   "instagram": 466,
+   "tiktok": 0
+  },
+  "acertos": [
+   {
+    "data": "2026-12-19",
+    "titulo": "Duna 2 resumido antes de Duna 3",
+    "x": {
+     "youtube": 0.0,
+     "instagram": 3.31
+    }
+   },
+   {
+    "data": "2026-12-20",
+    "titulo": "Vingadores: Doutor Destino resumido",
+    "x": {
+     "youtube": 0.0,
+     "instagram": 3.35
+    }
+   },
+   {
+    "data": "2026-12-21",
+    "titulo": "Duna: Parte Três resumido",
+    "x": {
+     "youtube": 0.0,
+     "instagram": 3.2
+    }
+   },
+   {
+    "data": "2026-12-26",
+    "titulo": "Pecadores: o irmão vampiro #pecadores",
+    "x": {
+     "youtube": 1.0,
+     "instagram": 3.07
+    }
+   },
+   {
+    "data": "2026-12-27",
+    "titulo": "Cliff Booth: o final explicado #bradpitt",
+    "x": {
+     "youtube": 0.0,
+     "instagram": 3.21
+    }
+   }
+  ],
+  "ultimo_acerto": {
+   "data": "2026-12-27",
+   "titulo": "Cliff Booth: o final explicado #bradpitt",
+   "tema": "As Novas Desventuras de Cliff Booth (Netflix, 23/12/2026; David Fincher, roteiro de Tarantino, Brad Pitt) — resumo com spoiler: Charlie (astro de TV) bêbado nas Filipinas encomenda a morte da esposa Toni a dois irmãos por US$ 200 mil, tenta cancelar, irmãos quebram os ossos de Hot Rod, Cliff esconde o dinheiro com bilhete pro pai, encontro no bar com margarita de banana, briga com incêndio e aquário, imagem congela, Cliff vivo nos créditos",
+   "x": {
+    "youtube": 0.0,
+    "instagram": 3.21
    }
   },
   "videos_depois_do_acerto": 1,
   "fracassos_seguidos": 0,
-  "acao": "REPETIR A FÓRMULA de \"E se a Amazônia secasse? #amazonia\" (2026-12-26) — faltam 4 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
- },
- "filmes": {
-  "padrao_mediana": {
-   "youtube": 1519.5,
-   "instagram": 859.5,
-   "tiktok": 0
-  },
-  "acertos": [],
-  "ultimo_acerto": null,
-  "videos_depois_do_acerto": 0,
-  "fracassos_seguidos": 0,
-  "acao": "Sem acerto recente: siga o formato do canal e as listas de temas que mais renderam."
+  "acao": "REPETIR A FÓRMULA de \"Cliff Booth: o final explicado #bradpitt\" (2026-12-27) — faltam 4 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  }
 }

@@ -1174,8 +1174,9 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
         del g[head_start:]
         g.append(f'<g transform="translate({cx},{cy+ry*0.97}) scale({_kh}) translate({-cx},{-(cy+ry*0.97)})">{_hd}</g>')
     if c.get("scarf"):
-        g.append(f'<rect x="{cx-bw/2-6}" y="{body_top-8}" width="{bw+12}" height="34" rx="16" fill="#e0b040" stroke="{OL}" stroke-width="5"/>'
-                 f'<rect x="{cx+10}" y="{body_top+14}" width="30" height="70" rx="10" fill="#e0b040" stroke="{OL}" stroke-width="5"/>')
+        _sc = c["scarf"] if isinstance(c["scarf"], str) else "#e0b040"
+        g.append(f'<rect x="{cx-bw/2-6}" y="{body_top-8}" width="{bw+12}" height="34" rx="16" fill="{_sc}" stroke="{OL}" stroke-width="5"/>'
+                 f'<rect x="{cx+10}" y="{body_top+14}" width="30" height="70" rx="10" fill="{_sc}" stroke="{OL}" stroke-width="5"/>')
     if c.get("tie") and pose != "pray":
         g.append(f'<path d="M{cx-26},{body_top+2} L{cx},{body_top+30} L{cx+26},{body_top+2} Z" fill="#fff"/>'
                  f'<path d="M{cx-8},{body_top+14} L{cx+8},{body_top+14} L{cx+12},{body_top+80} L{cx},{body_top+94} L{cx-12},{body_top+80} Z" fill="#b8323a" stroke="{OL}" stroke-width="3"/>')
@@ -1291,6 +1292,16 @@ def _headwear(c, cx, cy, rx, ry):
                 f'<path d="M{cx-rx+6},{cy-24} Q{cx-rx-70},{cy-20} {cx-rx-74},{cy-4} Q{cx-rx-20},{cy-6} {cx-rx+30},{cy-12} Z" fill="{col}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
                 f'<circle cx="{cx}" cy="{top-26}" r="9" fill="{col}" stroke="{OL}" stroke-width="4"/>'
                 f'<path d="M{cx-20},{top+2} Q{cx},{top-14} {cx+20},{top+2}" fill="none" stroke="#fff" stroke-width="6" opacity="0.6"/>')
+    elif cap == "turbante":
+        # turbante NOSSO (28/12, Quirrell): faixas enroladas na cor cap_c, com uma pedrinha na frente
+        out += (f'<path d="M{cx-rx-10},{cy-14} Q{cx-rx-16},{top-50} {cx},{top-64} Q{cx+rx+16},{top-50} {cx+rx+10},{cy-14} Q{cx},{cy-34} {cx-rx-10},{cy-14} Z" fill="{col}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<path d="M{cx-rx},{cy-30} Q{cx},{top-10} {cx+rx},{cy-40} M{cx-rx+10},{top+10} Q{cx},{top-40} {cx+rx-6},{top+16}" fill="none" stroke="{OL}" stroke-width="5" opacity="0.5"/>'
+                f'<circle cx="{cx}" cy="{top-8}" r="14" fill="#5ad07a" stroke="{OL}" stroke-width="4"/>')
+    elif cap == "bruxo":
+        # chapéu pontudo NOSSO (28/12): aba larga torta, faixa dourada
+        out += (f'<ellipse cx="{cx}" cy="{cy-28}" rx="{rx+60}" ry="24" fill="{col}" stroke="{OL}" stroke-width="{SW}"/>'
+                f'<path d="M{cx-rx+6},{cy-34} Q{cx-20},{top-120} {cx+60},{top-190} Q{cx+30},{top-90} {cx+rx-6},{cy-34} Z" fill="{col}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                f'<path d="M{cx-rx+10},{cy-44} Q{cx},{cy-60} {cx+rx-10},{cy-44}" fill="none" stroke="#f2c94c" stroke-width="12"/>')
     elif cap == "headband":
         out += f'<path d="M{cx-rx+2},{top+44} Q{cx},{top+14} {cx+rx-2},{top+44}" fill="none" stroke="{OL}" stroke-width="30" stroke-linecap="round"/>' \
                f'<path d="M{cx-rx+2},{top+44} Q{cx},{top+14} {cx+rx-2},{top+44}" fill="none" stroke="{col}" stroke-width="20" stroke-linecap="round"/>'
@@ -1640,4 +1651,43 @@ CHARS.update({
 CHARS.update({
     "geo_c": dict(skin="#c08a60", hair="#2a1a14", hair_style="braids", shirt="#f29a3a", shirt2="#d87a2a", pants="#5a6a3a", shoes="#6a4a2a",
                   armband=False, helmet=False, cap="headband", cap_c="#e5383b", age="adult", acc="#e5383b", label="Bia Rocha (nossa, geóloga, colete laranja)"),
+})
+
+
+# 28/12 manhã — Harry Potter e a Pedra Filosofal (versão NOSSA: nada de óculos redondos, cicatriz, uniforme ou cores
+# das casas; marcas criadas por nós a partir do papel): Harry = cachecol laranja (o menino da carta); Rony = suéter
+# mostarda, cabelo loiro-escuro; Hermione = tranças pretas, suéter roxo, livro; Snape = capa ameixa, cabelo grisalho,
+# vidrinho de poção; Quirrell = turbante laranja-ocre, roupa oliva, gago; Hagrid = gigante de barba grisalha, casaco verde
+CHARS.update({
+    "harry_c": dict(skin="#f2d4bc", hair="#5a3a22", hair_style="messy", shirt="#2a9a8a", shirt2="#1e7a6a", pants="#3a3a4a", shoes="#e8e4dc",
+                    armband=False, helmet=False, cap=None, age="kid", build="slim", scarf="#f28a2a", label="Harry (nosso, cachecol laranja)"),
+    "rony_c": dict(skin="#f4d2b8", hair="#b89a5a", hair_style="buzz", shirt="#d8a83a", shirt2="#b8882a", pants="#4a3a2a", shoes="#2a1e18",
+                   armband=False, helmet=False, cap=None, age="kid", freckles=True, label="Rony (nosso, suéter mostarda)"),
+    "hermione_c": dict(skin="#c8906a", hair="#1e1410", hair_style="braids", shirt="#8a5ac8", shirt2="#6a3aa8", pants="#2a2a3a", shoes="#e5566b",
+                       armband=False, helmet=False, cap=None, age="kid", earrings=True, label="Hermione (nossa, tranças, suéter roxo)"),
+    "snape_c": dict(skin="#e8d4c4", hair="#8a8a94", hair_style="side", shirt="#5a2a4a", shirt2="#3a1a30", pants="#2a1a26", shoes="#141418",
+                    armband=False, helmet=False, cap=None, age="adult", build="slim", label="Snape (nosso, capa ameixa, cabelo grisalho)"),
+    "quirrell_c": dict(skin="#efd8c0", hair="#a88a5a", hair_style="short", shirt="#7a8a3a", shirt2="#5a6a2a", pants="#4a4a30", shoes="#3a2a1a",
+                       armband=False, helmet=False, cap="turbante", cap_c="#d8903a", age="adult", build="slim", label="Quirrell (nosso, turbante ocre)"),
+    "quirrell_sem_c": dict(skin="#efd8c0", hair="#a88a5a", hair_style="bald", shirt="#7a8a3a", shirt2="#5a6a2a", pants="#4a4a30", shoes="#3a2a1a",
+                           armband=False, helmet=False, cap=None, age="adult", build="slim", label="Quirrell sem turbante (nosso)"),
+    "hagrid_c": dict(skin="#e0a880", hair="#8a8a8a", hair_style="long_curly", shirt="#4a7a3a", shirt2="#3a5a2a", pants="#5a3a22", shoes="#2a1e18",
+                     armband=False, helmet=False, cap=None, age="adult", build="wide", beard="#8a8a8a", label="Hagrid (nosso, gigante, casaco verde)"),
+})
+
+# 28/12 manhã — Slime (versão NOSSA): Satoru = funcionário de escritório, camisa azul-clara e gravata vermelha;
+# Shion = cabelo preto em coque, roupa vinho, faixa dourada na testa (marca: a secretária fiel)
+CHARS.update({
+    "satoru_c": dict(skin="#f0d0b0", hair="#2a2220", hair_style="short", shirt="#a8c8e8", shirt2="#88a8c8", pants="#2a2a3a", shoes="#141418",
+                     armband=False, helmet=False, cap=None, age="adult", tie="#d23b3b", glasses=False, label="Satoru (nosso, escritório, gravata vermelha)"),
+    "shion_c": dict(skin="#f4d8c4", hair="#1e1418", hair_style="bun", shirt="#8a2a3a", shirt2="#6a1a2a", pants="#2a1a22", shoes="#141418",
+                    armband=False, helmet=False, cap="headband", cap_c="#f2c94c", age="adult", earrings=True, label="Shion (nossa, coque preto, faixa dourada)"),
+})
+
+# 28/12 manhã — ImaginaSó (café): barista nova e cafeicultor novo
+CHARS.update({
+    "barista_c": dict(skin="#a8704a", hair="#2a1a14", hair_style="afro", shirt="#5a3a22", shirt2="#3a2416", pants="#2a2a30", shoes="#f4f4f0",
+                      armband=False, helmet=False, cap=None, age="adult", earrings=True, label="Dani do Café (nossa, barista, avental marrom)"),
+    "cafeicultor_c": dict(skin="#d8a070", hair="#e8e4dc", hair_style="short", shirt="#c8504a", shirt2="#a83a34", pants="#3a4a6a", shoes="#5a3a22",
+                          armband=False, helmet=False, cap="straw", age="old", mustache=True, label="Seu Bento (nosso, cafeicultor, chapéu de palha)"),
 })

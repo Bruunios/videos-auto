@@ -1,0 +1,75 @@
+{
+ "tema": "Harry Potter e a Pedra Filosofal (2001; a série da HBO Max estreou em 25/12/2026 adaptando o mesmo livro) — a reviravolta: o vilão não era o Snape, era o professor gago e medroso Quirrell, com o rosto de Voldemort na nuca; Snape protegia o Harry; Quirrell vira pó ao tocar o garoto",
+ "origem_tema": "série nova de Harry Potter na HBO Max (estreia 25/12) em alta: 'Harry Potter (série de televisão)', John Lithgow, Nick Frost, Dominic McLaughlin, Arabella Stanton e J. K. Rowling entre os mais lidos da Wikipédia PT em 27/12; fórmula de acerto (crime/revelação na frase 1, 'o vilão era ele' como Zootopia 2)",
+ "titulo": "Harry Potter: o vilão era ele #harrypotter",
+ "descricao": "O professor mais medroso da escola era o vilão, e ninguém desconfiou. Harry Potter e a Pedra Filosofal, a história que a série nova da HBO Max está contando, resumida com spoiler até o final, numa versão animada do Filme em Minutos. Você confiaria no Snape ou no Quirrell? Comenta qual filme você quer no próximo.\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#filmes",
+   "#harrypotter",
+   "#hogwarts",
+   "#pedrafilosofal",
+   "#resumodefilme"
+  ],
+  "tiktok": [
+   "#filmes",
+   "#foryou",
+   "#harrypotter",
+   "#hogwarts",
+   "#resumodefilme"
+  ]
+ },
+ "protagonista": "harry_c",
+ "elenco": [
+  "harry_c",
+  "rony_c",
+  "hermione_c",
+  "snape_c",
+  "quirrell_c",
+  "quirrell_sem_c",
+  "hagrid_c"
+ ],
+ "estrutura": "'a reviravolta de <filme> em 1 minuto' — narrativa linear com gancho na revelação do vilão, re-gancho 'Aí vem a parte que ninguém esperava', cartões contador/mito ou verdade/antes-depois/versus; final em loop",
+ "look": "frio",
+ "fontes": [
+  "https://exame.com/pop/serie-de-harry-potter-estreia-neste-natal-veja-horario-e-onde-assistir/",
+  "enredo do filme de 2001 (conhecido; sem página consultada nesta rodada)"
+ ],
+ "marcas": {
+  "harry_c": "cachecol laranja, moletom verde-azulado (sem óculos nem cicatriz)",
+  "rony_c": "suéter mostarda, sardas",
+  "hermione_c": "tranças pretas, suéter roxo",
+  "snape_c": "capa ameixa, cabelo grisalho",
+  "quirrell_c": "turbante ocre com pedrinha verde",
+  "hagrid_c": "gigante de barba grisalha, casaco verde",
+  "rosto": "rosto lilás pálido de olhos vermelhos"
+ },
+ "cenarios_novos": [
+  "armario_escada",
+  "salao_magico",
+  "campo_voo",
+  "sala_planta",
+  "xadrez_gigante",
+  "sala_espelho (bg38.py)"
+ ],
+ "objetos_novos": [
+  "varinha",
+  "vassoura",
+  "pedra_brilho",
+  "carta",
+  "cao_tres",
+  "rosto_nuca",
+  "peca_xadrez"
+ ],
+ "canal": "filmes",
+ "data": "2026-12-28",
+ "rodada": "manha",
+ "horario": "09:00 -03:00",
+ "buffer": {
+  "asset": "6b31fff722c45fa4f1ae142a",
+  "youtube": "6b320018d04507edc8cd394d",
+  "instagram": "6b320018463a1e3678bed37c",
+  "tiktok": "6b32001965381f754b8f70ed"
+ },
+ "duracao_s": 62.6
+}

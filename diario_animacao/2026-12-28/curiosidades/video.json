@@ -1,0 +1,55 @@
+{
+ "tema": "E se o café acabasse no Brasil? (hipótese; Brasil maior produtor e exportador; Rabobank: 20% das áreas de arábica do mundo podem ficar inadequadas até 2050; estudo de 2024 (Unifei): 35–75% das áreas de arábica do Brasil podem ficar economicamente inviáveis até o fim do século; exportação recorde de US$ 15,5 bi em 2025; saca a mais que o dobro de 2023; café na sombra/agrofloresta pode manter até 75% das áreas viáveis até 2050)",
+ "origem_tema": "dia a dia do país inteiro (recomendação da análise de 27/12: frio, água, comida) — o cafezinho de todo brasileiro; fórmula de acerto 'E se a Amazônia secasse?'",
+ "titulo": "E se o café acabasse? #cafe",
+ "descricao": "O café do Brasil acabou, e a sua xícara ficou vazia. É um \"e se\", mas com base em estudo: calor e seca ameaçam o café arábica, e plantar na sombra de árvores pode salvar boa parte das lavouras. Você trocaria por chá ou por chimarrão? Comenta qual \"e se\" você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#cafe",
+   "#mudancasclimaticas",
+   "#brasil",
+   "#ciencia"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#cafe",
+   "#mudancasclimaticas",
+   "#brasil"
+  ]
+ },
+ "protagonista": "barista_c",
+ "elenco": [
+  "barista_c",
+  "cafeicultor_c",
+  "gui",
+  "cientista",
+  "dona_cida"
+ ],
+ "estrutura": "'E SE <algo do dia a dia> mudasse?' — fato + hipótese marcada, re-gancho 'Agora imagina sem café de vez', virada 'E aí vem a parte boa', cartões mito ou verdade/contador/antes-depois/versus; final em loop",
+ "look": "pastel",
+ "fontes": [
+  "https://www.cnnbrasil.com.br/agro/pesquisadores-brasileiros-remixam-variedades/",
+  "https://dialogue.earth/pt-br/alimentos/cafe-brasileiro-boom-demanda-clima-extremo/",
+  "https://www.cnnbrasil.com.br/economia/mudancas-climaticas-podem-afetar-producao-de-cafe-no-brasil-diz-estudo/"
+ ],
+ "cenarios_novos": [
+  "padaria (bg38.py)"
+ ],
+ "objetos_novos": [
+  "xicara",
+  "saca_cafe"
+ ],
+ "canal": "curiosidades",
+ "data": "2026-12-28",
+ "rodada": "manha",
+ "horario": "09:00 -03:00",
+ "buffer": {
+  "asset": "6b32028f31d7481c3e9865d4",
+  "youtube": "6b32029e463a1e3678bfdbd1",
+  "instagram": "6b3202a031208f43e1e20b38",
+  "tiktok": "6b3202a0ff2c8162dabd58d4"
+ },
+ "duracao_s": 61.8
+}

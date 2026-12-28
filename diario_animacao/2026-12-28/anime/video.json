@@ -1,0 +1,66 @@
+{
+ "tema": "Tensei Slime (That Time I Got Reincarnated as a Slime) — a reviravolta: Satoru, 37 anos, leva uma facada protegendo um colega e renasce como slime com o poder de engolir/copiar e uma voz sábia; vira amigo do dragão Veldora (preso há 300 anos), ganha o nome Rimuru Tempest e engole o dragão para soltá-lo; dar nome aos monstros faz eles evoluírem; funda a cidade Tempest; um reino humano ataca, Shion cai, Rimuru vira Lorde Demônio e traz ela de volta",
+ "origem_tema": "anime popular e leve que está entre os que dominam a Crunchyroll no Brasil (Legião dos Heróis); fórmula de acerto do canal 'X virou Y' (Dandadan: a vovó virou gato) — análise de 27/12",
+ "titulo": "Tensei Slime: o homem virou gosma #anime",
+ "descricao": "O homem virou uma gosma, e depois virou rei dos monstros. Tensei Slime resumido com spoiler, da caverna até o Lorde Demônio, numa versão animada do Studio Anime Flash. Quem você queria do seu lado: Rimuru ou Veldora? Comenta qual anime você quer no próximo.\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#anime",
+   "#tenseislime",
+   "#rimuru",
+   "#isekai",
+   "#otaku"
+  ],
+  "tiktok": [
+   "#anime",
+   "#foryou",
+   "#tenseislime",
+   "#rimuru",
+   "#isekai"
+  ]
+ },
+ "protagonista": "rimuru (slime, bg38.slime)",
+ "elenco": [
+  "satoru_c",
+  "slime",
+  "veldora (bg38.dragao)",
+  "goblins",
+  "shion_c",
+  "rafa"
+ ],
+ "estrutura": "'<anime>: a reviravolta' — narrativa linear 'X virou Y', re-gancho 'Só que aí tudo vira de cabeça pra baixo', cartões contador/lista/antes-depois/versus; final em loop",
+ "look": "vivo",
+ "fontes": [
+  "https://www.legiaodosherois.com.br/lista/os-animes-que-estao-dominando-a-crunchyroll-no-brasil.html",
+  "enredo das temporadas 1–2 (conhecido; a Wikipédia não abriu nesta rodada)"
+ ],
+ "marcas": {
+  "rimuru": "slime verde-limão com bochechas rosadas; coroa dourada + aura lilás = Lorde Demônio",
+  "satoru_c": "camisa azul-clara, gravata vermelha",
+  "veldora": "dragão esmeralda, chifres dourados, selo dourado",
+  "goblins": "pele cor de terra; evoluídos com armadura azul e capa",
+  "shion_c": "coque preto, roupa vinho, faixa dourada"
+ },
+ "cenarios_novos": [
+  "vila_goblins",
+  "cidade_tempest",
+  "campo_exercito (bg38.py)"
+ ],
+ "objetos_novos": [
+  "slime",
+  "dragao",
+  "goblin",
+  "gota_marca"
+ ],
+ "canal": "anime",
+ "data": "2026-12-28",
+ "rodada": "manha",
+ "horario": "09:00 -03:00",
+ "buffer": {
+  "asset": "6b31fffab732f321afa88893",
+  "youtube": "6b32001931208f43e1e121ed",
+  "instagram": "6b32001acd21efd262ecf262",
+  "tiktok": "6b32001a7b4f623d92cc477e"
+ },
+ "duracao_s": 65.8
+}
