@@ -1691,3 +1691,38 @@ CHARS.update({
     "cafeicultor_c": dict(skin="#d8a070", hair="#e8e4dc", hair_style="short", shirt="#c8504a", shirt2="#a83a34", pants="#3a4a6a", shoes="#5a3a22",
                           armband=False, helmet=False, cap="straw", age="old", mustache=True, label="Seu Bento (nosso, cafeicultor, chapéu de palha)"),
 })
+
+# 28/12 tarde — A Empregada (versão NOSSA; nada do figurino/cabelo oficial): Millie = cabelo castanho ondulado,
+# faixa amarela na cabeça + uniforme azul-marinho (marca: a empregada); Nina = cabelo ruivo-escuro comprido, vestido
+# creme, brincos (marca: a patroa elegante); Andrew = cabelo preto penteado de lado, terno azul, gravata DOURADA
+# (marca: o "príncipe"); investigadora = coque, casaco grafite
+CHARS.update({
+    "millie_c": dict(skin="#f0c8a8", hair="#6a3a22", hair_style="waves", shirt="#2a3a6a", shirt2="#1e2a50", pants="#2a3a6a", shoes="#141418",
+                     armband=False, helmet=False, cap="headband", cap_c="#f2c94c", age="adult", label="Millie (nossa, faixa amarela, uniforme azul)"),
+    "nina_c": dict(skin="#f4dcc8", hair="#8a2a22", hair_style="long", shirt="#2a8a6a", shirt2="#1e6a50", pants="#1e5a44", shoes="#8a2a3a",
+                   armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, label="Nina (nossa, ruiva, vestido verde-esmeralda)"),
+    "andrew_c": dict(skin="#e8c0a0", hair="#1e1814", hair_style="side", shirt="#2a4a7a", shirt2="#1e3a6a", pants="#1e2a44", shoes="#141418",
+                     armband=False, helmet=False, cap=None, age="adult", tie="#e8b83a", label="Andrew (nosso, terno azul, gravata dourada)"),
+    "investigadora_c": dict(skin="#8a5a3a", hair="#1e1410", hair_style="bun", shirt="#4a4a54", shirt2="#3a3a44", pants="#2a2a30", shoes="#141418",
+                            armband=False, helmet=False, cap=None, age="adult", label="Investigadora (nossa, casaco grafite)"),
+})
+
+# 28/12 tarde — Chainsaw Man / Reze (versão NOSSA): Denji = cabelo azul-escuro bagunçado, jaqueta LARANJA (marca:
+# motosserra laranja de brinquedo); Reze = cabelo verde-água comprido, avental de café cor de vinho (marca: pingente
+# de anel-pino prateado num cordão rosa); Makima = cabelo dourado comprido, casaco preto (marca: os ratinhos)
+CHARS.update({
+    "denji_c": dict(skin="#f2d0b4", hair="#22304a", hair_style="messy", shirt="#e8742a", shirt2="#c85a1a", pants="#2a2a34", shoes="#e8e4dc",
+                    armband=False, helmet=False, cap=None, age="adult", build="slim", label="Denji (nosso, jaqueta laranja)"),
+    "reze_c": dict(skin="#f4dcc8", hair="#2a9a8a", hair_style="long", shirt="#8a2a4a", shirt2="#6a1a34", pants="#2a2a34", shoes="#f4f0e4",
+                   armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, label="Reze (nossa, cabelo verde-água comprido, avental vinho)"),
+    "makima_c": dict(skin="#f4e0d0", hair="#e8c26a", hair_style="long", shirt="#1e1e26", shirt2="#141418", pants="#1e1e26", shoes="#141418",
+                     armband=False, helmet=False, cap=None, age="adult", build="slim", label="Makima (nossa, cabelo dourado comprido, casaco preto)"),
+})
+
+# 28/12 tarde — ImaginaSó (internet): Bia do Celular (protagonista, viciada no celular) e Seu Lauro, o padeiro
+CHARS.update({
+    "bia_cel_c": dict(skin="#c8906a", hair="#3a1e14", hair_style="pony", shirt="#3ac8b8", shirt2="#2aa898", pants="#3a3a5a", shoes="#ff7ac8",
+                      armband=False, helmet=False, cap=None, age="adult", headphones="#ff7ac8", label="Bia do Celular (nossa, fone rosa, blusa turquesa)"),
+    "padeiro_c": dict(skin="#e8b890", hair="#8a8a8a", hair_style="bald", shirt="#f4f4f0", shirt2="#dcdcd4", pants="#5a5a64", shoes="#2a2a30",
+                      armband=False, helmet=False, cap="chef", age="old", mustache=True, label="Seu Lauro (nosso, padeiro)"),
+})

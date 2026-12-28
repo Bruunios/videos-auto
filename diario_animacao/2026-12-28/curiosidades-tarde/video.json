@@ -1,0 +1,65 @@
+{
+ "tema": "E se a internet caísse no Brasil inteiro por uma semana? (hipótese; >90% dos brasileiros de 10+ anos usam internet, IBGE 2025; recorde do Pix 18/12/2026 com ~331 milhões de transações e R$ 220,7 bi, BC; quase 90% do tráfego internacional passa pela Praia do Futuro, Fortaleza, 16 cabos submarinos, NIC.br/BBC; zap mudo, Pix parado, padaria só dinheiro, caixa eletrônico fora do ar, sem app de transporte/delivery, fiado no caderno, vizinho conversando)",
+ "origem_tema": "fórmula de acerto do canal (Amazônia: mudança no dia a dia do país inteiro) + análise de 27/12 (trocar desastre na orla por algo que mexe com o dia a dia de todos); recorde do Pix na semana (Correio Braziliense, 21/12)",
+ "titulo": "E se a internet caísse no Brasil? #internet",
+ "descricao": "Seu celular vira uma lanterna cara: sem zap, sem Pix e sem delivery por uma semana. Uma hipótese com números reais: mais de 90% dos brasileiros usam internet (IBGE), o Pix passou de 330 milhões de transações num dia em dezembro (Banco Central) e quase 90% dos dados que chegam de fora passam pela Praia do Futuro, em Fortaleza. Você aguentaria a semana inteira ou desistiria no primeiro dia? Comenta qual E se você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#internet",
+   "#pix",
+   "#fortaleza",
+   "#vocesabia"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#internet",
+   "#pix",
+   "#vocesabia"
+  ]
+ },
+ "protagonista": "bia_cel_c",
+ "elenco": [
+  "bia_cel_c",
+  "padeiro_c",
+  "caio",
+  "vovo_lu",
+  "seu_tonho",
+  "prof_zeca",
+  "surfista"
+ ],
+ "estrutura": "'E SE <algo do dia a dia> mudasse?' — linha do tempo (1 min / 1 h / 3 dias / 7 dias, timeline_card) com contadores (7 dias, 90%, 330 milhões), mito ou verdade, lista e versus; re-gancho 'E aí vem a parte que ninguém imagina' (os cabos de Fortaleza); final em loop",
+ "look": "vivo",
+ "capa": [
+  "QUASE TUDO",
+  "PASSA POR",
+  "UMA PRAIA"
+ ],
+ "cenarios_novos": [
+  "praia_futuro",
+  "mar_cabos",
+  "caixa_eletronico"
+ ],
+ "objetos_novos": [
+  "celular",
+  "wifi_cortado",
+  "cabo"
+ ],
+ "fontes": [
+  "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47408-proporcao-de-usuarios-da-internet-no-pais-ultrapassou-90-da-populacao-de-10-anos-ou-mais-em-2025",
+  "https://canaltech.com.br/internet/pela-primeira-vez-mais-de-90-da-populacao-brasileira-tem-acesso-a-internet/",
+  "https://www.correiobraziliense.com.br/economia/2026/12/7557758-pix-bate-recorde-de-transacoes-em-um-unico-dia-com-rs-220-bi.html",
+  "https://www.agazeta.com.br/mundo/por-que-90-dos-dados-de-internet-que-chegam-ao-brasil-passam-por-essa-praia-do-ceara-0625",
+  "https://olhardigital.com.br/2025/06/23/internet-e-redes-sociais/como-praia-de-fortaleza-se-tornou-o-principal-hub-de-internet-do-brasil/"
+ ],
+ "buffer": {
+  "youtube": "6b32ac3461da62bb5d24c4c8",
+  "instagram": "6b32ac3461da62bb5d24c4c9",
+  "tiktok": "6b32ac35bea3262700f7d696",
+  "asset": "6b32ac2338c905d7d8497909"
+ },
+ "horario": "2026-12-28T18:00:00-03:00",
+ "arquivo": "curiosidades-2026-12-28-tarde.mp4",
+ "duracao_s": 64.1
+}
