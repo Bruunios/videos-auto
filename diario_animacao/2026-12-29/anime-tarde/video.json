@@ -1,0 +1,41 @@
+{
+ "canal": "anime",
+ "rodada": "tarde",
+ "tema": "One Piece — a reviravolta: a Gomu Gomu no Mi era a Hito Hito no Mi, Modelo Nika (Deus do Sol, guerreiro da libertação), renomeada pelo Governo Mundial, que tentou pegá-la por 800 anos; roubada de um navio do governo por Shanks; Luffy perde para Kaido em Wano, cai, o coração bate em ritmo de tambor, desperta o Gear 5 (corpo de desenho animado), vence Kaido e vira um dos 4 Imperadores",
+ "origem_tema": "anime popular e leve ainda não feito no canal (One Piece), fórmula do acerto Dandadan ('X virou Y')",
+ "titulo": "One Piece: a fruta era de um deus #anime",
+ "descricao_yt_ig": "A fruta do Luffy nunca foi de borracha: era a fruta de um deus. One Piece resumido com spoiler até a reviravolta de Wano, numa versão animada do Studio Anime Flash: o roubo do Shanks, a derrota pro Kaido e o despertar do Deus do Sol. Você queria o poder da borracha ou o do Deus do Sol? Comenta qual anime você quer no próximo.\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#anime #onepiece #luffy #gear5 #otaku",
+ "descricao_tiktok": "A fruta do Luffy nunca foi de borracha: era a fruta de um deus. One Piece resumido com spoiler até a reviravolta de Wano, numa versão animada do Studio Anime Flash: o roubo do Shanks, a derrota pro Kaido e o despertar do Deus do Sol. Você queria o poder da borracha ou o do Deus do Sol? Comenta qual anime você quer no próximo.\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#anime #foryou #onepiece #luffy #gear5",
+ "protagonista": "luffy_c",
+ "elenco": [
+  "luffy_c",
+  "kaido_c",
+  "shanks_c",
+  "agente_gov_c"
+ ],
+ "estrutura": "'<anime>: a reviravolta' (fórmula Dandadan: X virou Y) — gancho no Luffy despertando com o sol atrás, narrativa linear, re-gancho 'E aí tudo vira de cabeça pra baixo', revelação do nome verdadeiro; cartões contador x4, antes/depois, versus; final em loop ('Porque o segredo é que' → 'A fruta do Luffy nunca foi de borracha')",
+ "look": "quente",
+ "musicas": [
+  "03_aventura_epica",
+  "06_tensao",
+  "08_heroico"
+ ],
+ "cenarios_novos": [
+  "bg41.mar_pirata",
+  "bg41.navio_governo",
+  "bg41.ilha_wano",
+  "bg41.ceu_sol",
+  "bg41.vila_porto"
+ ],
+ "fontes": [
+  "https://onepiece.fandom.com/wiki/Gomu-Gomu_no_Mi",
+  "https://criticalhits.com.br/anime/por-que-a-akuma-no-mi-de-luffy-foi-chamada-de-fruta-da-borracha-em-one-piece/"
+ ],
+ "buffer": {
+  "asset": "6b33fe6dc0386f9d132d556a",
+  "youtube": "6b33fe868c7ad6599fe4d091",
+  "instagram": "6b33fe892a68e87cc67721f4",
+  "tiktok": "6b33fe8a2a68e87cc6772620"
+ },
+ "duracao_s": 62.6
+}

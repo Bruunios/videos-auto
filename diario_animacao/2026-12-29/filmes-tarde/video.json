@@ -1,0 +1,45 @@
+{
+ "canal": "filmes",
+ "rodada": "tarde",
+ "tema": "Superman (2025, James Gunn; 1º no Top 10 de filmes da Netflix Brasil no Natal de 2026) — a reviravolta: a parte estragada da mensagem de Jor-El e Lara mandava Kal-El governar os humanos; Lex invade a Fortaleza, conserta e divulga; população se vira contra ele; clone Ultraman; universo de bolso com kriptonita; Lois e Senhor Incrível salvam; prisão vira buraco negro em Metrópolis; Krypto ajuda; Ultraman no vórtice; Lois publica os crimes do Lex no Planeta Diário e ele é preso; Superman escolhe proteger a Terra",
+ "origem_tema": "tendência: Superman lidera o Top 10 de filmes da Netflix Brasil no Natal (Critical Hits, 26/12/2026)",
+ "titulo": "Superman: a mensagem secreta #superman",
+ "descricao_yt_ig": "Os pais do Superman mandaram ele dominar a Terra, e ele nunca soube. Superman (2025, James Gunn), que está no topo da Netflix, resumido com spoiler até o final, numa versão animada do Filme em Minutos: a mensagem escondida, o clone Ultraman e o buraco negro em Metrópolis. Você obedecia aos pais ou ao coração? Comenta qual filme você quer no próximo.\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#filmes #superman #dc #jamesgunn #resumodefilme",
+ "descricao_tiktok": "Os pais do Superman mandaram ele dominar a Terra, e ele nunca soube. Superman (2025, James Gunn), que está no topo da Netflix, resumido com spoiler até o final, numa versão animada do Filme em Minutos: a mensagem escondida, o clone Ultraman e o buraco negro em Metrópolis. Você obedecia aos pais ou ao coração? Comenta qual filme você quer no próximo.\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#filmes #foryou #superman #dc #resumodefilme",
+ "protagonista": "kal_c",
+ "elenco": [
+  "kal_c",
+  "ultraman_c",
+  "lex_c",
+  "lois_c",
+  "incrivel_c",
+  "krypto (dog)",
+  "holograma dos pais"
+ ],
+ "estrutura": "'a reviravolta de <filme> em 1 minuto' (fórmula Cliff Booth) — narrativa linear, gancho com o holograma dos pais ('DOMINE A TERRA!'), re-gancho 'Mas o pior ainda vem', cartões antes/depois, versus x2; final em loop ('Tudo começou quando o mundo descobriu que' → 'Os pais do Superman...')",
+ "look": "vivo",
+ "musicas": [
+  "07_investigacao",
+  "06_tensao",
+  "03_aventura_epica"
+ ],
+ "cenarios_novos": [
+  "bg41.fortaleza_gelo",
+  "bg41.torre_lex",
+  "bg41.universo_bolso",
+  "bg41.buraco_negro_cidade",
+  "bg41.redacao"
+ ],
+ "fontes": [
+  "https://criticalhits.com.br/cinema-e-tv/superman-na-netflix-lidera-audiencia-no-natal/",
+  "https://olhardigital.com.br/2025/07/10/cinema-e-streaming/veja-o-final-explicado-do-novo-filme-do-superman/",
+  "https://www.thewrap.com/superman-2025-parents-jor-el-message-explained"
+ ],
+ "duracao_s": 63.0,
+ "buffer": {
+  "asset": "6b33fac887c7f094fe8698aa",
+  "youtube": "6b33fae7131484acae1a8f67",
+  "instagram": "6b33fae783506ddadddca20e",
+  "tiktok": "6b33fae78c7ad6599fe30a6d"
+ }
+}

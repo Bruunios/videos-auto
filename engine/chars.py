@@ -1773,3 +1773,46 @@ CHARS.update({
     "sergei_c": dict(skin="#f2dcc8", hair="#c8a86a", hair_style="short", shirt="#8a2a2a", shirt2="#6a1e1e", pants="#2a2a34", shoes="#141418",
                      armband=False, helmet=False, cap="beanie", cap_c="#3a6ab8", age="adult", scarf="#f4f0e4", label="Sergei (nosso, gorro azul, cachecol branco)"),
 })
+
+# 29/12 tarde — Superman (versão NOSSA; nada do traje/símbolo/capa oficiais): Kal = cabelo castanho-avermelhado, traje
+# VERDE-ÁGUA com cachecol dourado e medalha-estrela (marca: a medalha); Ultraman (clone) = mesmo corpo, traje grafite,
+# máscara e cachecol vinho; Lex = grisalho de óculos escuros, terno branco, gravata verde (marca: óculos escuros);
+# Lois = cabelo afro, blazer laranja, brincos (marca: o caderno de repórter); Senhor Incrível = cabelo raspado, fones,
+# jaqueta roxa (marca: fones)
+CHARS.update({
+    "kal_c": dict(skin="#f0c8a4", hair="#6a3a22", hair_style="side", shirt="#2aa88a", shirt2="#1e8a72", pants="#1e6a5a", shoes="#f2c94c",
+                  armband=False, helmet=False, cap=None, age="adult", build="wide", scarf="#f2c94c", medal=True, label="Kal (nosso, traje verde-água, medalha-estrela)"),
+    "ultraman_c": dict(skin="#e8c0a0", hair="#2a2a30", hair_style="side", shirt="#4a4a56", shirt2="#3a3a44", pants="#2a2a34", shoes="#8a1e2e",
+                       armband=False, helmet=False, cap=None, age="adult", build="wide", scarf="#8a1e2e", hero_mask=True, label="Ultraman (nosso, clone de traje grafite e máscara)"),
+    "lex_c": dict(skin="#efd4bc", hair="#b8b8b8", hair_style="short", shirt="#f0efe8", shirt2="#d8d6cc", pants="#d8d6cc", shoes="#2a2a30",
+                  armband=False, helmet=False, cap=None, age="adult", sunglasses=True, tie="#2a8a4a", label="Lex (nosso, terno branco, óculos escuros)"),
+    "lois_c": dict(skin="#a86a44", hair="#1e1410", hair_style="afro", shirt="#f28a2a", shirt2="#d8721e", pants="#3a3a54", shoes="#8a1e2e",
+                   armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, acc="#f2c94c", label="Lois (nossa, blazer laranja)"),
+    "incrivel_c": dict(skin="#6a442a", hair="#141010", hair_style="buzz", shirt="#7a3ab8", shirt2="#5e2a96", pants="#2a2a34", shoes="#e8e4dc",
+                       armband=False, helmet=False, cap=None, age="adult", headphones=True, label="Senhor Incrível (nosso, jaqueta roxa, fones)"),
+})
+
+# 29/12 tarde — ImaginaSó (tsunami): Jana Salva-vidas (protagonista, Recife), Seu Bento (pescador de 1755) e Dona Inês
+CHARS.update({
+    "jana_salva_c": dict(skin="#8a5a3a", hair="#2a1a12", hair_style="braids", shirt="#e5383b", shirt2="#c82a2e", pants="#f2c94c", shoes="#f2c94c",
+                         armband=False, helmet=False, cap="bone", cap_c="#f2c94c", age="adult", build="slim", acc="#f2c94c", label="Jana Salva-vidas (nossa, regata vermelha, boné amarelo)"),
+    "bento_1755_c": dict(skin="#c88a5a", hair="#4a3a2a", hair_style="short", shirt="#e8dcc0", shirt2="#cfc2a4", pants="#7a5a3a", shoes="#5a3a22",
+                         armband=False, helmet=False, cap="straw", age="old", beard=True, beard_c="#8a7a6a", label="Seu Bento (nosso, pescador de 1755)"),
+    "ines_1755_c": dict(skin="#e8c0a0", hair="#5a3a22", hair_style="long", shirt="#4a6a9a", shirt2="#3a5a8a", pants="#4a6a9a", shoes="#5a3a22",
+                        armband=False, helmet=False, cap=None, age="adult", dress=True, label="Dona Inês (nossa, 1755)"),
+})
+
+# 29/12 tarde — One Piece (versão NOSSA; sem chapéu de palha, colete vermelho nem cicatriz oficiais): Luffy = cabelo
+# castanho bagunçado, regata AZUL-CÉU, bermuda creme e medalha de sol (marca: a medalha de sol, ligada ao Deus do Sol);
+# Kaido = gigante de moicano vinho, barba, casaco roxo-escuro (marca: tamanho e moicano); Shanks = cabelo loiro ondulado,
+# casaco verde e quepe de capitão (marca: o quepe); agente do governo = terno preto e óculos escuros
+CHARS.update({
+    "luffy_c": dict(skin="#f2d0b4", hair="#4a2a1a", hair_style="messy", shirt="#5ab8f0", shirt2="#3a9ad8", pants="#f2e6c8", shoes="#c8503a",
+                    armband=False, helmet=False, cap=None, age="adult", build="slim", medal=True, label="Luffy (nosso, camisa azul-céu, medalha de sol)"),
+    "kaido_c": dict(skin="#d8a880", hair="#7a1e2e", hair_style="mohawk", shirt="#3a2a5a", shirt2="#2a1e46", pants="#2a2a34", shoes="#141418",
+                    armband=False, helmet=False, cap=None, age="adult", build="wide", beard="#3a1a1a", label="Kaido (nosso, moicano vinho)"),
+    "shanks_c": dict(skin="#efd0b4", hair="#e8c86a", hair_style="waves", shirt="#2a7a4a", shirt2="#1e6038", pants="#3a2a22", shoes="#141418",
+                     armband=False, helmet=False, cap="officer", age="adult", stubble=True, label="Shanks (nosso, loiro, quepe de capitão)"),
+    "agente_gov_c": dict(skin="#e8c0a0", hair="#1e1814", hair_style="short", shirt="#2a2a30", shirt2="#1e1e24", pants="#1e1e24", shoes="#141418",
+                         armband=False, helmet=False, cap=None, age="adult", sunglasses=True, tie="#2a2a30", label="Agente do governo (nosso)"),
+})

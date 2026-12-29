@@ -1,0 +1,46 @@
+{
+ "canal": "curiosidades",
+ "rodada": "tarde",
+ "tema": "E se uma onda gigante invadisse o Recife? (hipótese) — o tsunami real de 1º/11/1755: terremoto de Lisboa (magnitude estimada ~8,5–9), ondas cruzaram o Atlântico e chegaram a Tamandaré (PE) e Lucena (PB), quase 2 m estimados; carta de 1756: a enchente entrou 'uma légua' (4–5 km); um rapaz e uma mulher sumiram; pânico em 2021 com o vulcão Cumbre Vieja (Canárias); Brasil no meio da placa, especialistas: não há por que temer um tsunami como o do Japão",
+ "origem_tema": "fórmula do acerto (furacão/vulcão: 'E se <algo impossível> num lugar real do Brasil?') + estudo de 2026 sobre o tsunami de 1755 no Nordeste (Xataka, 10/11/2026)",
+ "titulo": "E se um tsunami atingisse o Recife? #tsunami",
+ "descricao_yt_ig": "E se uma onda gigante invadisse o Recife? Parece filme, mas o Brasil já levou um tsunami de verdade: em 1755, o terremoto de Lisboa mandou ondas que atravessaram o Atlântico e chegaram em Tamandaré (PE) e Lucena (PB). A parte de hoje é hipótese; a de 1755, não. Você correria pro prédio ou pro morro? Comenta qual \"E se\" você quer no próximo.\n\n#curiosidades #tsunami #recife #nordeste #historia",
+ "descricao_tiktok": "E se uma onda gigante invadisse o Recife? Parece filme, mas o Brasil já levou um tsunami de verdade: em 1755, o terremoto de Lisboa mandou ondas que atravessaram o Atlântico e chegaram em Tamandaré (PE) e Lucena (PB). A parte de hoje é hipótese; a de 1755, não. Você correria pro prédio ou pro morro? Comenta qual \"E se\" você quer no próximo.\n\n#curiosidades #foryou #tsunami #recife #nordeste",
+ "protagonista": "jana_salva_c",
+ "elenco": [
+  "jana_salva_c",
+  "bento_1755_c",
+  "ines_1755_c",
+  "prof_zeca",
+  "leo",
+  "carla",
+  "beto"
+ ],
+ "estrutura": "'E SE <algo impossível> acontecesse <num lugar real do Brasil>?' (fórmula furacão/vulcão) — gancho com a onda sobre os prédios de Boa Viagem, caso real (1755) em linha + mapa, re-gancho 'E aí vem a parte assustadora', hipótese hoje, boa notícia; cartões mito/verdade x2, contador x4, versus x2; final em loop ('Então, se o mar recuar sem motivo, pensa:' → 'E se uma onda gigante...')",
+ "look": "frio",
+ "musicas": [
+  "11_terror",
+  "06_tensao",
+  "09_comedia"
+ ],
+ "cenarios_novos": [
+  "bg41.boa_viagem",
+  "bg41.vila_1755",
+  "bg41.lisboa_1755",
+  "bg41.oceano_onda",
+  "bg41.mapa_atlantico",
+  "bg41.vulcao_ilha"
+ ],
+ "fontes": [
+  "https://www.xataka.com.br/meio-ambiente/magnitude-9-ondas-1-9-metro-e-avanco-4-km-em-pernambuco-estudo-revela-como-terremoto-em-portugal-provocou-tsunami-no-brasil",
+  "https://olhardigital.com.br/2021/09/21/ciencia-e-espaco/ja-aconteceu-um-tsunami-no-brasil/",
+  "https://catracalivre.com.br/noticias/em-1755-um-terremoto-em-lisboa-provocou-ondas-que-atravessaram-o-atlantico-e-foram-relatadas-no-litoral-do-brasil/"
+ ],
+ "buffer": {
+  "asset": "6b33ffe3b7bc0dfc310325c2",
+  "youtube": "6b33fff1ee76f8b08e176ac1",
+  "instagram": "6b33fff1816c717eb7405066",
+  "tiktok": "6b33fff1816c717eb7405076"
+ },
+ "duracao_s": 70.3
+}
