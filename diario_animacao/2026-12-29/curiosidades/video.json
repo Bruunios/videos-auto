@@ -1,0 +1,64 @@
+{
+ "tema": "E se um meteoro caísse em São Paulo? (hipótese; Tcheliabinsk 2013: pedra do tamanho de um prédio explodiu no céu, onda de choque estourou janelas, ~1.500 feridos quase todos por vidro; clarão > Sol; Domo de Araguainha MT/GO, ~40 km, ~250 milhões de anos, cidade dentro; meteorito Bendegó, Bahia, 1784, mais de 5 t de ferro, sobreviveu ao incêndio do Museu Nacional)",
+ "origem_tema": "fórmula de acerto do canal (furacão no Rio / vulcão em MG: algo impossível num lugar real do Brasil); 'que lua estamos hoje' em alta no Google Trends BR (interesse pelo céu)",
+ "titulo": "E se um meteoro caísse em SP? #meteoro",
+ "descricao": "Uma bola de fogo sobre a Avenida Paulista: e se um meteoro caísse em São Paulo? É uma hipótese, mas em 2013 uma pedra do espaço explodiu no céu da Rússia e o vidro das janelas feriu cerca de 1.500 pessoas. E o Brasil já tem uma cratera de 40 km e um meteorito de ferro de mais de 5 toneladas. Se visse o clarão, você corria pra janela ou pra longe dela? Comenta qual E se você quer no próximo.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#meteoro",
+   "#espaco",
+   "#ciencia",
+   "#saopaulo"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#meteoro",
+   "#espaco",
+   "#ciencia"
+  ]
+ },
+ "protagonista": "lucas_tel_c",
+ "elenco": [
+  "lucas_tel_c",
+  "sergei_c",
+  "pri",
+  "gui",
+  "vovo_lu",
+  "seu_tonho",
+  "cientista"
+ ],
+ "estrutura": "'E SE <algo impossível> acontecesse <num lugar real do Brasil>?' (fórmula furacão/vulcão) — hipótese + caso real (Rússia 2013) + o que aconteceria em SP + re-gancho 'o Brasil já levou uma pancada maior' (cratera e Bendegó); cartões mito/verdade, contador, linha do tempo, versus; final em loop",
+ "look": "quente",
+ "fontes": [
+  "https://www.space.com/41710-bendego-meteorite-survives-brazil-museum-fire.html",
+  "https://portalamazonia.com/amazonia/astroblema-domo-de-araguainha-mt/",
+  "https://catracalivre.com.br/noticias/no-interior-de-mato-grosso-uma-cidade-fica-dentro-de-uma-cratera-de-40-km-formada-pelo-impacto-de-um-asteroide-ha-cerca-de-250-milhoes-de-anos/",
+  "Tcheliabinsk 2013 (fato amplamente documentado)"
+ ],
+ "cenarios_novos": [
+  "avenida_sp",
+  "cidade_neve_rastro",
+  "cratera_vista",
+  "museu_meteorito",
+  "observatorio (bg40.py)"
+ ],
+ "objetos_novos": [
+  "bola_fogo",
+  "estilhacos",
+  "meteorito_ferro",
+  "telescopio"
+ ],
+ "canal": "curiosidades",
+ "data": "2026-12-29",
+ "rodada": "manha",
+ "horario": "2026-12-29T09:00:00-03:00",
+ "buffer": {
+  "asset": "6b334d72720ff4eb2bf13fd8",
+  "youtube": "6b334da87ea0379e221d3bd5",
+  "instagram": "6b334da94d86a6890ebf35b3",
+  "tiktok": "6b334da928d8733306e93aa3"
+ },
+ "duracao_s": 62.9
+}

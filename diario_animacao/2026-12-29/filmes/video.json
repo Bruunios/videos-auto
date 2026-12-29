@@ -1,0 +1,76 @@
+{
+ "tema": "Fuga de Alcatraz (Escape from Alcatraz, 1979, Don Siegel, Clint Eastwood) — o final: Frank Morris e os irmãos Anglin deixam cabeças falsas de papel com cabelo da barbearia na cama, cavam em volta da grade com colheres e cortador de unha, sobem pelo duto, jangada de capas de chuva; o vizinho Charley trava de medo; de manhã só pedaços da jangada e uma flor numa pedra; o diretor jura que se afogaram, nenhum corpo achado; fuga real de 11/06/1962 (homenagem a Clint Eastwood, morto aos 96 anos em 22/12/2026)",
+ "origem_tema": "morte de Clint Eastwood (22/12/2026) ainda entre os mais lidos da Wikipédia PT em 28/12 (4.212 leituras) — data especial para um clássico; fórmula de acerto do canal (Cliff Booth: o final explicado)",
+ "titulo": "Fuga de Alcatraz: eles sumiram #clinteastwood",
+ "descricao": "Eles fugiram de Alcatraz e deixaram cabeças falsas na cama, e até hoje ninguém sabe se estão vivos. Fuga de Alcatraz (1979), o filme de fuga do Clint Eastwood, que morreu aos 96 anos, resumido com spoiler até o final, numa versão animada do Filme em Minutos. E a fuga aconteceu de verdade, em 1962. Você acha que eles conseguiram ou afundaram? Comenta qual filme você quer no próximo.\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#filmes",
+   "#clinteastwood",
+   "#fugadealcatraz",
+   "#alcatraz",
+   "#resumodefilme"
+  ],
+  "tiktok": [
+   "#filmes",
+   "#foryou",
+   "#clinteastwood",
+   "#alcatraz",
+   "#resumodefilme"
+  ]
+ },
+ "protagonista": "frank_c",
+ "elenco": [
+  "frank_c",
+  "john_c",
+  "clarence_c",
+  "charley_c",
+  "wolf_c",
+  "diretor_c",
+  "policial2"
+ ],
+ "estrutura": "'o FINAL de <filme> em 1 minuto' (fórmula Cliff Booth) — narrativa linear, gancho na cela vazia com a cabeça falsa, re-gancho 'Mas o pior ainda vem', cartões contador/antes-depois/lista do plano/versus/linha do tempo; final em loop (1962 → 'Eles fugiram...')",
+ "look": "frio",
+ "fontes": [
+  "https://www.opovo.com.br/agencia/bbc/2026/12/22/morre-aos-96-anos-clint-eastwood-icone-do-cinema-que-brilhou-como-ator-e-diretor.html",
+  "https://en.wikipedia.org/wiki/Escape_from_Alcatraz_(film)",
+  "https://www.mentalfloss.com/article/654311/alcatraz-escape-mystery-anglin-brothers"
+ ],
+ "marcas": {
+  "frank_c": "cachecol tijolo, uniforme azul-acinzentado",
+  "john_c": "ruivo cacheado, faixa amarela",
+  "clarence_c": "loiro, bigode, boné laranja",
+  "charley_c": "careca de óculos",
+  "wolf_c": "moicano e barba preta",
+  "diretor_c": "chapéu e gravata vinho",
+  "final": "a flor branca"
+ },
+ "cenarios_novos": [
+  "alcatraz_ilha",
+  "cela",
+  "corredor_celas",
+  "chuveiro_prisao",
+  "sala_diretor",
+  "telhado_prisao",
+  "baia_noite",
+  "pedras_flor (bg40.py)"
+ ],
+ "objetos_novos": [
+  "cabeca_falsa",
+  "colher",
+  "cortador",
+  "jangada",
+  "flor"
+ ],
+ "canal": "filmes",
+ "data": "2026-12-29",
+ "rodada": "manha",
+ "horario": "2026-12-29T09:00:00-03:00",
+ "buffer": {
+  "asset": "6b334d70ad5661ec9cd7410b",
+  "youtube": "6b334d8f2e0f5d2fa05a9a51",
+  "instagram": "6b334d8f5a6ad1030a266d6a",
+  "tiktok": "6b334d907cf40506c87ca827"
+ },
+ "duracao_s": 63.7
+}

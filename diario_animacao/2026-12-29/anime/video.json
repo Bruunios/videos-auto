@@ -1,0 +1,71 @@
+{
+ "tema": "Dr. Stone — a reviravolta: um clarão transforma a humanidade inteira em pedra por 3.700 anos; Senku (16 anos) conta os segundos, acorda, cria com ácido nítrico o líquido que desfaz a pedra; acorda Taiju e Tsukasa, que não quer o mundo antigo, quebra estátuas de adultos e tenta acabar com Senku; Senku acha uma vila de gente que nunca virou pedra: o pai dele, Byakuya, estava na estação espacial e voltou com mais 5 astronautas e fundou a vila; Reino da Ciência vence o Tsukasa; quem petrificou o mundo continua por aí",
+ "origem_tema": "anime popular e leve (3º no top da Crunchyroll em jul/2025; temporada final Science Future dividida em 3 partes desde 2025); clássico querido que ainda não saiu no canal; fórmula de acerto do canal (Dandadan: 'X virou Y')",
+ "titulo": "Dr. Stone: o mundo virou pedra #anime",
+ "descricao": "Num segundo, a humanidade inteira virou pedra, e ficou assim por 3.700 anos. Dr. Stone resumido com spoiler até a reviravolta da vila que nunca virou pedra, numa versão animada do Studio Anime Flash. Você ficaria com o Senku ou com o Tsukasa? Comenta qual anime você quer no próximo.\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.",
+ "hashtags": {
+  "youtube_instagram": [
+   "#anime",
+   "#drstone",
+   "#senku",
+   "#otaku",
+   "#animebrasil"
+  ],
+  "tiktok": [
+   "#anime",
+   "#foryou",
+   "#drstone",
+   "#senku",
+   "#otaku"
+  ]
+ },
+ "protagonista": "senku_c",
+ "elenco": [
+  "senku_c",
+  "senku_pedra_c",
+  "taiju_c",
+  "tsukasa_c",
+  "byakuya_c",
+  "seu_tonho",
+  "malu",
+  "tiago_kid",
+  "vovo_lu"
+ ],
+ "estrutura": "'<anime>: a reviravolta' (fórmula Dandadan: X virou Y) — narrativa linear, gancho nas pessoas virando pedra na rua, re-gancho 'E aí tudo vira de cabeça pra baixo', revelação do pai astronauta; cartões contador/antes-depois/mito-verdade/versus; final em loop ('Cuidado com o clarão, porque' → 'Num segundo...')",
+ "look": "pastel",
+ "fontes": [
+  "https://www.wikiwand.com/en/articles/Dr._Stone"
+ ],
+ "marcas": {
+  "senku_c": "cabelo azul-escuro de franja, óculos, jaleco branco, frasco verde-água",
+  "taiju_c": "faixa vermelha, regata verde-musgo",
+  "tsukasa_c": "cabelo prateado ondulado, colete vinho, cachecol dourado",
+  "byakuya_c": "astronauta de barba grisalha",
+  "estatuas": "pedra cinza com rachadura verde-água"
+ },
+ "cenarios_novos": [
+  "terra_clarao",
+  "cidade_floresta",
+  "campo_estatuas",
+  "vila_ciencia",
+  "lab_cabana",
+  "orbita_iss (bg40.py)"
+ ],
+ "objetos_novos": [
+  "estatua",
+  "frasco",
+  "rachadura",
+  "estacao_espacial"
+ ],
+ "canal": "anime",
+ "data": "2026-12-29",
+ "rodada": "manha",
+ "horario": "2026-12-29T09:00:00-03:00",
+ "buffer": {
+  "asset": "6b334d764fa709dd8388af54",
+  "youtube": "6b334da92e0f5d2fa05aa91d",
+  "instagram": "6b334daa7ea0379e221d3c0e",
+  "tiktok": "6b334daa13c76ae06222438c"
+ },
+ "duracao_s": 64.2
+}

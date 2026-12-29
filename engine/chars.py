@@ -1726,3 +1726,50 @@ CHARS.update({
     "padeiro_c": dict(skin="#e8b890", hair="#8a8a8a", hair_style="bald", shirt="#f4f4f0", shirt2="#dcdcd4", pants="#5a5a64", shoes="#2a2a30",
                       armband=False, helmet=False, cap="chef", age="old", mustache=True, label="Seu Lauro (nosso, padeiro)"),
 })
+
+# 29/12 manhã — Fuga de Alcatraz (versão NOSSA; nada do figurino oficial): uniforme de presídio em cores nossas.
+# Frank = cabelo castanho-acinzentado penteado pra trás, uniforme azul-acinzentado, CACHECOL TIJOLO (marca: o cérebro
+# da fuga); John = ruivo cacheado, faixa amarela; Clarence = loiro raspado de bigode, boné laranja; Charley (vizinho
+# medroso) = careca de óculos, magro; Wolf = brutamontes de barba preta e moicano; Diretor = grisalho, chapéu e
+# gravata vinho (marca: o chapéu)
+CHARS.update({
+    "frank_c": dict(skin="#e8c0a0", hair="#7a6a5a", hair_style="side", shirt="#7a8ca8", shirt2="#5e6e8a", pants="#4a5468", shoes="#2a2a30",
+                    armband=False, helmet=False, cap=None, age="adult", scarf="#c8503a", stubble=True, label="Frank (nosso, cachecol tijolo)"),
+    "john_c": dict(skin="#f0d0b4", hair="#b8502a", hair_style="curly", shirt="#8a9098", shirt2="#6e747c", pants="#4a5060", shoes="#2a2a30",
+                   armband=False, helmet=False, cap="headband", cap_c="#f2c94c", age="adult", freckles=True, label="John (nosso, faixa amarela)"),
+    "clarence_c": dict(skin="#e8c4a4", hair="#d8b86a", hair_style="buzz", shirt="#8a9098", shirt2="#6e747c", pants="#4a5060", shoes="#2a2a30",
+                       armband=False, helmet=False, cap="bone", cap_c="#f28a2a", age="adult", mustache=True, label="Clarence (nosso, boné laranja)"),
+    "charley_c": dict(skin="#f0d8c0", hair="#8a7a6a", hair_style="bald", shirt="#9aa4b0", shirt2="#7e8894", pants="#4a5060", shoes="#2a2a30",
+                      armband=False, helmet=False, cap=None, age="adult", build="slim", glasses=True, label="Charley (nosso, careca de óculos)"),
+    "wolf_c": dict(skin="#d8a880", hair="#1e1814", hair_style="mohawk", shirt="#6a6e78", shirt2="#50545e", pants="#3a3e48", shoes="#141418",
+                   armband=False, helmet=False, cap=None, age="adult", build="wide", beard="#1e1814", label="Wolf (nosso, brutamontes de moicano)"),
+    "diretor_c": dict(skin="#efd4bc", hair="#b8b8b8", hair_style="short", shirt="#4a3a2e", shirt2="#3a2c22", pants="#3a2c22", shoes="#141418",
+                      armband=False, helmet=False, cap="fedora", age="old", tie="#8a1e2e", label="Diretor (nosso, chapéu e gravata vinho)"),
+})
+
+# 29/12 manhã — Dr. Stone (versão NOSSA; nada do cabelo/roupa oficiais): Senku = cabelo AZUL-ESCURO com franja,
+# jaleco branco e óculos de proteção (marca: o frasco verde-água); Taiju = cabelo preto raspado, grandão, regata
+# verde-musgo e faixa vermelha na testa; Tsukasa = cabelo prateado ondulado, colete vinho, cachecol dourado
+# (marca: o punho fechado); Byakuya = astronauta de barba grisalha, macacão branco com capacete
+CHARS.update({
+    "senku_c": dict(skin="#f2d4bc", hair="#24346a", hair_style="fringe", shirt="#f4f4f0", shirt2="#d8d8d0", pants="#3a4a5a", shoes="#5a3a22",
+                    armband=False, helmet=False, cap=None, age="adult", build="slim", glasses=True, label="Senku (nosso, cabelo azul, jaleco)"),
+    "taiju_c": dict(skin="#d8a880", hair="#1e1814", hair_style="buzz", shirt="#5a7a3a", shirt2="#46602c", pants="#5a4a3a", shoes="#5a3a22",
+                    armband=False, helmet=False, cap="headband", cap_c="#d23b3b", age="adult", build="wide", label="Taiju (nosso, faixa vermelha)"),
+    "tsukasa_c": dict(skin="#ecd0b8", hair="#dcd4e8", hair_style="waves", shirt="#7a2a34", shirt2="#5a1e26", pants="#3a2a2a", shoes="#2a1e18",
+                      armband=False, helmet=False, cap=None, age="adult", build="wide", scarf="#e8b83a", label="Tsukasa (nosso, cabelo prateado, colete vinho)"),
+    "byakuya_c": dict(skin="#e8c0a0", hair="#9a9a9a", hair_style="short", shirt="#f4f4f0", shirt2="#d8dce4", pants="#e8ecf4", shoes="#3a8ad8",
+                      armband=False, helmet=False, cap="astro", age="adult", beard="#9a9a9a", label="Byakuya (nosso, astronauta de barba grisalha)"),
+    "senku_pedra_c": dict(skin="#a8a49c", hair="#8a8680", hair_style="fringe", shirt="#9a968e", shirt2="#8a867e", pants="#8a867e", shoes="#7a766e",
+                          armband=False, helmet=False, cap=None, age="adult", build="slim", label="Senku de pedra"),
+    "taiju_pedra_c": dict(skin="#a8a49c", hair="#8a8680", hair_style="buzz", shirt="#9a968e", shirt2="#8a867e", pants="#8a867e", shoes="#7a766e",
+                          armband=False, helmet=False, cap=None, age="adult", build="wide", label="Taiju de pedra"),
+})
+
+# 29/12 manhã — ImaginaSó (meteoro): Lucas do Telescópio (protagonista, astrônomo amador) e Sergei (morador da Rússia)
+CHARS.update({
+    "lucas_tel_c": dict(skin="#8a5a3a", hair="#1e1410", hair_style="curly", shirt="#2a4a8a", shirt2="#1e3a6a", pants="#3a3a44", shoes="#f2c94c",
+                        armband=False, helmet=False, cap=None, age="adult", glasses=True, label="Lucas do Telescópio (nosso, camisa azul-estrelas)"),
+    "sergei_c": dict(skin="#f2dcc8", hair="#c8a86a", hair_style="short", shirt="#8a2a2a", shirt2="#6a1e1e", pants="#2a2a34", shoes="#141418",
+                     armband=False, helmet=False, cap="beanie", cap_c="#3a6ab8", age="adult", scarf="#f4f0e4", label="Sergei (nosso, gorro azul, cachecol branco)"),
+})

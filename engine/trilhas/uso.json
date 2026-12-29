@@ -4,7 +4,6 @@
   "08_heroico.mp3",
   "01_suspense_pulsante.mp3",
   "01_curioso_marimba.mp3",
-  "08_espaco.mp3",
   "09_baiao.mp3",
   "06_batalha.mp3",
   "04_misterio_taiko.mp3",
@@ -14,11 +13,12 @@
   "11_terror.mp3",
   "03_ciencia_ukulele.mp3",
   "06_divertido.mp3",
-  "07_maravilha.mp3",
   "05_eletronico_divertido.mp3",
   "02_lofi_curioso.mp3",
+  "10_sambinha.mp3",
+  "08_espaco.mp3",
   "04_e_se_futurista.mp3",
-  "10_sambinha.mp3"
+  "07_maravilha.mp3"
  ],
  "filmes": [
   "10_sombrio.mp3",
@@ -29,12 +29,12 @@
   "03_lofi_noite.mp3",
   "10_triste.mp3",
   "04_comedia_sombria.mp3",
-  "01_suspense_pulsante.mp3",
   "07_investigacao.mp3",
   "03_aventura_epica.mp3",
   "11_terror.mp3",
   "08_heroico.mp3",
   "02_misterio_pizzicato.mp3",
+  "01_suspense_pulsante.mp3",
   "06_tensao.mp3",
   "05_drama_piano.mp3"
  ],
@@ -44,15 +44,15 @@
   "05_drama_piano.mp3",
   "08_heroico.mp3",
   "05_cotidiano_flauta.mp3",
-  "02_acao_rock.mp3",
   "09_escola.mp3",
   "11_citypop.mp3",
   "08_treino.mp3",
-  "04_misterio_taiko.mp3",
-  "01_emocional_piano.mp3",
   "03_lofi_noite.mp3",
-  "06_batalha.mp3",
   "07_emocional.mp3",
-  "10_sombrio.mp3"
+  "10_sombrio.mp3",
+  "04_misterio_taiko.mp3",
+  "06_batalha.mp3",
+  "01_emocional_piano.mp3",
+  "02_acao_rock.mp3"
  ]
 }
