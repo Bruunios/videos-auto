@@ -1816,3 +1816,43 @@ CHARS.update({
     "agente_gov_c": dict(skin="#e8c0a0", hair="#1e1814", hair_style="short", shirt="#2a2a30", shirt2="#1e1e24", pants="#1e1e24", shoes="#141418",
                          armband=False, helmet=False, cap=None, age="adult", sunglasses=True, tie="#2a2a30", label="Agente do governo (nosso)"),
 })
+
+# 30/12 manhã — Filme em Minutos (filme de espião, formato "descubra qual é"; versão NOSSA, sem copiar ator nem figurino):
+# o espião = terno azul-marinho e GRAVATA VERMELHA (marca); a mãe = cabelo castanho-avermelhado e vestido verde com brincos
+# dourados (marca: brincos); a filha = maria-chiquinha castanho-avermelhada, camiseta amarela; a nova espiã = roupa preta e
+# brincos vermelhos; o vilão = túnica verde-acinzentada e MEIA-MÁSCARA verde (marca, criada por nós)
+CHARS.update({
+    "espiao_c": dict(skin="#f0d2b8", hair="#7a5a3a", hair_style="short", shirt="#2e3a52", shirt2="#222c40", pants="#222c40", shoes="#141418",
+                     armband=False, helmet=False, cap=None, age="adult", stubble=True, tie="#b8323a", label="o espião (nosso, terno azul-marinho, gravata vermelha)"),
+    "mae_espia_c": dict(skin="#f2d6c0", hair="#8a3a22", hair_style="long", shirt="#3a8a6a", shirt2="#2a7458", pants=None, dress="#3a8a6a", shoes="#2a1e18",
+                        armband=False, helmet=False, cap=None, age="adult", earrings=True, acc="#f2c94c", label="a mãe (nossa, vestido verde, brincos dourados)"),
+    "filha_azul_c": dict(skin="#f2d6c0", hair="#8a3a22", hair_style="pigtails", shirt="#f2c94c", shirt2="#d8ae34", pants="#3a8ad8", shoes="#e5383b",
+                         armband=False, helmet=False, cap=None, age="kid", label="a filha (nossa, maria-chiquinha, camiseta amarela)"),
+    "espia_nova_c": dict(skin="#7a4a2e", hair="#1e1410", hair_style="bob", shirt="#1e1e24", shirt2="#141418", pants="#1e1e24", shoes="#141418",
+                         armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, acc="#e5383b", label="a nova espiã (nossa, roupa preta, brincos vermelhos)"),
+    "vilao_ilha_c": dict(skin="#e8d4c4", hair="#2a2a2a", hair_style="side", shirt="#4a6a5a", shirt2="#3a5a4a", pants="#2a3a32", shoes="#141418",
+                         armband=False, helmet=False, cap=None, mask="#c8e0c8", mask2="#3a6a3a", mask_half=True, age="adult", build="slim", label="o vilão (nosso, meia-máscara verde)"),
+})
+
+# 30/12 manhã — Studio Anime Flash (mundo dos espíritos; versão NOSSA, sem copiar roupa, penteado nem paleta oficiais):
+# a menina = maria-chiquinha preta, camiseta LARANJA, bermuda azul e FAIXA VERDE na cabeça (marca); o pai = camisa polo azul e
+# óculos; a mãe = cabelo chanel castanho e blusa vinho; o garoto do rio = cabelo prateado, roupa azul-escura e LENÇO AZUL-ÁGUA
+# (marca); a bruxa = coque vermelho, vestido magenta e brincos dourados enormes (marca)
+CHARS.update({
+    "menina_tunel_c": dict(skin="#f4d8c0", hair="#2a1e1a", hair_style="pigtails", shirt="#f28a2a", shirt2="#d8721e", pants="#3a6ac8", shoes="#e5383b",
+                           armband=False, helmet=False, cap="headband", cap_c="#5ad07a", age="kid", label="a menina (nossa, camiseta laranja, faixa verde)"),
+    "pai_tunel_c": dict(skin="#efcfb2", hair="#3a2a1e", hair_style="short", shirt="#5a8ad8", shirt2="#4a74c0", pants="#c8b48a", shoes="#5a3a22",
+                        armband=False, helmet=False, cap=None, age="adult", build="wide", glasses=True, label="o pai (nosso, polo azul, óculos)"),
+    "mae_tunel_c": dict(skin="#f2d6c0", hair="#6a3a22", hair_style="bob", shirt="#a8324a", shirt2="#8a2a3c", pants="#3a3a4a", shoes="#2a1e18",
+                        armband=False, helmet=False, cap=None, age="adult", label="a mãe (nossa, blusa vinho)"),
+    "garoto_rio_c": dict(skin="#f0dcc8", hair="#dfe6ee", hair_style="fringe", shirt="#2a4a8a", shirt2="#1e3a6a", pants="#2a2a3a", shoes="#1e1e24",
+                         armband=False, helmet=False, cap=None, scarf="#6ad0ff", age="kid", build="slim", label="o garoto do rio (nosso, cabelo prateado, lenço azul-água)"),
+    "bruxa_banho_c": dict(skin="#f0d0b8", hair="#c83a3a", hair_style="bun", shirt="#8a2a7a", shirt2="#721e64", pants=None, dress="#8a2a7a", shoes="#2a1e18",
+                          armband=False, helmet=False, cap=None, age="old", build="wide", earrings=True, acc="#f2c94c", label="a bruxa (nossa, coque vermelho, vestido magenta)"),
+})
+
+# 30/12 manhã — ImaginaSó (calendário de 13 meses): o inventor de 1902 (bigode branco, terno marrom, gravata azul)
+CHARS.update({
+    "inventor_1902_c": dict(skin="#efcfb2", hair="#e8e4dc", hair_style="side", shirt="#6a4a32", shirt2="#5a3e2a", pants="#4a3626", shoes="#2a1e18",
+                            armband=False, helmet=False, cap=None, age="old", mustache=True, beard_c="#e8e4dc", glasses=True, tie="#2a4a8a", label="o inventor de 1902 (nosso, bigode branco)"),
+})

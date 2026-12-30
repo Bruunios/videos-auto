@@ -1,0 +1,67 @@
+{
+ "canal": "curiosidades",
+ "data": "2026-12-30",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00",
+ "tema": "E se o ano tivesse 13 meses? (Calendário Fixo Internacional de Moses Cotsworth, 1902: 13 meses de 28 dias, mês Sol entre junho e julho, todo mês começa no domingo, sexta-feira 13 em todo mês, aniversário sempre no mesmo dia da semana; 364 + o 'Dia do Ano' fora da semana no lugar do 31/12; Kodak usou de 1928 a 1989; Liga das Nações não aprovou em 1937)",
+ "origem_tema": "data: véspera do Réveillon (virada do ano) — 'E se' do dia a dia que qualquer um entende em 1 s",
+ "titulo": "E se o ano tivesse 13 meses? #curiosidades",
+ "descricao": "Sexta-feira 13 em todo mês do ano: é o que aconteceria se o ano tivesse 13 meses. E esse calendário existiu de verdade: uma empresa usou de 1928 a 1989, e a Liga das Nações quase aprovou. Você ia querer 13 meses ou ficar com 12? Comenta qual E se você quer no próximo.\n\n#curiosidades #calendario #anonovo #sextafeira13 #vocesabia",
+ "descricao_tiktok": "Sexta-feira 13 em todo mês do ano: é o que aconteceria se o ano tivesse 13 meses. E esse calendário existiu de verdade: uma empresa usou de 1928 a 1989, e a Liga das Nações quase aprovou. Você ia querer 13 meses ou ficar com 12? Comenta qual E se você quer no próximo.\n\n#curiosidades #foryou #calendario #anonovo #sextafeira13",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#calendario",
+   "#anonovo",
+   "#sextafeira13",
+   "#vocesabia"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#calendario",
+   "#anonovo",
+   "#sextafeira13"
+  ]
+ },
+ "protagonista": "nanda",
+ "elenco": [
+  "nanda",
+  "inventor_1902_c",
+  "beto",
+  "vovo_lu",
+  "leo",
+  "seu_tonho"
+ ],
+ "estrutura": "'E SE <dia a dia> mudasse?' — gancho na consequência mais absurda (sexta 13 todo mês), números/contador (13, 28, 364, +1, 31, 61), linha do tempo 1902-1928-1937, versus 13x12, re-gancho 'Mas o mais estranho ainda vem', pergunta de 2 opções e loop ('ia ter' → 'Sexta-feira treze')",
+ "look": "pastel",
+ "musicas": [
+  "01_curioso_marimba",
+  "11_disco",
+  "07_maravilha"
+ ],
+ "cenarios_novos": [
+  "bg42.calendario_parede",
+  "bg42.escritorio_1902",
+  "bg42.fabrica_camera",
+  "bg42.salao_assembleia",
+  "bg42.praia_reveillon"
+ ],
+ "objetos_novos": [
+  "bg42.folha_mes",
+  "bg42.calendario13",
+  "bg42.camera_antiga",
+  "bg42.fogos"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/International_Fixed_Calendar",
+  "https://earthsky.org/human-world/13-month-calendar-would-mean-13-friday-the-13ths"
+ ],
+ "buffer": {
+  "asset": "6b349dd918d990040cb36009",
+  "youtube": "6b349e0bea7c68aecbf96177",
+  "instagram": "6b349e0ff825697b229d5894",
+  "tiktok": "6b349e13f825697b229d5d4d"
+ },
+ "duracao_s": 64.6
+}

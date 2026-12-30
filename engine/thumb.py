@@ -32,8 +32,9 @@ def _svg(bg_svg, title, actors, accent, badge):
         g.append(f'<text x="540" y="{y}" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="{fs}" '
                  f'fill="{col}" stroke="{OL}" stroke-width="18" paint-order="stroke" letter-spacing="2">{line}</text>')
     if badge:
-        g.append(f'<g transform="rotate(-8 860 820)"><rect x="700" y="770" width="330" height="100" rx="20" fill="#e5383b" stroke="{OL}" stroke-width="8"/>'
-                 f'<text x="865" y="842" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="58" fill="#fff">{badge}</text></g>')
+        bw = max(330, int(len(badge) * 36 + 70)); bx = 1040 - bw  # badge longo ("QUAL É O ANIME?") cresce para a esquerda
+        g.append(f'<g transform="rotate(-8 860 820)"><rect x="{bx}" y="770" width="{bw}" height="100" rx="20" fill="#e5383b" stroke="{OL}" stroke-width="8"/>'
+                 f'<text x="{bx + bw / 2:.0f}" y="842" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="58" fill="#fff">{badge}</text></g>')
     g.append("</svg>")
     return "".join(g)
 

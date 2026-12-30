@@ -1,0 +1,78 @@
+{
+ "canal": "filmes",
+ "data": "2026-12-30",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00",
+ "formato": "descubra",
+ "obra": "007 - Sem Tempo para Morrer (No Time to Die, 2021, Cary Joji Fukunaga, Daniel Craig)",
+ "tema": "007 - Sem Tempo para Morrer (No Time to Die, 2021) — formato 'descubra qual é o filme': Bond aposentado em Matera com Madeleine, túmulo de Vesper explode, acha que foi traído e a põe num trem; 5 anos depois roubam a arma Heracles (nanorrobôs ligados ao DNA) de um laboratório; o número 007 foi dado à nova agente Nomi; reencontra Madeleine e a filha Mathilde de olhos azuis ('não é sua'); ilha-fábrica de veneno do vilão Safin; manda mãe e filha embora num barco; é infectado com nanorrobôs programados com o DNA delas; abre os portões dos silos e espera os mísseis; pelo rádio diz que ela tem todo o tempo do mundo",
+ "origem_tema": "tendência: '007 - Sem Tempo para Morrer' entre os artigos mais lidos da Wikipédia PT em 29/12 (tendencias.py); filme popular e reconhecível para o formato 'descubra qual é' (novo, pedido do Bruno em 30/12)",
+ "titulo": "Ele não pode tocar na filha #filmes",
+ "descricao": "Nessa ilha, o espião não pode mais tocar na própria filha: se encostar nela, ela morre. Uma história de amor, traição e robôs minúsculos, numa versão animada do Filme em Minutos. Descobriu qual é o filme? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#filmes #espiao #filmesdeacao #acao #resumodefilme",
+ "descricao_tiktok": "Nessa ilha, o espião não pode mais tocar na própria filha: se encostar nela, ela morre. Uma história de amor, traição e robôs minúsculos, numa versão animada do Filme em Minutos. Descobriu qual é o filme? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#filmes #foryou #espiao #filmesdeacao #resumodefilme",
+ "hashtags": {
+  "youtube_instagram": [
+   "#filmes",
+   "#espiao",
+   "#filmesdeacao",
+   "#acao",
+   "#resumodefilme"
+  ],
+  "tiktok": [
+   "#filmes",
+   "#foryou",
+   "#espiao",
+   "#filmesdeacao",
+   "#resumodefilme"
+  ]
+ },
+ "protagonista": "espiao_c",
+ "elenco": [
+  "espiao_c",
+  "mae_espia_c",
+  "filha_azul_c",
+  "espia_nova_c",
+  "vilao_ilha_c",
+  "cientista"
+ ],
+ "estrutura": "'descubra qual é o filme' — abertura pelo lugar ('Nessa ilha...'), narrativa linear com pistas do vago ao claro, re-gancho 'Mas o pior ainda vem', final 'E aí, descobriu qual é o filme?'; cartões timeline, contador x4, antes/depois, versus x2",
+ "look": "quente",
+ "musicas": [
+  "02_misterio_pizzicato",
+  "01_suspense_pulsante",
+  "10_triste"
+ ],
+ "marcas": {
+  "espiao_c": "gravata vermelha",
+  "mae_espia_c": "brincos dourados",
+  "vilao_ilha_c": "meia-máscara verde",
+  "filha_azul_c": "maria-chiquinha + olhos azuis (cartão)"
+ },
+ "cenarios_novos": [
+  "bg42.cidade_pedra",
+  "bg42.cemiterio_morro",
+  "bg42.ilha_fabrica",
+  "bg42.sala_portoes",
+  "bg42.mar_barco",
+  "bg42.ceu_misseis"
+ ],
+ "objetos_novos": [
+  "bg42.tumulo",
+  "bg42.nanorobos",
+  "bg42.olhos_azuis",
+  "bg42.radio",
+  "bg42.missil",
+  "bg42.barco"
+ ],
+ "fontes": [
+  "https://pt.wikipedia.org/wiki/007_-_Sem_Tempo_para_Morrer",
+  "https://www.adorocinema.com/noticias/filmes/noticia-163362/"
+ ],
+ "buffer": {
+  "asset": "6b349dd687c7f094fe87b38f",
+  "youtube": "6b349e0783506ddadd1c95c6",
+  "instagram": "6b349e0aee76f8b08e5371ea",
+  "tiktok": "6b349e0bea7c68aecbf96174"
+ },
+ "duracao_s": 63.8
+}

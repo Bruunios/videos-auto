@@ -1,0 +1,82 @@
+{
+ "canal": "anime",
+ "data": "2026-12-30",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00",
+ "formato": "descubra",
+ "obra": "A Viagem de Chihiro (Sen to Chihiro no Kamikakushi, 2001, Studio Ghibli, Hayao Miyazaki)",
+ "tema": "A Viagem de Chihiro (2001) — formato 'descubra qual é o anime': Chihiro, 10 anos, de mudança; o pai pega um atalho, túnel, cidade vazia com comida, os pais comem e viram porcos; Haku ajuda; trabalho na casa de banho da bruxa Yubaba, que rouba o nome dela (vira Sen); quem esquece o nome não volta; Sem-Rosto oferece ouro e engole funcionários; Haku ferido como dragão branco; ela dá o bolinho-remédio, vai de trem pelo mar; na volta, nas costas do dragão, lembra que ele era o rio Kohaku onde ela caiu pequena; ele recupera o nome; no teste final ela diz que nenhum porco é o pai dela",
+ "origem_tema": "clássico muito querido e popular que ainda não saiu no canal, fácil de reconhecer para o formato 'descubra qual é' (novo, pedido do Bruno em 30/12)",
+ "titulo": "Os pais dela viraram porcos #anime",
+ "descricao": "Nesse mundo dos espíritos, os pais dela viraram porcos, e ela pode ser a próxima. Uma casa de banho, uma bruxa que rouba nomes e um dragão branco, numa versão animada do Studio Anime Flash. Descobriu qual é o anime? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#anime #otaku #animebrasil #animes #fantasia",
+ "descricao_tiktok": "Nesse mundo dos espíritos, os pais dela viraram porcos, e ela pode ser a próxima. Uma casa de banho, uma bruxa que rouba nomes e um dragão branco, numa versão animada do Studio Anime Flash. Descobriu qual é o anime? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#anime #foryou #otaku #animebrasil #fantasia",
+ "hashtags": {
+  "youtube_instagram": [
+   "#anime",
+   "#otaku",
+   "#animebrasil",
+   "#animes",
+   "#fantasia"
+  ],
+  "tiktok": [
+   "#anime",
+   "#foryou",
+   "#otaku",
+   "#animebrasil",
+   "#fantasia"
+  ]
+ },
+ "protagonista": "menina_tunel_c",
+ "elenco": [
+  "menina_tunel_c",
+  "pai_tunel_c",
+  "mae_tunel_c",
+  "garoto_rio_c",
+  "bruxa_banho_c",
+  "espirito (bg42)",
+  "dragao_branco (bg42)",
+  "seu_tonho",
+  "gui"
+ ],
+ "estrutura": "'descubra qual é o anime' — abertura pelo lugar ('Nesse mundo dos espíritos...'), quadro 0 com os porcos (o mais estranho), pistas do vago (mudança, túnel) ao claro (casa de banho, dragão, teste dos porcos), re-gancho 'Mas o pior ainda vem', final 'E aí, descobriu qual é o anime?'; cartões contador, lista, antes/depois",
+ "look": "vivo",
+ "musicas": [
+  "05_cotidiano_flauta",
+  "04_misterio_taiko",
+  "07_emocional"
+ ],
+ "marcas": {
+  "menina_tunel_c": "faixa verde na cabeça",
+  "garoto_rio_c": "lenço azul-água",
+  "bruxa_banho_c": "coque vermelho e brincos dourados",
+  "espirito": "máscara dourada redonda com traço vermelho"
+ },
+ "cenarios_novos": [
+  "bg42.tunel_vermelho",
+  "bg42.rua_espiritos",
+  "bg42.casa_banho",
+  "bg42.salao_banho",
+  "bg42.trem_mar",
+  "bg42.ceu_voo"
+ ],
+ "objetos_novos": [
+  "bg42.porco",
+  "bg42.dragao_branco",
+  "bg42.espirito_mascarado",
+  "bg42.bolinho",
+  "bg42.moedas_ouro",
+  "bg42.contrato",
+  "bg42.sapatinho",
+  "bg42.gota_rio"
+ ],
+ "fontes": [
+  "https://pt.wikipedia.org/wiki/A_Viagem_de_Chihiro"
+ ],
+ "buffer": {
+  "asset": "6b349ddc18d990040cb3600c",
+  "youtube": "6b349e1683506ddadd1ca6f3",
+  "instagram": "6b349e1757756705bf9e6d67",
+  "tiktok": "6b349e17ee76f8b08e537ceb"
+ },
+ "duracao_s": 61.6
+}
