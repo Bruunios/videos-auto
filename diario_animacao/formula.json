@@ -1,25 +1,25 @@
 {
  "anime": {
   "padrao_mediana": {
-   "youtube": 1360,
+   "youtube": 1377.5,
    "instagram": 165,
-   "tiktok": 155.0
+   "tiktok": 156
   },
   "acertos": [
    {
     "data": "2026-12-19",
     "titulo": "Spy x Family: a família de mentira",
     "x": {
-     "youtube": 1.44,
+     "youtube": 1.43,
      "instagram": 8.18,
-     "tiktok": 2.9
+     "tiktok": 2.92
     }
    },
    {
     "data": "2026-12-21",
     "titulo": "One Punch Man resumido",
     "x": {
-     "youtube": 1.64,
+     "youtube": 1.62,
      "instagram": 8.62,
      "tiktok": 1.0
     }
@@ -28,7 +28,7 @@
     "data": "2026-12-21",
     "titulo": "Frieren resumido com spoiler",
     "x": {
-     "youtube": 1.02,
+     "youtube": 1.0,
      "instagram": 8.41,
      "tiktok": 2.15
     }
@@ -37,45 +37,45 @@
     "data": "2026-12-22",
     "titulo": "Code Geass: o final resumido",
     "x": {
-     "youtube": 0.99,
+     "youtube": 0.98,
      "instagram": 0.85,
-     "tiktok": 4.54
+     "tiktok": 4.57
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "Sakamoto Days: o assassino virou caixa #anime",
     "x": {
-     "youtube": 0.95,
+     "youtube": 0.94,
      "instagram": 8.69,
-     "tiktok": 0.79
+     "tiktok": 0.8
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "Mob Psycho 100: o mestre falso #anime",
     "x": {
-     "youtube": 0.74,
+     "youtube": 0.73,
      "instagram": 8.18,
-     "tiktok": 2.13
+     "tiktok": 2.31
     }
    },
    {
     "data": "2026-12-27",
     "titulo": "Diários de uma Apotecária: o segredo #anime",
     "x": {
-     "youtube": 0.93,
+     "youtube": 1.06,
      "instagram": 7.9,
-     "tiktok": 0.59
+     "tiktok": 0.62
     }
    },
    {
     "data": "2026-12-27",
     "titulo": "Dandadan: a vovó virou gato #anime",
     "x": {
-     "youtube": 0.75,
-     "instagram": 8.61,
-     "tiktok": 0.52
+     "youtube": 0.76,
+     "instagram": 8.63,
+     "tiktok": 0.54
     }
    }
   ],
@@ -84,9 +84,9 @@
    "titulo": "Dandadan: a vovó virou gato #anime",
    "tema": "Dandadan — a reviravolta: a Vovó Turbo, o fantasma mais rápido do Japão, acaba presa num boneco de gato da sorte; aposta Momo (fantasma) x Okarun (alienígena), os dois estavam certos, maldição, poder espiritual da Momo herdado da avó, Okarun possuído e com o poder turbo, plano do talismã",
    "x": {
-    "youtube": 0.75,
-    "instagram": 8.61,
-    "tiktok": 0.52
+    "youtube": 0.76,
+    "instagram": 8.63,
+    "tiktok": 0.54
    }
   },
   "videos_depois_do_acerto": 3,
@@ -95,9 +95,9 @@
  },
  "curiosidades": {
   "padrao_mediana": {
-   "youtube": 1281,
-   "instagram": 192,
-   "tiktok": 382.5
+   "youtube": 1279.5,
+   "instagram": 221,
+   "tiktok": 381
   },
   "acertos": [
    {
@@ -105,8 +105,8 @@
     "titulo": "E se o Papai Noel existisse de verdade?",
     "x": {
      "youtube": 1.04,
-     "instagram": 8.59,
-     "tiktok": 1.03
+     "instagram": 7.47,
+     "tiktok": 1.04
     }
    },
    {
@@ -114,8 +114,8 @@
     "titulo": "E se a Terra não fosse inclinada?",
     "x": {
      "youtube": 1.01,
-     "instagram": 13.92,
-     "tiktok": 8.6
+     "instagram": 12.09,
+     "tiktok": 8.64
     }
    },
    {
@@ -123,7 +123,7 @@
     "titulo": "E se as baleias sumissem?",
     "x": {
      "youtube": 1.0,
-     "instagram": 7.08,
+     "instagram": 6.15,
      "tiktok": 1.0
     }
    },
@@ -132,8 +132,8 @@
     "titulo": "E se os dinossauros não sumissem?",
     "x": {
      "youtube": 1.88,
-     "instagram": 3.6,
-     "tiktok": 1.1
+     "instagram": 3.13,
+     "tiktok": 1.11
     }
    },
    {
@@ -141,7 +141,7 @@
     "titulo": "E se fizesse 50 graus aqui?",
     "x": {
      "youtube": 1.0,
-     "instagram": 6.76,
+     "instagram": 5.87,
      "tiktok": 1.2
     }
    },
@@ -150,7 +150,7 @@
     "titulo": "E se nevasse no Brasil? #neve",
     "x": {
      "youtube": 0.94,
-     "instagram": 6.78,
+     "instagram": 5.89,
      "tiktok": 1.03
     }
    },
@@ -158,8 +158,8 @@
     "data": "2026-12-26",
     "titulo": "E se a Amazônia secasse? #amazonia",
     "x": {
-     "youtube": 0.86,
-     "instagram": 7.31,
+     "youtube": 0.87,
+     "instagram": 6.35,
      "tiktok": 0.89
     }
    },
@@ -167,38 +167,29 @@
     "data": "2026-12-27",
     "titulo": "E se o Brasil tivesse um vulcão? #vulcao",
     "x": {
-     "youtube": 0.86,
-     "instagram": 7.53,
+     "youtube": 0.87,
+     "instagram": 6.54,
      "tiktok": 0.97
-    }
-   },
-   {
-    "data": "2026-12-27",
-    "titulo": "E se um furacão chegasse ao Rio? #furacao",
-    "x": {
-     "youtube": 0.96,
-     "instagram": 3.39,
-     "tiktok": 0.59
     }
    }
   ],
   "ultimo_acerto": {
    "data": "2026-12-27",
-   "titulo": "E se um furacão chegasse ao Rio? #furacao",
-   "tema": "E se um furacão atingisse Copacabana? (hipótese) — o Catarina (março de 2004), primeiro furacão registrado no Atlântico Sul, chegou ao litoral de SC e RS com ventos de até ~160 km/h e danificou dezenas de milhares de casas; furacão precisa de mar ~26 °C e pouco cisalhamento do vento no alto; mar esquentando, cientistas ainda discutem se ficará mais comum",
+   "titulo": "E se o Brasil tivesse um vulcão? #vulcao",
+   "tema": "E se o Brasil tivesse um vulcão ativo? (hipótese em Poços de Caldas, cidade construída na cratera de um vulcão extinto com dezenas de km; Brasil no meio da placa Sul-Americana, sem vulcão ativo; cinza = pó de pedra e vidro; Eyjafjallajökull 2010 fechou o céu da Europa; Pinatubo 1991 esfriou a Terra ~0,5 °C; vulcão mais antigo já achado, 1,89 bilhão de anos, na Amazônia) (rodada da tarde)",
    "x": {
-    "youtube": 0.96,
-    "instagram": 3.39,
-    "tiktok": 0.59
+    "youtube": 0.87,
+    "instagram": 6.54,
+    "tiktok": 0.97
    }
   },
-  "videos_depois_do_acerto": 3,
+  "videos_depois_do_acerto": 2,
   "fracassos_seguidos": 0,
-  "acao": "REPETIR A FÓRMULA de \"E se um furacão chegasse ao Rio? #furacao\" (2026-12-27) — faltam 2 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
+  "acao": "REPETIR A FÓRMULA de \"E se o Brasil tivesse um vulcão? #vulcao\" (2026-12-27) — faltam 3 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  },
  "filmes": {
   "padrao_mediana": {
-   "youtube": 1534,
+   "youtube": 1500.5,
    "instagram": 466,
    "tiktok": 0
   },
@@ -207,7 +198,7 @@
     "data": "2026-12-19",
     "titulo": "Duna 2 resumido antes de Duna 3",
     "x": {
-     "youtube": 1.04,
+     "youtube": 1.08,
      "instagram": 3.36
     }
    },
@@ -223,7 +214,7 @@
     "data": "2026-12-21",
     "titulo": "Duna: Parte Três resumido",
     "x": {
-     "youtube": 1.19,
+     "youtube": 1.29,
      "instagram": 3.21
     }
    },
@@ -231,7 +222,7 @@
     "data": "2026-12-26",
     "titulo": "Pecadores: o irmão vampiro #pecadores",
     "x": {
-     "youtube": 1.0,
+     "youtube": 1.03,
      "instagram": 3.08
     }
    },
@@ -239,8 +230,8 @@
     "data": "2026-12-27",
     "titulo": "Cliff Booth: o final explicado #bradpitt",
     "x": {
-     "youtube": 0.73,
-     "instagram": 3.22
+     "youtube": 0.84,
+     "instagram": 3.23
     }
    }
   ],
@@ -249,8 +240,8 @@
    "titulo": "Cliff Booth: o final explicado #bradpitt",
    "tema": "As Novas Desventuras de Cliff Booth (Netflix, 23/12/2026; David Fincher, roteiro de Tarantino, Brad Pitt) — resumo com spoiler: Charlie (astro de TV) bêbado nas Filipinas encomenda a morte da esposa Toni a dois irmãos por US$ 200 mil, tenta cancelar, irmãos quebram os ossos de Hot Rod, Cliff esconde o dinheiro com bilhete pro pai, encontro no bar com margarita de banana, briga com incêndio e aquário, imagem congela, Cliff vivo nos créditos",
    "x": {
-    "youtube": 0.73,
-    "instagram": 3.22
+    "youtube": 0.84,
+    "instagram": 3.23
    }
   },
   "videos_depois_do_acerto": 3,
