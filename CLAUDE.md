@@ -25,19 +25,43 @@ Harrison tratada, trilha original, Regra de dinâmica — exatamente como o víd
 Titan, E se a Lua sumisse) foram muito bem — todos acima de 1,5 mil views e 50+ curtidas em cada plataforma. Use-os
 como referência principal (além do exemplo v2): tema puxado de algo em alta no dia (estreia/notícia/tendência do
 Google), gancho com frase grande no quadro 0, ~40–47 cenas curtas, close alternando com plano aberto, carimbos e
-labels em toda cena, personagens originais, 62–71 s, título curto com o nome do filme/anime ou "E se...", capa com
+labels em toda cena, personagens originais, 62–71 s, título curto (filme/anime: SEM o nome, ver DESCUBRA QUAL É; ImaginaSó: "E se..."), capa com
 3 linhas + badge (SPOILER / E SE?), post às 09:00 nas 3 plataformas. Não mude o formato sem o Bruno pedir.
+
+**DESCUBRA QUAL É (pedido do Bruno em 30/12) — OBRIGATÓRIO em todo vídeo do Filme em Minutos e do Studio Anime Flash (não vale
+para o ImaginaSó). Vale ACIMA de qualquer regra deste arquivo que mande falar, escrever ou pesquisar pelo nome da obra, inclusive
+do formato antigo da seção VIRALIZAR e da "sequência de acerto".** O vídeo conta a história sem dizer de qual filme/anime é, e o
+público tenta descobrir:
+- **Abertura pelo lugar**, como se fosse uma história real: "Nessa cidade, ninguém pode sair depois que escurece." Troque o lugar
+  conforme a obra (nessa ilha, nessa escola, nesse planeta, nessa família...) e não repita a abertura dos últimos 7 dias do canal.
+  A frase 1 já traz o fato mais estranho da história, com no máx. ~10 palavras.
+- **Pistas do vago para o claro**: começo com pistas gerais, meio com fatos mais marcantes, e a cena mais reconhecível perto do
+  fim. Conte a história de verdade, com fatos conferidos; pista falsa não vale.
+- **Final**: a ÚLTIMA fala é a pergunta "E aí, descobriu qual é o anime?" / "...qual é o filme?" (varie um pouco as palavras). Ela
+  substitui a pergunta de 2 opções e a frase de loop. Na tela: "QUAL É O ANIME?" / "QUAL É O FILME?". Não revele a resposta.
+- **O nome da obra NÃO aparece em lugar nenhum que o público veja**: fala, textos na tela, capa, título, descrição, hashtags (nem a
+  da obra, nem a de personagem, estúdio, ator ou franquia). Hashtags do tema: use gênero e nicho.
+- **Personagens sem nome** na fala e na tela: chame pelo papel ("o caçador", "a médica", "o irmão mais novo"), e o `label` da regra QUEM
+  É QUEM mostra esse papel. Também não cite nomes próprios que entregam (cidade, poder, objeto famoso).
+- **Título**: curto, com mistério + 1 hashtag do nicho. Ex.: "Nessa cidade ninguém pode sair à noite #anime". **Capa**: frase de
+  mistério, badge "QUAL É O ANIME?" / "QUAL É O FILME?" (no lugar de SPOILER).
+- **Descrição**: gancho sem o nome + "Descobriu qual é? Comenta seu palpite" + o AVISO das cores + hashtags. Tema vindo de sugestão: agradeça
+  ao @ sem dizer a obra.
+- **Por dentro nada muda**: o nome verdadeiro vai em `video.json` (`tema`, `obra`, `formato: "descubra"`), no `historico_animacao.json` e no aviso ao
+  Bruno. A escolha do tema segue igual (obra popular, que muita gente consiga reconhecer).
+- **Antes de agendar**: procure o nome da obra e dos personagens no roteiro, nos textos do scenes.py, na capa, no título e nas 3
+  descrições; se achar, corrija.
 
 **CRESCIMENTO — regras novas (Bruno pediu em 20/12, a partir do vídeo de 21/12; meta: monetizar).** Pesquisa de 20/12
 (YouTube oficial, vidIQ, AIR, skills do GitHub claude-youtube/youtube-skills): no Shorts o que mais pesa é quantos
 ASSISTEM em vez de arrastar (meta ≥ 70% "visualizado") e quanto do vídeo assistem (loop conta de novo). Nossos vídeos
 de 19/12 tiveram média de 11–33 s assistidos de ~65 s → o problema é retenção. Então, em TODO roteiro:
 - **Frase 1 = o momento mais chocante/a reviravolta**, sem apresentação ("Esse é X, o filme que..." está PROIBIDO; o nome
-  do filme/anime vai só ESCRITO na tela no quadro 0–2). Ex.: "No final, o herói vira o vilão." / "Ela é assassina, e o
+  do filme/anime NÃO aparece, ver DESCUBRA QUAL É). Ex.: "No final, o herói vira o vilão." / "Ela é assassina, e o
   marido é espião, e nenhum dos dois sabe." Segunda frase confirma o que está em jogo; não entregue a resposta cedo.
 - **Re-gancho no meio** (~30 s): uma frase tipo "mas o pior ainda vem" / "e aí tudo vira de cabeça pra baixo".
 - **Final em LOOP**: a última frase emenda na primeira (quem assiste começa de novo sem perceber). A pergunta ao público
-  vem ANTES da frase de loop e é de escolha entre 2 opções ("Paul ou Chani?"), nunca "comenta aí" genérico.
+  (filme/anime: a última fala é "descobriu qual é?", ver DESCUBRA QUAL É) vem ANTES da frase de loop e é de escolha entre 2 opções ("Paul ou Chani?"), nunca "comenta aí" genérico.
 - **Duração 61–65 s** (o TikTok só paga ≥ 60 s; mais curto = maior % assistido): roteiro de 178–188 palavras.
 - **Variar o formato** (política "conteúdo inautêntico" do YouTube desde jul/2025 e jul/2026: canais com vídeos
   template, repetitivos, só com diferenças superficiais perdem a monetização): cada vídeo com arco narrativo próprio,
@@ -45,7 +69,7 @@ de 19/12 tiveram média de 11–33 s assistidos de ~65 s → o problema é reten
 - **Títulos** 20–40 caracteres, palavra buscada primeiro; **descrição**: 1ª frase (125 caracteres) = gancho; 3–5
   hashtags (manter as 5 do padrão). YouTube: `notifySubscribers: true`.
 - **Anime**: personagens SEMPRE com visual e cores originais nossos (nunca a paleta oficial); apresente cada um com o
-  nome grande na 1ª aparição; pôr no vídeo/descrição "versão animada do Studio Anime Flash".
+  PAPEL dele grande na 1ª aparição (nunca o nome); pôr no vídeo/descrição "versão animada do Studio Anime Flash".
 - **Medir**: no começo da rotina, leia no Buffer (`get_post` com `includeMetrics: true`, ids no video.json de ontem) os
   números dos posts do dia anterior e grave em `diario_animacao/<ontem>/<canal>/metricas.json` (views, curtidas,
   comentários, tempo médio assistido por plataforma). Use isso para escolher o tema (o que rendeu mais) e cite no aviso.
@@ -144,7 +168,7 @@ Semana: ~72 mil views em 27 vídeos (YouTube ~55%). Retenção média 12–23 s 
   "sem violação de direitos", "uso justo" nem nada que prometa proteção legal. Confira a linha nas 3 descrições antes de agendar
   no Buffer. Comentário reclamando das cores: responda com a mesma explicação, com educação.
 - **QUEM É QUEM (Bruno, 25/12: gostou da máscara rachada no vídeo do Naruto; quer entender na hora qual personagem é)**:
-  - **nome na tela** na 1ª vez que cada personagem aparece (`label`, 1–1,5 s) e de novo quando ele volta depois de várias cenas;
+  - **papel na tela** (filme/anime: nunca o nome, ver DESCUBRA QUAL É) na 1ª vez que cada personagem aparece (`label`, 1–1,5 s) e de novo quando ele volta depois de várias cenas;
   - **1 marca própria por personagem, criada por nós** a partir do PAPEL dele na história (capitão, médica, caçador, traidor...) ou de um
     objeto que a narração cita (uma máscara, uma carta, um caderno), sempre com desenho, forma e cor nossos. A marca fica com
     ele o vídeo inteiro e nos próximos da mesma obra. Não reproduzir símbolo, roupa, penteado, arma ou acessório oficial;
@@ -166,11 +190,12 @@ dia, frequência e duração mexem só poucos %. 9,3% dos Shorts morrem entre 1.
 teste arrasta no 1º segundo (nossos Reels de ~130–160 views são isso).
 - **Formato fixo por canal, entendido em 1 segundo, repetido com ideia nova toda vez** (nada de "um estilo novo toda
   semana", tema aleatório ou história que todo mundo já ouviu 100 vezes sem um ângulo novo):
-  - *Filme em Minutos*: "o FINAL/a reviravolta de <filme> em 1 minuto" — quadro 0 = o momento mais chocante do
-    final, nome do filme escrito e selo SPOILER.
+  - *Filme em Minutos*: "descubra qual é o filme" (ver DESCUBRA QUAL É) — quadro 0 = o momento mais estranho da
+    história, SEM o nome do filme, com o selo "QUAL É O FILME?".
   - *ImaginaSó*: "E SE <algo do planeta, do corpo ou do dia a dia> mudasse?" — quadro 0 = a consequência mais absurda
     já acontecendo na tela + "E SE...?".
-  - *Studio Anime Flash*: "<anime>: a reviravolta" — quadro 0 = o personagem no momento da virada, com o nome do anime.
+  - *Studio Anime Flash*: "descubra qual é o anime" (ver DESCUBRA QUAL É) — quadro 0 = o momento mais estranho da história, SEM o
+    nome do anime, com o selo "QUAL É O ANIME?".
   A variedade (cenários, personagens, câmera, look, cartões) fica DENTRO desse formato.
 - **Teste do 1º quadro SEM SOM (obrigatório, passo 7):** extraia o quadro de 0,4 s (`ffmpeg -ss 0.4 -i out/render.mp4
   -frames:v 1 /tmp/q0.jpg`) e olhe: dá para entender o que está acontecendo e por que é estranho/interessante sem
@@ -183,13 +208,13 @@ teste arrasta no 1º segundo (nossos Reels de ~130–160 views são isso).
   → `diario_animacao/formula.json` (a rodada da tarde só lê). Siga a `acao` de cada canal e cite no aviso.
 - **Não julgue uma ideia antes de 10 vídeos**; 20–30 vídeos sem acerto → troque a ideia, postar mais não resolve.
 - **Hashtag no título** (+~5% no vídeo): termine o título do YouTube e do TikTok com 1 hashtag do tema
-  (ex.: "Solo Leveling: do pior ao mais forte #anime"), mantendo título curto.
+  (ex.: "Nessa cidade ninguém pode sair à noite #anime"), mantendo título curto.
 - **Duração**: "o tamanho que a história pede e nenhum segundo a mais" — nada de enchimento; seguimos 61–65 s só por
   causa do pagamento do TikTok (≥ 60 s). Horário, dia e 2 posts/dia não precisam mudar (efeito de poucos %).
 - **Originalidade = monetização**: "o YouTube não paga por conteúdo que parece produzido em massa num template" —
   personagens, cenários e roteiro nossos, voz própria; formato é receita, não cópia.
-- **Comentários**: na descrição, depois da pergunta de 2 opções, convide "comenta qual <filme/anime/E se> você quer no
-  próximo" (gera ideia e engajamento); avise o Bruno no resumo se algum comentário pedir tema.
+- **Comentários**: na descrição, depois da pergunta de 2 opções, convide "comenta qual E se você quer no
+  próximo" (filme/anime: "comenta seu palpite") (gera ideia e engajamento); avise o Bruno no resumo se algum comentário pedir tema.
 - **Monetização (conferido no blog oficial do YouTube, 10/08/2026)**: a partir de 1º/02/2027, canal novo entra no YPP
   com 8.000 horas em 365 dias OU 20 milhões de views de Shorts em 90 dias; canal já monetizado precisa de 10 milhões de
   views de Shorts em 90 dias para receber a parte de anúncios dos Shorts; aceitar os termos novos no YouTube Studio até
@@ -211,8 +236,8 @@ Para CADA canal:
      Fullmetal Alchemist, Demon Slayer, Jujutsu Kaisen, Chainsaw Man, Spy x Family, A Voz do Silêncio).
    - **curiosidades (ImaginaSó)**: um "E se...?" ou curiosidade que prende até o fim, puxado do assunto do momento
      (notícia, tendência, ciência, dia a dia) — fatos conferidos em 2+ fontes, hipótese marcada como hipótese.
-   **SUGESTÕES DO PÚBLICO (pedido do Bruno em 25/12) — olhe ANTES de pesquisar:** `diario_animacao/sugestoes.json`, preenchido pela tarefa
-   diária de comentários. Se houver em `temas` um item `novo` do canal que não repita o histórico e passe nas regras de conteúdo, ele
+   **SUGESTÕES DO PÚBLICO (pedido do Bruno em 25/12) — olhe ANTES de pesquisar:** `diario_animacao/sugestoes.json` (a leitura diária de
+   comentários foi encerrada pelo Bruno em 30/12: não leia nem responda comentários; use só o que já estiver na fila). Se houver em `temas` um item `novo` do canal que não repita o histórico e passe nas regras de conteúdo, ele
    tem prioridade (o mais pedido, depois o mais antigo): marque `usado` com a data, anote `origem_tema: "sugestão de @fulano"` e
    agradeça na descrição ("sugestão de @fulano"). Se não servir, marque `descartado` com o motivo. No máximo 1 por canal por
    rodada. `criticas` (edição, visual, cores, som): a tarefa de
@@ -227,7 +252,8 @@ Para CADA canal:
    Fallback se a pesquisa falhar: os roteiros prontos em `canais/<canal>/roteiros/` (encurte para 185–200 palavras).
 2. **Roteiro** (`roteiro.txt`): 178–188 palavras (voz final 61–65 s; siga as regras de CRESCIMENTO acima), português falado do Brasil. 1ª frase = gancho de
    no máx. 12 palavras (pergunta ou fato chocante, sem "hoje vamos falar"); virada a cada 2–3 frases; frases curtas;
-   história em ordem; fecha com pergunta ao público. Filmes/anime: conte o essencial até o final/reviravolta.
+   história em ordem; fecha com pergunta ao público. Filmes/anime: siga DESCUBRA QUAL É (sem nome da obra nem dos personagens; última
+   fala = "descobriu qual é?").
 3. **Voz**: Higgsfield `generate_audio` com `config.json → voz_animacao` (Harrison, ElevenLabs) e o roteiro INTEIRO,
    `use_unlim: false`; `jobs_wait`; baixe o MP3 (curl). Confira: `python3 $E/voz_partes.py checa voz.mp3 "$(cat
    roteiro.txt)"` — DEFEITO → gere de novo (máx. 2x; depois pule o canal e avise).
@@ -264,8 +290,7 @@ Para CADA canal:
    (curl -I = 200).
 9. **Buffer** (org 6b1755cd729451c1a87c434a): `upload_asset` (URL) → "ready". 3 posts `customScheduled`,
    `schedulingType: automatic`, **`dueAt` = HOJE 09:00 -03:00 (rodada da manhã) ou 18:00 -03:00 (rodada da tarde) nas 3 plataformas** (se já passou: agora + 15 min),
-   asset `{video: {id, metadata: {thumbnailOffset: 0}}}`. Título CURTO (≤ ~50 caracteres, palavra buscada no começo:
-   nome do filme/anime, "E se...") + 1 hashtag do tema no fim (YouTube e TikTok). YouTube `{type: "short", title, categoryId, privacy: "public", madeForKids: false}`;
+   asset `{video: {id, metadata: {thumbnailOffset: 0}}}`. Título CURTO (≤ ~50 caracteres, ImaginaSó começa com "E se..."; filme/anime SEM o nome da obra) + 1 hashtag do tema no fim (YouTube e TikTok). YouTube `{type: "short", title, categoryId, privacy: "public", madeForKids: false}`;
    Instagram `{type: "reel", shouldShareToFeed: true}`; TikTok `{title}`. Descrição: 2–3 frases que reforçam o gancho
    + pergunta para comentar + 5 hashtags de alcance em português (TikTok: base + #foryou + 3 do tema; YouTube/Instagram:
    base + 4 do tema), nunca o nome do canal.
