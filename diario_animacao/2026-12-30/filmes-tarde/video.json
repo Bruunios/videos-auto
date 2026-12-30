@@ -1,0 +1,76 @@
+{
+ "canal": "filmes",
+ "data": "2026-12-30",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00",
+ "formato": "descubra",
+ "obra": "Divertida Mente 2 (Inside Out 2, 2024, Pixar, Kelsey Mann)",
+ "tema": "Divertida Mente 2 (2024) — formato 'descubra qual é o filme': menina vira adolescente, chegam 4 emoções novas (vergonha, inveja, tédio e a ansiedade laranja), a ansiedade toma o painel e manda as antigas pro fundo da mente; acampamento de hóquei, as melhores amigas vão para outra escola (choro escondido), finge gostos pra agradar a jogadora mais velha; noite sem dormir com desastres na tela; no jogo final ignora as amigas, joga com raiva, fica 2 minutos fora e tem crise (falta de ar, visão embaçada); ansiedade gira num furacão; a alegria volta ao painel, acalma a ansiedade e ela volta a respirar (rodada da tarde)",
+ "origem_tema": "sucesso recente: maior bilheteria de 2024 (TecMundo/Canaltech), filme muito reconhecível para o formato 'descubra qual é'; tema leve depois do filme de espião da manhã",
+ "titulo": "A alegria foi expulsa da cabeça #filmes",
+ "descricao": "Nessa cabeça, quatro emoções novas chegaram de mudança, e uma delas expulsou a alegria. Uma menina, um acampamento de hóquei e um furacão laranja, numa versão animada do Filme em Minutos. Descobriu qual é o filme? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#filmes #animacao #filmesanimados #emocoes #resumodefilme",
+ "hashtags": {
+  "youtube_instagram": [
+   "#filmes",
+   "#animacao",
+   "#filmesanimados",
+   "#emocoes",
+   "#resumodefilme"
+  ],
+  "tiktok": [
+   "#filmes",
+   "#foryou",
+   "#animacao",
+   "#emocoes",
+   "#resumodefilme"
+  ]
+ },
+ "protagonista": "menina_hoquei_c",
+ "elenco": [
+  "menina_hoquei_c",
+  "amiga_trancas_c",
+  "amiga_cachos_c",
+  "jogadora_velha_c",
+  "emoções (bg43.emocao)"
+ ],
+ "estrutura": "'descubra qual é o filme' — abertura pelo lugar ('Nessa cabeça...'), narrativa linear, re-gancho 'Mas o pior ainda vem', final 'E aí, descobriu qual é o filme?'; cartões antes/depois, lista 'E se...', versus, contador x2",
+ "look": "pastel",
+ "musicas": [
+  "09_comedia",
+  "07_investigacao",
+  "06_tensao",
+  "05_drama_piano",
+  "08_heroico"
+ ],
+ "marcas": {
+  "menina_hoquei_c": "faixa amarela",
+  "jogadora_velha_c": "boné vermelho",
+  "emoções": "forma + cor próprias (estrela amarela, gota azul, quadrado vermelho, espetada laranja...)"
+ },
+ "cenarios_novos": [
+  "bg43.sala_controle",
+  "bg43.fundo_mente",
+  "bg43.rinque"
+ ],
+ "objetos_novos": [
+  "bg43.emocao",
+  "bg43.tela_desastres",
+  "bg43.turbilhao",
+  "bg43.lembranca",
+  "bg43.taco",
+  "bg43.disco"
+ ],
+ "fontes": [
+  "https://www.tecmundo.com.br/minha-serie/286324-acontece-final-divertida-mente-2-entenda-o-destino-riley.htm",
+  "https://www.adorocinema.com/noticias/filmes/noticia-1000090057/",
+  "https://canaltech.com.br/entretenimento/divertida-mente-2-5-momentos-em-que-a-ansiedade-perturbou-a-mente-de-riley/"
+ ],
+ "buffer": {
+  "asset": "6b354acde91b07b2f630060e",
+  "youtube": "6b354add6fcef7f14c1b24ed",
+  "instagram": "6b354ade0ddb17bb3e00dd65",
+  "tiktok": "6b354adf0ddb17bb3e00dd74"
+ },
+ "duracao_s": 65.1,
+ "obs": "trava acusou 1,8 s parado em 50,4 s; cena dividida e trecho 49,9–52,6 s renderizado de novo (passou)"
+}

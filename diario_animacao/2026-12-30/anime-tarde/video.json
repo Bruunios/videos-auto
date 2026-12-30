@@ -1,0 +1,81 @@
+{
+ "canal": "anime",
+ "data": "2026-12-30",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00",
+ "formato": "descubra",
+ "obra": "Blue Lock (Muneyuki Kaneshiro e Yusuke Nomura; anime 2022–2024, 8bit)",
+ "tema": "Blue Lock — formato 'descubra qual é o anime': depois da eliminação na Copa, a federação contrata um treinador de óculos que odeia jogo coletivo; 300 atacantes do ensino médio trancados num prédio pra criar o maior goleador egoísta; quem perde nunca mais joga pela seleção; garoto desconhecido que perdeu o campeonato da escola cai no time de pior ranking (Z); driblador com 'monstro na cabeça', velocista do joelho machucado; 1ª fase todos contra todos, só 2 por grupo; a arma dele é enxergar o campo inteiro; o nº 1 do prédio é irmão mais novo do maior prodígio do país; sobreviventes enfrentam a seleção sub-20 e ele faz o gol da vitória (rodada da tarde)",
+ "origem_tema": "anime de esporte muito popular (45+ milhões de cópias, temporada 2 em 2024) e ainda não feito no canal; futebol, tema leve e reconhecível no Brasil",
+ "titulo": "Nesse prédio, só 1 de 300 sobrevive #anime",
+ "descricao": "Nesse prédio, trezentos atacantes disputam uma vaga, e quem perde nunca mais joga pela seleção. Um garoto desconhecido, um driblador com um monstro na cabeça e um jogo contra a seleção sub-20, numa versão animada do Studio Anime Flash. Descobriu qual é o anime? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#anime #otaku #animebrasil #animedefutebol #futebol",
+ "hashtags": {
+  "youtube_instagram": [
+   "#anime",
+   "#otaku",
+   "#animebrasil",
+   "#animedefutebol",
+   "#futebol"
+  ],
+  "tiktok": [
+   "#anime",
+   "#foryou",
+   "#otaku",
+   "#animebrasil",
+   "#futebol"
+  ]
+ },
+ "protagonista": "atacante_c",
+ "elenco": [
+  "atacante_c",
+  "driblador_c",
+  "velocista_c",
+  "treinador_oculos_c",
+  "numero_um_c",
+  "rocky",
+  "jorge",
+  "rafa",
+  "kenji"
+ ],
+ "estrutura": "'descubra qual é o anime' — abertura pelo lugar ('Nesse prédio...'), narrativa linear com pistas do vago ao claro, re-gancho 'Mas o pior ainda vem', final 'E aí, descobriu qual é o anime?'; cartões contador x5, lista, versus x2, antes/depois, painel de ranking",
+ "look": "neon",
+ "musicas": [
+  "02_acao_rock",
+  "08_treino",
+  "10_sombrio",
+  "06_batalha",
+  "01_emocional_piano"
+ ],
+ "marcas": {
+  "atacante_c": "faixa branca na testa",
+  "velocista_c": "faixa vermelha",
+  "treinador_oculos_c": "óculos redondos + cachecol amarelo",
+  "numero_um_c": "brinco dourado",
+  "driblador_c": "cachos mostarda + sardas"
+ },
+ "cenarios_novos": [
+  "bg43.predio_isolado",
+  "bg43.corredor_numerado",
+  "bg43.campo_futebol",
+  "bg43.ranking_painel",
+  "bg43.vestiario"
+ ],
+ "objetos_novos": [
+  "bg43.bola",
+  "bg43.gol_rede",
+  "bg43.olho_campo"
+ ],
+ "fontes": [
+  "https://criticalhits.com.br/games/blue-lock-resumo-dos-arcos-do-anime/",
+  "https://wikiwand.com/en/articles/Blue_Lock",
+  "https://bluelock.fandom.com/wiki/Story_Arcs"
+ ],
+ "buffer": {
+  "asset": "6b355008c0386f9d132fc707",
+  "youtube": "6b35501aefeef029ca331b74",
+  "instagram": "6b35501aefeef029ca331b75",
+  "tiktok": "6b35501bbb0f54f22d72c6d4"
+ },
+ "duracao_s": 65.6,
+ "obs": "placar final não citado (fontes não confirmam o número); trava acusou 1,2 s em 26 s, cena dividida e trecho renderizado de novo"
+}

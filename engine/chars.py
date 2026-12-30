@@ -1856,3 +1856,42 @@ CHARS.update({
     "inventor_1902_c": dict(skin="#efcfb2", hair="#e8e4dc", hair_style="side", shirt="#6a4a32", shirt2="#5a3e2a", pants="#4a3626", shoes="#2a1e18",
                             armband=False, helmet=False, cap=None, age="old", mustache=True, beard_c="#e8e4dc", glasses=True, tie="#2a4a8a", label="o inventor de 1902 (nosso, bigode branco)"),
 })
+
+# 30/12 tarde — Filme em Minutos (filme das emoções, formato "descubra qual é"; versão NOSSA, sem copiar figurino):
+# a menina = rabo de cavalo castanho, camisa de hóquei AZUL-PETRÓLEO e FAIXA AMARELA na cabeça (marca); as amigas = uma de
+# tranças e camiseta verde-limão, outra de cabelo curto cacheado e camiseta lilás; a jogadora mais velha = cabelo preto
+# preso, camisa vermelha e boné vermelho (marca)
+CHARS.update({
+    "menina_hoquei_c": dict(skin="#f2d2b6", hair="#6a4026", hair_style="topknot", shirt="#1e7a8a", shirt2="#16606e", pants="#2a3a5a", shoes="#f8f4ec",
+                            armband=False, helmet=False, cap="headband", cap_c="#ffd23a", age="kid", label="a menina (nossa, camisa azul-petróleo, faixa amarela)"),
+    "amiga_trancas_c": dict(skin="#8a5a3a", hair="#1e1410", hair_style="braids", shirt="#9ad03a", shirt2="#7ab02a", pants="#3a4a8a", shoes="#f8f4ec",
+                            armband=False, helmet=False, cap=None, age="kid", label="a amiga 1 (nossa, tranças, verde-limão)"),
+    "amiga_cachos_c": dict(skin="#f0d0b0", hair="#c87a3a", hair_style="curly", shirt="#b07aff", shirt2="#9060e0", pants="#2a2a3a", shoes="#e5383b",
+                           armband=False, helmet=False, cap=None, age="kid", glasses=True, label="a amiga 2 (nossa, cachos ruivos, óculos, lilás)"),
+    "jogadora_velha_c": dict(skin="#d8a880", hair="#141418", hair_style="long", shirt="#d8323a", shirt2="#b82a30", pants="#1e1e24", shoes="#f8f4ec",
+                             armband=False, helmet=False, cap="bone", cap_c="#d8323a", age="adult", build="slim", label="a jogadora mais velha (nossa, boné vermelho)"),
+})
+
+# 30/12 tarde — Studio Anime Flash (prédio dos 300 atacantes; versão NOSSA, sem copiar penteado, uniforme nem paleta oficiais):
+# o garoto = cabelo castanho-escuro com franja, camisa VERDE-ESMERALDA nº e FAIXA BRANCA na testa (marca); o driblador = cachos
+# loiro-mostarda, sardas, camisa laranja; o velocista = coque castanho, camisa azul-celeste, faixa vermelha no braço (marca);
+# o treinador = cabelo grisalho, óculos redondos, casaco roxo e cachecol amarelo (marca); o número um = cabelo branco
+# undercut, camisa preta e brinco dourado (marca)
+CHARS.update({
+    "atacante_c": dict(skin="#f2d6bc", hair="#3a2618", hair_style="fringe", shirt="#1e9a6a", shirt2="#16805a", pants="#f8f4ec", shoes="#141418",
+                       armband=False, helmet=False, cap="headband", cap_c="#f8f4ec", age="adult", build="slim", label="o garoto (nosso, camisa verde, faixa branca)"),
+    "driblador_c": dict(skin="#f0d0b0", hair="#d8a83a", hair_style="curly", shirt="#f28a2a", shirt2="#d8721e", pants="#2a2a3a", shoes="#141418",
+                        armband=False, helmet=False, cap=None, age="adult", build="slim", freckles=True, label="o driblador (nosso, cachos mostarda, sardas)"),
+    "velocista_c": dict(skin="#e8c0a0", hair="#5a3a22", hair_style="topknot", shirt="#6ab8ff", shirt2="#4a9ae0", pants="#2a2a3a", shoes="#f8f4ec",
+                        armband=False, helmet=False, cap="headband", cap_c="#e5383b", age="adult", build="slim", label="o velocista (nosso, azul-celeste, faixa vermelha)"),
+    "treinador_oculos_c": dict(skin="#e8d4c4", hair="#a8a8b0", hair_style="side", shirt="#5a2a7a", shirt2="#481e64", pants="#2a2a3a", shoes="#141418",
+                               armband=False, helmet=False, cap=None, age="adult", build="slim", glasses=True, scarf="#ffd23a", label="o treinador (nosso, óculos, cachecol amarelo)"),
+    "numero_um_c": dict(skin="#f0dcc8", hair="#f4f4f8", hair_style="undercut", shirt="#1e1e24", shirt2="#141418", pants="#1e1e24", shoes="#f8f4ec",
+                        armband=False, helmet=False, cap=None, age="adult", earrings=True, acc="#f2c94c", label="o número um (nosso, cabelo branco, brinco dourado)"),
+})
+
+# 30/12 tarde — ImaginaSó (Mega da Virada): o apostador sonhador (black power, camisa amarela, boné verde)
+CHARS.update({
+    "apostador_c": dict(skin="#6a4228", hair="#141010", hair_style="afro", shirt="#f2c94c", shirt2="#d8ae34", pants="#3a5a8a", shoes="#f8f4ec",
+                        armband=False, helmet=False, cap="bone", cap_c="#2a9a5a", age="adult", beard=True, label="o apostador (nosso, camisa amarela, boné verde)"),
+})
