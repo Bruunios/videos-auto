@@ -3,7 +3,7 @@
   "padrao_mediana": {
    "youtube": 1344,
    "instagram": 163.5,
-   "tiktok": 150
+   "tiktok": 144.5
   },
   "acertos": [
    {
@@ -12,7 +12,7 @@
     "x": {
      "youtube": 1.66,
      "instagram": 8.7,
-     "tiktok": 1.04
+     "tiktok": 1.08
     }
    },
    {
@@ -21,7 +21,7 @@
     "x": {
      "youtube": 1.03,
      "instagram": 8.49,
-     "tiktok": 2.23
+     "tiktok": 2.32
     }
    },
    {
@@ -30,7 +30,7 @@
     "x": {
      "youtube": 1.0,
      "instagram": 0.86,
-     "tiktok": 4.75
+     "tiktok": 5.0
     }
    },
    {
@@ -39,7 +39,7 @@
     "x": {
      "youtube": 0.96,
      "instagram": 8.77,
-     "tiktok": 0.83
+     "tiktok": 0.88
     }
    },
    {
@@ -48,7 +48,7 @@
     "x": {
      "youtube": 0.74,
      "instagram": 8.26,
-     "tiktok": 2.4
+     "tiktok": 2.53
     }
    },
    {
@@ -57,7 +57,7 @@
     "x": {
      "youtube": 1.08,
      "instagram": 8.01,
-     "tiktok": 0.64
+     "tiktok": 0.71
     }
    },
    {
@@ -65,8 +65,8 @@
     "titulo": "Dandadan: a vovó virou gato #anime",
     "x": {
      "youtube": 0.78,
-     "instagram": 8.72,
-     "tiktok": 0.56
+     "instagram": 8.74,
+     "tiktok": 0.63
     }
    }
   ],
@@ -76,8 +76,8 @@
    "tema": "Dandadan — a reviravolta: a Vovó Turbo, o fantasma mais rápido do Japão, acaba presa num boneco de gato da sorte; aposta Momo (fantasma) x Okarun (alienígena), os dois estavam certos, maldição, poder espiritual da Momo herdado da avó, Okarun possuído e com o poder turbo, plano do talismã",
    "x": {
     "youtube": 0.78,
-    "instagram": 8.72,
-    "tiktok": 0.56
+    "instagram": 8.74,
+    "tiktok": 0.63
    }
   },
   "videos_depois_do_acerto": 5,
@@ -88,7 +88,7 @@
   "padrao_mediana": {
    "youtube": 1278,
    "instagram": 198.0,
-   "tiktok": 370
+   "tiktok": 375.0
   },
   "acertos": [
    {
@@ -97,7 +97,7 @@
     "x": {
      "youtube": 1.01,
      "instagram": 13.53,
-     "tiktok": 8.89
+     "tiktok": 8.78
     }
    },
    {
@@ -106,7 +106,7 @@
     "x": {
      "youtube": 1.0,
      "instagram": 6.87,
-     "tiktok": 1.03
+     "tiktok": 1.02
     }
    },
    {
@@ -115,7 +115,7 @@
     "x": {
      "youtube": 1.88,
      "instagram": 3.49,
-     "tiktok": 1.14
+     "tiktok": 1.13
     }
    },
    {
@@ -124,7 +124,7 @@
     "x": {
      "youtube": 1.0,
      "instagram": 6.56,
-     "tiktok": 1.24
+     "tiktok": 1.22
     }
    },
    {
@@ -133,7 +133,7 @@
     "x": {
      "youtube": 0.95,
      "instagram": 6.58,
-     "tiktok": 1.06
+     "tiktok": 1.05
     }
    },
    {
@@ -142,7 +142,7 @@
     "x": {
      "youtube": 0.87,
      "instagram": 7.09,
-     "tiktok": 0.92
+     "tiktok": 0.91
     }
    },
    {
@@ -151,7 +151,7 @@
     "x": {
      "youtube": 0.87,
      "instagram": 7.3,
-     "tiktok": 1.0
+     "tiktok": 0.99
     }
    },
    {
@@ -160,23 +160,32 @@
     "x": {
      "youtube": 0.96,
      "instagram": 3.29,
-     "tiktok": 0.61
+     "tiktok": 0.6
+    }
+   },
+   {
+    "data": "2026-12-29",
+    "titulo": "E se um tsunami atingisse o Recife? #tsunami",
+    "x": {
+     "youtube": 0.09,
+     "instagram": 6.53,
+     "tiktok": 1.01
     }
    }
   ],
   "ultimo_acerto": {
-   "data": "2026-12-27",
-   "titulo": "E se um furacão chegasse ao Rio? #furacao",
-   "tema": "E se um furacão atingisse Copacabana? (hipótese) — o Catarina (março de 2004), primeiro furacão registrado no Atlântico Sul, chegou ao litoral de SC e RS com ventos de até ~160 km/h e danificou dezenas de milhares de casas; furacão precisa de mar ~26 °C e pouco cisalhamento do vento no alto; mar esquentando, cientistas ainda discutem se ficará mais comum",
+   "data": "2026-12-29",
+   "titulo": "E se um tsunami atingisse o Recife? #tsunami",
+   "tema": "E se uma onda gigante invadisse o Recife? (hipótese) — o tsunami real de 1º/11/1755: terremoto de Lisboa (magnitude estimada ~8,5–9), ondas cruzaram o Atlântico e chegaram a Tamandaré (PE) e Lucena (PB), quase 2 m estimados; carta de 1756: a enchente entrou 'uma légua' (4–5 km); um rapaz e uma mulher sumiram; pânico em 2021 com o vulcão Cumbre Vieja (Canárias); Brasil no meio da placa, especialistas: não há por que temer um tsunami como o do Japão",
    "x": {
-    "youtube": 0.96,
-    "instagram": 3.29,
-    "tiktok": 0.61
+    "youtube": 0.09,
+    "instagram": 6.53,
+    "tiktok": 1.01
    }
   },
-  "videos_depois_do_acerto": 5,
+  "videos_depois_do_acerto": 0,
   "fracassos_seguidos": 0,
-  "acao": "Sem acerto recente: siga o formato do canal e as listas de temas que mais renderam."
+  "acao": "REPETIR A FÓRMULA de \"E se um tsunami atingisse o Recife? #tsunami\" (2026-12-29) — faltam 5 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  },
  "filmes": {
   "padrao_mediana": {
@@ -214,7 +223,7 @@
     "titulo": "Cliff Booth: o final explicado #bradpitt",
     "x": {
      "youtube": 0.91,
-     "instagram": 3.29
+     "instagram": 3.3
     }
    }
   ],
@@ -224,7 +233,7 @@
    "tema": "As Novas Desventuras de Cliff Booth (Netflix, 23/12/2026; David Fincher, roteiro de Tarantino, Brad Pitt) — resumo com spoiler: Charlie (astro de TV) bêbado nas Filipinas encomenda a morte da esposa Toni a dois irmãos por US$ 200 mil, tenta cancelar, irmãos quebram os ossos de Hot Rod, Cliff esconde o dinheiro com bilhete pro pai, encontro no bar com margarita de banana, briga com incêndio e aquário, imagem congela, Cliff vivo nos créditos",
    "x": {
     "youtube": 0.91,
-    "instagram": 3.29
+    "instagram": 3.3
    }
   },
   "videos_depois_do_acerto": 5,
