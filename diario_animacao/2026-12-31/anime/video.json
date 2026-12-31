@@ -1,0 +1,81 @@
+{
+ "canal": "anime",
+ "data": "2026-12-31",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00",
+ "formato": "descubra",
+ "obra": "My Hero Academia (Boku no Hero Academia, Kohei Horikoshi; anime 2016–2025, Bones)",
+ "tema": "My Hero Academia — formato 'descubra qual é o anime': 80% das pessoas têm individualidade e herói é profissão; Izuku nasce sem poder (diagnóstico do médico); Bakugo humilha; o vilão de lodo agarra Bakugo, os heróis profissionais hesitam e Izuku corre para ajudar; All Might vê e revela que o One For All pode ser passado; 10 meses limpando a praia de Dagobah; recebe o poder comendo um fio de cabelo; no exame da U.A. derruba o robô de zero ponto com um soco para salvar Uraraka e quebra braço e pernas; na luta final contra All For One, All Might gasta o resto da força e aponta para a câmera: 'agora é a sua vez'",
+ "origem_tema": "anime popular e leve que ainda não saiu no canal (aparece entre os que dominam a Crunchyroll no Brasil, Legião dos Heróis, ago/2026); última temporada terminou em dez/2025; fácil de reconhecer para o 'descubra qual é'",
+ "titulo": "Só ele nasceu sem poder #anime",
+ "descricao": "Nesse mundo, quase todo mundo nasce com um superpoder, menos ele. Um monstro de lodo, um robô gigante e o maior herói do país, numa versão animada do Studio Anime Flash. Descobriu qual é o anime? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#anime #otaku #animebrasil #animes #superpoderes",
+ "descricao_tiktok": "Nesse mundo, quase todo mundo nasce com um superpoder, menos ele. Um monstro de lodo, um robô gigante e o maior herói do país, numa versão animada do Studio Anime Flash. Descobriu qual é o anime? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#anime #foryou #otaku #animebrasil #superpoderes",
+ "hashtags": {
+  "youtube_instagram": [
+   "#anime",
+   "#otaku",
+   "#animebrasil",
+   "#animes",
+   "#superpoderes"
+  ],
+  "tiktok": [
+   "#anime",
+   "#foryou",
+   "#otaku",
+   "#animebrasil",
+   "#superpoderes"
+  ]
+ },
+ "protagonista": "garoto_sempoder_c",
+ "elenco": [
+  "garoto_sempoder_c",
+  "colega_explosivo_c",
+  "heroi_sorridente_c",
+  "garota_c",
+  "medico",
+  "heroina",
+  "heroi_t",
+  "dani",
+  "caio",
+  "pri",
+  "monstro_lodo (bg44)",
+  "robo_gigante (bg44)"
+ ],
+ "estrutura": "'descubra qual é o anime' — abertura pelo lugar ('Nesse mundo...'), quadro 0 = todos com poder menos ele, pistas do vago (mundo de poderes, médico, colega) ao claro (monstro de lodo, fio de cabelo, robô gigante, 'agora é a sua vez'), re-gancho 'Mas o melhor ainda vem', final 'E aí, descobriu qual é o anime?'; cartões contador",
+ "look": "quente",
+ "musicas": [
+  "02_misterio_pizzicato",
+  "06_tensao",
+  "03_aventura_epica",
+  "08_heroico",
+  "05_drama_piano"
+ ],
+ "marcas": {
+  "garoto_sempoder_c": "tênis vermelho, moletom amarelo",
+  "colega_explosivo_c": "cabelo vinho espetado, jaqueta roxa",
+  "heroi_sorridente_c": "sol no peito, cachecol vermelho, verde e branco",
+  "garota_c": "maria-chiquinha verde-água"
+ },
+ "cenarios_novos": [
+  "bg44.praia_lixo",
+  "bg44.escola_herois"
+ ],
+ "objetos_novos": [
+  "bg44.monstro_lodo",
+  "bg44.robo_gigante",
+  "bg44.fio_cabelo",
+  "bg44.estouro_soco",
+  "bg44.mao_aponta"
+ ],
+ "duracao_s": 63.67,
+ "checa": "1 trecho de 1,3 s (37,0–38,3 s, cartão dos 10 meses) — dentro do limite de 1,5 s",
+ "fontes": [
+  "https://www.legiaodosherois.com.br/lista/os-animes-que-estao-dominando-a-crunchyroll-no-brasil.html"
+ ],
+ "buffer": {
+  "asset": "6b35ecb2a48f01aa3e22942a",
+  "youtube": "6b35ecc1bb0f54f22db1eda2",
+  "instagram": "6b35ecc15871fb99d5b1c367",
+  "tiktok": "6b35ecc2066df54c82e694d9"
+ }
+}

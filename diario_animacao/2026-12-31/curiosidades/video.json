@@ -1,0 +1,69 @@
+{
+ "canal": "curiosidades",
+ "data": "2026-12-31",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00",
+ "formato": "E se",
+ "tema": "E se um terremoto atingisse São Paulo? (hipótese; Brasil no meio da placa Sul-Americana, longe das bordas; magnitude 5 a cada ~5 anos no Brasil x toda semana no Chile; cada ponto = ~32x mais energia, 7 = ~1000x um 5; João Câmara (RN) 1986, 5,1, derrubou casas e gente vendeu tudo barato e foi embora; maior do Brasil: Serra do Tombador (MT), 1955, 6,2)",
+ "origem_tema": "fórmula do acerto 'E se um tsunami atingisse o Recife?' (formula.json: repetir, faltam 3) — tipo 'E se <fenômeno natural> num lugar do Brasil', recomendado pela análise de 30/12",
+ "titulo": "E se um terremoto atingisse SP? #terremoto",
+ "descricao": "Os prédios da Paulista balançando como gelatina: e se um terremoto forte atingisse São Paulo? É uma hipótese, mas o Brasil já teve tremor que derrubou casas. Você correria pra rua ou ficaria embaixo da mesa? Comenta, e diz qual E se você quer no próximo!\n\n#curiosidades #terremoto #saopaulo #ciencia #brasil",
+ "descricao_tiktok": "Os prédios da Paulista balançando como gelatina: e se um terremoto forte atingisse São Paulo? É uma hipótese, mas o Brasil já teve tremor que derrubou casas. Você correria pra rua ou ficaria embaixo da mesa? Comenta, e diz qual E se você quer no próximo!\n\n#curiosidades #foryou #terremoto #saopaulo #ciencia",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#terremoto",
+   "#saopaulo",
+   "#ciencia",
+   "#brasil"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#terremoto",
+   "#saopaulo",
+   "#ciencia"
+  ]
+ },
+ "protagonista": "ravi",
+ "elenco": [
+  "ravi",
+  "pri",
+  "seu_tonho"
+ ],
+ "estrutura": "hipótese 'E se' com quadro 0 = prédios balançando como gelatina; números (cartões contador, versus Brasil x Chile, linha do tempo 1955/1986/hoje, mito ou verdade 'hipótese'); re-gancho 'Mas o pior ainda vem'; pergunta de 2 opções (rua ou mesa) e loop para a 1ª frase",
+ "look": "frio",
+ "musicas": [
+  "01_suspense_pulsante",
+  "02_misterio_pizzicato",
+  "06_tensao",
+  "05_drama_piano",
+  "03_aventura_epica"
+ ],
+ "cenarios_novos": [
+  "bg44.avenida_sp",
+  "bg44.mapa_placas",
+  "bg44.tunel_metro",
+  "bg44.casinha_sertao"
+ ],
+ "objetos_novos": [
+  "bg44.predios_balanco",
+  "bg44.gelatina",
+  "bg44.copo",
+  "bg44.sismografo",
+  "bg44.ondas_chao",
+  "bg44.mesa"
+ ],
+ "duracao_s": 65.27,
+ "checa": "ok na 2ª rodada (4 trechos de 1,2–1,9 s corrigidos)",
+ "fontes": [
+  "https://www.nationalgeographicbrasil.com/meio-ambiente/2023/09/por-que-no-brasil-nao-tem-grandes-terremotos",
+  "https://canaltech.com.br/meio-ambiente/5-maiores-terremotos-que-ja-aconteceram-no-brasil/"
+ ],
+ "buffer": {
+  "asset": "6b35edd4c0386f9d1330da20",
+  "youtube": "6b35ede30ddb17bb3e41a57c",
+  "instagram": "6b35ede32d966fc1e304123c",
+  "tiktok": "6b35ede35871fb99d5b21168"
+ }
+}

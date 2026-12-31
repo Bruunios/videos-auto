@@ -1,0 +1,81 @@
+{
+ "canal": "filmes",
+ "data": "2026-12-31",
+ "rodada": "manhã",
+ "horario": "09:00 -03:00",
+ "formato": "descubra",
+ "obra": "Shrek (2001, DreamWorks, Andrew Adamson e Vicky Jenson) — relançado nos cinemas pelos 25 anos",
+ "tema": "Shrek (2001) — formato 'descubra qual é o filme': ogro vive sozinho no pântano; Lorde Farquaad expulsa as criaturas de conto de fadas para o pântano; trato: resgatar a princesa Fiona da torre do castelo cercado de lava guardado pela dragoa; o Burro tagarela vira parceiro; a dragoa se apaixona pelo Burro; Fiona vira ogra quando o sol se põe (feitiço); os dois se apaixonam na volta; Shrek ouve metade da conversa ('quem amaria uma fera tão horrenda') e acha que é sobre ele; Farquaad quer casar para virar rei; no casamento o sol se põe, a dragoa engole Farquaad, beijo do amor verdadeiro, ela fica na forma de ogra",
+ "origem_tema": "Shrek (25º aniversário) está em cartaz no top 10 de bilheteria do Brasil (24–27/12, Omelete/Rentrak) + fórmula do Superman (filme que a família inteira reconhece; formula.json manda repetir, faltam 3)",
+ "titulo": "Ela vira monstro toda noite #filmes",
+ "descricao": "Nesse reino, a princesa vira monstro toda noite, e ninguém pode saber. Um pântano, um burro que não cala a boca e uma dragoa apaixonada, numa versão animada do Filme em Minutos. Descobriu qual é o filme? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#filmes #animação #descubraofilme #comedia #contodefadas",
+ "descricao_tiktok": "Nesse reino, a princesa vira monstro toda noite, e ninguém pode saber. Um pântano, um burro que não cala a boca e uma dragoa apaixonada, numa versão animada do Filme em Minutos. Descobriu qual é o filme? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#filmes #foryou #animação #descubraofilme #comedia",
+ "hashtags": {
+  "youtube_instagram": [
+   "#filmes",
+   "#animação",
+   "#descubraofilme",
+   "#comedia",
+   "#contodefadas"
+  ],
+  "tiktok": [
+   "#filmes",
+   "#foryou",
+   "#animação",
+   "#descubraofilme",
+   "#comedia"
+  ]
+ },
+ "protagonista": "ogro_c",
+ "elenco": [
+  "ogro_c",
+  "princesa_c",
+  "princesa_ogra_c",
+  "lorde_c",
+  "burro (bg44)",
+  "dragoa (bg44)",
+  "criaturinhas (bg44)"
+ ],
+ "estrutura": "'descubra qual é o filme' — abertura pelo lugar ('Nesse reino...'), quadro 0 com a princesa verde de noite (o mais estranho), pistas do vago (pântano, lorde, criaturas) ao claro (burro, dragoa apaixonada, feitiço do pôr do sol, beijo), re-gancho 'E aí tudo vira de cabeça pra baixo', final 'E aí, descobriu qual é o filme?'; cartões versus, lista, contador",
+ "look": "vivo",
+ "musicas": [
+  "02_misterio_pizzicato",
+  "04_comedia_sombria",
+  "03_aventura_epica",
+  "06_tensao",
+  "09_comedia",
+  "08_heroico"
+ ],
+ "marcas": {
+  "ogro_c": "tocos na cabeça, túnica azul",
+  "princesa_c": "tiara prata, vestido dourado, trança preta",
+  "lorde_c": "coroa enorme dourada, roxo, desenhado menor",
+  "burro": "lenço vermelho",
+  "dragoa": "roxa com barriga verde-água e chifrinhos dourados"
+ },
+ "cenarios_novos": [
+  "bg44.pantano",
+  "bg44.castelo_lava",
+  "bg44.torre_alta",
+  "bg44.salao_casamento",
+  "bg44.campo_por_do_sol"
+ ],
+ "objetos_novos": [
+  "bg44.burro",
+  "bg44.dragoa",
+  "bg44.criaturinhas",
+  "bg44.placa_proibido"
+ ],
+ "duracao_s": 61.97,
+ "checa": "ok (nada parado > 1 s)",
+ "fontes": [
+  "https://www.omelete.com.br/filmes/bilheteria-brasil-vingadores-doutor-destino-segunda-semana-24-a-27-dez",
+  "https://www.ingresso.com/noticias/filme-vingadores-doutor-destino-lider-bilheteria-ingressocom-top-5-cinema-24-a-27-de-dezembro-2026"
+ ],
+ "buffer": {
+  "asset": "6b35e88ca48f01aa3e228ec4",
+  "youtube": "6b35e8a46fcef7f14c5c3ec6",
+  "instagram": "6b35e8a52d966fc1e3026481",
+  "tiktok": "6b35e8a5066df54c82e52a2e"
+ }
+}

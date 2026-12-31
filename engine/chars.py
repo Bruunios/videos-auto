@@ -1180,6 +1180,11 @@ def character(kind, expr="neutral", x=0, y=0, scale=1.0, pose="stand", flip=Fals
     if c.get("tie") and pose != "pray":
         g.append(f'<path d="M{cx-26},{body_top+2} L{cx},{body_top+30} L{cx+26},{body_top+2} Z" fill="#fff"/>'
                  f'<path d="M{cx-8},{body_top+14} L{cx+8},{body_top+14} L{cx+12},{body_top+80} L{cx},{body_top+94} L{cx-12},{body_top+80} Z" fill="#b8323a" stroke="{OL}" stroke-width="3"/>')
+    if c.get("emblema"):
+        # emblema NOSSO no peito (31/12): sol de 8 raios na cor dada
+        _ec = c["emblema"]; _ey = body_top + 70
+        g.append("".join(f'<path d="M{cx},{_ey} L{cx+58*_m.cos(k*_m.pi/4-.12):.0f},{_ey+58*_m.sin(k*_m.pi/4-.12):.0f} L{cx+58*_m.cos(k*_m.pi/4+.12):.0f},{_ey+58*_m.sin(k*_m.pi/4+.12):.0f} Z" fill="{_ec}" stroke="{OL}" stroke-width="4"/>' for k in range(8))
+                 + f'<circle cx="{cx}" cy="{_ey}" r="30" fill="{_ec}" stroke="{OL}" stroke-width="5"/><circle cx="{cx-8}" cy="{_ey-8}" r="9" fill="#fff" opacity=".6"/>')
     if (c.get("medal") or medal) and pose != "pray":
         g.append(f'<path d="M{cx+18},{body_top+20} L{cx+30},{body_top+52} L{cx+42},{body_top+20} Z" fill="#3b6fc4" stroke="{OL}" stroke-width="3"/>'
                  f'<circle cx="{cx+30}" cy="{body_top+62}" r="15" fill="#f2c94c" stroke="{OL}" stroke-width="4"/>'
@@ -1302,6 +1307,16 @@ def _headwear(c, cx, cy, rx, ry):
         out += (f'<ellipse cx="{cx}" cy="{cy-28}" rx="{rx+60}" ry="24" fill="{col}" stroke="{OL}" stroke-width="{SW}"/>'
                 f'<path d="M{cx-rx+6},{cy-34} Q{cx-20},{top-120} {cx+60},{top-190} Q{cx+30},{top-90} {cx+rx-6},{cy-34} Z" fill="{col}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
                 f'<path d="M{cx-rx+10},{cy-44} Q{cx},{cy-60} {cx+rx-10},{cy-44}" fill="none" stroke="#f2c94c" stroke-width="12"/>')
+    elif cap == "coroa":
+        # coroa NOSSA (31/12): faixa larga com 5 pontas baixas e pedrinhas, cor cap_c
+        pts = " ".join(f"L{cx-rx+8+k*(2*rx-16)/10:.0f},{top-(46 if k%2 else 0)-12}" for k in range(11))
+        out += (f'<path d="M{cx-rx+8},{top+30} {pts} L{cx+rx-8},{top+30} Z" fill="{col}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>'
+                + "".join(f'<circle cx="{cx-rx+8+k*(2*rx-16)/10:.0f}" cy="{top-50}" r="9" fill="#e5383b" stroke="{OL}" stroke-width="3"/>' for k in (1, 5, 9))
+                + f'<path d="M{cx-rx+14},{top+12} H{cx+rx-14}" stroke="#fff" stroke-width="6" opacity="0.5"/>')
+    elif cap == "tiara":
+        out += (f'<path d="M{cx-rx+20},{top+30} Q{cx},{top-10} {cx+rx-20},{top+30}" fill="none" stroke="{OL}" stroke-width="18" stroke-linecap="round"/>'
+                f'<path d="M{cx-rx+20},{top+30} Q{cx},{top-10} {cx+rx-20},{top+30}" fill="none" stroke="{col}" stroke-width="10" stroke-linecap="round"/>'
+                f'<path d="M{cx-22},{top+8} L{cx},{top-40} L{cx+22},{top+8} Z" fill="{col}" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/><circle cx="{cx}" cy="{top-6}" r="9" fill="#6ad0ff" stroke="{OL}" stroke-width="3"/>')
     elif cap == "headband":
         out += f'<path d="M{cx-rx+2},{top+44} Q{cx},{top+14} {cx+rx-2},{top+44}" fill="none" stroke="{OL}" stroke-width="30" stroke-linecap="round"/>' \
                f'<path d="M{cx-rx+2},{top+44} Q{cx},{top+14} {cx+rx-2},{top+44}" fill="none" stroke="{col}" stroke-width="20" stroke-linecap="round"/>'
@@ -1329,6 +1344,11 @@ def _headwear(c, cx, cy, rx, ry):
                 f'<path d="M{cx-rx+40},{cy-ry*0.75} L{cx+rx-10},{cy+ry*0.2}" stroke="{h2}" stroke-width="10" stroke-linecap="round" opacity="0.7"/>')
         for sx in (-1, 1):
             out += (f'<path d="M{cx+sx*12},{ey-6} L{cx+sx*70},{ey-30} L{cx+sx*62},{ey+20} Z" fill="#f8f4ec" stroke="{OL}" stroke-width="6" stroke-linejoin="round"/>')
+    if c.get("nubs"):
+        # chifrinhos/orelhas redondas NOSSAS do ogro (31/12): 2 tocos curtos inclinados, cor da pele
+        for sx in (-1, 1):
+            out += (f'<path d="M{cx+sx*(rx-30)},{top+40} Q{cx+sx*(rx+30)},{top-4} {cx+sx*(rx+22)},{top-30} Q{cx+sx*(rx+4)},{top-20} {cx+sx*(rx-50)},{top+20} Z" '
+                    f'fill="{c["skin"]}" stroke="{OL}" stroke-width="{SW}" stroke-linejoin="round"/>')
     if c.get("cat_ears"):
         ce = c["cat_ears"]
         for sx in (-1, 1):
@@ -1894,4 +1914,32 @@ CHARS.update({
 CHARS.update({
     "apostador_c": dict(skin="#6a4228", hair="#141010", hair_style="afro", shirt="#f2c94c", shirt2="#d8ae34", pants="#3a5a8a", shoes="#f8f4ec",
                         armband=False, helmet=False, cap="bone", cap_c="#2a9a5a", age="adult", beard=True, label="o apostador (nosso, camisa amarela, boné verde)"),
+})
+
+# 31/12 manhã — Filme em Minutos (filme do ogro do pântano — versão NOSSA, "descubra qual é"):
+# ogro = pele verde, careca, TOCOS na cabeça (marca nossa), túnica AZUL | princesa = trança preta, vestido DOURADO, TIARA prata (marca)
+# princesa à noite = mesma roupa e tiara, pele verde e tocos | lorde = baixinho (desenhar menor), roxo, COROA ENORME dourada (marca)
+CHARS.update({
+    "ogro_c": dict(skin="#7ab84a", hair="#4a6a2a", hair_style="bald", shirt="#3a6a9a", shirt2="#2e5880", pants="#6a4a2a", shoes="#4a3020",
+                   armband=False, helmet=False, cap=None, age="adult", build="wide", nubs=True, label="o ogro (nosso, túnica azul, tocos na cabeça)"),
+    "princesa_c": dict(skin="#f2d6bc", hair="#2a1e1a", hair_style="braids", shirt="#f2c94c", shirt2="#d8ae34", dress="#f2c94c", pants="#f2c94c", shoes="#8a5a2a",
+                       armband=False, helmet=False, cap="tiara", cap_c="#e8e8f0", age="adult", build="slim", label="a princesa (nossa, trança preta, vestido dourado, tiara)"),
+    "princesa_ogra_c": dict(skin="#7ab84a", hair="#2a1e1a", hair_style="braids", shirt="#f2c94c", shirt2="#d8ae34", dress="#f2c94c", pants="#f2c94c", shoes="#8a5a2a",
+                            armband=False, helmet=False, cap="tiara", cap_c="#e8e8f0", age="adult", nubs=True, label="a princesa à noite (nossa, verde, mesma tiara)"),
+    "lorde_c": dict(skin="#f0d0b8", hair="#1e1610", hair_style="side", shirt="#7a2a9a", shirt2="#c8a03a", pants="#4a1e5a", shoes="#141418",
+                    armband=False, helmet=False, cap="coroa", cap_c="#f2c94c", age="adult", mustache=True, label="o lorde (nosso, roxo, coroa enorme)"),
+})
+
+# 31/12 manhã — Studio Anime Flash (mundo onde quase todos têm poder — versão NOSSA, "descubra qual é"):
+# garoto sem poder = cabelo azul-marinho bagunçado, moletom AMARELO, TÊNIS VERMELHO (marca) | colega explosivo = cabelo vinho espetado, jaqueta roxa
+# herói sorridente = enorme, cabelo prata curto, traje verde e branco, SOL no peito (marca), cachecol vermelho | garota = maria-chiquinha verde-água, laranja
+CHARS.update({
+    "garoto_sempoder_c": dict(skin="#f0d2b8", hair="#2a3a8a", hair_style="messy", shirt="#f2c94c", shirt2="#d8ae34", pants="#3a3a4a", shoes="#e5383b",
+                              armband=False, helmet=False, cap=None, age="adult", build="slim", label="o garoto sem poder (nosso, moletom amarelo, tênis vermelho)"),
+    "colega_explosivo_c": dict(skin="#e8c0a0", hair="#8a1e2a", hair_style="spiky", shirt="#6a3aa8", shirt2="#552e8a", pants="#2a2a3a", shoes="#141418",
+                               armband=False, helmet=False, cap=None, age="adult", label="o colega explosivo (nosso, cabelo vinho espetado, jaqueta roxa)"),
+    "heroi_sorridente_c": dict(skin="#e8c4a4", hair="#e8e8ec", hair_style="buzz", shirt="#1e9a6a", shirt2="#f8f4ec", pants="#1e7a5a", shoes="#f8f4ec",
+                               armband=False, helmet=False, cap=None, age="adult", build="wide", emblema="#ffd23a", scarf="#e5383b", label="o herói sorridente (nosso, verde e branco, sol no peito)"),
+    "garota_c": dict(skin="#f4d8c0", hair="#2ad0b0", hair_style="pigtails", shirt="#ff8a1e", shirt2="#e0721a", pants="#3a3a5a", shoes="#f8f4ec",
+                     armband=False, helmet=False, cap=None, age="adult", build="slim", label="a garota (nossa, maria-chiquinha verde-água)"),
 })
