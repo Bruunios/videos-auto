@@ -179,6 +179,15 @@
    "protagonista": "ogro_c",
    "titulo": "Ela vira monstro toda noite #filmes",
    "rodada": "manhã"
+  },
+  {
+   "data": "2026-12-31",
+   "tema": "Vingadores: Guerra Infinita (2018) — formato 'descubra qual é o filme': o vilão vence no final; Thanos quer as seis Joias do Infinito (espaço, tempo, mente, alma, realidade, poder) na Manopla para estalar os dedos e apagar metade da vida do universo (acha que resolve a falta de recursos); pega uma por uma; em Vormir sacrifica Gamora (filha adotiva) pela joia da alma; Doutor Estranho vê 14.000.605 futuros, só 1 vitória, e entrega a joia do tempo; Wanda destrói a joia da mente na testa do Visão, Thanos volta o tempo e arranca; Thor crava o Rompe-Tormentas no peito ('devia ter mirado na cabeça'); estalo, heróis viram pó, Peter: 'não quero ir'; Thanos descansa numa cabana vendo o sol nascer (rodada da tarde)",
+   "protagonista": "titan_c",
+   "titulo": "O vilão vence no final #filmes",
+   "rodada": "tarde",
+   "obra": "Vingadores: Guerra Infinita (Avengers: Infinity War, 2018, Anthony e Joe Russo, Marvel Studios)",
+   "formato": "descubra"
   }
  ],
  "curiosidades": [
@@ -362,6 +371,13 @@
    "protagonista": "ravi",
    "titulo": "E se um terremoto atingisse SP? #terremoto",
    "rodada": "manhã"
+  },
+  {
+   "data": "2026-12-31",
+   "tema": "E se uma tempestade de raios atingisse a virada em Copacabana? (hipótese; Brasil é o país com mais raios no mundo, média de ~77,8–78 milhões por ano (ELAT/INPE); temporada de meados de outubro a meados de março; raio cai duas vezes no mesmo lugar; Cristo Redentor ~6 raios por ano (INPE); raio de 2014 danificou um dedo da estátua; ~110 mortes por ano em média (2000–2019), 2 em 3 ao ar livre; sair da água e da areia, prédio ou carro fechado, nunca debaixo de árvore) (rodada da tarde)",
+   "protagonista": "carla",
+   "titulo": "E se caísse raio na virada? #raios",
+   "rodada": "tarde"
   }
  ],
  "anime": [
@@ -538,6 +554,15 @@
    "protagonista": "garoto_sempoder_c",
    "titulo": "Só ele nasceu sem poder #anime",
    "rodada": "manhã"
+  },
+  {
+   "data": "2026-12-31",
+   "tema": "Sword Art Online (arco Aincrad) — formato 'descubra qual é o anime': 10 mil jogadores presos num jogo de realidade virtual (NerveGear); castelo flutuante de 100 andares; botão de logout some; Kayaba aparece gigante no céu: morrer no jogo ou tirar o capacete frita o cérebro; Kirito, solo de preto, vira o mais forte; Asuna, vice-líder da guilda mais forte; se casam no jogo; a vida do líder Heathcliff nunca baixa da metade, Kirito ataca: 'objeto imortal'; Heathcliff era Kayaba; Asuna entra na frente do golpe; os dois se acertam ao mesmo tempo, jogo vencido; Kirito acorda no hospital, Asuna continua presa (rodada da tarde)",
+   "protagonista": "jogador_solo_c",
+   "titulo": "Nesse jogo, morrer é de verdade #anime",
+   "rodada": "tarde",
+   "obra": "Sword Art Online (arco Aincrad; light novel de Reki Kawahara, anime 2012, A-1 Pictures)",
+   "formato": "descubra"
   }
  ]
 }

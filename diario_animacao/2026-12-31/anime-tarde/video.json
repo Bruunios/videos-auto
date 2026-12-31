@@ -1,0 +1,84 @@
+{
+ "canal": "anime",
+ "formato": "descubra",
+ "obra": "Sword Art Online (arco Aincrad; light novel de Reki Kawahara, anime 2012, A-1 Pictures)",
+ "tema": "Sword Art Online (arco Aincrad) — formato 'descubra qual é o anime': 10 mil jogadores presos num jogo de realidade virtual (NerveGear); castelo flutuante de 100 andares; botão de logout some; Kayaba aparece gigante no céu: morrer no jogo ou tirar o capacete frita o cérebro; Kirito, solo de preto, vira o mais forte; Asuna, vice-líder da guilda mais forte; se casam no jogo; a vida do líder Heathcliff nunca baixa da metade, Kirito ataca: 'objeto imortal'; Heathcliff era Kayaba; Asuna entra na frente do golpe; os dois se acertam ao mesmo tempo, jogo vencido; Kirito acorda no hospital, Asuna continua presa (rodada da tarde)",
+ "origem_tema": "clássico muito querido que ainda não saiu no canal (lista do CLAUDE.md: populares e reconhecíveis), formato 'descubra' (sem acerto recente no anime, formula.json)",
+ "titulo": "Nesse jogo, morrer é de verdade #anime",
+ "descricao": "Nesse jogo, quem morre lá dentro morre de verdade, e ninguém consegue sair. Dez mil jogadores, um castelo de cem andares e um segredo no líder da guilda, numa versão animada do Studio Anime Flash. Descobriu qual é o anime? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#anime #otaku #animebrasil #animes #realidadevirtual",
+ "descricao_tiktok": "Nesse jogo, quem morre lá dentro morre de verdade, e ninguém consegue sair. Dez mil jogadores, um castelo de cem andares e um segredo no líder da guilda, numa versão animada do Studio Anime Flash. Descobriu qual é o anime? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#anime #foryou #otaku #animebrasil #realidadevirtual",
+ "hashtags": {
+  "youtube_instagram": [
+   "#anime",
+   "#otaku",
+   "#animebrasil",
+   "#animes",
+   "#realidadevirtual"
+  ],
+  "tiktok": [
+   "#anime",
+   "#foryou",
+   "#otaku",
+   "#animebrasil",
+   "#realidadevirtual"
+  ]
+ },
+ "protagonista": "jogador_solo_c",
+ "elenco": [
+  "jogador_solo_c",
+  "guerreira_c",
+  "lider_guilda_c",
+  "vovo_lu",
+  "manto gigante (bg45)"
+ ],
+ "personagens_novos": [
+  "jogador_solo_c",
+  "guerreira_c",
+  "lider_guilda_c"
+ ],
+ "marcas": {
+  "jogador_solo_c": "cachecol verde-água",
+  "guerreira_c": "faixa dourada, cabelo azul-violeta",
+  "lider_guilda_c": "escudo laranja no peito, cabelo prata",
+  "criador": "manto vinho sem rosto"
+ },
+ "estrutura": "'descubra qual é o anime' — abertura pelo lugar ('Nesse jogo...'), quadro 0 = vida zerando e 'MORREU AQUI / MORREU LÁ'; pistas do vago (capacete, castelo de 100 andares) ao claro (objeto imortal, líder era o criador, esposa some, hospital); re-gancho 'Mas o pior ainda vem'; final 'E aí, descobriu qual é o anime?'; cartões contador, janelas do sistema",
+ "look": "vivo",
+ "musicas": [
+  "04_misterio_taiko",
+  "02_acao_rock",
+  "06_batalha",
+  "07_emocional"
+ ],
+ "cenarios_novos": [
+  "bg45.castelo_flutuante",
+  "bg45.praca_inicial",
+  "bg45.sala_chefe",
+  "bg45.quarto_hospital"
+ ],
+ "objetos_novos": [
+  "bg45.capacete",
+  "bg45.barra_vida",
+  "bg45.janela_sistema",
+  "bg45.botao_sair",
+  "bg45.espada",
+  "bg45.manto_gigante"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Sword_Art_Online",
+  "https://swordartonline.fandom.com/wiki/Kayaba_Akihiko"
+ ],
+ "data": "2026-12-31",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "buffer": {
+  "asset": "6b36a4be72f9a1108dffd076",
+  "youtube": "6b36a4cd2d966fc1e3583dee",
+  "instagram": "6b36a4ce5871fb99d505436e",
+  "tiktok": "6b36a4ce5ba8f613239d7c43"
+ },
+ "duracao_s": 65.77,
+ "checa": "ok (nada parado > 1 s)",
+ "palavras": 188
+}

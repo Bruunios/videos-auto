@@ -1,0 +1,89 @@
+{
+ "canal": "filmes",
+ "formato": "descubra",
+ "obra": "Vingadores: Guerra Infinita (Avengers: Infinity War, 2018, Anthony e Joe Russo, Marvel Studios)",
+ "tema": "Vingadores: Guerra Infinita (2018) — formato 'descubra qual é o filme': o vilão vence no final; Thanos quer as seis Joias do Infinito (espaço, tempo, mente, alma, realidade, poder) na Manopla para estalar os dedos e apagar metade da vida do universo (acha que resolve a falta de recursos); pega uma por uma; em Vormir sacrifica Gamora (filha adotiva) pela joia da alma; Doutor Estranho vê 14.000.605 futuros, só 1 vitória, e entrega a joia do tempo; Wanda destrói a joia da mente na testa do Visão, Thanos volta o tempo e arranca; Thor crava o Rompe-Tormentas no peito ('devia ter mirado na cabeça'); estalo, heróis viram pó, Peter: 'não quero ir'; Thanos descansa numa cabana vendo o sol nascer (rodada da tarde)",
+ "origem_tema": "Vingadores: Guerra Infinita é o nº 2 do top 10 de filmes do Disney+ Brasil hoje (FlixPatrol, 31/12/2026) + fórmula do Superman (formula.json: repetir, faltam 3 — blockbuster de herói com reviravolta)",
+ "titulo": "O vilão vence no final #filmes",
+ "descricao": "Nesse universo, o vilão vence no final, e ninguém consegue impedir. Seis pedras, uma luva e um estalo que apaga metade da vida, numa versão animada do Filme em Minutos. Descobriu qual é o filme? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#filmes #animação #descubraofilme #superherois #ficcaocientifica",
+ "descricao_tiktok": "Nesse universo, o vilão vence no final, e ninguém consegue impedir. Seis pedras, uma luva e um estalo que apaga metade da vida, numa versão animada do Filme em Minutos. Descobriu qual é o filme? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.\n\n#filmes #foryou #animação #descubraofilme #superherois",
+ "hashtags": {
+  "youtube_instagram": [
+   "#filmes",
+   "#animação",
+   "#descubraofilme",
+   "#superherois",
+   "#ficcaocientifica"
+  ],
+  "tiktok": [
+   "#filmes",
+   "#foryou",
+   "#animação",
+   "#descubraofilme",
+   "#superherois"
+  ]
+ },
+ "protagonista": "titan_c",
+ "elenco": [
+  "titan_c",
+  "filha_adotiva_c",
+  "feiticeiro_c",
+  "androide_c",
+  "namorada_c",
+  "trovao_c",
+  "garoto_time_c"
+ ],
+ "personagens_novos": [
+  "filha_adotiva_c",
+  "feiticeiro_c",
+  "androide_c",
+  "namorada_c",
+  "trovao_c",
+  "garoto_time_c"
+ ],
+ "marcas": {
+  "titan_c": "mesma ficha do vídeo de 21/12 (pele verde-acinzentada, roupa vinho)",
+  "filha_adotiva_c": "faixa dourada",
+  "feiticeiro_c": "cachecol vinho",
+  "androide_c": "pedra amarela no peito",
+  "namorada_c": "jaqueta preta e vermelha",
+  "trovao_c": "cabelo branco longo, armadura azul",
+  "garoto_time_c": "fones"
+ },
+ "estrutura": "'descubra qual é o filme' — abertura pelo lugar ('Nesse universo...'), quadro 0 = heróis virando pó e o vilão sorrindo; pistas do vago (gigante, pedras, luva) ao claro (penhasco, 14 milhões de futuros, machado no peito, 'não quero ir'); re-gancho 'Mas o pior ainda vem'; final 'E aí, descobriu qual é o filme?'; cartões lista, contador, versus",
+ "look": "frio",
+ "musicas": [
+  "01_suspense_pulsante",
+  "10_triste",
+  "07_investigacao",
+  "05_drama_piano"
+ ],
+ "cenarios_novos": [
+  "bg45.penhasco",
+  "bg45.campo_batalha",
+  "bg45.cabana_nascer"
+ ],
+ "objetos_novos": [
+  "bg45.luva",
+  "bg45.seis_pedras",
+  "bg45.pedra",
+  "bg45.machado",
+  "bg45.poeira"
+ ],
+ "fontes": [
+  "https://flixpatrol.com/top10/streaming/brazil/"
+ ],
+ "data": "2026-12-31",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "buffer": {
+  "asset": "6b36a7fe9f76bf9ccc565086",
+  "youtube": "6b36a80e2d966fc1e35a3778",
+  "instagram": "6b36a80f897ea290663b4406",
+  "tiktok": "6b36a80fe2ea5b483674a689"
+ },
+ "duracao_s": 65.03,
+ "checa": "ok (nada parado > 1 s, 2ª rodada)",
+ "palavras": 189
+}

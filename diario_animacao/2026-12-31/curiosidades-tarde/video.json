@@ -1,0 +1,70 @@
+{
+ "canal": "curiosidades",
+ "tema": "E se uma tempestade de raios atingisse a virada em Copacabana? (hipótese; Brasil é o país com mais raios no mundo, média de ~77,8–78 milhões por ano (ELAT/INPE); temporada de meados de outubro a meados de março; raio cai duas vezes no mesmo lugar; Cristo Redentor ~6 raios por ano (INPE); raio de 2014 danificou um dedo da estátua; ~110 mortes por ano em média (2000–2019), 2 em 3 ao ar livre; sair da água e da areia, prédio ou carro fechado, nunca debaixo de árvore) (rodada da tarde)",
+ "origem_tema": "Réveillon hoje (31/12) + temporada de raios (JB 09/12/2026) + fórmula do tsunami no Recife (formula.json: repetir 'E se <fenômeno natural> num lugar do Brasil', faltam 3)",
+ "titulo": "E se caísse raio na virada? #raios",
+ "descricao": "E se uma tempestade de raios caísse em Copacabana bem na meia-noite da virada? O Brasil é o país com mais raios no mundo, e a temporada pega o Réveillon. É hipótese, com dados do Inpe. Você ficava na praia ou corria pro prédio? Comenta qual E se você quer no próximo!\n\n#curiosidades #raios #reveillon #tempestade #ciencia",
+ "descricao_tiktok": "E se uma tempestade de raios caísse em Copacabana bem na meia-noite da virada? O Brasil é o país com mais raios no mundo, e a temporada pega o Réveillon. É hipótese, com dados do Inpe. Você ficava na praia ou corria pro prédio? Comenta qual E se você quer no próximo!\n\n#curiosidades #foryou #raios #reveillon #tempestade",
+ "hashtags": {
+  "youtube_instagram": [
+   "#curiosidades",
+   "#raios",
+   "#reveillon",
+   "#tempestade",
+   "#ciencia"
+  ],
+  "tiktok": [
+   "#curiosidades",
+   "#foryou",
+   "#raios",
+   "#reveillon",
+   "#tempestade"
+  ]
+ },
+ "protagonista": "carla",
+ "elenco": [
+  "carla",
+  "gui",
+  "salva_vidas_c",
+  "seu_tonho",
+  "prof_zeca"
+ ],
+ "personagens_novos": [
+  "salva_vidas_c"
+ ],
+ "estrutura": "E se + números (contador, linha do tempo, versus); quadro 0 = raios caindo na areia lotada à meia-noite; re-gancho 'Mas o pior ainda vem'; pergunta de 2 opções (praia ou prédio) e loop ('quando o céu ruge à meia-noite...' → 'Raios caindo...')",
+ "look": "neon",
+ "musicas": [
+  "04_e_se_futurista",
+  "08_espaco",
+  "06_tensao",
+  "10_sambinha"
+ ],
+ "cenarios_novos": [
+  "bg45.copacabana_tempestade"
+ ],
+ "objetos_novos": [
+  "bg45.raio",
+  "bg45.nuvem_tempestade",
+  "bg45.termometro"
+ ],
+ "fontes": [
+  "https://www.cnnbrasil.com.br/nacional/comeca-a-temporada-de-raios-brasil-e-o-pais-com-mais-incidencias-no-mundo/",
+  "https://www.gazetasp.com.br/brasil/brasil-foi-campeao-de-incidencia-de-raios-no-mundo-com-835-mortes-em/",
+  "https://www.jb.com.br/editorias/2026/12/09/raio-cai-duas-vezes-no-mesmo-lugar-brasil-temporada.html",
+  "https://exame.com/ciencia/quais-sao-os-riscos-de-ser-atingido-por-um-raio/"
+ ],
+ "data": "2026-12-31",
+ "rodada": "tarde",
+ "horario": "18:00 -03:00 (YouTube, Instagram, TikTok)",
+ "voz": "Harrison (ElevenLabs) via Higgsfield",
+ "buffer": {
+  "asset": "6b36a671a48f01aa3e23ef1d",
+  "youtube": "6b36a6822d966fc1e3592ed3",
+  "instagram": "6b36a6832d966fc1e3592ed5",
+  "tiktok": "6b36a683bb0f54f22d088151"
+ },
+ "duracao_s": 61.7,
+ "checa": "ok (nada parado > 1 s, 2ª rodada)",
+ "palavras": 190
+}

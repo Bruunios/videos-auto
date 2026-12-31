@@ -1943,3 +1943,42 @@ CHARS.update({
     "garota_c": dict(skin="#f4d8c0", hair="#2ad0b0", hair_style="pigtails", shirt="#ff8a1e", shirt2="#e0721a", pants="#3a3a5a", shoes="#f8f4ec",
                      armband=False, helmet=False, cap=None, age="adult", build="slim", label="a garota (nossa, maria-chiquinha verde-água)"),
 })
+
+# 31/12 tarde — Filme em Minutos (filme do gigante que junta as seis pedras — versão NOSSA, "descubra qual é"):
+# gigante = titan_c (mesma ficha do vídeo de 21/12) | filha adotiva = pele azul-petróleo, cabelo preto curto, roupa creme, FAIXA dourada (marca)
+# feiticeiro = cabelo grisalho de lado, cavanhaque, túnica azul-escura com CACHECOL vinho (marca) | androide = pele coral-prata careca, roupa verde-musgo, EMBLEMA amarelo na testa/peito
+# namorada = cabelo ruivo-escuro ondulado, jaqueta preta e vermelha | deus do trovão = barba, cabelo branco longo, armadura azul, HEADBAND prata (marca)
+# garoto mais novo = cabelo castanho bagunçado, moletom vermelho e azul, FONES (marca)
+CHARS.update({
+    "filha_adotiva_c": dict(skin="#6aa8a8", hair="#1e1a24", hair_style="bob", shirt="#ece2c8", shirt2="#d8cca8", pants="#3a3448", shoes="#2a2230",
+                            armband=False, helmet=False, cap="headband", cap_c="#f2c94c", age="adult", build="slim", label="a filha adotiva (nossa, faixa dourada)"),
+    "feiticeiro_c": dict(skin="#efc6a2", hair="#6a6a72", hair_style="side", shirt="#1e2a5a", shirt2="#16204a", pants="#1e2a5a", shoes="#141418",
+                         armband=False, helmet=False, cap=None, age="adult", beard=True, scarf="#8a1e3a", label="o feiticeiro (nosso, cachecol vinho)"),
+    "androide_c": dict(skin="#e89a8a", hair="#e89a8a", hair_style="bald", shirt="#4a6a3a", shirt2="#3a582e", pants="#3a582e", shoes="#2a2a2a",
+                       armband=False, helmet=False, cap=None, age="adult", emblema="#ffd23a", label="o androide (nosso, pedra amarela)"),
+    "namorada_c": dict(skin="#f2d4bc", hair="#7a2a1e", hair_style="waves", shirt="#1e1e24", shirt2="#b8323a", pants="#2a2a34", shoes="#141418",
+                       armband=False, helmet=False, cap=None, age="adult", label="a namorada (nossa, jaqueta preta e vermelha)"),
+    "trovao_c": dict(skin="#efc6a2", hair="#f4f0e4", hair_style="long", shirt="#2a4a8a", shirt2="#d8dce4", pants="#1e2a4a", shoes="#3a2a20",
+                     armband=False, helmet=False, cap="headband", cap_c="#b8c0cc", age="adult", build="wide", beard=True, label="o deus do trovão (nosso, cabelo branco)"),
+    "garoto_time_c": dict(skin="#f2d0b4", hair="#5a3a22", hair_style="messy", shirt="#c8323a", shirt2="#2a4a9a", pants="#2a4a9a", shoes="#141418",
+                          armband=False, helmet=False, cap=None, age="adult", build="slim", headphones=True, label="o garoto mais novo (nosso, fones)"),
+})
+
+# 31/12 tarde — Studio Anime Flash (jogo onde quem morre morre de verdade — versão NOSSA, "descubra qual é"):
+# garoto solitário = cabelo azul-marinho espetado, casaco cinza-chumbo, CACHECOL verde-água (marca)
+# guerreira veloz = cabelo azul-violeta longo, roupa verde-menta e branca, HEADBAND dourada (marca)
+# líder da guilda = cabelo prata curto, armadura bronze e azul-petróleo, bigode (marca: EMBLEMA de escudo laranja)
+CHARS.update({
+    "jogador_solo_c": dict(skin="#f0d2b8", hair="#1e2a5a", hair_style="spiky", shirt="#3a3e48", shirt2="#2e323a", pants="#2a2c34", shoes="#141418",
+                           armband=False, helmet=False, cap=None, age="adult", build="slim", scarf="#2ad0b0", label="o jogador solitário (nosso, cachecol verde-água)"),
+    "guerreira_c": dict(skin="#f4d8c0", hair="#5a4ab8", hair_style="long", shirt="#7ad8b0", shirt2="#f8f4ec", pants=None, dress="#7ad8b0", shoes="#f8f4ec",
+                        armband=False, helmet=False, cap="headband", cap_c="#f2c94c", age="adult", build="slim", label="a guerreira veloz (nossa, faixa dourada)"),
+    "lider_guilda_c": dict(skin="#ecc8aa", hair="#c8ccd4", hair_style="short", shirt="#b8863a", shirt2="#1e6a6a", pants="#1e4a4a", shoes="#2a2018",
+                           armband=False, helmet=False, cap=None, age="adult", build="wide", mustache=True, emblema="#ff8a1e", label="o líder da guilda (nosso, escudo laranja)"),
+})
+
+# 31/12 tarde — ImaginaSó (raios na virada): salva-vidas = cabelo cacheado, regata vermelha, boné amarelo
+CHARS.update({
+    "salva_vidas_c": dict(skin="#b07a52", hair="#1e1410", hair_style="curly", shirt="#e5383b", shirt2="#c82a2e", pants="#f2c94c", shoes="#e8d8b0",
+                          armband=False, helmet=False, cap="bone", cap_c="#f2c94c", age="adult", label="o salva-vidas (nosso)"),
+})
