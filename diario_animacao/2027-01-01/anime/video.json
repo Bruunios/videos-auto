@@ -1,0 +1,34 @@
+{
+ "canal": "anime",
+ "formato": "descubra",
+ "obra": "Black Clover",
+ "tema": "Black Clover — formato 'descubra qual é o anime': reino onde todo mundo tem magia (até pra acender o fogão); Asta e Yuno deixados na igreja do vilarejo de Hage; Yuno gênio da magia, Asta sem mana treina o corpo; aos 15, cerimônia dos grimórios: Yuno ganha o de quatro folhas, Asta nada e todos riem; à noite o ladrão (ex-cavaleiro Revchi) ataca Yuno pra roubar o grimório, Asta apanha mas não desiste, surge o grimório sujo de cinco folhas com a espada antimagia; no exame dos Cavaleiros Mágicos não voa na vassoura, mas corta o feitiço do adversário com um golpe; só o capitão Yami (Touros Negros, o esquadrão mais bagunçado) aceita; promessa de virar Rei Mago",
+ "origem_tema": "formula.py: repetir a fórmula do acerto 'Só ele nasceu sem poder' (My Hero Academia, IG 1.315 = 8,3x) — shōnen popular + 'nesse mundo todos têm X, menos ele'",
+ "titulo": "Nesse reino, só ele não tem magia #anime",
+ "descricao": "Nesse reino, até o fogão acende com feitiço, mas um garoto nasceu sem soltar nem uma faísca. Um livro velho, uma espada enorme e uma promessa entre dois amigos, numa versão animada do Studio Anime Flash. Descobriu qual é o anime? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.",
+ "hashtags_yt_ig": "#anime #otaku #animebrasil #animes #magia",
+ "hashtags_tiktok": "#anime #foryou #otaku #animebrasil #magia",
+ "protagonista": "garoto_semmagia_c",
+ "estrutura": "'descubra qual é o anime' — abertura pelo lugar ('Nesse reino...'), quadro 0 = todo mundo com magia e ele sem; pistas do vago (reino, bebês na igreja, gênio) ao claro (livro de 4 folhas, livro sujo de 5 folhas, espada que corta magia, vassoura, capitão do esquadrão bagunçado, promessa); re-gancho 'Mas aí a história vira'; final 'E aí, já sabe qual é o anime?'; cartões contador",
+ "look": "vintage",
+ "musicas": [
+  "04_misterio_taiko",
+  "10_sombrio",
+  "08_treino",
+  "07_emocional"
+ ],
+ "fontes": [
+  "https://www.legiaodosherois.com.br/2022/asta-black-clover-tudo-sobre.html",
+  "https://criticalhits.com.br/anime/black-clover-resumo-do-arco-entrada-dos-cavaleiros-magicos/"
+ ],
+ "data": "2027-01-01",
+ "rodada": "manhã",
+ "buffer": {
+  "asset": "6b37391b00d17fdba37e4ee9",
+  "youtube": "6b37392a7dc5efb2730d61e2",
+  "instagram": "6b37392b7dc5efb2730d6372",
+  "tiktok": "6b37392bbb0f54f22d41acae"
+ },
+ "duracao_s": 61.3,
+ "dueAt": "2027-01-01T09:00:00-03:00"
+}

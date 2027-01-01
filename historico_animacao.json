@@ -188,6 +188,15 @@
    "rodada": "tarde",
    "obra": "Vingadores: Guerra Infinita (Avengers: Infinity War, 2018, Anthony e Joe Russo, Marvel Studios)",
    "formato": "descubra"
+  },
+  {
+   "data": "2027-01-01",
+   "tema": "Como Treinar o Seu Dragão (live-action 2025) — formato 'descubra qual é o filme': o filho do chefe viking que não consegue matar dragões e faz amizade com o dragão da noite",
+   "protagonista": "filho_chefe_c",
+   "titulo": "Nessa ilha, ele não mata dragões #filmes",
+   "rodada": "manhã",
+   "obra": "Como Treinar o Seu Dragão (live-action 2025, Dean DeBlois; animação de 2010)",
+   "formato": "descubra"
   }
  ],
  "curiosidades": [
@@ -378,6 +387,13 @@
    "protagonista": "carla",
    "titulo": "E se caísse raio na virada? #raios",
    "rodada": "tarde"
+  },
+  {
+   "data": "2027-01-01",
+   "tema": "E se um tornado atingisse Curitiba? (corredor de tornados no Sul; tornado de Rio Bonito do Iguaçu, nov/2025)",
+   "protagonista": "gui",
+   "titulo": "E se um tornado atingisse Curitiba? #tornado",
+   "rodada": "manhã"
   }
  ],
  "anime": [
@@ -562,6 +578,15 @@
    "titulo": "Nesse jogo, morrer é de verdade #anime",
    "rodada": "tarde",
    "obra": "Sword Art Online (arco Aincrad; light novel de Reki Kawahara, anime 2012, A-1 Pictures)",
+   "formato": "descubra"
+  },
+  {
+   "data": "2027-01-01",
+   "tema": "Black Clover — formato 'descubra qual é o anime': o garoto sem magia num reino onde todos têm magia, grimório de cinco folhas, espada antimagia, Touros Negros, promessa de virar Rei Mago",
+   "protagonista": "garoto_semmagia_c",
+   "titulo": "Nesse reino, só ele não tem magia #anime",
+   "rodada": "manhã",
+   "obra": "Black Clover (mangá de Yūki Tabata; anime 2017, Pierrot)",
    "formato": "descubra"
   }
  ]

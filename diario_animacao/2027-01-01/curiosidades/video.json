@@ -1,0 +1,33 @@
+{
+ "canal": "curiosidades",
+ "tema": "E se um tornado atingisse Curitiba? (hipótese; Sul do Brasil considerado a 2ª região do planeta mais propícia a tornados, atrás dos EUA; corredor de tornados entre PR e RS; tornado de 7/11/2025 em Rio Bonito do Iguaçu (PR): ventos de até ~250 km/h (Simepar, reclassificado F3), 90% das casas e comércios destruídos, 6 mortos na cidade; Simepar não registrava F3 no PR em 32 anos; no alerta, longe das janelas, cômodo protegido)",
+ "origem_tema": "formula.py: repetir a fórmula do acerto 'E se um tsunami atingisse o Recife?' (desastre natural numa cidade brasileira) — último dos 5",
+ "titulo": "E se um tornado atingisse Curitiba? #tornado",
+ "descricao": "Carros voando por cima dos telhados de Curitiba. O Sul do Brasil é a segunda região do planeta mais propícia a tornados, e em 2025 um tornado destruiu 90% das casas de Rio Bonito do Iguaçu, no Paraná. E você: se esconderia no banheiro ou fugiria de carro? Comenta qual E se você quer no próximo!",
+ "hashtags_yt_ig": "#curiosidades #tornado #clima #parana #ciencia",
+ "hashtags_tiktok": "#curiosidades #foryou #tornado #clima #parana",
+ "protagonista": "gui",
+ "estrutura": "hipótese 'E se' com quadro 0 = carros voando e o funil sobre Curitiba; números (contador 2º, 2025, 250 km/h, 90%, 32 anos; versus EUA x Sul; lista do corredor); re-gancho 'Mas o pior ainda vem'; pergunta de 2 opções (banheiro ou carro) e loop para a 1ª frase",
+ "look": "vivo",
+ "musicas": [
+  "04_e_se_futurista",
+  "10_sombrio",
+  "03_ciencia_ukulele"
+ ],
+ "fontes": [
+  "https://www.gazetadopovo.com.br/parana/tres-tornados-atingiram-regiao-destavada-parana-ventos-acima-de-300-km-h/",
+  "https://agenciabrasil.ebc.com.br/en/geral/noticia/2025-11/tornado-strikes-southern-brazil-killing-six",
+  "https://www.gazetadopovo.com.br/brasil/o-que-explica-corredor-de-tornados-sul-do-brasil/"
+ ],
+ "data": "2027-01-01",
+ "rodada": "manhã",
+ "buffer": {
+  "asset": "6b373ed700d17fdba37e54ce",
+  "youtube": "6b373ee71ce30ac4b7dcea55",
+  "instagram": "6b373ee87dc5efb2730f84e5",
+  "tiktok": "6b373ee8bb0f54f22d43ab2a"
+ },
+ "duracao_s": 63.9,
+ "dueAt": "2027-01-01T09:00:00-03:00",
+ "checa": "2ª rodada: 2 trechos de 1,2–1,3 s (cartões), dentro do limite de 1,5 s"
+}

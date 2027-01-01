@@ -1,36 +1,18 @@
 {
  "anime": {
   "padrao_mediana": {
-   "youtube": 1342,
+   "youtube": 1340,
    "instagram": 158.5,
-   "tiktok": 131.5
+   "tiktok": 118
   },
   "acertos": [
-   {
-    "data": "2026-12-21",
-    "titulo": "One Punch Man resumido",
-    "x": {
-     "youtube": 1.67,
-     "instagram": 8.98,
-     "tiktok": 1.19
-    }
-   },
-   {
-    "data": "2026-12-21",
-    "titulo": "Frieren resumido com spoiler",
-    "x": {
-     "youtube": 1.03,
-     "instagram": 8.76,
-     "tiktok": 2.55
-    }
-   },
    {
     "data": "2026-12-22",
     "titulo": "Code Geass: o final resumido",
     "x": {
      "youtube": 1.0,
      "instagram": 0.89,
-     "tiktok": 5.55
+     "tiktok": 6.19
     }
    },
    {
@@ -39,7 +21,7 @@
     "x": {
      "youtube": 0.96,
      "instagram": 9.05,
-     "tiktok": 1.0
+     "tiktok": 1.11
     }
    },
    {
@@ -48,7 +30,7 @@
     "x": {
      "youtube": 0.75,
      "instagram": 8.52,
-     "tiktok": 2.79
+     "tiktok": 3.11
     }
    },
    {
@@ -57,7 +39,7 @@
     "x": {
      "youtube": 1.09,
      "instagram": 8.29,
-     "tiktok": 0.78
+     "tiktok": 0.87
     }
    },
    {
@@ -66,7 +48,7 @@
     "x": {
      "youtube": 0.78,
      "instagram": 9.02,
-     "tiktok": 0.69
+     "tiktok": 0.77
     }
    },
    {
@@ -75,56 +57,47 @@
     "x": {
      "youtube": 0.0,
      "instagram": 3.07,
-     "tiktok": 0.38
+     "tiktok": 0.42
+    }
+   },
+   {
+    "data": "2026-12-31",
+    "titulo": "Só ele nasceu sem poder #anime",
+    "x": {
+     "youtube": 0.0,
+     "instagram": 8.3,
+     "tiktok": 0.45
     }
    }
   ],
   "ultimo_acerto": {
-   "data": "2026-12-28",
-   "titulo": "Tensei Slime: o homem virou gosma #anime",
-   "tema": "Tensei Slime (That Time I Got Reincarnated as a Slime) — a reviravolta: Satoru, 37 anos, leva uma facada protegendo um colega e renasce como slime com o poder de engolir/copiar e uma voz sábia; vira amigo do dragão Veldora (preso há 300 anos), ganha o nome Rimuru Tempest e engole o dragão para soltá-lo; dar nome aos monstros faz eles evoluírem; funda a cidade Tempest; um reino humano ataca, Shion cai, Rimuru vira Lorde Demônio e traz ela de volta",
+   "data": "2026-12-31",
+   "titulo": "Só ele nasceu sem poder #anime",
+   "tema": "My Hero Academia — formato 'descubra qual é o anime': 80% das pessoas têm individualidade e herói é profissão; Izuku nasce sem poder (diagnóstico do médico); Bakugo humilha; o vilão de lodo agarra Bakugo, os heróis profissionais hesitam e Izuku corre para ajudar; All Might vê e revela que o One For All pode ser passado; 10 meses limpando a praia de Dagobah; recebe o poder comendo um fio de cabelo; no exame da U.A. derruba o robô de zero ponto com um soco para salvar Uraraka e quebra braço e pernas; na luta final contra All For One, All Might gasta o resto da força e aponta para a câmera: 'agora é a sua vez'",
    "x": {
     "youtube": 0.0,
-    "instagram": 3.07,
-    "tiktok": 0.38
+    "instagram": 8.3,
+    "tiktok": 0.45
    }
   },
-  "videos_depois_do_acerto": 5,
+  "videos_depois_do_acerto": 1,
   "fracassos_seguidos": 0,
-  "acao": "Sem acerto recente: siga o formato do canal e as listas de temas que mais renderam."
+  "acao": "REPETIR A FÓRMULA de \"Só ele nasceu sem poder #anime\" (2026-12-31) — faltam 4 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  },
  "curiosidades": {
   "padrao_mediana": {
-   "youtube": 1278,
-   "instagram": 198.0,
-   "tiktok": 371
+   "youtube": 1276,
+   "instagram": 169.5,
+   "tiktok": 367.5
   },
   "acertos": [
-   {
-    "data": "2026-12-21",
-    "titulo": "E se as baleias sumissem?",
-    "x": {
-     "youtube": 1.0,
-     "instagram": 6.87,
-     "tiktok": 1.03
-    }
-   },
-   {
-    "data": "2026-12-21",
-    "titulo": "E se os dinossauros não sumissem?",
-    "x": {
-     "youtube": 1.88,
-     "instagram": 3.49,
-     "tiktok": 1.14
-    }
-   },
    {
     "data": "2026-12-22",
     "titulo": "E se fizesse 50 graus aqui?",
     "x": {
      "youtube": 1.0,
-     "instagram": 6.56,
-     "tiktok": 1.24
+     "instagram": 7.66,
+     "tiktok": 1.25
     }
    },
    {
@@ -132,8 +105,8 @@
     "titulo": "E se nevasse no Brasil? #neve",
     "x": {
      "youtube": 0.95,
-     "instagram": 6.58,
-     "tiktok": 1.06
+     "instagram": 7.68,
+     "tiktok": 1.07
     }
    },
    {
@@ -141,8 +114,8 @@
     "titulo": "E se a Amazônia secasse? #amazonia",
     "x": {
      "youtube": 0.87,
-     "instagram": 7.09,
-     "tiktok": 0.92
+     "instagram": 8.28,
+     "tiktok": 0.93
     }
    },
    {
@@ -150,8 +123,8 @@
     "titulo": "E se o Brasil tivesse um vulcão? #vulcao",
     "x": {
      "youtube": 0.87,
-     "instagram": 7.3,
-     "tiktok": 1.0
+     "instagram": 8.53,
+     "tiktok": 1.01
     }
    },
    {
@@ -159,8 +132,8 @@
     "titulo": "E se um furacão chegasse ao Rio? #furacao",
     "x": {
      "youtube": 1.0,
-     "instagram": 3.29,
-     "tiktok": 0.6
+     "instagram": 3.84,
+     "tiktok": 0.61
     }
    },
    {
@@ -168,8 +141,8 @@
     "titulo": "E se um tsunami atingisse o Recife? #tsunami",
     "x": {
      "youtube": 0.87,
-     "instagram": 6.56,
-     "tiktok": 1.04
+     "instagram": 7.67,
+     "tiktok": 1.05
     }
    }
   ],
@@ -179,67 +152,51 @@
    "tema": "E se uma onda gigante invadisse o Recife? (hipótese) — o tsunami real de 1º/11/1755: terremoto de Lisboa (magnitude estimada ~8,5–9), ondas cruzaram o Atlântico e chegaram a Tamandaré (PE) e Lucena (PB), quase 2 m estimados; carta de 1756: a enchente entrou 'uma légua' (4–5 km); um rapaz e uma mulher sumiram; pânico em 2021 com o vulcão Cumbre Vieja (Canárias); Brasil no meio da placa, especialistas: não há por que temer um tsunami como o do Japão",
    "x": {
     "youtube": 0.87,
-    "instagram": 6.56,
-    "tiktok": 1.04
+    "instagram": 7.67,
+    "tiktok": 1.05
    }
   },
-  "videos_depois_do_acerto": 2,
+  "videos_depois_do_acerto": 4,
   "fracassos_seguidos": 0,
-  "acao": "REPETIR A FÓRMULA de \"E se um tsunami atingisse o Recife? #tsunami\" (2026-12-29) — faltam 3 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
+  "acao": "REPETIR A FÓRMULA de \"E se um tsunami atingisse o Recife? #tsunami\" (2026-12-29) — faltam 1 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  },
  "filmes": {
   "padrao_mediana": {
-   "youtube": 1468,
-   "instagram": 338.0,
+   "youtube": 1401,
+   "instagram": 178.0,
    "tiktok": 0
   },
   "acertos": [
    {
-    "data": "2026-12-21",
-    "titulo": "Vingadores: Ultimato resumido",
-    "x": {
-     "youtube": 2.04,
-     "instagram": 3.84
-    }
-   },
-   {
-    "data": "2026-12-21",
-    "titulo": "Duna: Parte Três resumido",
-    "x": {
-     "youtube": 1.46,
-     "instagram": 4.42
-    }
-   },
-   {
     "data": "2026-12-24",
     "titulo": "Jurado Nº 2: o final #clinteastwood",
     "x": {
-     "youtube": 0.95,
-     "instagram": 3.98
+     "youtube": 1.0,
+     "instagram": 7.55
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "Zootopia 2: o vilão era ele #zootopia2",
     "x": {
-     "youtube": 0.95,
-     "instagram": 3.72
+     "youtube": 0.99,
+     "instagram": 7.06
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "Pecadores: o irmão vampiro #pecadores",
     "x": {
-     "youtube": 1.06,
-     "instagram": 4.24
+     "youtube": 1.11,
+     "instagram": 8.06
     }
    },
    {
     "data": "2026-12-27",
     "titulo": "Cliff Booth: o final explicado #bradpitt",
     "x": {
-     "youtube": 0.89,
-     "instagram": 4.46
+     "youtube": 0.93,
+     "instagram": 8.51
     }
    },
    {
@@ -247,15 +204,15 @@
     "titulo": "Harry Potter: o vilão era ele #harrypotter",
     "x": {
      "youtube": 0.0,
-     "instagram": 3.33
+     "instagram": 6.32
     }
    },
    {
     "data": "2026-12-29",
     "titulo": "Superman: a mensagem secreta #superman",
     "x": {
-     "youtube": 1.11,
-     "instagram": 3.94
+     "youtube": 1.16,
+     "instagram": 7.48
     }
    }
   ],
@@ -264,12 +221,12 @@
    "titulo": "Superman: a mensagem secreta #superman",
    "tema": "Superman (2025, James Gunn; 1º no Top 10 de filmes da Netflix Brasil no Natal de 2026) — a reviravolta: a parte estragada da mensagem de Jor-El e Lara mandava Kal-El governar os humanos; Lex invade a Fortaleza, conserta e divulga; população se vira contra ele; clone Ultraman; universo de bolso com kriptonita; Lois e Senhor Incrível salvam; prisão vira buraco negro em Metrópolis; Krypto ajuda; Ultraman no vórtice; Lois publica os crimes do Lex no Planeta Diário e ele é preso; Superman escolhe proteger a Terra",
    "x": {
-    "youtube": 1.11,
-    "instagram": 3.94
+    "youtube": 1.16,
+    "instagram": 7.48
    }
   },
-  "videos_depois_do_acerto": 2,
+  "videos_depois_do_acerto": 4,
   "fracassos_seguidos": 0,
-  "acao": "REPETIR A FÓRMULA de \"Superman: a mensagem secreta #superman\" (2026-12-29) — faltam 3 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
+  "acao": "REPETIR A FÓRMULA de \"Superman: a mensagem secreta #superman\" (2026-12-29) — faltam 1 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  }
 }

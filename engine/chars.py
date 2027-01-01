@@ -1982,3 +1982,42 @@ CHARS.update({
     "salva_vidas_c": dict(skin="#b07a52", hair="#1e1410", hair_style="curly", shirt="#e5383b", shirt2="#c82a2e", pants="#f2c94c", shoes="#e8d8b0",
                           armband=False, helmet=False, cap="bone", cap_c="#f2c94c", age="adult", label="o salva-vidas (nosso)"),
 })
+
+# 01/01 manhã — Studio Anime Flash (reino onde todo mundo tem magia, menos ele — versão NOSSA, "descubra qual é"):
+# garoto sem magia = cabelo castanho-avermelhado espetado, regata verde-oliva, FAIXA LARANJA na testa (marca)
+# amigo gênio = cabelo loiro-claro com franja, capa azul-marinho, CACHECOL DOURADO (marca)
+# ladrão = careca de bigode, casaco roxo-escuro, óculos escuros | capitão = ruivo de barba, jaqueta marrom, EMBLEMA laranja
+# adversário nobre = cabelo lilás, roupa branca e dourada, fone (marca: nariz empinado, expressão convencido)
+CHARS.update({
+    "garoto_semmagia_c": dict(skin="#f0d0b0", hair="#8a3a22", hair_style="spiky", shirt="#5a6a2a", shirt2="#4a5a22", pants="#2a2a34", shoes="#5a3a22",
+                              armband=False, helmet=False, cap="headband", cap_c="#ff8a1e", age="adult", build="slim", label="o garoto sem magia (nosso, faixa laranja)"),
+    "amigo_genio_c": dict(skin="#f4dcc4", hair="#f0e0a0", hair_style="fringe", shirt="#1e2a5a", shirt2="#2a3a7a", pants="#1e1e2a", shoes="#141418",
+                          armband=False, helmet=False, cap=None, age="adult", build="slim", scarf="#f2c94c", label="o amigo gênio (nosso, cachecol dourado)"),
+    "ladrao_c": dict(skin="#d8a882", hair="#3a2a22", hair_style="bald", shirt="#3a1e4a", shirt2="#2a1438", pants="#1e1e24", shoes="#141418",
+                     armband=False, helmet=False, cap=None, age="adult", build="wide", mustache=True, sunglasses=True, label="o ladrão (nosso, casaco roxo)"),
+    "capitao_c": dict(skin="#e8bc98", hair="#c8481e", hair_style="messy", shirt="#6a4a2e", shirt2="#4a3420", pants="#2a2a30", shoes="#141418",
+                      armband=False, helmet=False, cap=None, age="adult", build="wide", beard=True, emblema="#ff8a1e", label="o capitão (nosso, ruivo, emblema laranja)"),
+    "nobre_c": dict(skin="#f4dcc8", hair="#b07ad8", hair_style="short", shirt="#f8f4ec", shirt2="#f2c94c", pants="#f8f4ec", shoes="#c8a23a",
+                    armband=False, helmet=False, cap=None, age="adult", build="slim", label="o nobre (nosso, branco e dourado)"),
+})
+
+# 01/01 manhã — Filme em Minutos (ilha dos vikings que caçam dragões — versão NOSSA, "descubra qual é"):
+# filho do chefe = cabelo loiro-palha bagunçado, túnica verde-musgo, colete de couro, ÓCULOS DE INVENTOR (marca)
+# chefe = enorme, cabelo e barba pretos, casaco cinza de pele, EMBLEMA verde no peito (marca)
+# vikings = marcão e seu_tonho de capacete | guerreira = cabelo castanho em tranças, azul-petróleo, faixa vermelha
+CHARS.update({
+    "filho_chefe_c": dict(skin="#f2d4b8", hair="#d8b86a", hair_style="messy", shirt="#5a7a3a", shirt2="#7a5232", pants="#4a3a2a", shoes="#5a3a22",
+                          armband=False, helmet=False, cap=None, age="adult", build="slim", glasses=True, freckles=True, label="o filho do chefe (nosso, óculos de inventor)"),
+    "chefe_viking_c": dict(skin="#e8bc98", hair="#1e1a1e", hair_style="long", shirt="#7a7a82", shirt2="#5a4a3a", pants="#3a2e24", shoes="#2a2018",
+                           armband=False, helmet=False, cap=None, age="adult", build="wide", beard=True, emblema="#2ad07a", label="o chefe (nosso, barba preta, emblema verde)"),
+    "viking_c": dict(skin="#e0b48e", hair="#c8a23a", hair_style="long", shirt="#8a4a2a", shirt2="#6a3a22", pants="#3a3a3a", shoes="#2a2018",
+                     armband=False, helmet=False, cap=None, age="adult", build="wide", beard=True, label="viking (nosso, loiro de barba)"),
+    "guerreira_viking_c": dict(skin="#f0d0b4", hair="#5a3a22", hair_style="braids", shirt="#1e6a7a", shirt2="#15505c", pants="#3a2e24", shoes="#2a2018",
+                               armband=False, helmet=False, cap="headband", cap_c="#e5383b", age="adult", build="slim", label="a guerreira (nossa, tranças)"),
+})
+
+# 01/01 manhã — ImaginaSó (tornado em Curitiba): meteorologista = cabelo preto curto, capa de chuva AMARELA
+CHARS.update({
+    "meteorologista_c": dict(skin="#c89068", hair="#141014", hair_style="short", shirt="#ffd23a", shirt2="#e8b82a", pants="#2a3a5a", shoes="#141418",
+                             armband=False, helmet=False, cap=None, age="adult", glasses=True, label="a meteorologista (nossa, capa amarela)"),
+})
