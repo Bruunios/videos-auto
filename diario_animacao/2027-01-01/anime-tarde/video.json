@@ -1,0 +1,35 @@
+{
+ "canal": "anime",
+ "formato": "descubra",
+ "obra": "Haikyuu!! (mangá de Haruichi Furudate; anime 2014–2020, Production I.G; filme 'A Batalha do Lixão' 2024)",
+ "tema": "Haikyuu!! — formato 'descubra qual é o anime': Hinata (~1,63 m) quer voar; criança, vê na TV o 'Pequeno Gigante' de Karasuno; no fundamental o clube só tem ele, treina sozinho 3 anos; no último ano monta um time emprestado e perde no 1º jogo para Kageyama, o 'Rei da Quadra'; jura vingança; no ensino médio o primeiro que encontra no ginásio de Karasuno é Kageyama; brigam e são expulsos do treino pelo capitão Daichi; o time de Kageyama o largou sozinho na final (tirano); nasce o ataque rápido: Hinata pula de olhos fechados e Kageyama põe a bola na mão dele; os 'corvos caídos' voltam a voar (rodada da tarde)",
+ "origem_tema": "formula.py: repetir a fórmula do acerto 'Só ele nasceu sem poder' (My Hero Academia, IG 8,3x) — shōnen popular + underdog entendido em 1 s ('o menor quer ser o maior')",
+ "titulo": "Nessa escola, o menor quer voar #anime",
+ "descricao": "Nessa escola, o menor do time quer ser o maior atacante. Um rival que ele odeia, uma jogada maluca de olhos fechados e um time que todo mundo chamava de decadente, numa versão animada do Studio Anime Flash. Descobriu qual é o anime? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.",
+ "hashtags_yt_ig": "#anime #otaku #animebrasil #animes #volei",
+ "hashtags_tiktok": "#anime #foryou #otaku #animebrasil #volei",
+ "protagonista": "baixinho_c",
+ "estrutura": "'descubra qual é o anime' — abertura pelo lugar ('Nessa escola...'), quadro 0 = o baixinho voando por cima da rede; pistas do vago (baixinho, pequeno gigante na TV) ao claro (rei da quadra, expulsos do treino, jogada de olhos fechados, corvos); re-gancho 'Mas o pior ainda vem'; final 'E aí, descobriu qual é o anime?'; cartões contador/versus",
+ "look": "vivo",
+ "musicas": [
+  "09_escola",
+  "06_tensao",
+  "08_treino",
+  "08_heroico"
+ ],
+ "fontes": [
+  "https://ovicio.com.br/haikyu-10-fatos-sobre-shoyo-hinata/",
+  "https://wikipedia.com/wiki/Shoyo_Hinata"
+ ],
+ "data": "2027-01-01",
+ "rodada": "tarde",
+ "buffer": {
+  "asset": "6b37f19c72f9a1108d01c1f9",
+  "youtube": "6b37f1ab5491fab3504a6a38",
+  "instagram": "6b37f1ab392b2fb2d3d8318c",
+  "tiktok": "6b37f1acbb0f54f22d954e75"
+ },
+ "duracao_s": 63.0,
+ "dueAt": "2027-01-01T18:00:00-03:00",
+ "checa": "ok na 2ª rodada (63,0 s; 1ª tinha 1,4 s parado em 16,5 s, corrigido)"
+}

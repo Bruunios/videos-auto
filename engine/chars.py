@@ -2021,3 +2021,35 @@ CHARS.update({
     "meteorologista_c": dict(skin="#c89068", hair="#141014", hair_style="short", shirt="#ffd23a", shirt2="#e8b82a", pants="#2a3a5a", shoes="#141418",
                              armband=False, helmet=False, cap=None, age="adult", glasses=True, label="a meteorologista (nossa, capa amarela)"),
 })
+
+# 01/01 tarde — Filme em Minutos (menina da ilha que adota um bichinho do espaço — versão NOSSA, "descubra qual é"):
+# menina = cabelo castanho em MARIAS-CHIQUINHAS com FLOR AMARELA (marca), vestido verde-água | irmã = cabelo preto
+# cacheado, regata coral, FAIXA turquesa (marca) | assistente social = terno cinza, óculos, gravata vinho (marca)
+CHARS.update({
+    "menina_ilha_c": dict(skin="#c8906a", hair="#5a3a22", hair_style="pigtails", shirt="#2ad0b0", shirt2="#1eb096", pants=None, dress="#2ad0b0", shoes="#f4e0a8",
+                          armband=False, helmet=False, cap=None, age="kid", flowers="#ffd23a", label="a menina (nossa, flor amarela)"),
+    "irma_ilha_c": dict(skin="#b8805a", hair="#141014", hair_style="long_curly", shirt="#ff7a5a", shirt2="#e85a3a", pants="#2a3a5a", shoes="#f4e0a8",
+                        armband=False, helmet=False, cap="headband", cap_c="#2ad0b0", age="adult", build="slim", label="a irmã mais velha (nossa, faixa turquesa)"),
+    "assistente_c": dict(skin="#e8c4a4", hair="#3a2a22", hair_style="side", shirt="#7a7a84", shirt2="#5a5a64", pants="#5a5a64", shoes="#141418",
+                         armband=False, helmet=False, cap=None, age="adult", build="wide", glasses=True, tie="#8a1e3a", label="a assistente social (nosso, terno cinza)"),
+})
+
+# 01/01 tarde — ImaginaSó (gafanhotos no Sul): agrônoma = cabelo preto cacheado, camisa verde-limão, BONÉ amarelo (marca)
+CHARS.update({
+    "agronoma_c": dict(skin="#a86a48", hair="#141014", hair_style="curly", shirt="#8ad03a", shirt2="#6ab02a", pants="#4a5a7a", shoes="#5a3a26",
+                       armband=False, helmet=False, cap="bone", cap_c="#ffd23a", age="adult", label="a agrônoma (nossa, boné amarelo)"),
+})
+
+# 01/01 tarde — Studio Anime Flash (o baixinho que quer voar no vôlei — versão NOSSA, "descubra qual é"):
+# baixinho = cabelo castanho-claro bagunçado, uniforme VINHO, MUNHEQUEIRA AMARELA (marca: faixa amarela na testa), bem menor
+# rei da quadra = alto, cabelo azul-petróleo com undercut, uniforme vinho, EMBLEMA de coroa dourada (marca), cara fechada
+# capitão do time = careca de barba curta, uniforme vinho, braçadeira branca | colegas antigos = leo, caio, gui
+CHARS.update({
+    "baixinho_c": dict(skin="#f2d0b0", hair="#c8904a", hair_style="messy", shirt="#8a1e3a", shirt2="#6a1428", pants="#141418", shoes="#f4f0e8",
+                       armband=False, helmet=False, cap="headband", cap_c="#ffd23a", age="adult", build="slim", label="o baixinho (nosso, faixa amarela)"),
+    "rei_quadra_c": dict(skin="#f4dcc4", hair="#1e5a6a", hair_style="undercut", shirt="#8a1e3a", shirt2="#6a1428", pants="#141418", shoes="#f4f0e8",
+                         armband=False, helmet=False, cap=None, age="adult", emblema="#f2c94c", label="o rei da quadra (nosso, emblema dourado)"),
+    "capitao_volei_c": dict(skin="#c89068", hair="#141014", hair_style="bald", shirt="#8a1e3a", shirt2="#6a1428", pants="#141418", shoes="#f4f0e8",
+                            armband="#f8f4ec", helmet=False, cap=None, age="adult", build="wide", beard=True, label="o capitão (nosso, braçadeira branca)"),
+})
+CHARS.update({"baixinho_kid_c": dict(CHARS["baixinho_c"], age="kid", shirt="#f2c94c", shirt2="#d8ae34", pants="#2a3a5a", label="o baixinho criança (nosso, faixa amarela)")})

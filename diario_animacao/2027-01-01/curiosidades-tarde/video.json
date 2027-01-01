@@ -1,0 +1,33 @@
+{
+ "canal": "curiosidades",
+ "tema": "E se uma nuvem de gafanhotos cobrisse o céu do Sul? (hipótese; caso real de jun/2020: nuvem de Schistocerca cancellata saiu do Paraguai, cruzou a Argentina e chegou a ~100 km de Uruguaiana (Agência Brasil, 27/06/2020); emergência fitossanitária no RS e SC em 25/06/2020 (MAPA); a nuvem podia comer num dia o equivalente à colheita que alimentaria 2.500 pessoas; gafanhoto come ~o próprio peso por dia; ovos no chão geram nova nuvem; perdas de arroz no Sul nos anos 1930–40; frio e pulverização aérea controlam) (rodada da tarde)",
+ "origem_tema": "formula.py: repetir a fórmula do acerto 'E se um tsunami atingisse o Recife?' (desastre/fenômeno num lugar do Brasil, com caso real); último da sequência",
+ "titulo": "E se gafanhotos cobrissem o céu? #gafanhotos",
+ "descricao": "Ao meio-dia, o sol some atrás de milhões de asas. Em 2020, uma nuvem de gafanhotos chegou a uns 100 km de Uruguaiana e o governo declarou emergência no RS e em SC. E você: ficaria pra salvar a lavoura ou fugia correndo? Comenta qual E se você quer no próximo!",
+ "hashtags_yt_ig": "#curiosidades #gafanhotos #riograndedosul #agro #natureza",
+ "hashtags_tiktok": "#curiosidades #foryou #gafanhotos #riograndedosul #agro",
+ "protagonista": "agronoma_c",
+ "estrutura": "narrativa linear 'E se' com caso real (2020) + mapa da rota + cartões contador/lista/versus; re-gancho 'Mas o pior ainda vem'; final em loop ('o céu já está escurecendo' → 'E se uma nuvem...')",
+ "look": "quente",
+ "musicas": [
+  "01_suspense_pulsante",
+  "06_tensao",
+  "03_aventura_epica"
+ ],
+ "fontes": [
+  "https://agenciabrasil.ebc.com.br/geral/noticia/2020-06/argentinos-monitoram-nuvem-de-gafanhotos",
+  "https://www.canalrural.com.br/agricultura/aconteceu-em-2020-governo-declara-estado-de-emergencia-por-nuvem-de-gafanhoto/",
+  "https://estado.rs.gov.br/portaria-do-ministerio-declara-emergencia-fitossanitaria-no-rs-pelo-risco-de-nuvem-de-gafanhotos"
+ ],
+ "data": "2027-01-01",
+ "rodada": "tarde",
+ "buffer": {
+  "asset": "6b37f2ee3334fdbea48e6bdf",
+  "youtube": "6b37f2fc7dc5efb27360f51b",
+  "instagram": "6b37f2fd85d68a419c5999ef",
+  "tiktok": "6b37f2fd7dc5efb27360f553"
+ },
+ "duracao_s": 66.1,
+ "dueAt": "2027-01-01T18:00:00-03:00",
+ "checa": "ok na 3ª renderização (66,1 s)"
+}

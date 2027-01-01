@@ -1,0 +1,34 @@
+{
+ "canal": "filmes",
+ "formato": "descubra",
+ "obra": "Lilo & Stitch (live-action 2025, Dean Fleischer Camp, Disney; animação de 2002)",
+ "tema": "Lilo & Stitch (live-action 2025, 1º filme de 2025 a passar de US$ 1 bilhão) — formato 'descubra qual é o filme': o Experimento 626, criado pelo cientista Jumba, quase indestrutível, condenado ao exílio, rouba uma nave e cai no Havaí (Kauai); Lilo, órfã, mora com a irmã mais velha Nani, que trabalha o dia todo; a assistente social ameaça levar a Lilo; no abrigo de animais ela escolhe o 'cachorro' mais estranho; ele destrói a casa, a festa e o emprego da Nani; Jumba e Pleakley (um olho só) chegam disfarçados de turistas para caçá-lo; acidente no mar, Lilo afunda, Stitch (que não nada) mergulha e salva; 'ohana quer dizer família, família quer dizer nunca abandonar' (rodada da tarde)",
+ "origem_tema": "sucesso recente e popular com criança e família (1º filme de 2025 a passar de US$ 1 bi; férias de janeiro); formula.py: repetir a fórmula de premissa entendida em 1 s",
+ "titulo": "Nessa ilha, ela adotou um alien #filmes",
+ "descricao": "Nessa ilha, uma menina adota um bichinho achando que é cachorro, mas ele foi criado pra destruir. Um cientista maluco, um agente de um olho só e uma frase sobre família, numa versão animada do Filme em Minutos. Descobriu qual é o filme? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.",
+ "hashtags_yt_ig": "#filmes #cinema #animacao #filmesinfantis #familia",
+ "hashtags_tiktok": "#filmes #foryou #cinema #animacao #familia",
+ "protagonista": "menina_ilha_c",
+ "estrutura": "'descubra qual é o filme' — abertura pelo lugar ('Nessa ilha...'), quadro 0 = menina abraçando o 'cachorro' azul do espaço; pistas do vago (ilha, alien) ao claro (bichinho azul, abrigo, agente de um olho só, turistas, 'família quer dizer ninguém fica pra trás'); re-gancho 'Mas o pior ainda vem'; cartões lista e contador",
+ "look": "pastel",
+ "musicas": [
+  "09_comedia",
+  "06_tensao",
+  "05_drama_piano"
+ ],
+ "fontes": [
+  "https://www.cnnbrasil.com.br/pop/cinema/live-action-de-lilo-stitch-ultrapassa-us-1-bilhao-em-bilheteria-global/",
+  "https://www.sportskeeda.com/us/movies/disney-s-live-action-lilo-stitch-ending-explained-do-lilo-nani-live-apart"
+ ],
+ "data": "2027-01-01",
+ "rodada": "tarde",
+ "buffer": {
+  "asset": "6b37ef8428e81da6694c4a3e",
+  "youtube": "6b37ef9557624d7ef7e412b8",
+  "instagram": "6b37ef9557624d7ef7e412b9",
+  "tiktok": "6b37ef96bb0f54f22d942dbb"
+ },
+ "duracao_s": 62.7,
+ "dueAt": "2027-01-01T18:00:00-03:00",
+ "checa": "ok (62,7 s, nada parado > 1 s)"
+}
