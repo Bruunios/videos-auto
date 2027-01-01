@@ -2,8 +2,8 @@
  "anime": {
   "padrao_mediana": {
    "youtube": 1342,
-   "instagram": 157.5,
-   "tiktok": 132
+   "instagram": 158.5,
+   "tiktok": 131.5
   },
   "acertos": [
    {
@@ -11,8 +11,8 @@
     "titulo": "One Punch Man resumido",
     "x": {
      "youtube": 1.67,
-     "instagram": 9.03,
-     "tiktok": 1.18
+     "instagram": 8.98,
+     "tiktok": 1.19
     }
    },
    {
@@ -20,8 +20,8 @@
     "titulo": "Frieren resumido com spoiler",
     "x": {
      "youtube": 1.03,
-     "instagram": 8.81,
-     "tiktok": 2.54
+     "instagram": 8.76,
+     "tiktok": 2.55
     }
    },
    {
@@ -29,8 +29,8 @@
     "titulo": "Code Geass: o final resumido",
     "x": {
      "youtube": 1.0,
-     "instagram": 0.9,
-     "tiktok": 5.47
+     "instagram": 0.89,
+     "tiktok": 5.55
     }
    },
    {
@@ -38,8 +38,8 @@
     "titulo": "Sakamoto Days: o assassino virou caixa #anime",
     "x": {
      "youtube": 0.96,
-     "instagram": 9.1,
-     "tiktok": 0.96
+     "instagram": 9.05,
+     "tiktok": 1.0
     }
    },
    {
@@ -47,8 +47,8 @@
     "titulo": "Mob Psycho 100: o mestre falso #anime",
     "x": {
      "youtube": 0.75,
-     "instagram": 8.57,
-     "tiktok": 2.77
+     "instagram": 8.52,
+     "tiktok": 2.79
     }
    },
    {
@@ -56,8 +56,8 @@
     "titulo": "Diários de uma Apotecária: o segredo #anime",
     "x": {
      "youtube": 1.09,
-     "instagram": 8.33,
-     "tiktok": 0.77
+     "instagram": 8.29,
+     "tiktok": 0.78
     }
    },
    {
@@ -65,7 +65,7 @@
     "titulo": "Dandadan: a vovó virou gato #anime",
     "x": {
      "youtube": 0.78,
-     "instagram": 9.07,
+     "instagram": 9.02,
      "tiktok": 0.69
     }
    },
@@ -74,7 +74,7 @@
     "titulo": "Tensei Slime: o homem virou gosma #anime",
     "x": {
      "youtube": 0.0,
-     "instagram": 3.08,
+     "instagram": 3.07,
      "tiktok": 0.38
     }
    }
@@ -85,7 +85,7 @@
    "tema": "Tensei Slime (That Time I Got Reincarnated as a Slime) — a reviravolta: Satoru, 37 anos, leva uma facada protegendo um colega e renasce como slime com o poder de engolir/copiar e uma voz sábia; vira amigo do dragão Veldora (preso há 300 anos), ganha o nome Rimuru Tempest e engole o dragão para soltá-lo; dar nome aos monstros faz eles evoluírem; funda a cidade Tempest; um reino humano ataca, Shion cai, Rimuru vira Lorde Demônio e traz ela de volta",
    "x": {
     "youtube": 0.0,
-    "instagram": 3.08,
+    "instagram": 3.07,
     "tiktok": 0.38
    }
   },
@@ -169,7 +169,7 @@
     "x": {
      "youtube": 0.87,
      "instagram": 6.56,
-     "tiktok": 1.02
+     "tiktok": 1.04
     }
    }
   ],
@@ -180,7 +180,7 @@
    "x": {
     "youtube": 0.87,
     "instagram": 6.56,
-    "tiktok": 1.02
+    "tiktok": 1.04
    }
   },
   "videos_depois_do_acerto": 2,
@@ -189,7 +189,7 @@
  },
  "filmes": {
   "padrao_mediana": {
-   "youtube": 1455,
+   "youtube": 1468,
    "instagram": 338.0,
    "tiktok": 0
   },
@@ -198,7 +198,7 @@
     "data": "2026-12-21",
     "titulo": "Vingadores: Ultimato resumido",
     "x": {
-     "youtube": 2.02,
+     "youtube": 2.04,
      "instagram": 3.84
     }
    },
@@ -206,7 +206,7 @@
     "data": "2026-12-21",
     "titulo": "Duna: Parte Três resumido",
     "x": {
-     "youtube": 1.33,
+     "youtube": 1.46,
      "instagram": 4.42
     }
    },
@@ -214,7 +214,7 @@
     "data": "2026-12-24",
     "titulo": "Jurado Nº 2: o final #clinteastwood",
     "x": {
-     "youtube": 0.96,
+     "youtube": 0.95,
      "instagram": 3.98
     }
    },
@@ -222,7 +222,7 @@
     "data": "2026-12-26",
     "titulo": "Zootopia 2: o vilão era ele #zootopia2",
     "x": {
-     "youtube": 0.94,
+     "youtube": 0.95,
      "instagram": 3.72
     }
    },
@@ -238,7 +238,7 @@
     "data": "2026-12-27",
     "titulo": "Cliff Booth: o final explicado #bradpitt",
     "x": {
-     "youtube": 0.87,
+     "youtube": 0.89,
      "instagram": 4.46
     }
    },
@@ -254,7 +254,7 @@
     "data": "2026-12-29",
     "titulo": "Superman: a mensagem secreta #superman",
     "x": {
-     "youtube": 0.47,
+     "youtube": 1.11,
      "instagram": 3.94
     }
    }
@@ -264,12 +264,12 @@
    "titulo": "Superman: a mensagem secreta #superman",
    "tema": "Superman (2025, James Gunn; 1º no Top 10 de filmes da Netflix Brasil no Natal de 2026) — a reviravolta: a parte estragada da mensagem de Jor-El e Lara mandava Kal-El governar os humanos; Lex invade a Fortaleza, conserta e divulga; população se vira contra ele; clone Ultraman; universo de bolso com kriptonita; Lois e Senhor Incrível salvam; prisão vira buraco negro em Metrópolis; Krypto ajuda; Ultraman no vórtice; Lois publica os crimes do Lex no Planeta Diário e ele é preso; Superman escolhe proteger a Terra",
    "x": {
-    "youtube": 0.47,
+    "youtube": 1.11,
     "instagram": 3.94
    }
   },
   "videos_depois_do_acerto": 2,
-  "fracassos_seguidos": 2,
+  "fracassos_seguidos": 0,
   "acao": "REPETIR A FÓRMULA de \"Superman: a mensagem secreta #superman\" (2026-12-29) — faltam 3 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  }
 }
