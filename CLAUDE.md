@@ -35,7 +35,7 @@ Skill em `skills_animacao/cem-espectadores/` (leia o SKILL.md; `C=skills_animaca
   o número de palavras e os fatos.
 - **B) Vídeo pronto, antes de publicar** (entre os passos 7 e 8): `python3 $C preparar out/final.mp4 /tmp/cem_<canal> --roteiro roteiro.txt`,
   abra TODAS as folhas, dê as notas, `simular`. Trecho com excesso ≥ 3 pessoas → conserte a CENA em `scenes.py` (trocar cartão parado por
-  ação, cenário novo etc.) e refaça render, trava `checa`, capa e compressão (passos 6 e 7). **No máximo 1 rodada de conserto do vídeo.** Não refaça a voz nesta
+  ação, cenário novo etc.) e refaça render, trava `checa`, capa e compressão (passos 6 e 7). **Até 2 rodadas de conserto do vídeo**, se couber no horário. Quem conserta é você, sozinho, sem esperar o Bruno. Não refaça a voz nesta
   etapa, só se houver erro de verdade na fala. Depois do conserto, rode o teste de novo.
 - O teste NÃO bloqueia o post: se depois do conserto o veredito ainda for "deve travar", poste no horário e avise o Bruno. Se faltar
   tempo para o conserto sem atrasar o post, poste a versão que passou nas travas e avise. Nunca suavize as notas para passar.
