@@ -7,6 +7,7 @@ from chars import character, PAPER_DEFS
 from scenes import SCENES
 import scenes as _SCN
 LOOK = os.environ.get("LOOK") or getattr(_SCN, "LOOK", None)
+LEVE = bool(getattr(_SCN, "LEVE", False))   # ritmo leve (Bruno, 01/01/2027): cenas longas, atuação dentro da cena, sem edição forçada
 TRANS = getattr(_SCN, "TRANS", None)   # lista de transições a revezar (opcional)
 from collections import OrderedDict
 import motion as MO
@@ -42,6 +43,22 @@ for sc in SCENES:
     pos = k + 1
 for i, sc in enumerate(SCENES):
     sc["t1"] = SCENES[i + 1]["t0"] if i + 1 < len(SCENES) else TOTAL
+
+
+
+def quando(sc, trecho):
+    """segundos, dentro da cena, em que o trecho da fala começa (número = o próprio tempo)"""
+    if isinstance(trecho, (int, float)):
+        return float(trecho)
+    k0 = starts[next(i for i, w in enumerate(words) if w["s"] >= sc["t0"] - 0.01)]
+    k = joined.find(norm(trecho), k0)
+    if k < 0:
+        raise SystemExit(f"trecho não encontrado: {trecho}")
+    wi = max(i for i, st in enumerate(starts) if st <= k)
+    if words[wi]["s"] >= sc["t1"]:
+        raise SystemExit(f"o trecho cai depois do fim da cena: {trecho}")
+    return max(0.0, words[wi]["s"] - sc["t0"])
+
 
 # ---------- legendas ----------
 cap_words = []
@@ -330,16 +347,37 @@ def prepare(sc):
         if ac is sc["main"]:
             last = 0.0
             for w in ws_:
-                if w - last >= 0.8 and w < dur_ - 0.45:   # gesto a cada palavra forte (regra de dinâmica)
+                if w - last >= (2.2 if LEVE else 0.8) and w < dur_ - 0.45:   # gesto a cada palavra forte (regra de dinâmica)
                     times.append(w); last = w
         elif dur_ > 1.6:
             times.append(dur_ * rnd.uniform(0.4, 0.6))
         ac["keys"] = [(t, MO.resolve(seq[i % len(seq)])) for i, t in enumerate(times)]
+    # ações dirigidas: acoes=[("trecho da fala", dict(expr=, pose=, ir=x, dur=s, flip=))] — a cena dura e o personagem atua
+    for ac in chars_:
+        a = ac["a"]
+        if not a.get("acoes"):
+            continue
+        keys = [(0.0, MO.resolve(a.get("pose") or "stand"))]
+        ac["exprs"], ac["movs"], ac["flips"] = [(0.0, a["expr"])], [], [(0.0, a)]
+        cx_ = a["x"] + 150 * a["s"] if "x" in a else 540
+        for tr, o in sorted(((quando(sc, tr), o) for tr, o in a["acoes"]), key=lambda q: q[0]):
+            if o.get("expr"):
+                ac["exprs"].append((tr, o["expr"]))
+            if "ir" in o:
+                d_ = o.get("dur", max(0.6, abs(o["ir"] - cx_) / 330))
+                ac["movs"].append((tr, d_, o["ir"] - cx_)); cx_ = o["ir"]
+            if "flip" in o:
+                b_ = dict(ac["flips"][-1][1]); b_["flip"] = o["flip"]; ac["flips"].append((tr, b_))
+            if o.get("pose"):
+                keys.append((tr, MO.resolve(o["pose"])))
+        ac["keys"] = keys
     # entradas automáticas (pop / slide pelo lado / drop) com atraso escalonado
     for i, ac in enumerate(acts):
         a = ac["a"]
         if "enter" in a:
             ac["enter"] = a["enter"]
+        elif LEVE:                          # ritmo leve: o personagem já está na cena (entrada só se pedir com enter=)
+            ac["enter"] = None
         elif a.get("anim") in ("run_left", "run_right", "fall", "rise", "drift", "lower", "down") + MO.CORPO:
             ac["enter"] = None
         elif len(acts) == 1 or a.get("lying") or a.get("s", 1) > 2.0:
@@ -361,7 +399,8 @@ def prepare(sc):
     # corte de batida: cenas longas ganham um segundo enquadramento no meio
     dur = sc["t1"] - sc["t0"]
     sc["beat"] = None
-    if sc.get("beats", True) and dur > 2.3 and sc.get("cam") not in ("up", "down"):
+    sc["marcas"] = [(quando(sc, m[0]),) + tuple(m[1:]) for m in sc.get("camera", [])]
+    if sc.get("beats", not LEVE) and dur > 2.3 and sc.get("cam") not in ("up", "down"):
         mids = [x for x in sc["wstarts"] if 0.9 < x < dur - 0.8]
         if mids:
             sc["beat"] = min(mids, key=lambda x: abs(x - dur / 2)) - 0.03
@@ -579,6 +618,8 @@ def trans_of(i):
     sc = SCENES[i]
     if sc.get("trans"):
         return sc["trans"]
+    if LEVE and not TRANS:
+        return "cut"
     lst = TRANS or TRANS_AUTO
     return lst[(i * 5 + 3) % len(lst)] if i > 0 else "whip_h"
 
@@ -594,7 +635,7 @@ def aplica_trans(fr, kind, p_, saindo):
         return glitch_trans(fr, p_)
     if kind == "flash":
         f2 = fr.convert("RGBA"); f2.alpha_composite(Image.new("RGBA", (OW, OH), (255, 255, 255, int(255 * p_)))); return f2.convert("RGB")
-    if kind == "cut":
+    if kind in ("cut", "fade"):
         return fr
     return chicote(fr, sgn * p_ * 420, p_ * 260)
 
@@ -611,6 +652,16 @@ def camera(sc, lt, u, dur):
     # câmera
     cam = sc.get("cam", "in")
     cx, cy = CW / 2, CH / 2
+    if sc.get("marcas"):
+        # câmera dirigida: camera=[("trecho", zoom, x, y[, duração])] — desliza entre os enquadramentos, sem cortar
+        m0 = sc["marcas"][0]
+        z, cx, cy = m0[1], m0[2] * SC, m0[3] * SC
+        for m in sc["marcas"][1:]:
+            k = ease((lt - m[0]) / (m[4] if len(m) > 4 else 1.4))
+            z, cx, cy = z + (m[1] - z) * k, cx + (m[2] * SC - cx) * k, cy + (m[3] * SC - cy) * k
+        return z + 0.03 * ease(u), cx, cy
+    if LEVE and cam in ("punch", "zoom_out_fast"):
+        cam = "in"
     if cam == "in":
         z = 1.0 + 0.10 * ease(u)
     elif cam == "out":
@@ -744,6 +795,15 @@ def render_frame(sc, t, leg=True):
                 p = MO.walk_mix(p, walk_w, math.floor(walk_ph / 0.55) * 0.55)
             p = MO.quant(p)
             expr = a["expr"]
+            if "exprs" in ac:
+                expr = [e_ for t_, e_ in ac["exprs"] if t_ <= lt][-1]
+                a = [q_ for t_, q_ in ac["flips"] if t_ <= lt][-1]
+                for t_, d_, dist_ in ac["movs"]:
+                    k_ = (lt - t_) / d_
+                    dx += dist_ * SC * ease(k_)
+                    if 0 < k_ < 1:          # anda até o lugar, com passos de verdade
+                        w_ = min(1.0, 5 * k_, 5 * (1 - k_)); f_ = (lt - t_) * 2 * math.pi * 1.7
+                        p = MO.quant(MO.walk_mix(p, w_, f_)); dy -= abs(math.sin(f_)) * 9 * SC * w_
             if a.get("expr2") and sc.get("beat") and lt >= sc["beat"]:
                 expr = a["expr2"]
             tk = 0.0
@@ -792,7 +852,7 @@ def render_frame(sc, t, leg=True):
             x += (w0 - im.width) / 2
             y += h0 - im.height
         # "bounce" no ritmo das palavras (ator principal)
-        elif ac is sc.get("main") and not a.get("lying"):
+        elif ac is sc.get("main") and not a.get("lying") and not LEVE:
             sq = 0.0
             for wsx in sc["wstarts"]:
                 k = lt - wsx
@@ -934,7 +994,7 @@ def sfx_auto():
         n = 0
         for nome, off, vol in c:
             t = t0 + off
-            if n >= 3 or nome in usados or t - ult.get(nome, -9) < 2.5:
+            if n >= (1 if LEVE else 3) or nome in usados or t - ult.get(nome, -9) < 2.5:
                 continue
             ev.append((nome, t + n * .12, vol, max(.5, d - off + .25))); ult[nome] = t; usados.add(nome); n += 1
     return ev
@@ -946,7 +1006,8 @@ def sfx_events():
         t0 = sc["t0"]
         if i > 0 and not sc.get("no_whoosh"):
             tk = trans_of(i)
-            ev.append(({"glitch": "glitch", "zoom": "swoosh_down"}.get(tk, "whoosh"), t0 - 0.12, 0.22))
+            if not (LEVE and tk in ("cut", "fade")):
+                ev.append(({"glitch": "glitch", "zoom": "swoosh_down"}.get(tk, "whoosh"), t0 - 0.12, 0.22))
         if sc.get("beat") is not None:
             ev.append(("whoosh", t0 + sc["beat"] - 0.08, 0.14))
         for ac in sc["acts"]:
@@ -978,7 +1039,13 @@ def _quadro(f):
     fr = render_frame(SCENES[si], t, leg=False).convert("RGB")
     WT = 0.2
     sc_ = SCENES[si]
-    if si + 1 < len(SCENES) and t > sc_["t1"] - WT:
+    fade_ = lambda i: i < len(SCENES) and trans_of(i) == "fade"
+    if si > 0 and fade_(si) and t < sc_["t0"] + 0.5:      # fusão suave: muda de lugar ou de tempo
+        ant = render_frame(SCENES[si - 1], t, leg=False).convert("RGB")
+        fr = Image.blend(ant, fr, ease((t - sc_["t0"]) / 0.5))
+    elif fade_(si + 1) and t > sc_["t1"] - WT:
+        pass
+    elif si + 1 < len(SCENES) and t > sc_["t1"] - WT:
         p_ = ((t - (sc_["t1"] - WT)) / WT) ** 3
         fr = aplica_trans(fr, trans_of(si + 1), p_, True)
     elif si > 0 and t < sc_["t0"] + WT:
@@ -1016,8 +1083,9 @@ def main():
     if PREVIEW:
         os.makedirs("preview", exist_ok=True)
         for i, sc in enumerate(SCENES):
-            t = sc["t0"] + (sc["t1"] - sc["t0"]) * 0.6
-            render_frame(sc, t).convert("RGB").resize((360, 640)).save(f"preview/{i:02d}.jpg", quality=85)
+            for j, u_ in enumerate((0.05, 0.35, 0.65, 0.95) if LEVE else (0.6,)):      # cena longa: 4 momentos
+                t = sc["t0"] + (sc["t1"] - sc["t0"]) * u_
+                render_frame(sc, t).convert("RGB").resize((360, 640)).save(f"preview/{i:02d}{'abcd'[j] if LEVE else ''}.jpg", quality=85)
             sc.pop("_cam", None)
         print("preview ok")
         return

@@ -30,6 +30,7 @@ Responda em português do Brasil, curto. `S` abaixo é a pasta desta skill.
 - **5 é um vídeo normal do canal**, não "ruim". Use 7 ou mais só quando um estranho pararia o dedo, e 3 ou menos quando o trecho dá motivo para sair. Se quase tudo ficou acima de 6, você está sendo gentil: refaça.
 - curiosidade: falta saber algo que ele quer saber? emocao: sente algo? visual: imagem nova, em movimento, diferente da anterior? clareza: entende de primeira, sem conhecer a obra? sem_som: dá para acompanhar só com imagem e legenda?
 - `riscos` é opcional, força de 1 a 3. Nomes que os perfis reconhecem: `lento`, `sem_novidade`, `ja_sei`, `erro`, `confuso`, `previsivel`, `texto_ruim`, `sem_som_perde`, `cara_de_ia`, `frio`. O `texto` aparece como motivo de saída: escreva no passado, do ponto de vista da pessoa, citando o que está na tela.
+- Cena longa e calma não é defeito. Marque `lento` só quando a história não anda, e não peça mais cortes, carimbos ou textos como conserto.
 - Seja mais duro com os primeiros 8 segundos.
 - Não olhe as métricas do vídeo antes de dar as notas. Se já viu, diga que o teste não foi às cegas.
 - Se foi você quem fez o vídeo nesta conversa, dê as notas num contexto novo, quando houver como. Senão, avise que a nota pode estar generosa.
