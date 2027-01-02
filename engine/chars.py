@@ -2096,3 +2096,23 @@ CHARS.update({
                            armband=False, helmet=False, cap=None, age="adult", earrings=True, label="você"),
 })
 CHARS.update({"voce_kid_c": dict(CHARS["voce_celular_c"], age="kid", label="você, dez anos antes")})
+
+# 02/01 tarde — Studio Anime Flash (o labirinto do dragão — versão NOSSA, "descubra qual é"):
+# irmão = cabelo castanho-escuro bagunçado, armadura azul-petróleo, BRAÇADEIRA DOURADA (marca) | irmã = cabelo ruivo-escuro em tranças, túnica verde, FLOR NO CABELO (marca)
+# maga = cabelo lavanda em maria-chiquinha, túnica laranja, BRINCOS (marca, + cajado) | anão = careca, barba ruiva, roupa marrom, BARBA (marca, + panela)
+CHARS.update({
+    "irmao_cav_c": dict(skin="#e8c0a0", hair="#4a2e1e", hair_style="messy", shirt="#3a7a8a", shirt2="#2e6270", pants="#2a2a34", shoes="#3a2a20",
+                        armband="#f2c94c", helmet=False, cap=None, age="adult", label="o irmão"),
+    "irma_maga_c": dict(skin="#f2d8c0", hair="#a0402a", hair_style="braids", shirt="#4a8a5a", shirt2="#3a7048", pants=None, dress="#4a8a5a", shoes="#3a2a20",
+                        armband=False, helmet=False, cap=None, age="adult", flowers=True, label="a irmã"),
+    "maga_elfa_c": dict(skin="#f6e0d0", hair="#c8b8e8", hair_style="pigtails", shirt="#e07a2a", shirt2="#c8621e", pants=None, dress="#e07a2a", shoes="#5a3a26",
+                        armband=False, helmet=False, cap=None, age="adult", build="slim", earrings=True, label="a maga elfa"),
+    "anao_coz_c": dict(skin="#d9a27c", hair="#b84a2a", hair_style="bald", shirt="#6a5a3a", shirt2="#54462c", pants="#3a3026", shoes="#2a1e14",
+                       armband=False, helmet=False, cap=None, age="adult", build="wide", beard=True, beard_c="#c8582a", label="o anão cozinheiro"),
+})
+
+# 02/01 tarde — Filme em Minutos (os brinquedos no lixão — versão NOSSA): o dono (adulto jovem) usa "theo"; a menina = cabelo preto em maria-chiquinha, vestido amarelo com SARDAS (marca)
+CHARS.update({
+    "menina_caixa_c": dict(skin="#c98a62", hair="#1e1410", hair_style="pigtails", shirt="#f2c24a", shirt2="#d8a42a", pants=None, dress="#f2c24a", shoes="#e5484d",
+                           armband=False, helmet=False, cap=None, age="kid", freckles=True, label="a menina"),
+})

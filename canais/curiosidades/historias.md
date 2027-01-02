@@ -23,7 +23,7 @@ Cada parte funciona sozinha: 1 frase lembra a mudança. Não conta como tema rep
 ## Banco de ideias (marque `usada` com a data; crie novas quando restarem 3; confira o historico_animacao.json)
 | Ideia | Situação |
 |---|---|
-| E se não existissem carros e todo mundo só andasse a pé? | roteiro pronto abaixo, para a tarde de 02/01/2027 |
+| E se não existissem carros e todo mundo só andasse a pé? | usada 02/01/2027 (tarde, parte 1: a vó e o hospital) |
 | E se ninguém precisasse dormir? | nova |
 | E se o dinheiro não existisse? | nova |
 | E se cada pessoa só pudesse falar cem palavras por dia? | nova |

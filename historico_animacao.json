@@ -215,6 +215,13 @@
    "rodada": "manhã",
    "obra": "Jogos Vorazes: Amanhecer na Colheita (The Hunger Games: Sunrise on the Reaping, 2026, Francis Lawrence)",
    "formato": "descubra"
+  },
+  {
+   "data": "2027-01-02",
+   "tema": "Toy Story 3 (2010) — formato 'descubra qual é o filme', uma cena só: o forno do lixão; o dono vai pra faculdade e o saco vai pro lixo por engano; creche do urso rosa com cheiro de morango (ditador); o urso engana o cowboy e todos caem na caçamba; esteira; o urso escapa e deixa todos; a vaqueira segura a mão do astronauta, todos dão as mãos e fecham os olhos; os bonequinhos verdes salvam com a garra; o urso amarrado no caminhão de lixo; bilhete com endereço; o dono entrega os brinquedos à menina (rodada da tarde)",
+   "protagonista": "cowboy_pano (bg55)",
+   "titulo": "Nesse lixão, eles vão pro fogo #filmes",
+   "rodada": "tarde"
   }
  ],
  "curiosidades": [
@@ -426,6 +433,13 @@
    "protagonista": "voce_celular_c",
    "titulo": "E se você ficasse sem internet? #celular",
    "rodada": "manhã"
+  },
+  {
+   "data": "2027-01-02",
+   "tema": "E se não existissem carros? — história inventada do ImaginaSó (o mundo sem carros, parte 1): a vó do Nico cai, o hospital fica a 40 km (10 horas a pé), ele puxa a maca, as pernas travam no km 2, o carteiro e a rua inteira levam a vó de mão em mão até o hospital (rodada da tarde)",
+   "protagonista": "nico",
+   "titulo": "E se não existissem carros? #curiosidades",
+   "rodada": "tarde"
   }
  ],
  "anime": [
@@ -638,6 +652,13 @@
    "rodada": "manhã",
    "obra": "Kimi ni Todoke (Karuho Shiina; anime 2009, Production I.G)",
    "formato": "descubra"
+  },
+  {
+   "data": "2027-01-02",
+   "tema": "Dungeon Meshi (Delicious in Dungeon) — formato 'descubra qual é o anime', uma cena só: o dragão que engoliu a irmã cai; dentro só os ossos; a maga elfa confessa que estuda magia antiga proibida, faz o círculo com o próprio sangue, junta os ossos e usa a carne do dragão; desmaia; a irmã acorda; o anão cozinha o dragão (ensopado e pizza) (rodada da tarde)",
+   "protagonista": "irmao_cav_c",
+   "titulo": "Nesse labirinto, a morte tem volta #anime",
+   "rodada": "tarde"
   }
  ]
 }
