@@ -48,6 +48,8 @@ Em 01/01/2027 ele decidiu **manter** o formato por enquanto (acha que a queda é
 | Filmes e Anime | Uma cena só, com a pergunta no início | 02/01/2027 | 0 | |
 | Os três | Ritmo leve: cenas de 3 a 8 s, sem carimbo nem cartão | 02/01/2027 | 0 | |
 | ImaginaSó (tarde) | História inventada: um mundo que muda uma coisa só e as consequências, contada pelo Nico | 02/01/2027 | 0 | |
+| Os três | Estilo das técnicas (câmera viajando por dentro da cena) | 02/01/2027 | 0 | |
+| Os três | Roteiro com arco (70, pico, respiro) e storytelling (5 ganchos, plantio e colheita) | 02/01/2027 | 0 | |
 | ImaginaSó (manhã) | Abertura longa e calma, com "você" | 02/01/2027 | 0 | |
 
 ## Histórico de decisões
@@ -55,3 +57,4 @@ Em 01/01/2027 ele decidiu **manter** o formato por enquanto (acha que a queda é
 - 01/01/2027: Bruno manteve o formato que esconde o nome; rever com 10 vídeos por canal depois do Ano Novo.
 - 01/01/2027: Bruno pediu ritmo leve nos três canais (referência: Tramas que Grudam). Como muda junto com os outros testes de 02/01, compare primeiro o conjunto com os vídeos antigos; não dê o crédito a uma mudança só.
 - 01/01/2027: Bruno pediu histórias inventadas no ImaginaSó, além dos E se com base real. Manhã = real, tarde = história.
+- 02/01/2027: Bruno aprovou o estilo das técnicas e pediu o arco do roteiro e as skills de storytelling. Tudo entrou junto: compare o conjunto com os vídeos de dezembro, sem dar o crédito a uma mudança só.

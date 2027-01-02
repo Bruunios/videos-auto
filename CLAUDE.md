@@ -45,6 +45,10 @@ fazer as cenas). A ideia: a cena inteira é desenhada em vetor a cada quadro e a
 - **Conferência**: prévia com 4 momentos por cena; olhe todas. Render ~5 min para cada 30 s: rode em segundo plano, com limite de 35 min por vídeo. Trava `checa ... 1.8`. Se o tempo apertar, prefira menos técnicas bem-feitas a atrasar o post.
 - No video.json: `"estilo": "tecnicas"` e a lista `"tecnicas"` usadas, para comparar os números com os vídeos antigos.
 
+**STORYTELLING (pedido do Bruno em 02/01/2027) — OBRIGATÓRIO em todo roteiro dos 3 canais, nas 2 rodadas.** ANTES de escrever, leia `skills_animacao/storytelling/NOSSO_JEITO.md` e siga o passo a
+passo (ele aponta para as skills da mesma pasta): promessa em 1 frase, 5 ganchos antes de escolher, conflito com dono até ~10 s, um detalhe plantado que volta no fim, fecho que conversa com o começo. No aviso ao
+Bruno, 1 linha por canal com o gancho escolhido.
+
 **ARCO DO ROTEIRO (referência que o Bruno mandou em 02/01/2027, reel do @czaar.dev) — em todo roteiro dos 3 canais.** O arco de escola (apresenta, sobe devagar, clímax no meio, desce) perde
 a pessoa antes da subida. Use este, pensando na tensão de 0 a 100:
 - **0–5 s: já começa em 70.** Parece que a história estava acontecendo antes de a pessoa chegar. Sem apresentação.
