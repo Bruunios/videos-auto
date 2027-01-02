@@ -6,7 +6,8 @@ Números de cada vídeo: `numeros.json`.
 
 ## Filme em Minutos
 **Continuar**
-- Franquia grande ou estreia recente (Duna 3, Vingadores, Thunderbolts, Superman, Pecadores, Cliff Booth): 13 vídeos, 23,8 s de mediana, 10 passaram de 1.000. O resto: 14,2 s, 1 de 12.
+- **Herói ou franquia que todo mundo conhece** (Duna, Vingadores com Thanos e Doutor Destino, Thunderbolts, Superman, Homem-Aranha, Harry Potter): 8 vídeos, 23,0 s de mediana, 7 passaram de 1.000 e a mediana foi de 1.411 views. O resto: 16,4 s, 4 de 17. O Bruno também apontou Thanos, Superman e Harry Potter como os que deram bom. Dê preferência a esse tipo, sempre com obra nova (sem repetir histórico).
+- Estreia ou filme recente comentado também vai bem (Pecadores, Cliff Booth, Zootopia 2, Jurado Nº 2: 4 de 4 passaram de 1.000).
 
 **Parar**
 - Clássico antigo sem ligação com o momento (O Grande Truque, Clube da Luta, Duro de Matar, Alcatraz, Esqueceram de Mim, Gremlins): 6 vídeos, 14,1 s, nenhum passou de 1.000.
@@ -31,6 +32,9 @@ Números de cada vídeo: `numeros.json`.
 ## Os três canais
 **Parar**
 - Cartão escuro com número no lugar de uma cena e explicação de data, lugar ou origem logo depois do gancho. Vem só da simulação dos 100 espectadores de 01/01; confirmar com números reais.
+
+**De olho**
+- Queda no Instagram: de 18 a 29/12, 27 de 66 vídeos passaram de 1.000; em 30 e 31/12, 1 de 9 (tempo mediano caiu de 19,7 s para 15,0 s; curtidas de 10 para 2). Causa não provada: coincide com o começo do formato que esconde o nome, mas o ImaginaSó também caiu. Pode ser a semana do réveillon.
 
 ## Testes em andamento
 | Canal | O que muda | Começou | Vídeos | Resultado |
