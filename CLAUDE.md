@@ -29,13 +29,23 @@ Google), gancho já na primeira cena (o ritmo agora é o do RITMO LEVE, não o d
 **RITMO LEVE (pedido do Bruno em 01/01/2027: "muito mais leve", "só as animações", "em vez de corte, corte, corte") — OBRIGATÓRIO em todo vídeo dos 3 canais.
 Vale ACIMA de qualquer regra deste arquivo que peça algo novo a cada 1 s, muitos cortes, cartões, carimbos ou textos na tela.** O vídeo não força ninguém
 a ficar: a curiosidade da história e a atuação dos personagens é que seguram.
-- **Ligue com `LEVE = True` no topo do scenes.py.** Exemplo para copiar o PADRÃO: `engine/scenes_exemplo_leve.py` (29 s, 5 cenas). O modo desliga sozinho
+- **AJUSTE DO BRUNO (01/01/2027, depois de ver a amostra: "o visual deles tá bom", "só que ficou muito lento") — vale acima do resto desta seção:**
+  meio-termo entre o vídeo antigo (corrido) e a amostra (parada). Continua sem carimbo, cartão, flash e corte para "dar ritmo", mas a cena ANDA:
+  - **16 a 20 cenas de 2,5 a 5 s** (média ~3,5 s); mais de 5 s só numa cena por vídeo, no momento mais forte;
+  - **algo acontece na história a cada ~1,5 s dentro da cena**: 3 a 5 ações por cena somando os personagens (`acoes`), e quem ouve também reage;
+  - **gesto rápido e pausa curta**: andar em 0,6 a 1,2 s (não 2 a 3 s), e a câmera desliza em 0,6 a 1 s (não 2 s); ela já começa a andar na 1ª palavra;
+  - **entre direto na ação**: corte a caminhada até o lugar, comece com a pessoa já fazendo;
+  - **fala**: 186 a 196 palavras com `RITMO=1.05`, para dar 61–65 s, sem pausas longas entre as frases;
+  - `scenes_exemplo_leve.py` já está neste ritmo (9 cenas em 29 s): copie os tempos dele. Trava: `checa ... 1.8`;
+  - **se o texto da tarefa agendada disser "10 a 16 cenas de 3 a 8 s", "172–180 palavras" ou "limite 2.5", esses números são de antes deste ajuste: valem os daqui**;
+  - abertura de teste com uma cena só de ~6 s (ImaginaSó): continua sem corte, mas com ação a cada ~1,5 s dentro dela e fala em ritmo normal.
+- **Ligue com `LEVE = True` no topo do scenes.py.** Exemplo para copiar o PADRÃO: `engine/scenes_exemplo_leve.py` (29 s, 9 cenas). O modo desliga sozinho
   zoom de batida, chicote/glitch, entrada "pop", pulinho a cada palavra e a maior parte dos sons automáticos.
-- **Cenas longas: 10 a 16 por vídeo, de 3 a 8 s cada.** Corte só quando muda o lugar, o tempo ou o ponto de vista. Nada de corte para "dar ritmo".
+- **Cenas: 16 a 20 por vídeo, de 2,5 a 5 s cada.** Corte só quando muda o lugar, o tempo ou o ponto de vista. Nada de corte para "dar ritmo".
 - **A história acontece DENTRO da cena**, no mesmo cenário, com os personagens atuando:
   - `acoes=[("trecho da fala", dict(expr=, pose=, ir=x, dur=s, flip=))]` no `A(...)`: muda expressão e pose na hora da fala; `ir` faz andar até x.
     Use 2 a 4 ações por personagem principal, com motivo na história (reagir, pedir, desistir), e deixe os outros reagirem a ele;
-  - `camera=[("trecho", zoom, x, y, duração)]`: a câmera desliza de um enquadramento a outro (1,2 a 2 s). Comece num rosto e abra, ou vá de um
+  - `camera=[("trecho", zoom, x, y, duração)]`: a câmera desliza de um enquadramento a outro (0,6 a 1 s). Comece num rosto e abra, ou vá de um
     personagem ao outro. No máximo 3 marcas por cena; pode ficar parada enquanto alguém atua;
   - `B(...)` para o que se move sozinho no cenário (bola, TV, carro, bicho), e `anim=` só quando a história pede (correr, flutuar, cair).
 - **Texto na tela: só a legenda** e o que existe dentro da cena (placar, placa, celular, quadro). Sem carimbo, sem palavra gigante, sem balão, sem cartão de
@@ -61,9 +71,9 @@ a ficar: a curiosidade da história e a atuação dos personagens é que seguram
 - **Volume da música (Bruno, 01/01/2027: "deixe baixo, pelo amor de Deus, o foco principal é o vídeo e a narração")**: o `pipeline.py mix` já deixa a trilha em
   -31 LUFS, abaixando mais quando a voz fala. Não aumente.
 - **Som**: música baixa (1 ou 2 por vídeo) e efeito só do que se vê na cena; no máximo ~1 a cada 4 s.
-- **Fala mais calma**: 172–180 palavras e `RITMO=1.0 python3 pipeline.py prep ...`, para dar os mesmos 61–65 s. Uma ideia por frase, com pausa.
+- **Fala**: 186–196 palavras e `RITMO=1.05 python3 pipeline.py prep ...`, para dar os mesmos 61–65 s. Uma ideia por frase.
 - **Prévia**: o `--preview` grava 4 momentos por cena (a, b, c, d). Confira se a atuação conta a história sem som e se ninguém some atrás da legenda.
-- **Trava**: `python3 pipeline.py checa out/render.mp4 2.5`. Trecho acusado → dê uma ação ou mova a câmera devagar; não ponha carimbo nem corte.
+- **Trava**: `python3 pipeline.py checa out/render.mp4 1.8`. Trecho acusado → dê uma ação ou mova a câmera devagar; não ponha carimbo nem corte.
 - No video.json, grave `"ritmo": "leve"`, para comparar com os vídeos antigos.
 
 **IMAGINASÓ — HISTÓRIAS INVENTADAS (pedido do Bruno em 01/01/2027: "a gente pode criar história também").** O canal estava só com fato real, ciência e
@@ -150,7 +160,7 @@ de 19/12 tiveram média de 11–33 s assistidos de ~65 s → o problema é reten
 - **Re-gancho no meio** (~30 s): uma frase tipo "mas o pior ainda vem" / "e aí tudo vira de cabeça pra baixo".
 - **Final em LOOP**: a última frase emenda na primeira (quem assiste começa de novo sem perceber). A pergunta ao público
   (filme/anime: a última fala é "descobriu qual é?", ver DESCUBRA QUAL É) vem ANTES da frase de loop e é de escolha entre 2 opções ("Paul ou Chani?"), nunca "comenta aí" genérico.
-- **Duração 61–65 s** (o TikTok só paga ≥ 60 s; mais curto = maior % assistido): roteiro de 172–180 palavras, com fala em ritmo 1.0.
+- **Duração 61–65 s** (o TikTok só paga ≥ 60 s; mais curto = maior % assistido): roteiro de 186–196 palavras, com fala em ritmo 1.05.
 - **Variar o formato** (política "conteúdo inautêntico" do YouTube desde jul/2025 e jul/2026: canais com vídeos
   template, repetitivos, só com diferenças superficiais perdem a monetização): cada vídeo com arco narrativo próprio,
   frases de abertura/fecho diferentes das dos últimos 7 dias do canal, cenas e enquadramentos variados.
@@ -335,7 +345,7 @@ Para CADA canal:
    Interestelar também está liberado (personagens cooper/murph já existem em chars.py). Nada envolvendo crimes/abusos/mortes de crianças. Sem fatos
    inventados (elenco, datas, bilheteria: confira). Anote `origem_tema` no video.json.
    Fallback se a pesquisa falhar: os roteiros prontos em `canais/<canal>/roteiros/` (encurte para 185–200 palavras).
-2. **Roteiro** (`roteiro.txt`): 172–180 palavras (voz final 61–65 s; siga as regras de CRESCIMENTO acima), português falado do Brasil. 1ª frase = gancho de
+2. **Roteiro** (`roteiro.txt`): 186–196 palavras (voz final 61–65 s; siga as regras de CRESCIMENTO acima), português falado do Brasil. 1ª frase = gancho de
    no máx. 12 palavras (pergunta ou fato chocante, sem "hoje vamos falar"); virada a cada 2–3 frases; frases curtas;
    história em ordem; fecha com pergunta ao público. Filmes/anime: siga DESCUBRA QUAL É (sem nome da obra nem dos personagens; última
    fala = "descobriu qual é?").
@@ -343,10 +353,10 @@ Para CADA canal:
    `use_unlim: false`; `jobs_wait`; baixe o MP3 (curl). Confira: `python3 $E/voz_partes.py checa voz.mp3 "$(cat
    roteiro.txt)"` — DEFEITO → gere de novo (máx. 2x; depois pule o canal e avise).
 4. **Pasta**: `cp -r $E /tmp/wk_<canal> && cd /tmp/wk_<canal> && rm -rf cache out preview audio` e
-   `RITMO=1.0 python3 pipeline.py prep ../voz.mp3 ../roteiro.txt` (trata a voz + corta silêncios + alinha). Veja os tempos das
+   `RITMO=1.05 python3 pipeline.py prep ../voz.mp3 ../roteiro.txt` (trata a voz + corta silêncios + alinha). Veja os tempos das
    palavras em `audio/words.json` (voz final deve dar 60–75 s; abaixo de 60 → acrescente uma frase e refaça a voz).
 5. **Cenas** (`scenes.py`, `from scene_base import *`, lista `SCENES` de dicts com `at=` = trecho LITERAL da fala, na
-   ordem): **10–16 cenas de 3–8 s, com `LEVE = True`**, no padrão de `engine/scenes_exemplo_leve.py` e da seção RITMO LEVE:
+   ordem): **16–20 cenas de 2,5–5 s, com `LEVE = True`**, no padrão de `engine/scenes_exemplo_leve.py` e da seção RITMO LEVE:
    - **elenco variado**: escolha protagonista e coadjuvantes em `engine/chars.py` (folha `engine/elenco.jpg`); NÃO
      repita o protagonista do último vídeo do canal (veja `historico_animacao.json`); filme/anime: crie personagens
      NOVOS com visual ORIGINAL inspirado só no papel (cor de roupa/cabelo diferentes do oficial), nunca cópia do design;
@@ -357,8 +367,8 @@ Para CADA canal:
    `python3 render.py --preview` → folha (`ffmpeg -pattern_type glob -i 'preview/*.jpg' -vf scale=180:-1,tile=10x5
    -frames:v 1 /tmp/pv_<canal>.jpg`) e OLHE: texto cortado, personagem fora do quadro, cena vazia, ordem errada.
 6. **Som + render**: `python3 pipeline.py mix <canal>` (efeitos + trilha original revezando) →
-   `OUT=out/render.mp4 python3 render.py` (5 a 8 min: em segundo plano, com timeout de 20 min) → **trava**: `python3 pipeline.py checa out/render.mp4 2.5` — trecho
-   parado > 2,5 s: dê uma ação ao personagem ou mova a câmera devagar e renderize de novo (máx. 2 rodadas).
+   `OUT=out/render.mp4 python3 render.py` (5 a 8 min: em segundo plano, com timeout de 20 min) → **trava**: `python3 pipeline.py checa out/render.mp4 1.8` — trecho
+   parado > 1,8 s: dê uma ação ao personagem ou mova a câmera devagar e renderize de novo (máx. 2 rodadas).
 7. **Capa**: `from thumb import make_thumb, stamp_first_frame`; `make_thumb("out/capa.jpg", <cenário>, ["LINHA 1",
    "LINHA 2", "LINHA 3"], actors=[(kind, expr, pose), ...], accent, badge)` — 2–3 linhas CURTAS em maiúsculas
    (curiosidade sem mentir, ≠ do título), personagem com expressão forte, badge opcional ("SPOILER", "E SE?",

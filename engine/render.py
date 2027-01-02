@@ -347,8 +347,12 @@ def prepare(sc):
         if ac is sc["main"]:
             last = 0.0
             for w in ws_:
-                if w - last >= (2.2 if LEVE else 0.8) and w < dur_ - 0.45:   # gesto a cada palavra forte (regra de dinâmica)
+                if w - last >= (1.3 if LEVE else 0.8) and w < dur_ - 0.45:   # gesto a cada palavra forte (regra de dinâmica)
                     times.append(w); last = w
+        elif LEVE:                          # quem ouve também reage, a cada ~2 s, fora do compasso do principal
+            t_ = rnd.uniform(0.7, 1.4)
+            while t_ < dur_ - 0.4:
+                times.append(t_); t_ += rnd.uniform(1.6, 2.4)
         elif dur_ > 1.6:
             times.append(dur_ * rnd.uniform(0.4, 0.6))
         ac["keys"] = [(t, MO.resolve(seq[i % len(seq)])) for i, t in enumerate(times)]
@@ -364,7 +368,7 @@ def prepare(sc):
             if o.get("expr"):
                 ac["exprs"].append((tr, o["expr"]))
             if "ir" in o:
-                d_ = o.get("dur", max(0.6, abs(o["ir"] - cx_) / 330))
+                d_ = o.get("dur", max(0.5, abs(o["ir"] - cx_) / 520))
                 ac["movs"].append((tr, d_, o["ir"] - cx_)); cx_ = o["ir"]
             if "flip" in o:
                 b_ = dict(ac["flips"][-1][1]); b_["flip"] = o["flip"]; ac["flips"].append((tr, b_))
@@ -657,7 +661,7 @@ def camera(sc, lt, u, dur):
         m0 = sc["marcas"][0]
         z, cx, cy = m0[1], m0[2] * SC, m0[3] * SC
         for m in sc["marcas"][1:]:
-            k = ease((lt - m[0]) / (m[4] if len(m) > 4 else 1.4))
+            k = ease((lt - m[0]) / (m[4] if len(m) > 4 else 0.9))
             z, cx, cy = z + (m[1] - z) * k, cx + (m[2] * SC - cx) * k, cy + (m[3] * SC - cy) * k
         return z + 0.03 * ease(u), cx, cy
     if LEVE and cam in ("punch", "zoom_out_fast"):
