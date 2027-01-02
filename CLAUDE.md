@@ -26,6 +26,25 @@ como referência principal (além do exemplo v2): tema puxado de algo em alta no
 Google), gancho já na primeira cena (o ritmo agora é o do RITMO LEVE, não o desses vídeos), personagens originais, 61–65 s, título curto (filme/anime: SEM o nome, ver DESCUBRA QUAL É; ImaginaSó: "E se..."), capa com
 3 linhas + badge (SPOILER / E SE?), post às 09:00 nas 3 plataformas. Não mude o formato sem o Bruno pedir.
 
+**ESTILO APROVADO (Bruno, 02/01/2027: "perfeito, é isso que eu quero que os próximos vídeos fiquem") — OBRIGATÓRIO em todo vídeo dos 3 canais. Vale ACIMA do RITMO LEVE e
+de qualquer outra regra de ritmo, câmera e cenário; o que não conflitar continua valendo.** Exemplo: `engine/scenes_exemplo_tecnicas.py` com as cenas de `engine/bg49.py` (leia os dois antes de
+fazer as cenas). A ideia: a cena inteira é desenhada em vetor a cada quadro e a câmera viaja por dentro dela; cada frase tem uma IMAGEM que conta a ideia, não um personagem parado falando.
+- **Ferramentas de `bg49.py`**: `TELA(fn)` (cena inteira em função do tempo, com `bg=VAZIO`, `camera=[(0,1,540,960)]`, `auto_sfx=False`), `lente(t, [(t, zoom, x, y)], svg)` (câmera, sem perder nitidez),
+  `gente(...)` (vivo, parado), `anda(...)` (passo de verdade), `entre(t, chaves)`, `su(k)`. Cada cena recebe `t` em segundos; os gestos caem na palavra certa.
+- **Por vídeo: 16 a 22 cenas de 1,5 a 5 s**, com pelo menos 8 usando uma técnica, no mínimo 6 técnicas diferentes:
+  1) emenda por forma ou pelo escuro (algo cobre a tela e vira a cena seguinte); 2) rosto → objeto → abre e revela quem está do lado; 3) sombra na parede que mostra o passado, o medo ou o que falta, e se desfaz;
+  4) câmera que desce ou sobe por andares, quartos ou janelas; 5) mão que entra e muda o objeto (tira, planta, escreve, rasga); 6) acompanhar de lado com o fundo correndo em camadas;
+  7) vista de cima com o caminho sendo riscado; 8) objeto que se transforma em outro; 9) multidão reagindo; 10) detalhe enorme (olho, relógio, sola) que abre para a cena. Invente outras.
+- **Cenas novas para cada história**, em `bg50.py`+ (importando o último): cenário detalhado, 3 profundidades, gente ao fundo com vida própria. NÃO repita as cenas prontas do `bg49.py` em todo vídeo:
+  reuse as ferramentas, não as imagens (fora a história do mundo sem carros, no máximo 1 cena pronta por vídeo). Varie quais técnicas abrem o vídeo.
+- **É o jeito de animar que se aproveita, nunca a obra dos outros**: não copie história, texto, personagem, sequência de cenas nem visual do @aprendendocomvitinho ou de outro canal.
+- **Movimento o tempo todo, sem correria**: a câmera anda e assenta; 1 ação nova a cada ~1 s; nada de carimbo, cartão, palavra gigante, flash. Legenda em y 1500–1680: nada importante ali.
+- **Efeitos sonoros (o Bruno sentiu falta)**: TODO movimento importante tem som, no instante certo: 2 a 5 por cena, `sfx=[("nome", atraso, volume)]` com volume 0,35 a 0,6 (abaixo de 0,3 não se ouve). Câmera viajando = whoosh/vento;
+  mão = paper; coisa nascendo = pop; risco = pencil; passo = passos; revelação = ding/sparkle. Varie e nunca cubra a voz. Isto substitui o "no máximo ~1 a cada 4 s".
+- **Música**: a trilha original do canal, baixinha, escolhida pelo clima da história e trocada na virada. Não use as `retro_*` (ele não gostou) nem música de artista.
+- **Conferência**: prévia com 4 momentos por cena; olhe todas. Render ~5 min para cada 30 s: rode em segundo plano, com limite de 35 min por vídeo. Trava `checa ... 1.8`. Se o tempo apertar, prefira menos técnicas bem-feitas a atrasar o post.
+- No video.json: `"estilo": "tecnicas"` e a lista `"tecnicas"` usadas, para comparar os números com os vídeos antigos.
+
 **RITMO LEVE (pedido do Bruno em 01/01/2027: "muito mais leve", "só as animações", "em vez de corte, corte, corte") — OBRIGATÓRIO em todo vídeo dos 3 canais.
 Vale ACIMA de qualquer regra deste arquivo que peça algo novo a cada 1 s, muitos cortes, cartões, carimbos ou textos na tela.** O vídeo não força ninguém
 a ficar: a curiosidade da história e a atuação dos personagens é que seguram.
