@@ -47,7 +47,7 @@ Em 01/01/2027 ele decidiu **manter** o formato por enquanto (acha que a queda é
 |---|---|---|---|---|
 | Filmes e Anime | Uma cena só, com a pergunta no início | 02/01/2027 | 0 | |
 | Os três | Ritmo leve: cenas de 3 a 8 s, sem carimbo nem cartão | 02/01/2027 | 0 | |
-| ImaginaSó (tarde) | História inventada, em primeira pessoa, com o Nico | 02/01/2027 | 0 | |
+| ImaginaSó (tarde) | História inventada: um mundo que muda uma coisa só e as consequências, contada pelo Nico | 02/01/2027 | 0 | |
 | ImaginaSó (manhã) | Abertura longa e calma, com "você" | 02/01/2027 | 0 | |
 
 ## Histórico de decisões

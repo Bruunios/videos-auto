@@ -63,8 +63,9 @@ a ficar: a curiosidade da história e a atuação dos personagens é que seguram
 **IMAGINASÓ — HISTÓRIAS INVENTADAS (pedido do Bruno em 01/01/2027: "a gente pode criar história também").** O canal estava só com fato real, ciência e
 desastre. Agora são 2 linhas, e as duas começam com "E se...?":
 - **Rodada da MANHÃ: E se com base real** (como antes, mas preferindo o que está em *Continuar* no `aprendizados.md`).
-- **Rodada da TARDE: história inventada nossa**, contada em primeira pessoa pelo Nico. Siga `canais/curiosidades/historias.md` (regras, personagens, banco de
-  ideias e roteiro pronto). Aqui NÃO precisa de tema em alta nem de 2 fontes; precisa ser original, clara e dar vontade de saber o final.
+- **Rodada da TARDE: história inventada nossa, com consequência**: o mundo muda UMA coisa simples ("e se não existissem carros?") e o Nico conta em primeira
+  pessoa como é viver nele. Tudo na história é consequência lógica da mudança. Siga `canais/curiosidades/historias.md` (regras, personagens, banco de
+  ideias e roteiro pronto). Aqui NÃO precisa de tema em alta nem de 2 fontes; precisa ser original, clara e fazer a pessoa se imaginar lá.
 - No video.json: `"linha": "historia"` ou `"linha": "real"`, e `"parte"` quando tiver continuação. Com 10 vídeos de história com número, compare as duas linhas
   (tempo no Instagram, views, comentários), mostre ao Bruno e proponha a proporção.
 

@@ -1,31 +1,37 @@
 # ImaginaSó — histórias inventadas (pedido do Bruno em 01/01/2027)
 
+"A gente cria a história, mas com uma consequência: e se todo mundo só andasse a pé, não existissem carros?" (Bruno)
+
+É o "E se...?" de sempre do canal, só que contado como história, por alguém que **vive naquele mundo**.
 Narrador fixo: **Nico** (`nico`: cabelo cacheado castanho-avermelhado, óculos, blusa verde, lenço amarelo). Família: **vó Nena** (`vo_nena`: coque branco, blusa roxa).
 Use sempre o mesmo visual. Personagens e histórias são NOSSOS: não usar premissa, nome, cena ou visual de outro canal (nada do "Miguel" nem de "Nessa cidade...").
 
 ## Como é uma história
-- **Uma regra estranha num lugar comum**, dita na 1ª frase como "E se...?", e o Nico contando em primeira pessoa como quem vive aquilo.
-- Estrutura: a regra → 2 ou 3 exemplos engraçados do dia a dia → o dia em que a regra falhou → um prazo ou um perigo → uma descoberta que piora tudo → pergunta de escolha.
-- Uma situação só, poucos personagens, fala simples. Cada frase tem que dar vontade de ouvir a próxima.
-- O final fica aberto e pede uma decisão ("Você abriria a porta?"). Não explique o mistério.
-- Leve e para qualquer idade: mistério e humor, sem violência e sem criança em perigo.
-- Não apresente como fato. Na descrição: "História original do ImaginaSó".
+- **Uma mudança só no mundo**, simples, que qualquer um entende em 1 segundo e já imaginou. Dita na 1ª frase como "E se...?".
+- **Tudo é consequência dessa mudança.** Pergunte "e aí, o que mudaria?" e siga a corrente: primeiro o óbvio, depois o engraçado, depois o que ninguém pensou. Nada de
+  magia extra, monstro ou mistério solto: o mundo muda uma regra e o resto obedece à lógica.
+- Estrutura: a mudança → 3 a 5 consequências no dia a dia (as boas e as chatas) → um problema que só existe por causa dela, com o Nico no meio → como se resolve →
+  pergunta que compara aquele mundo com o nosso.
+- Uma situação principal, poucos personagens, fala simples. Mostre a consequência acontecendo na cena, não só na fala.
+- Leve e para qualquer idade, sem violência e sem criança em perigo.
+- É imaginação: não apresente como fato. Número citado (distância, tempo) tem que fazer sentido. Na descrição: "História original do ImaginaSó".
 
 ## Continuação
-Se a história passar da mediana do canal (tempo no Instagram ou comentários), faça a parte 2 na próxima vaga de história, resolvendo uma pergunta e abrindo outra. Até 3 partes.
-A parte 2 tem que funcionar sozinha: 1 frase lembra a regra. Não conta como tema repetido.
+Se passar da mediana do canal (tempo no Instagram ou comentários), faça a parte 2 na próxima vaga, com outra consequência do mesmo mundo. Até 3 partes.
+Cada parte funciona sozinha: 1 frase lembra a mudança. Não conta como tema repetido.
 
-## Banco de ideias (marque `usada` com a data; crie novas quando restarem 3)
+## Banco de ideias (marque `usada` com a data; crie novas quando restarem 3; confira o historico_animacao.json)
 | Ideia | Situação |
 |---|---|
-| E se a sua sombra chegasse cinco minutos antes de você? | roteiro pronto abaixo, para a tarde de 02/01/2027 |
-| E se cada mentira sua criasse um degrau a mais na escada de casa? | nova |
-| E se, uma vez por ano, chovesse pra cima e levasse tudo que não está preso? | nova |
-| E se as fotos da sua parede mudassem enquanto você dorme? | nova |
-| E se você recebesse todo dia uma carta sua, escrita amanhã? | nova |
-| E se os objetos perdidos da cidade voltassem todos na mesma noite? | nova |
+| E se não existissem carros e todo mundo só andasse a pé? | roteiro pronto abaixo, para a tarde de 02/01/2027 |
+| E se ninguém precisasse dormir? | nova |
+| E se o dinheiro não existisse? | nova |
+| E se cada pessoa só pudesse falar cem palavras por dia? | nova |
+| E se o celular só funcionasse uma hora por dia? | nova |
+| E se todo mundo tivesse o mesmo rosto? | nova |
+| E se a noite durasse uma semana? | nova |
 
-## Roteiro pronto: a sombra
-Título: "E se sua sombra chegasse antes? #historia"
+## Roteiro pronto: o mundo sem carros
+Título: "E se não existissem carros? #curiosidades"
 
-E se a sua sombra chegasse cinco minutos antes de você? Na minha cidade é assim. Eu sou o Nico. De manhã, a minha sombra já está tomando café, e eu ainda estou calçando o tênis. Todo mundo aqui usa isso. Se a sombra chega mancando, a gente desce a escada devagar. Se ela chega rindo, a gente corre pra saber o motivo. A minha avó só sai de casa depois de olhar a dela. Ontem, eu cheguei no trabalho, e a minha sombra estava encostada na parede, tremendo. Ela apontava pro corredor. Eu tinha cinco minutos. Então eu fiz o que ninguém faz: fui pelo outro lado. Nada aconteceu. Voltei pra casa rindo e abri a porta. A sombra da minha avó estava na sala, sozinha. Esperei cinco minutos. Dez. Uma hora. A minha avó não chegou. Aí eu olhei pro chão. A minha sombra também tinha sumido. Ela foi atrás da minha avó. E agora eu estou vendo três sombras voltando pela rua. A minha, a dela, e uma que eu não conheço. Você abriria a porta?
+E se não existissem carros, e todo mundo só andasse a pé? No meu mundo é assim. Eu sou o Nico. A primeira coisa que você ia estranhar é o silêncio. Dá pra ouvir passarinho no meio da avenida. A rua virou quintal: tem horta onde seria a faixa de ônibus. Ninguém mora longe do trabalho, porque longe não existe. O meu fica a vinte minutos, e eu já gastei quatro tênis esse ano. Tênis aqui é mais caro que celular. Pizza só chega quente se a pizzaria for na esquina. E a praia? Eu nunca vi. São quatro dias andando. Só que ontem a minha avó passou mal. E o hospital fica a quarenta quilômetros. Andando, são dez horas. Eu coloquei ela numa maca e comecei a puxar. No segundo quilômetro, minhas pernas travaram. Aí uma porta abriu. Depois outra. A rua inteira veio. Cada vizinho levou a minha avó por um pedaço do caminho. A gente chegou de madrugada, e ela ficou bem. No seu mundo, ela chegaria em meia hora. Mas será que alguém abriria a porta?
