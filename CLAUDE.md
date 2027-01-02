@@ -41,6 +41,17 @@ a ficar: a curiosidade da história e a atuação dos personagens é que seguram
 - **Texto na tela: só a legenda** e o que existe dentro da cena (placar, placa, celular, quadro). Sem carimbo, sem palavra gigante, sem balão, sem cartão de
   número, lista ou versus. Exceções: a pergunta "qual é o filme/anime?" (no começo ou no fim, conforme o formato do dia), o aviso "versão animada do <canal>"
   pequeno e, se fizer falta para entender, o papel do personagem 1 vez, pequeno.
+- **CENÁRIOS DETALHADOS (Bruno, 01/01/2027: "pode criar mais cenários, deixa mais detalhados")**: com menos cortes, o cenário fica mais tempo na tela e precisa
+  aguentar. Em todo vídeo:
+  - **crie pelo menos 2 cenários novos por vídeo**, feitos para aquela história, em `bg49.py`+ (importando o último), devolvendo `Cen`. Padrão de
+    capricho: `bg48.py` (folha `engine/folha_cenarios_detalhados.jpg`): rua_de_cima, janela_de_fora, corredor_escola, casa_cortada, quintal,
+    ponto_onibus, quarto_detalhado, biblioteca_antiga, terraco (quase todos com `noite=`; leia o topo do arquivo para saber onde vão os pés);
+  - **o que é detalhado aqui**: 3 camadas (fundo, meio, chão com objetos, e às vezes algo na frente); pelo menos 12 objetos próprios do lugar, 2 deles
+    contando algo da história ou do dono; textura (tijolo, madeira, azulejo); luz com direção e sombra no chão; objetos usados e fora do lugar, não
+    tudo alinhado; versão de dia e de noite quando fizer sentido;
+  - **varie o ângulo**: no mínimo 3 por vídeo entre visto de cima, pela janela, em perspectiva (corredor, rua), casa cortada, por trás de um objeto, close;
+  - centro livre para os personagens e nada importante atrás da legenda (y 1500–1680). Sem nome, logo ou lugar oficial de filme/anime;
+  - **não use cenário liso ou quase vazio**; se usar um antigo simples, acrescente objetos com `bg() + svg`. Atualize a folha e faça commit.
 - **Transição**: corte simples, ou `trans="fade"` quando muda o lugar ou o tempo. Sem flash, tremida ou partículas, a não ser num momento único da história.
 - **Abertura**: já na situação, com o rosto ou a imagem estranha, e a câmera abre devagar. O gancho é a frase e a situação, não o efeito.
 - **Som**: música baixa (1 ou 2 por vídeo) e efeito só do que se vê na cena; no máximo ~1 a cada 4 s.

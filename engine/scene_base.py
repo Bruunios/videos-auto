@@ -3,6 +3,7 @@ from bg24 import *
 from bg33 import *        # cenários em camadas (parallax)
 from bichos import *      # animais e carros novos
 from comidas import *     # comidas novas
+from bg48 import rua_de_cima, janela_de_fora, corredor_escola, casa_cortada, quintal, ponto_onibus, quarto_detalhado, biblioteca_antiga, terraco   # cenários detalhados
 
 FEET = 1490
 KIDS = ()
