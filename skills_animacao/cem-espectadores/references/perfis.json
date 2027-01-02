@@ -1,0 +1,23 @@
+{
+ "_obs": "Plateia e pesos são suposições, não dados medidos. Ajuste com `conferir` quando houver números reais. share soma 100. gosto = peso das notas (curiosidade, emocao, visual, clareza). paciencia: 1 = média; maior = aguenta mais.",
+ "referencia": {
+  "media_s": 18.0, "duracao_s": 63, "fica_3s": 0.66,
+  "fonte": "Instagram, 60 Reels dos 3 canais, 22-31/12/2026 (analise.md de 01/01/2027); fica_3s é suposição",
+  "faixas": [
+   {"ate": 18, "nome": "deve travar", "historico": "0 de 26 Reels nessa faixa passaram de 1.000 views"},
+   {"ate": 22, "nome": "pode ir para qualquer lado", "historico": "5 de 20 passaram de 1.000"},
+   {"ate": 999, "nome": "chance de estourar", "historico": "11 de 14 passaram de 1.000"}
+  ]
+ },
+ "perfis": [
+  {"id": "rolador", "nome": "rola o feed sem parar", "share": 18, "idade": [14, 30], "paciencia": 0.55, "som": 0.7, "gosto": [3, 2, 4, 1], "pesa": {"lento": 2, "sem_novidade": 1.5}},
+  {"id": "casual", "nome": "abriu para passar o tempo", "share": 17, "idade": [18, 45], "paciencia": 0.9, "som": 0.75, "gosto": [3, 3, 2, 2], "pesa": {"confuso": 1.3}},
+  {"id": "fa", "nome": "fã do assunto", "share": 15, "idade": [13, 32], "paciencia": 1.7, "som": 0.9, "gosto": [3, 4, 2, 1], "pesa": {"ja_sei": 2, "erro": 2}},
+  {"id": "curioso", "nome": "curioso, gosta de aprender", "share": 12, "idade": [18, 50], "paciencia": 1.4, "som": 0.85, "gosto": [5, 1, 1, 3], "pesa": {"previsivel": 1.5, "erro": 1.5}},
+  {"id": "sem_som", "nome": "assiste sem som", "share": 10, "idade": [18, 50], "paciencia": 0.7, "som": 0.0, "gosto": [1, 2, 5, 2], "pesa": {"texto_ruim": 2, "sem_som_perde": 3}},
+  {"id": "novato", "nome": "não conhece o tema", "share": 10, "idade": [20, 60], "paciencia": 0.8, "som": 0.8, "gosto": [3, 2, 1, 4], "pesa": {"confuso": 2}},
+  {"id": "anti_ia", "nome": "desconfia de vídeo feito com IA", "share": 7, "idade": [16, 40], "paciencia": 0.7, "som": 0.8, "gosto": [2, 2, 5, 1], "pesa": {"cara_de_ia": 3}},
+  {"id": "emocional", "nome": "fica pela história", "share": 6, "idade": [16, 55], "paciencia": 1.4, "som": 0.9, "gosto": [1, 6, 1, 2], "pesa": {"frio": 2}},
+  {"id": "distraido", "nome": "no ônibus ou fazendo outra coisa", "share": 5, "idade": [18, 55], "paciencia": 0.7, "som": 0.5, "gosto": [2, 2, 3, 3], "pesa": {"confuso": 1.5, "lento": 1.3}}
+ ]
+}

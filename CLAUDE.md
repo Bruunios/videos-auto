@@ -28,6 +28,25 @@ Google), gancho com frase grande no quadro 0, ~40–47 cenas curtas, close alter
 labels em toda cena, personagens originais, 62–71 s, título curto (filme/anime: SEM o nome, ver DESCUBRA QUAL É; ImaginaSó: "E se..."), capa com
 3 linhas + badge (SPOILER / E SE?), post às 09:00 nas 3 plataformas. Não mude o formato sem o Bruno pedir.
 
+**TESTE DOS 100 ESPECTADORES (pedido do Bruno em 01/01/2027) — OBRIGATÓRIO em todo vídeo, nas 2 rodadas, ANTES de postar.**
+Skill em `skills_animacao/cem-espectadores/` (leia o SKILL.md; `C=skills_animacao/cem-espectadores/scripts/cem.py`). São dois momentos:
+- **A) Roteiro, antes de gerar a voz** (entre os passos 2 e 3): `python3 $C roteiro roteiro.txt /tmp/cem_<canal>_rot`, dê as notas,
+  `simular` e conserte o texto dos trechos que perdem gente acima do normal. Aqui o conserto não gasta crédito. Depois confira de novo
+  o número de palavras e os fatos.
+- **B) Vídeo pronto, antes de publicar** (entre os passos 7 e 8): `python3 $C preparar out/final.mp4 /tmp/cem_<canal> --roteiro roteiro.txt`,
+  abra TODAS as folhas, dê as notas, `simular`. Trecho com excesso ≥ 3 pessoas → conserte a CENA em `scenes.py` (trocar cartão parado por
+  ação, cenário novo etc.) e refaça render, trava `checa`, capa e compressão (passos 6 e 7). **No máximo 1 rodada de conserto do vídeo.** Não refaça a voz nesta
+  etapa, só se houver erro de verdade na fala. Depois do conserto, rode o teste de novo.
+- O teste NÃO bloqueia o post: se depois do conserto o veredito ainda for "deve travar", poste no horário e avise o Bruno. Se faltar
+  tempo para o conserto sem atrasar o post, poste a versão que passou nas travas e avise. Nunca suavize as notas para passar.
+- O conserto não pode desfazer formato ou teste que o Bruno pediu (DESCUBRA QUAL É, pergunta no início etc.), nem a duração de 61–65 s.
+- Guarde a previsão da versão FINAL antes do Buffer: `python3 $C prever /tmp/cem_<canal> --id <canal>-AAAA-MM-DD[-tarde] --livro
+  diario_animacao/previsoes.json`. Anote no video.json, em `cem_espectadores`: previsto antes e depois do conserto, veredito e o que mudou.
+- **Conferir (só na rodada da manhã, no passo Medir):** para cada id de `previsoes.json` sem `real_s` e com ≥ 24 h no ar, pegue no
+  Buffer o tempo médio assistido do Instagram e rode `python3 $C conferir --livro diario_animacao/previsoes.json --real <id>=<segundos>`.
+  Com 10+ vídeos conferidos, diga ao Bruno no aviso se a simulação está acertando. Dê as notas dos vídeos novos ANTES de olhar esses números.
+- No aviso ao Bruno, 1 linha por canal: tempo previsto antes → depois e o que foi consertado. É simulação, não prometa views.
+
 **DESCUBRA QUAL É (pedido do Bruno em 30/12) — OBRIGATÓRIO em todo vídeo do Filme em Minutos e do Studio Anime Flash (não vale
 para o ImaginaSó). Vale ACIMA de qualquer regra deste arquivo que mande falar, escrever ou pesquisar pelo nome da obra, inclusive
 do formato antigo da seção VIRALIZAR e da "sequência de acerto".** O vídeo conta a história sem dizer de qual filme/anime é, e o
