@@ -206,6 +206,15 @@
    "rodada": "tarde",
    "obra": "Lilo & Stitch (live-action 2025, Dean Fleischer Camp, Disney; animação de 2002)",
    "formato": "descubra"
+  },
+  {
+   "data": "2027-01-02",
+   "tema": "Jogos Vorazes: Amanhecer na Colheita — uma cena só: o final da arena (50º jogo, 48 jovens): o garoto de 16 anos entrou no lugar de um que tentou fugir; arena bonita e venenosa; pássaros mataram a amiga; ele e a amiga acharam o gerador da borda; a parede invisível devolve o que bate nela; a rival de dois machados o persegue até a beirada, o machado bate na parede, volta e a acerta; ele vence; o presidente se vinga: mãe e irmão morrem no incêndio, a namorada come os doces envenenados; anos depois ele vira o mentor bêbado da menina que acabou com os jogos",
+   "protagonista": "tributo_c",
+   "titulo": "Nessa arena, só um sai vivo #filmes",
+   "rodada": "manhã",
+   "obra": "Jogos Vorazes: Amanhecer na Colheita (The Hunger Games: Sunrise on the Reaping, 2026, Francis Lawrence)",
+   "formato": "descubra"
   }
  ],
  "curiosidades": [
@@ -410,6 +419,13 @@
    "protagonista": "agronoma_c",
    "titulo": "E se gafanhotos cobrissem o céu? #gafanhotos",
    "rodada": "tarde"
+  },
+  {
+   "data": "2027-01-02",
+   "tema": "E se você ficasse duas semanas sem internet no celular? (estudo publicado na PNAS Nexus em 2025, Noah Castelo, Univ. de Alberta e outras: 467 adultos, app bloqueava toda a internet do celular, ligação e SMS funcionavam; tempo de tela caiu de 314 para 161 min/dia no grupo que bloqueou primeiro; mais contato cara a cara, exercício e natureza; só 119 de 266 que instalaram mantiveram pelo menos 10 de 14 dias; 91% melhoraram em pelo menos um resultado (bem-estar, saúde mental ou atenção); atenção melhorou o equivalente a 10 anos de declínio da idade; depois o uso ficou ~15% abaixo do início)",
+   "protagonista": "voce_celular_c",
+   "titulo": "E se você ficasse sem internet? #celular",
+   "rodada": "manhã"
   }
  ],
  "anime": [
@@ -612,6 +628,15 @@
    "titulo": "Nessa escola, o menor quer voar #anime",
    "rodada": "tarde",
    "obra": "Haikyuu!! (mangá de Haruichi Furudate; anime 2014–2020, Production I.G; filme 'A Batalha do Lixão' 2024)",
+   "formato": "descubra"
+  },
+  {
+   "data": "2027-01-02",
+   "tema": "Kimi ni Todoke — uma cena só (ep. 2): a menina que a escola evita (apelido do fantasma do filme de terror) e o dia em que as duas amigas a defendem no banheiro; contexto: o garoto popular que ela ajudou no primeiro dia e é o único que dá bom dia; boato de que ela espalhou fofoca sobre as duas; encurralada no banheiro, ela diz que gosta delas, que foram as únicas que nunca tiveram medo dela; as duas ouviram de fora, expulsam o grupo, a brava chora ('você nunca mais vai ficar sozinha'), o garoto diz que tem orgulho dela",
+   "protagonista": "menina_sombra_c",
+   "titulo": "Nessa escola, todos fogem dela #anime",
+   "rodada": "manhã",
+   "obra": "Kimi ni Todoke (Karuho Shiina; anime 2009, Production I.G)",
    "formato": "descubra"
   }
  ]

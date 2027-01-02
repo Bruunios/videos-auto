@@ -2058,3 +2058,41 @@ CHARS.update({
                             armband="#f8f4ec", helmet=False, cap=None, age="adult", build="wide", beard=True, label="o capitão (nosso, braçadeira branca)"),
 })
 CHARS.update({"baixinho_kid_c": dict(CHARS["baixinho_c"], age="kid", shirt="#f2c94c", shirt2="#d8ae34", pants="#2a3a5a", label="o baixinho criança (nosso, faixa amarela)")})
+
+# 02/01 manhã — Studio Anime Flash (a menina que a escola evita — versão NOSSA, "descubra qual é"):
+# menina = cabelo preto bem comprido, pele clara, uniforme azul-marinho, BROCHE BRANCO (marca) | garoto = castanho bagunçado, CACHECOL LARANJA (marca)
+# a brava = cabelo verde-escuro de franja, BRAÇADEIRA VERMELHA (marca) | a vaidosa = cabelo lilás ondulado, BRINCOS (marca)
+CHARS.update({
+    "menina_sombra_c": dict(skin="#f6e6da", hair="#141018", hair_style="long", shirt="#2a3454", shirt2="#20283f", pants=None, dress="#3a4462", shoes="#2a1e1a",
+                            armband=False, helmet=False, cap=None, age="adult", build="slim", emblema="#f8f4ec", label="a menina que todos evitam"),
+    "garoto_sol_c": dict(skin="#efc6a2", hair="#6a3a1e", hair_style="messy", shirt="#2a3454", shirt2="#20283f", pants="#262a3a", shoes="#3a2a20",
+                         armband=False, helmet=False, cap=None, age="adult", scarf="#ff8a1e", label="o garoto mais popular"),
+    "amiga_brava_c": dict(skin="#e8bc96", hair="#1e4a44", hair_style="fringe", shirt="#2a3454", shirt2="#20283f", pants=None, dress="#3a4462", shoes="#2a1e1a",
+                          armband="#e5383b", helmet=False, cap=None, age="adult", build="wide", label="a brava"),
+    "amiga_vaidosa_c": dict(skin="#f2d0b6", hair="#9a6ad8", hair_style="waves", shirt="#2a3454", shirt2="#20283f", pants=None, dress="#3a4462", shoes="#2a1e1a",
+                            armband=False, helmet=False, cap=None, age="adult", earrings=True, label="a vaidosa"),
+})
+
+# 02/01 manhã — Filme em Minutos (a arena — versão NOSSA, "descubra qual é"):
+# garoto = cabelo castanho-claro de lado, sardas, jaqueta verde-oliva, LENÇO MOSTARDA (marca) | rival = cabelo preto preso, roupa vinho, BRAÇADEIRA DOURADA (marca)
+# amiga = cabelo cobre em tranças, camisa verde-clara, brincos | namorada = cabelo preto cacheado, vestido rosa com flores | presidente = cabelo branco, terno grafite, BROCHE BRANCO
+CHARS.update({
+    "tributo_c": dict(skin="#efc6a2", hair="#8a5a2a", hair_style="side", shirt="#5a6a44", shirt2="#4a5836", pants="#3a3430", shoes="#3a2a20",
+                      armband=False, helmet=False, cap=None, age="adult", build="slim", freckles=True, scarf="#e0b040", label="o garoto do sorteio"),
+    "rival_machado_c": dict(skin="#d9a27c", hair="#141014", hair_style="pony", shirt="#7a1e2a", shirt2="#5e1620", pants="#2a2228", shoes="#1e1418",
+                            armband=False, emblema="#f2c94c", helmet=False, cap=None, age="adult", build="wide", label="a rival"),
+    "amiga_arena_c": dict(skin="#f2d8c0", hair="#c8703a", hair_style="braids", shirt="#8ab07a", shirt2="#72985e", pants="#4a4038", shoes="#3a2a20",
+                          armband=False, helmet=False, cap=None, age="adult", earrings=True, label="a amiga"),
+    "namorada_c": dict(skin="#c98a62", hair="#1e1410", hair_style="long_curly", shirt="#e07aa0", shirt2="#c8628a", pants=None, dress="#e07aa0", shoes="#5a3a26",
+                       armband=False, helmet=False, cap=None, age="adult", flowers=True, label="a namorada"),
+    "presidente_c": dict(skin="#efd6c4", hair="#ece8e0", hair_style="short", shirt="#3a3a44", shirt2="#2a2a32", pants="#2a2a32", shoes="#141418",
+                         armband=False, helmet=False, cap=None, age="adult", emblema="#f8f4ec", tie="#8a1e2a", label="o presidente"),
+})
+CHARS.update({"mentor_c": dict(CHARS["tributo_c"], hair="#6a4a2a", beard=True, beard_c="#5a3a22", stubble=True, build=None, label="anos depois")})
+
+# 02/01 manhã — ImaginaSó (duas semanas sem internet no celular): "você" = cabelo crespo preto, moletom laranja, BRINCOS dourados (marca)
+CHARS.update({
+    "voce_celular_c": dict(skin="#8a5a3a", hair="#1e1410", hair_style="afro", shirt="#ff8a3a", shirt2="#e0702a", pants="#2a3a5a", shoes="#f4f0e8",
+                           armband=False, helmet=False, cap=None, age="adult", earrings=True, label="você"),
+})
+CHARS.update({"voce_kid_c": dict(CHARS["voce_celular_c"], age="kid", label="você, dez anos antes")})

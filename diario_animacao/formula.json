@@ -1,54 +1,45 @@
 {
  "anime": {
   "padrao_mediana": {
-   "youtube": 1342,
-   "instagram": 158.5,
-   "tiktok": 122.0
+   "youtube": 1321.0,
+   "instagram": 156.5,
+   "tiktok": 103
   },
   "acertos": [
-   {
-    "data": "2026-12-22",
-    "titulo": "Code Geass: o final resumido",
-    "x": {
-     "youtube": 1.0,
-     "instagram": 0.89,
-     "tiktok": 6.02
-    }
-   },
    {
     "data": "2026-12-26",
     "titulo": "Sakamoto Days: o assassino virou caixa #anime",
     "x": {
-     "youtube": 0.96,
-     "instagram": 9.05,
-     "tiktok": 1.07
+     "youtube": 0.0,
+     "instagram": 4.11,
+     "tiktok": 0.0
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "Mob Psycho 100: o mestre falso #anime",
     "x": {
-     "youtube": 0.75,
-     "instagram": 8.52,
-     "tiktok": 3.04
+     "youtube": 0.0,
+     "instagram": 8.61,
+     "tiktok": 2.06
     }
    },
    {
     "data": "2026-12-27",
     "titulo": "Diários de uma Apotecária: o segredo #anime",
     "x": {
-     "youtube": 1.09,
-     "instagram": 8.29,
-     "tiktok": 0.86
+     "youtube": 1.11,
+     "instagram": 8.4,
+     "tiktok": 1.02
     }
    },
    {
     "data": "2026-12-27",
     "titulo": "Dandadan: a vovó virou gato #anime",
     "x": {
-     "youtube": 0.78,
-     "instagram": 9.02,
-     "tiktok": 0.76
+     "youtube": 0.0,
+     "instagram": 9.0,
+     "tiktok": 0.7
     }
    },
    {
@@ -56,17 +47,17 @@
     "titulo": "Tensei Slime: o homem virou gosma #anime",
     "x": {
      "youtube": 0.0,
-     "instagram": 3.07,
-     "tiktok": 0.41
+     "instagram": 3.11,
+     "tiktok": 0.49
     }
    },
    {
     "data": "2026-12-31",
     "titulo": "Só ele nasceu sem poder #anime",
     "x": {
-     "youtube": 0.81,
-     "instagram": 8.3,
-     "tiktok": 0.98
+     "youtube": 0.83,
+     "instagram": 8.42,
+     "tiktok": 1.16
     }
    }
   ],
@@ -75,128 +66,120 @@
    "titulo": "Só ele nasceu sem poder #anime",
    "tema": "My Hero Academia — formato 'descubra qual é o anime': 80% das pessoas têm individualidade e herói é profissão; Izuku nasce sem poder (diagnóstico do médico); Bakugo humilha; o vilão de lodo agarra Bakugo, os heróis profissionais hesitam e Izuku corre para ajudar; All Might vê e revela que o One For All pode ser passado; 10 meses limpando a praia de Dagobah; recebe o poder comendo um fio de cabelo; no exame da U.A. derruba o robô de zero ponto com um soco para salvar Uraraka e quebra braço e pernas; na luta final contra All For One, All Might gasta o resto da força e aponta para a câmera: 'agora é a sua vez'",
    "x": {
-    "youtube": 0.81,
-    "instagram": 8.3,
-    "tiktok": 0.98
+    "youtube": 0.83,
+    "instagram": 8.42,
+    "tiktok": 1.16
    }
   },
-  "videos_depois_do_acerto": 1,
+  "videos_depois_do_acerto": 3,
   "fracassos_seguidos": 0,
-  "acao": "REPETIR A FÓRMULA de \"Só ele nasceu sem poder #anime\" (2026-12-31) — faltam 4 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
+  "acao": "REPETIR A FÓRMULA de \"Só ele nasceu sem poder #anime\" (2026-12-31) — faltam 2 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  },
  "curiosidades": {
   "padrao_mediana": {
-   "youtube": 1259,
-   "instagram": 185.0,
-   "tiktok": 366
+   "youtube": 1202,
+   "instagram": 182.0,
+   "tiktok": 316.5
   },
   "acertos": [
-   {
-    "data": "2026-12-22",
-    "titulo": "E se fizesse 50 graus aqui?",
-    "x": {
-     "youtube": 1.02,
-     "instagram": 7.02,
-     "tiktok": 1.25
-    }
-   },
    {
     "data": "2026-12-25",
     "titulo": "E se nevasse no Brasil? #neve",
     "x": {
-     "youtube": 0.96,
-     "instagram": 7.04,
-     "tiktok": 1.08
+     "youtube": 0.0,
+     "instagram": 7.13,
+     "tiktok": 1.23
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "E se a Amazônia secasse? #amazonia",
     "x": {
-     "youtube": 0.88,
-     "instagram": 7.59,
-     "tiktok": 0.93
+     "youtube": 0.0,
+     "instagram": 7.69,
+     "tiktok": 1.01
     }
    },
    {
     "data": "2026-12-27",
     "titulo": "E se o Brasil tivesse um vulcão? #vulcao",
     "x": {
-     "youtube": 0.89,
-     "instagram": 7.82,
-     "tiktok": 1.01
+     "youtube": 0.93,
+     "instagram": 7.95,
+     "tiktok": 1.17
     }
    },
    {
     "data": "2026-12-27",
     "titulo": "E se um furacão chegasse ao Rio? #furacao",
     "x": {
-     "youtube": 1.02,
-     "instagram": 3.52,
-     "tiktok": 0.61
+     "youtube": 1.06,
+     "instagram": 3.58,
+     "tiktok": 0.71
     }
    },
    {
     "data": "2026-12-29",
     "titulo": "E se um tsunami atingisse o Recife? #tsunami",
     "x": {
-     "youtube": 0.88,
-     "instagram": 7.03,
-     "tiktok": 1.23
+     "youtube": 0.92,
+     "instagram": 7.14,
+     "tiktok": 1.42
+    }
+   },
+   {
+    "data": "2027-01-01",
+    "titulo": "E se gafanhotos cobrissem o céu? #gafanhotos",
+    "x": {
+     "youtube": 0.0,
+     "instagram": 3.37,
+     "tiktok": 0.0
     }
    }
   ],
   "ultimo_acerto": {
-   "data": "2026-12-29",
-   "titulo": "E se um tsunami atingisse o Recife? #tsunami",
-   "tema": "E se uma onda gigante invadisse o Recife? (hipótese) — o tsunami real de 1º/11/1755: terremoto de Lisboa (magnitude estimada ~8,5–9), ondas cruzaram o Atlântico e chegaram a Tamandaré (PE) e Lucena (PB), quase 2 m estimados; carta de 1756: a enchente entrou 'uma légua' (4–5 km); um rapaz e uma mulher sumiram; pânico em 2021 com o vulcão Cumbre Vieja (Canárias); Brasil no meio da placa, especialistas: não há por que temer um tsunami como o do Japão",
+   "data": "2027-01-01",
+   "titulo": "E se gafanhotos cobrissem o céu? #gafanhotos",
+   "tema": "E se uma nuvem de gafanhotos cobrisse o céu do Sul? (hipótese; caso real de jun/2020: nuvem de Schistocerca cancellata saiu do Paraguai, cruzou a Argentina e chegou a ~100 km de Uruguaiana (Agência Brasil, 27/06/2020); emergência fitossanitária no RS e SC em 25/06/2020 (MAPA); a nuvem podia comer num dia o equivalente à colheita que alimentaria 2.500 pessoas; gafanhoto come ~o próprio peso por dia; ovos no chão geram nova nuvem; perdas de arroz no Sul nos anos 1930–40; frio e pulverização aérea controlam) (rodada da tarde)",
    "x": {
-    "youtube": 0.88,
-    "instagram": 7.03,
-    "tiktok": 1.23
+    "youtube": 0.0,
+    "instagram": 3.37,
+    "tiktok": 0.0
    }
   },
-  "videos_depois_do_acerto": 4,
+  "videos_depois_do_acerto": 0,
   "fracassos_seguidos": 0,
-  "acao": "REPETIR A FÓRMULA de \"E se um tsunami atingisse o Recife? #tsunami\" (2026-12-29) — faltam 1 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
+  "acao": "REPETIR A FÓRMULA de \"E se gafanhotos cobrissem o céu? #gafanhotos\" (2027-01-01) — faltam 5 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  },
  "filmes": {
   "padrao_mediana": {
-   "youtube": 1390,
-   "instagram": 194.0,
+   "youtube": 1215.0,
+   "instagram": 239.5,
    "tiktok": 0
   },
   "acertos": [
    {
-    "data": "2026-12-24",
-    "titulo": "Jurado Nº 2: o final #clinteastwood",
-    "x": {
-     "youtube": 1.01,
-     "instagram": 6.93
-    }
-   },
-   {
     "data": "2026-12-26",
     "titulo": "Zootopia 2: o vilão era ele #zootopia2",
     "x": {
-     "youtube": 1.0,
-     "instagram": 6.48
+     "youtube": 0.0,
+     "instagram": 3.2
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "Pecadores: o irmão vampiro #pecadores",
     "x": {
-     "youtube": 1.12,
-     "instagram": 7.39
+     "youtube": 0.0,
+     "instagram": 5.95
     }
    },
    {
     "data": "2026-12-27",
     "titulo": "Cliff Booth: o final explicado #bradpitt",
     "x": {
-     "youtube": 0.95,
-     "instagram": 7.8
+     "youtube": 0.0,
+     "instagram": 6.35
     }
    },
    {
@@ -204,29 +187,37 @@
     "titulo": "Harry Potter: o vilão era ele #harrypotter",
     "x": {
      "youtube": 0.0,
-     "instagram": 5.8
+     "instagram": 4.7
     }
    },
    {
     "data": "2026-12-29",
     "titulo": "Superman: a mensagem secreta #superman",
     "x": {
-     "youtube": 1.23,
-     "instagram": 6.87
+     "youtube": 1.4,
+     "instagram": 5.57
+    }
+   },
+   {
+    "data": "2026-12-31",
+    "titulo": "O vilão vence no final #filmes",
+    "x": {
+     "youtube": 1.03,
+     "instagram": 5.8
     }
    }
   ],
   "ultimo_acerto": {
-   "data": "2026-12-29",
-   "titulo": "Superman: a mensagem secreta #superman",
-   "tema": "Superman (2025, James Gunn; 1º no Top 10 de filmes da Netflix Brasil no Natal de 2026) — a reviravolta: a parte estragada da mensagem de Jor-El e Lara mandava Kal-El governar os humanos; Lex invade a Fortaleza, conserta e divulga; população se vira contra ele; clone Ultraman; universo de bolso com kriptonita; Lois e Senhor Incrível salvam; prisão vira buraco negro em Metrópolis; Krypto ajuda; Ultraman no vórtice; Lois publica os crimes do Lex no Planeta Diário e ele é preso; Superman escolhe proteger a Terra",
+   "data": "2026-12-31",
+   "titulo": "O vilão vence no final #filmes",
+   "tema": "Vingadores: Guerra Infinita (2018) — formato 'descubra qual é o filme': o vilão vence no final; Thanos quer as seis Joias do Infinito (espaço, tempo, mente, alma, realidade, poder) na Manopla para estalar os dedos e apagar metade da vida do universo (acha que resolve a falta de recursos); pega uma por uma; em Vormir sacrifica Gamora (filha adotiva) pela joia da alma; Doutor Estranho vê 14.000.605 futuros, só 1 vitória, e entrega a joia do tempo; Wanda destrói a joia da mente na testa do Visão, Thanos volta o tempo e arranca; Thor crava o Rompe-Tormentas no peito ('devia ter mirado na cabeça'); estalo, heróis viram pó, Peter: 'não quero ir'; Thanos descansa numa cabana vendo o sol nascer (rodada da tarde)",
    "x": {
-    "youtube": 1.23,
-    "instagram": 6.87
+    "youtube": 1.03,
+    "instagram": 5.8
    }
   },
-  "videos_depois_do_acerto": 4,
+  "videos_depois_do_acerto": 2,
   "fracassos_seguidos": 0,
-  "acao": "REPETIR A FÓRMULA de \"Superman: a mensagem secreta #superman\" (2026-12-29) — faltam 1 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
+  "acao": "REPETIR A FÓRMULA de \"O vilão vence no final #filmes\" (2026-12-31) — faltam 3 vídeos: mesmo formato, mesmo tipo de 1º segundo e mesmo tipo de ideia, com reviravolta nova."
  }
 }

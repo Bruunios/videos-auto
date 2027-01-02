@@ -1,0 +1,117 @@
+{
+ "canal": "curiosidades",
+ "data": "2027-01-02",
+ "rodada": "manhã",
+ "linha": "real",
+ "teste": "abertura longa com você",
+ "tema": "E se você ficasse duas semanas sem internet no celular? (estudo publicado na PNAS Nexus em 2025, Noah Castelo, Univ. de Alberta e outras: 467 adultos, app bloqueava toda a internet do celular, ligação e SMS funcionavam; tempo de tela caiu de 314 para 161 min/dia no grupo que bloqueou primeiro; mais contato cara a cara, exercício e natureza; só 119 de 266 que instalaram mantiveram pelo menos 10 de 14 dias; 91% melhoraram em pelo menos um resultado (bem-estar, saúde mental ou atenção); atenção melhorou o equivalente a 10 anos de declínio da idade; depois o uso ficou ~15% abaixo do início)",
+ "origem_tema": "começo de ano (promessas de usar menos o celular); 'Continuar': algo que todo mundo conhece some ou muda; teste do Bruno 'E se você...'",
+ "titulo": "E se você ficasse sem internet? #celular",
+ "descricao": "E se você ficasse duas semanas sem internet no celular? Cientistas testaram isso com mais de 400 pessoas, e menos da metade aguentou. Você aguentaria as duas semanas ou desistia no primeiro dia? Comenta aí, e comenta qual E se você quer no próximo!",
+ "hashtags_yt_ig": "#curiosidades #celular #ciencia #saudemental #internet",
+ "hashtags_tiktok": "#curiosidades #foryou #celular #ciencia #internet",
+ "protagonista": "voce_celular_c",
+ "personagens": [
+  "voce_celular_c",
+  "voce_kid_c",
+  "dra_ana",
+  "cientista",
+  "bia",
+  "kenji",
+  "jorge"
+ ],
+ "estrutura": "abertura longa com você (uma cena só de 6 s), depois linha do tempo do experimento; re-gancho 'tem uma parte que ninguém conta'; fecho com pergunta de 2 opções que volta ao celular na mão",
+ "look": "quente",
+ "musicas": [
+  "02_lofi_curioso",
+  "01_curioso_marimba",
+  "07_maravilha"
+ ],
+ "fontes": [
+  "https://www.folhape.com.br/noticias/desligar-a-internet-do-celular-melhora-atencao-memoria-e-diminui/402738/",
+  "https://www.xatakamovil.com/movil-y-sociedad/tu-cerebro-10-anos-joven-quitas-internet-movil-ha-demostrado-este-estudio",
+  "https://www.aarp.org/espanol/salud/salud-cerebral/info-2025/beneficios-reducir-uso-de-telefono-inteligente.html"
+ ],
+ "cenarios_novos": [
+  "bg52.sala_noite",
+  "bg52.mesa_perto (close)",
+  "bg52.lab_pesquisa",
+  "bg52.predio_cortado (casa cortada, câmera desce)",
+  "bg52.parque_lado (3 camadas)"
+ ],
+ "tecnicas": [
+  "abertura de 6 s sem corte: mão com o celular em primeiro plano e a câmera abrindo",
+  "objeto que se transforma (celular vira prancheta; relógio vira sol)",
+  "vista de cima (multidão com as telas apagando)",
+  "detalhe enorme (mão, relógio)",
+  "rosto → tela → revela o gato",
+  "câmera desce pelos andares",
+  "acompanhar de lado",
+  "mão que risca o calendário",
+  "multidão reagindo",
+  "espelho que mostra você 10 anos antes",
+  "tela dentro da tela (volta ao começo)"
+ ],
+ "ganchos": [
+  "E se você ficasse duas semanas sem internet no celular?",
+  "Cientistas bloquearam a internet de 400 pessoas.",
+  "Menos da metade aguentou dez dias sem internet.",
+  "Seu cérebro pode voltar dez anos.",
+  "O dia fica maior sem internet no celular."
+ ],
+ "gancho_escolhido": "E se você ficasse duas semanas sem internet no celular? (teste do dia: 'você' nos 3 primeiros segundos; todo mundo se imagina)",
+ "alavancas": [
+  "identificação",
+  "curiosidade",
+  "quebra de expectativa"
+ ],
+ "plantio": "'a mão procura o telefone sozinha' → 'você, que está com o celular na mão'",
+ "arco": [
+  70,
+  75,
+  65,
+  80,
+  70,
+  75,
+  80,
+  60,
+  85,
+  90,
+  70,
+  60,
+  65,
+  85,
+  90,
+  80,
+  85,
+  92,
+  75,
+  80,
+  90,
+  95
+ ],
+ "buffer": {
+  "asset": "6b3895e66e8ec2f4b155326d",
+  "youtube": "6b38960a57624d7ef72acb02",
+  "instagram": "6b38960b5871fb99d5d4b3b6",
+  "tiktok": "6b38960b4ded4d9c915bfafe"
+ },
+ "estilo": "tecnicas",
+ "ritmo": "leve",
+ "melhoria": {
+  "anterior": "curiosidades 2026-12-31 tarde (raio na virada) — IG 13,7 s, 239 views",
+  "ponto_fraco": "desastre em cidade brasileira, fórmula gasta (Parar)",
+  "o_que_mudou": "tema do dia a dia com você dentro da história e abertura de 6 s sem corte com o celular na mão"
+ },
+ "cem_espectadores": {
+  "previsto_antes_s": 23.4,
+  "previsto_depois_s": 23.4,
+  "veredito": "chance de estourar",
+  "consertado": "roteiro: troquei a frase de números (266/119) por 'menos da metade aguentou dez dias'; vídeo sem conserto (maior excesso +1,4)",
+  "roteiro_s": 22.9
+ },
+ "duracao_s": 64.6,
+ "palavras": 188,
+ "efeitos": "só os do motor (engine/sfx_banco); os CC0 do sat0oshi começam em 03/01",
+ "horario": "2027-01-02T09:00:00-03:00"
+}

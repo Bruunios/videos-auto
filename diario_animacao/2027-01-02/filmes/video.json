@@ -1,0 +1,122 @@
+{
+ "canal": "filmes",
+ "data": "2027-01-02",
+ "rodada": "manhã",
+ "formato": "descubra",
+ "teste": "pergunta no início",
+ "obra": "Jogos Vorazes: Amanhecer na Colheita (The Hunger Games: Sunrise on the Reaping, 2026, Francis Lawrence)",
+ "tema": "Jogos Vorazes: Amanhecer na Colheita — uma cena só: o final da arena (50º jogo, 48 jovens): o garoto de 16 anos entrou no lugar de um que tentou fugir; arena bonita e venenosa; pássaros mataram a amiga; ele e a amiga acharam o gerador da borda; a parede invisível devolve o que bate nela; a rival de dois machados o persegue até a beirada, o machado bate na parede, volta e a acerta; ele vence; o presidente se vinga: mãe e irmão morrem no incêndio, a namorada come os doces envenenados; anos depois ele vira o mentor bêbado da menina que acabou com os jogos",
+ "origem_tema": "bilheteria Brasil 24 a 27/12/2026 (3º lugar, franquia que todo mundo conhece; 'Continuar' do aprendizados.md)",
+ "titulo": "Nessa arena, só um sai vivo #filmes",
+ "descricao": "Nessa arena, só um sai vivo. Sobraram dois: ele sem arma, ela com dois machados. Mas ele descobriu o segredo da parede invisível. Descobriu qual é o filme? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.",
+ "hashtags_yt_ig": "#filmes #cinema #filme #ficcaocientifica #suspense",
+ "hashtags_tiktok": "#filmes #foryou #cinema #filme #ficcaocientifica",
+ "protagonista": "tributo_c",
+ "personagens": [
+  "tributo_c",
+  "rival_machado_c",
+  "amiga_arena_c",
+  "namorada_c",
+  "presidente_c",
+  "mentor_c"
+ ],
+ "estrutura": "uma cena só (o fim da arena) com o mínimo de contexto; pergunta no início como desafio; pistas do vago (arena, dois jovens) ao claro (48 jovens, o presidente, o mentor da menina que acabou com os jogos); plantio: 'tudo que bate, volta' (a parede) vira a frase do fim",
+ "look": "vivo",
+ "musicas": [
+  "01_suspense_pulsante",
+  "06_tensao",
+  "03_aventura_epica",
+  "10_triste"
+ ],
+ "fontes": [
+  "https://www.thereviewgeek.com/thehungergames-sunriseonthereaping-endingexplained/",
+  "https://guides.justwatch.com/us/the-hunger-games-sunrise-on-the-reaping-ending-explained",
+  "https://www.omelete.com.br/filmes/bilheteria-brasil-vingadores-doutor-destino-segunda-semana-24-a-27-dez",
+  "https://www.ingresso.com/noticias/filme-vingadores-doutor-destino-lider-bilheteria-ingressocom-top-5-cinema-24-a-27-de-dezembro-2026"
+ ],
+ "cenarios_novos": [
+  "bg51.arena_cima (vista de cima)",
+  "bg51.vale_lado (3 camadas)",
+  "bg51.borda (parede invisível)",
+  "bg51.praca_sorteio",
+  "bg51.casa_noite"
+ ],
+ "tecnicas": [
+  "detalhe enorme (machado) que abre para a cena",
+  "vista de cima com os jovens sumindo",
+  "rosto → objeto → revela",
+  "multidão (fila de 24 que vira 48)",
+  "mão que tira o papel do sorteio",
+  "emenda pelo escuro",
+  "acompanhar de lado com o fundo correndo",
+  "objeto que se transforma (água e flor viram veneno)",
+  "câmera desce da mata até o gerador"
+ ],
+ "ganchos": [
+  "Você consegue descobrir que filme é esse? Nessa arena, só um sai vivo. E sobraram dois.",
+  "Ele venceu um jogo mortal com uma pedra.",
+  "A parede invisível devolveu o machado.",
+  "Ele nem foi sorteado, e mesmo assim entrou.",
+  "Quem vence esse jogo perde tudo em casa."
+ ],
+ "gancho_escolhido": "Você consegue descobrir que filme é esse? Nessa arena, só um sai vivo. E sobraram dois. (desafio do dia + tensão em 70 já no quadro 0)",
+ "alavancas": [
+  "curiosidade",
+  "conflito",
+  "emoção"
+ ],
+ "plantio": "'tudo que bate nela, volta' → 'Tudo que bate, volta' no fim",
+ "arco": [
+  70,
+  80,
+  85,
+  75,
+  80,
+  70,
+  75,
+  55,
+  60,
+  75,
+  80,
+  85,
+  75,
+  80,
+  88,
+  85,
+  90,
+  92,
+  95,
+  90,
+  85,
+  88,
+  92,
+  90,
+  95,
+  85,
+  80
+ ],
+ "buffer": {
+  "asset": "6b3895e228e81da6694d59fb",
+  "youtube": "6b3895fd57624d7ef72abe5e",
+  "instagram": "6b3895fd392b2fb2d31ced7a",
+  "tiktok": "6b3895fe57624d7ef72abe66"
+ },
+ "estilo": "tecnicas",
+ "ritmo": "leve",
+ "melhoria": {
+  "anterior": "filmes 2026-12-31 tarde (o vilão vence) — IG 20,9 s, 1.389 views",
+  "ponto_fraco": "resumo do filme inteiro em sequência, muita informação por frase",
+  "o_que_mudou": "uma cena só (o fim da arena) com pistas e uma frase plantada que volta no fim ('tudo que bate, volta')"
+ },
+ "cem_espectadores": {
+  "previsto_antes_s": 23.5,
+  "previsto_depois_s": 23.5,
+  "veredito": "chance de estourar",
+  "consertado": "nada (maior excesso +1,5 no mapa de cima)",
+  "roteiro_s": 23.6
+ },
+ "duracao_s": 65.1,
+ "palavras": 190,
+ "efeitos": "só os do motor (engine/sfx_banco); os CC0 do sat0oshi começam em 03/01",
+ "horario": "2027-01-02T09:00:00-03:00"
+}

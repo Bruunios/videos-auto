@@ -1,0 +1,121 @@
+{
+ "canal": "anime",
+ "data": "2027-01-02",
+ "rodada": "manhã",
+ "formato": "descubra",
+ "teste": "pergunta no início",
+ "obra": "Kimi ni Todoke (Karuho Shiina; anime 2009, Production I.G)",
+ "tema": "Kimi ni Todoke — uma cena só (ep. 2): a menina que a escola evita (apelido do fantasma do filme de terror) e o dia em que as duas amigas a defendem no banheiro; contexto: o garoto popular que ela ajudou no primeiro dia e é o único que dá bom dia; boato de que ela espalhou fofoca sobre as duas; encurralada no banheiro, ela diz que gosta delas, que foram as únicas que nunca tiveram medo dela; as duas ouviram de fora, expulsam o grupo, a brava chora ('você nunca mais vai ficar sozinha'), o garoto diz que tem orgulho dela",
+ "origem_tema": "pedido do Bruno para 02/01/2027 (Kimi ni Todoke, a cena em que alguém a trata como gente); não estava no histórico",
+ "titulo": "Nessa escola, todos fogem dela #anime",
+ "descricao": "Nessa escola, ninguém senta perto dela e todo mundo acha que ela é um fantasma. Até o dia em que duas meninas resolvem almoçar com ela, numa versão animada do Studio Anime Flash. Descobriu qual é o anime? Comenta seu palpite!\n🎨 As cores e o visual dos personagens são diferentes de propósito: criamos nossa própria versão por causa dos direitos autorais.",
+ "hashtags_yt_ig": "#anime #otaku #animebrasil #shoujo #amizade",
+ "hashtags_tiktok": "#anime #foryou #otaku #animebrasil #amizade",
+ "protagonista": "menina_sombra_c",
+ "personagens": [
+  "menina_sombra_c",
+  "garoto_sol_c",
+  "amiga_brava_c",
+  "amiga_vaidosa_c",
+  "pri",
+  "nanda",
+  "malu"
+ ],
+ "estrutura": "uma cena só (o banheiro) com o mínimo de contexto; pergunta no início como desafio; pistas do vago (escola, fantasma) ao claro (garoto popular, as duas amigas, o banheiro); plantio: o caminho do primeiro dia volta no fim",
+ "look": "pastel",
+ "musicas": [
+  "01_emocional_piano",
+  "10_sombrio",
+  "07_emocional"
+ ],
+ "fontes": [
+  "https://www.thereviewgeek.com/frommetoyou-s1e1review/",
+  "https://www.thereviewgeek.com/frommetoyou-s1e2review/",
+  "https://tvtropes.org/pmwiki/pmwiki.php/Manga/KimiNiTodoke"
+ ],
+ "cenarios_novos": [
+  "bg50.sala_fundo",
+  "bg50.sala_cima (vista de cima)",
+  "bg50.banheiro_fundo",
+  "bg50.bairro_cima (vista de cima)",
+  "bg50.a_fora (banheiro | corredor, câmera atravessa a parede)"
+ ],
+ "tecnicas": [
+  "detalhe enorme (olho) que abre para a cena",
+  "rosto → sala de cima revela as carteiras vazias",
+  "multidão reagindo",
+  "sombra na parede que se desfaz",
+  "vista de cima com o caminho riscado",
+  "emenda por forma (pétala cobre a tela)",
+  "acompanhar de lado (aviãozinho no corredor)",
+  "mão que escreve o bilhete",
+  "objeto que se transforma (bilhete vira aviãozinho)",
+  "câmera desce do teto",
+  "câmera atravessa a parede"
+ ],
+ "ganchos": [
+  "Você consegue descobrir que anime é esse? Nessa escola, ninguém senta perto dela.",
+  "Chamam ela de fantasma, e ela só queria um amigo.",
+  "Ela ajudou o garoto mais popular, e ninguém sabe.",
+  "Um boato quase acabou com a primeira amizade dela.",
+  "No banheiro, ela finalmente falou."
+ ],
+ "gancho_escolhido": "Você consegue descobrir que anime é esse? Nessa escola, ninguém senta perto dela. (formato do teste do dia + situação estranha já em 70)",
+ "alavancas": [
+  "curiosidade",
+  "identificação",
+  "conflito"
+ ],
+ "plantio": "o caminho do primeiro dia → 'o garoto do caminho diz que tem orgulho dela'; 'ninguém senta perto dela' → a sala cheia no fim",
+ "arco": [
+  70,
+  75,
+  70,
+  85,
+  60,
+  55,
+  60,
+  65,
+  60,
+  50,
+  70,
+  80,
+  85,
+  75,
+  80,
+  85,
+  90,
+  88,
+  92,
+  95,
+  90,
+  98,
+  90,
+  80,
+  75
+ ],
+ "buffer": {
+  "asset": "6b38983bab26feef8bb5b9f1",
+  "youtube": "6b38984a85d68a419c9fcd05",
+  "instagram": "6b38984a5491fab3508f5004",
+  "tiktok": "6b38984b6f411e80c7e48bca"
+ },
+ "estilo": "tecnicas",
+ "ritmo": "leve",
+ "melhoria": {
+  "anterior": "anime 2026-12-31 tarde (jogo mortal) — IG 18,3 s, 152 views",
+  "ponto_fraco": "premissa de jogo/luta explicada pelas regras (Parar do canal)",
+  "o_que_mudou": "uma cena só, emocional e entendida em 1 frase (a menina que todos evitam), no estilo das técnicas"
+ },
+ "cem_espectadores": {
+  "previsto_antes_s": 22.0,
+  "previsto_depois_s": 23.6,
+  "veredito": "chance de estourar",
+  "consertado": "a sala vista de cima (2-5 s) ficou confusa, excesso +4,7 pessoas; virou a sala de frente com ela sozinha e as carteiras vazias em volta (e o fim também)",
+  "roteiro_s": 23.1
+ },
+ "duracao_s": 62.8,
+ "palavras": 196,
+ "efeitos": "só os do motor (engine/sfx_banco); os CC0 do sat0oshi começam em 03/01",
+ "horario": "2027-01-02T09:00:00-03:00"
+}

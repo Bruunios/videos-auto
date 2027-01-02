@@ -16,5 +16,23 @@
   "previsto_s": 17.7,
   "veredito": "deve travar",
   "real_s": null
+ },
+ "filmes-2027-01-02": {
+  "titulo": "Nessa arena, só um sai vivo",
+  "previsto_s": 23.5,
+  "veredito": "chance de estourar",
+  "real_s": null
+ },
+ "curiosidades-2027-01-02": {
+  "titulo": "E se você ficasse sem internet?",
+  "previsto_s": 23.4,
+  "veredito": "chance de estourar",
+  "real_s": null
+ },
+ "anime-2027-01-02": {
+  "titulo": "Nessa escola, todos fogem dela",
+  "previsto_s": 23.6,
+  "veredito": "chance de estourar",
+  "real_s": null
  }
 }

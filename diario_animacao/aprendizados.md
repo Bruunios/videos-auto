@@ -1,4 +1,4 @@
-# O que aprendemos (atualizado 01/01/2027)
+# O que aprendemos (atualizado 02/01/2027)
 
 Régua: tempo médio assistido no Instagram. Em 75 Reels (18 a 31/12): abaixo de 18 s, 0 de 28 passaram de 1.000 views; de 18 a 22 s, 8 de 23; 22 s ou mais, 20 de 24.
 Meta de todo vídeo: **22 s**. Os grupos abaixo foram montados olhando os resultados, então são hipóteses fortes, não prova. Confirme com vídeos novos.
@@ -45,16 +45,17 @@ Em 01/01/2027 ele decidiu **manter** o formato por enquanto (acha que a queda é
 ## Testes em andamento
 | Canal | O que muda | Começou | Vídeos | Resultado |
 |---|---|---|---|---|
-| Filmes e Anime | Uma cena só, com a pergunta no início | 02/01/2027 | 0 | |
+| Filmes e Anime | Uma cena só, com a pergunta no início | 02/01/2027 | 1 (02/01 manhã: arena; a menina que a escola evita) | |
 | Os três | Ritmo leve: cenas de 3 a 8 s, sem carimbo nem cartão | 02/01/2027 | 0 | |
 | ImaginaSó (tarde) | História inventada: um mundo que muda uma coisa só e as consequências, contada pelo Nico | 02/01/2027 | 0 | |
 | Os três | Estilo das técnicas (câmera viajando por dentro da cena) | 02/01/2027 | 0 | |
 | Os três | Roteiro com arco (70, pico, respiro) e storytelling (5 ganchos, plantio e colheita) | 02/01/2027 | 0 | |
-| ImaginaSó (manhã) | Abertura longa e calma, com "você" | 02/01/2027 | 0 | |
+| ImaginaSó (manhã) | Abertura longa e calma, com "você" | 02/01/2027 | 1 (02/01: sem internet no celular) | |
 
 ## Histórico de decisões
 - 01/01/2027: primeira versão, com 75 vídeos lidos direto do Buffer.
 - 01/01/2027: Bruno manteve o formato que esconde o nome; rever com 10 vídeos por canal depois do Ano Novo.
 - 01/01/2027: Bruno pediu ritmo leve nos três canais (referência: Tramas que Grudam). Como muda junto com os outros testes de 02/01, compare primeiro o conjunto com os vídeos antigos; não dê o crédito a uma mudança só.
 - 01/01/2027: Bruno pediu histórias inventadas no ImaginaSó, além dos E se com base real. Manhã = real, tarde = história.
+- 02/01/2027 (Medir): só entrou o 31/12 tarde (o 01/01 ainda não tem 20 h). Guerra Infinita (franquia) 20,9 s e 1.389 no IG reforça o Continuar do Filmes; raio na virada 13,7 s reforça o Parar de desastre no ImaginaSó; jogo mortal (anime) 18,3 s, 152. Nada entrou nem saiu das listas. Previsões de 01/01 tarde ainda sem 24 h: conferir amanhã.
 - 02/01/2027: Bruno aprovou o estilo das técnicas e pediu o arco do roteiro e as skills de storytelling. Tudo entrou junto: compare o conjunto com os vídeos de dezembro, sem dar o crédito a uma mudança só.
