@@ -1,9 +1,9 @@
 {
  "anime": {
   "padrao_mediana": {
-   "youtube": 1340,
+   "youtube": 1342,
    "instagram": 158.5,
-   "tiktok": 118
+   "tiktok": 122.0
   },
   "acertos": [
    {
@@ -12,7 +12,7 @@
     "x": {
      "youtube": 1.0,
      "instagram": 0.89,
-     "tiktok": 6.19
+     "tiktok": 6.02
     }
    },
    {
@@ -21,7 +21,7 @@
     "x": {
      "youtube": 0.96,
      "instagram": 9.05,
-     "tiktok": 1.11
+     "tiktok": 1.07
     }
    },
    {
@@ -30,7 +30,7 @@
     "x": {
      "youtube": 0.75,
      "instagram": 8.52,
-     "tiktok": 3.11
+     "tiktok": 3.04
     }
    },
    {
@@ -39,7 +39,7 @@
     "x": {
      "youtube": 1.09,
      "instagram": 8.29,
-     "tiktok": 0.87
+     "tiktok": 0.86
     }
    },
    {
@@ -48,7 +48,7 @@
     "x": {
      "youtube": 0.78,
      "instagram": 9.02,
-     "tiktok": 0.77
+     "tiktok": 0.76
     }
    },
    {
@@ -57,16 +57,16 @@
     "x": {
      "youtube": 0.0,
      "instagram": 3.07,
-     "tiktok": 0.42
+     "tiktok": 0.41
     }
    },
    {
     "data": "2026-12-31",
     "titulo": "Só ele nasceu sem poder #anime",
     "x": {
-     "youtube": 0.0,
+     "youtube": 0.81,
      "instagram": 8.3,
-     "tiktok": 0.45
+     "tiktok": 0.98
     }
    }
   ],
@@ -75,9 +75,9 @@
    "titulo": "Só ele nasceu sem poder #anime",
    "tema": "My Hero Academia — formato 'descubra qual é o anime': 80% das pessoas têm individualidade e herói é profissão; Izuku nasce sem poder (diagnóstico do médico); Bakugo humilha; o vilão de lodo agarra Bakugo, os heróis profissionais hesitam e Izuku corre para ajudar; All Might vê e revela que o One For All pode ser passado; 10 meses limpando a praia de Dagobah; recebe o poder comendo um fio de cabelo; no exame da U.A. derruba o robô de zero ponto com um soco para salvar Uraraka e quebra braço e pernas; na luta final contra All For One, All Might gasta o resto da força e aponta para a câmera: 'agora é a sua vez'",
    "x": {
-    "youtube": 0.0,
+    "youtube": 0.81,
     "instagram": 8.3,
-    "tiktok": 0.45
+    "tiktok": 0.98
    }
   },
   "videos_depois_do_acerto": 1,
@@ -86,17 +86,17 @@
  },
  "curiosidades": {
   "padrao_mediana": {
-   "youtube": 1276,
-   "instagram": 169.5,
-   "tiktok": 367.5
+   "youtube": 1259,
+   "instagram": 185.0,
+   "tiktok": 366
   },
   "acertos": [
    {
     "data": "2026-12-22",
     "titulo": "E se fizesse 50 graus aqui?",
     "x": {
-     "youtube": 1.0,
-     "instagram": 7.66,
+     "youtube": 1.02,
+     "instagram": 7.02,
      "tiktok": 1.25
     }
    },
@@ -104,17 +104,17 @@
     "data": "2026-12-25",
     "titulo": "E se nevasse no Brasil? #neve",
     "x": {
-     "youtube": 0.95,
-     "instagram": 7.68,
-     "tiktok": 1.07
+     "youtube": 0.96,
+     "instagram": 7.04,
+     "tiktok": 1.08
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "E se a Amazônia secasse? #amazonia",
     "x": {
-     "youtube": 0.87,
-     "instagram": 8.28,
+     "youtube": 0.88,
+     "instagram": 7.59,
      "tiktok": 0.93
     }
    },
@@ -122,8 +122,8 @@
     "data": "2026-12-27",
     "titulo": "E se o Brasil tivesse um vulcão? #vulcao",
     "x": {
-     "youtube": 0.87,
-     "instagram": 8.53,
+     "youtube": 0.89,
+     "instagram": 7.82,
      "tiktok": 1.01
     }
    },
@@ -131,8 +131,8 @@
     "data": "2026-12-27",
     "titulo": "E se um furacão chegasse ao Rio? #furacao",
     "x": {
-     "youtube": 1.0,
-     "instagram": 3.84,
+     "youtube": 1.02,
+     "instagram": 3.52,
      "tiktok": 0.61
     }
    },
@@ -140,9 +140,9 @@
     "data": "2026-12-29",
     "titulo": "E se um tsunami atingisse o Recife? #tsunami",
     "x": {
-     "youtube": 0.87,
-     "instagram": 7.67,
-     "tiktok": 1.05
+     "youtube": 0.88,
+     "instagram": 7.03,
+     "tiktok": 1.23
     }
    }
   ],
@@ -151,9 +151,9 @@
    "titulo": "E se um tsunami atingisse o Recife? #tsunami",
    "tema": "E se uma onda gigante invadisse o Recife? (hipótese) — o tsunami real de 1º/11/1755: terremoto de Lisboa (magnitude estimada ~8,5–9), ondas cruzaram o Atlântico e chegaram a Tamandaré (PE) e Lucena (PB), quase 2 m estimados; carta de 1756: a enchente entrou 'uma légua' (4–5 km); um rapaz e uma mulher sumiram; pânico em 2021 com o vulcão Cumbre Vieja (Canárias); Brasil no meio da placa, especialistas: não há por que temer um tsunami como o do Japão",
    "x": {
-    "youtube": 0.87,
-    "instagram": 7.67,
-    "tiktok": 1.05
+    "youtube": 0.88,
+    "instagram": 7.03,
+    "tiktok": 1.23
    }
   },
   "videos_depois_do_acerto": 4,
@@ -162,8 +162,8 @@
  },
  "filmes": {
   "padrao_mediana": {
-   "youtube": 1401,
-   "instagram": 178.0,
+   "youtube": 1390,
+   "instagram": 194.0,
    "tiktok": 0
   },
   "acertos": [
@@ -171,32 +171,32 @@
     "data": "2026-12-24",
     "titulo": "Jurado Nº 2: o final #clinteastwood",
     "x": {
-     "youtube": 1.0,
-     "instagram": 7.55
+     "youtube": 1.01,
+     "instagram": 6.93
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "Zootopia 2: o vilão era ele #zootopia2",
     "x": {
-     "youtube": 0.99,
-     "instagram": 7.06
+     "youtube": 1.0,
+     "instagram": 6.48
     }
    },
    {
     "data": "2026-12-26",
     "titulo": "Pecadores: o irmão vampiro #pecadores",
     "x": {
-     "youtube": 1.11,
-     "instagram": 8.06
+     "youtube": 1.12,
+     "instagram": 7.39
     }
    },
    {
     "data": "2026-12-27",
     "titulo": "Cliff Booth: o final explicado #bradpitt",
     "x": {
-     "youtube": 0.93,
-     "instagram": 8.51
+     "youtube": 0.95,
+     "instagram": 7.8
     }
    },
    {
@@ -204,15 +204,15 @@
     "titulo": "Harry Potter: o vilão era ele #harrypotter",
     "x": {
      "youtube": 0.0,
-     "instagram": 6.32
+     "instagram": 5.8
     }
    },
    {
     "data": "2026-12-29",
     "titulo": "Superman: a mensagem secreta #superman",
     "x": {
-     "youtube": 1.16,
-     "instagram": 7.48
+     "youtube": 1.23,
+     "instagram": 6.87
     }
    }
   ],
@@ -221,8 +221,8 @@
    "titulo": "Superman: a mensagem secreta #superman",
    "tema": "Superman (2025, James Gunn; 1º no Top 10 de filmes da Netflix Brasil no Natal de 2026) — a reviravolta: a parte estragada da mensagem de Jor-El e Lara mandava Kal-El governar os humanos; Lex invade a Fortaleza, conserta e divulga; população se vira contra ele; clone Ultraman; universo de bolso com kriptonita; Lois e Senhor Incrível salvam; prisão vira buraco negro em Metrópolis; Krypto ajuda; Ultraman no vórtice; Lois publica os crimes do Lex no Planeta Diário e ele é preso; Superman escolhe proteger a Terra",
    "x": {
-    "youtube": 1.16,
-    "instagram": 7.48
+    "youtube": 1.23,
+    "instagram": 6.87
    }
   },
   "videos_depois_do_acerto": 4,
