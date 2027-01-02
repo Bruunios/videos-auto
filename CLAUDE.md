@@ -58,6 +58,8 @@ a ficar: a curiosidade da história e a atuação dos personagens é que seguram
   - **não use cenário liso ou quase vazio**; se usar um antigo simples, acrescente objetos com `bg() + svg`. Atualize a folha e faça commit.
 - **Transição**: corte simples, ou `trans="fade"` quando muda o lugar ou o tempo. Sem flash, tremida ou partículas, a não ser num momento único da história.
 - **Abertura**: já na situação, com o rosto ou a imagem estranha, e a câmera abre devagar. O gancho é a frase e a situação, não o efeito.
+- **Volume da música (Bruno, 01/01/2027: "deixe baixo, pelo amor de Deus, o foco principal é o vídeo e a narração")**: o `pipeline.py mix` já deixa a trilha em
+  -31 LUFS, abaixando mais quando a voz fala. Não aumente.
 - **Som**: música baixa (1 ou 2 por vídeo) e efeito só do que se vê na cena; no máximo ~1 a cada 4 s.
 - **Fala mais calma**: 172–180 palavras e `RITMO=1.0 python3 pipeline.py prep ...`, para dar os mesmos 61–65 s. Uma ideia por frase, com pausa.
 - **Prévia**: o `--preview` grava 4 momentos por cena (a, b, c, d). Confira se a atuação conta a história sem som e se ninguém some atrás da legenda.

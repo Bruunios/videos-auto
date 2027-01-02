@@ -89,7 +89,7 @@ def mix(canal=None):
         fim = ped[k + 1][0] + X if k + 1 < len(ped) else tot
         ini = max(0, t - (X if k else 0)); d = fim - ini
         ent += ["-stream_loop", "-1", "-i", escolhe_trilha(canal, n)]
-        fl.append(f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{d:.3f},loudnorm=I=-25:TP=-3,aresample=44100,"
+        fl.append(f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{d:.3f},loudnorm=I=-31:TP=-9,aresample=44100,"
                   f"afade=t=in:d={X if k else 0.4},afade=t=out:st={max(0, d - (2 if k == len(ped) - 1 else X)):.3f}:d={2 if k == len(ped) - 1 else X},adelay={int(ini * 1000)}:all=1[m{k}]")
     sh(["ffmpeg", "-v", "error", "-y"] + ent + ["-filter_complex", ";".join(fl) + ";" + "".join(f"[m{k}]" for k in range(len(ped))) +
         f"amix=inputs={len(ped)}:normalize=0:duration=longest,apad,atrim=0:{tot}", "audio/trilha.wav"])
