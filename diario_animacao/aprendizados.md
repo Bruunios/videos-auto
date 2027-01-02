@@ -13,7 +13,7 @@ Números de cada vídeo: `numeros.json`.
 - Clássico antigo sem ligação com o momento (O Grande Truque, Clube da Luta, Duro de Matar, Alcatraz, Esqueceram de Mim, Gremlins): 6 vídeos, 14,1 s, nenhum passou de 1.000.
 
 **De olho**
-- Esconder o nome do filme ("descubra"): 3 primeiros com 11 a 14 s, abaixo do canal. Formato pedido pelo Bruno: não parar sozinho, levar o número a ele quando houver 10 vídeos.
+- Esconder o nome do filme ("descubra"): 3 primeiros com 11 a 14 s, abaixo do canal. Ver "Decisão pendente" abaixo.
 
 ## Studio Anime Flash
 **Continuar**
@@ -36,6 +36,12 @@ Números de cada vídeo: `numeros.json`.
 **De olho**
 - Queda no Instagram: de 18 a 29/12, 27 de 66 vídeos passaram de 1.000; em 30 e 31/12, 1 de 9 (tempo mediano caiu de 19,7 s para 15,0 s; curtidas de 10 para 2). Causa não provada: coincide com o começo do formato que esconde o nome, mas o ImaginaSó também caiu. Pode ser a semana do réveillon.
 
+## Decisão pendente do Bruno: esconder o nome da obra (Filmes e Anime)
+Em 01/01/2027 ele decidiu **manter** o formato por enquanto (acha que a queda é do Ano Novo) e pediu para a sugestão de trocar voltar mais para a frente.
+- Não tirar o formato nem perguntar antes da hora. Conte só vídeos postados a partir de 02/01/2027, fora da semana do Ano Novo.
+- Quando cada um dos 2 canais tiver 10 desses vídeos com número (por volta de 08/01), a rodada da manhã leva a sugestão no aviso: compare com o formato antigo (18 a 29/12) em tempo médio, views e quantos passaram de 1.000, diga o que recomenda por canal e pergunte se ele quer trocar. Se os números forem bons, diga isso também.
+- Leve uma vez só e anote a resposta aqui.
+
 ## Testes em andamento
 | Canal | O que muda | Começou | Vídeos | Resultado |
 |---|---|---|---|---|
@@ -44,3 +50,4 @@ Números de cada vídeo: `numeros.json`.
 
 ## Histórico de decisões
 - 01/01/2027: primeira versão, com 75 vídeos lidos direto do Buffer.
+- 01/01/2027: Bruno manteve o formato que esconde o nome; rever com 10 vídeos por canal depois do Ano Novo.
