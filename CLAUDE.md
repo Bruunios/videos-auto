@@ -46,6 +46,10 @@ a ficar: a curiosidade da história e a atuação dos personagens é que seguram
   - **crie pelo menos 2 cenários novos por vídeo**, feitos para aquela história, em `bg49.py`+ (importando o último), devolvendo `Cen`. Padrão de
     capricho: `bg48.py` (folha `engine/folha_cenarios_detalhados.jpg`): rua_de_cima, janela_de_fora, corredor_escola, casa_cortada, quintal,
     ponto_onibus, quarto_detalhado, biblioteca_antiga, terraco (quase todos com `noite=`; leia o topo do arquivo para saber onde vão os pés);
+  - **ESTILO APROVADO PELO BRUNO (01/01/2027, sobre os de `bg48.py`: "tá excelente", "mantenha esse estilo")**: todo cenário novo sai com a mesma cara:
+    contorno escuro, cores, luz e nível de detalhe de `bg48.py`. Abra a folha antes de desenhar e compare o novo ao lado dela; se ficar mais simples, refaça.
+    Ele quer **variações de ângulo**: vista de cima (rua, casa, mercado, escola...), pela janela (de fora para dentro e de dentro para fora) e corredores em
+    perspectiva (hospital, hotel, metrô, prédio...), sempre com bastante detalhe. Pelo menos 1 dos 2 cenários novos de cada vídeo usa um desses ângulos;
   - **o que é detalhado aqui**: 3 camadas (fundo, meio, chão com objetos, e às vezes algo na frente); pelo menos 12 objetos próprios do lugar, 2 deles
     contando algo da história ou do dono; textura (tijolo, madeira, azulejo); luz com direção e sombra no chão; objetos usados e fora do lugar, não
     tudo alinhado; versão de dia e de noite quando fizer sentido;
