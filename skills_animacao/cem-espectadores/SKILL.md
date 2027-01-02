@@ -51,7 +51,7 @@ Com 10 vídeos ou mais, o comando mostra se a simulação acerta a ordem dos ví
 
 ## Limites a dizer
 
-A plateia e as notas são suposições de IA. Serve para achar trecho fraco e comparar versões. Não prevê número de views, e o veredito vem de só 60 Reels de dezembro de 2026. Nunca apresente como garantia de viralizar.
+A plateia e as notas são suposições de IA. Serve para achar trecho fraco e comparar versões. Não prevê número de views, e o veredito vem de só 75 Reels de dezembro de 2026. Nunca apresente como garantia de viralizar.
 
 ## Origem
 

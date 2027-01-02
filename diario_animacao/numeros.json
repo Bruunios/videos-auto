@@ -1,0 +1,2293 @@
+{
+ "atualizado": "2027-01-01T22:45",
+ "placar": {
+  "anime": {
+   "ultimos10": {
+    "videos": 10,
+    "ig_tempo": 19.8,
+    "ig_views": 328.0,
+    "yt_views": 1293,
+    "tt_views": 98.5,
+    "ig_acima_1000": 4
+   },
+   "10_anteriores": {
+    "videos": 10,
+    "ig_tempo": 16.1,
+    "ig_views": 152.0,
+    "yt_views": 1440.5,
+    "tt_views": 160.0,
+    "ig_acima_1000": 2
+   }
+  },
+  "curiosidades": {
+   "ultimos10": {
+    "videos": 10,
+    "ig_tempo": 18.8,
+    "ig_views": 210.0,
+    "yt_views": 1115,
+    "tt_views": 326.5,
+    "ig_acima_1000": 2
+   },
+   "10_anteriores": {
+    "videos": 10,
+    "ig_tempo": 20.1,
+    "ig_views": 169.5,
+    "yt_views": 1281.0,
+    "tt_views": 384.0,
+    "ig_acima_1000": 4
+   }
+  },
+  "filmes": {
+   "ultimos10": {
+    "videos": 10,
+    "ig_tempo": 17.5,
+    "ig_views": 194.0,
+    "yt_views": 1323,
+    "tt_views": 0.0,
+    "ig_acima_1000": 4
+   },
+   "10_anteriores": {
+    "videos": 10,
+    "ig_tempo": 17.9,
+    "ig_views": 301.5,
+    "yt_views": 1580.5,
+    "tt_views": 0.0,
+    "ig_acima_1000": 3
+   }
+  }
+ },
+ "videos": [
+  {
+   "id": "filmes-2026-12-18",
+   "canal": "filmes",
+   "data": "2026-12-18",
+   "rodada": "manha",
+   "titulo": "Thunderbolts: os anti-heróis enganados",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 71.4,
+   "teste": null,
+   "youtube": {
+    "views": 2654,
+    "coment": 1,
+    "curtidas": 58,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1490,
+    "coment": 0,
+    "curtidas": 47,
+    "tempo_s": 23.8
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-18",
+   "canal": "curiosidades",
+   "data": "2026-12-18",
+   "rodada": "manha",
+   "titulo": "E se a Lua sumisse hoje à noite?",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 62.2,
+   "teste": null,
+   "youtube": {
+    "views": 1724,
+    "coment": 2,
+    "curtidas": 35,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 295,
+    "coment": 0,
+    "curtidas": 9,
+    "tempo_s": 20.2
+   },
+   "tiktok": {
+    "views": 343,
+    "coment": 0,
+    "curtidas": 29,
+    "tempo_s": 10.6
+   }
+  },
+  {
+   "id": "anime-2026-12-18",
+   "canal": "anime",
+   "data": "2026-12-18",
+   "rodada": "manha",
+   "titulo": "Attack on Titan resumido até o final",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 70.6,
+   "teste": null,
+   "youtube": {
+    "views": 1843,
+    "coment": 3,
+    "curtidas": 39,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1192,
+    "coment": 1,
+    "curtidas": 78,
+    "tempo_s": 21.1
+   },
+   "tiktok": {
+    "views": 141,
+    "coment": 0,
+    "curtidas": 8,
+    "tempo_s": 7.0
+   }
+  },
+  {
+   "id": "filmes-2026-12-19",
+   "canal": "filmes",
+   "data": "2026-12-19",
+   "rodada": "manha",
+   "titulo": "Duna 2 resumido antes de Duna 3",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 67.4,
+   "teste": null,
+   "youtube": {
+    "views": 1651,
+    "coment": 0,
+    "curtidas": 35,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1564,
+    "coment": 0,
+    "curtidas": 47,
+    "tempo_s": 18.7
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-19",
+   "canal": "curiosidades",
+   "data": "2026-12-19",
+   "rodada": "manha",
+   "titulo": "E se o Papai Noel existisse de verdade?",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 66.6,
+   "teste": null,
+   "youtube": {
+    "views": 1327,
+    "coment": 0,
+    "curtidas": 27,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1650,
+    "coment": 3,
+    "curtidas": 58,
+    "tempo_s": 32.7
+   },
+   "tiktok": {
+    "views": 395,
+    "coment": 0,
+    "curtidas": 18,
+    "tempo_s": 16.1
+   }
+  },
+  {
+   "id": "anime-2026-12-19",
+   "canal": "anime",
+   "data": "2026-12-19",
+   "rodada": "manha",
+   "titulo": "Spy x Family: a família de mentira",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 64.2,
+   "teste": null,
+   "youtube": {
+    "views": 1972,
+    "coment": 6,
+    "curtidas": 55,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1351,
+    "coment": 8,
+    "curtidas": 105,
+    "tempo_s": 21.4
+   },
+   "tiktok": {
+    "views": 460,
+    "coment": 3,
+    "curtidas": 53,
+    "tempo_s": 8.5
+   }
+  },
+  {
+   "id": "filmes-2026-12-20",
+   "canal": "filmes",
+   "data": "2026-12-20",
+   "rodada": "manha",
+   "titulo": "Vingadores: Doutor Destino resumido",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 65.2,
+   "teste": null,
+   "youtube": {
+    "views": 87,
+    "coment": 0,
+    "curtidas": 1,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1565,
+    "coment": 0,
+    "curtidas": 67,
+    "tempo_s": 26.9
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-20",
+   "canal": "curiosidades",
+   "data": "2026-12-20",
+   "rodada": "manha",
+   "titulo": "E se a Terra não fosse inclinada?",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 64.2,
+   "teste": null,
+   "youtube": {
+    "views": 1294,
+    "coment": 8,
+    "curtidas": 32,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 2681,
+    "coment": 1,
+    "curtidas": 124,
+    "tempo_s": 30.4
+   },
+   "tiktok": {
+    "views": 3293,
+    "coment": 2,
+    "curtidas": 308,
+    "tempo_s": 15.7
+   }
+  },
+  {
+   "id": "anime-2026-12-20",
+   "canal": "anime",
+   "data": "2026-12-20",
+   "rodada": "manha",
+   "titulo": "Demon Slayer: Castelo Infinito",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 64.1,
+   "teste": null,
+   "youtube": {
+    "views": 2003,
+    "coment": 4,
+    "curtidas": 45,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 162,
+    "coment": 0,
+    "curtidas": 2,
+    "tempo_s": 11.7
+   },
+   "tiktok": {
+    "views": 350,
+    "coment": 2,
+    "curtidas": 36,
+    "tempo_s": 8.5
+   }
+  },
+  {
+   "id": "anime-2026-12-20-tarde",
+   "canal": "anime",
+   "data": "2026-12-20",
+   "rodada": "tarde",
+   "titulo": "Bleach resumido: Ichigo perde tudo",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 64.3,
+   "teste": null,
+   "youtube": {
+    "views": 1256,
+    "coment": 1,
+    "curtidas": 36,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 171,
+    "coment": 2,
+    "curtidas": 10,
+    "tempo_s": 18.2
+   },
+   "tiktok": {
+    "views": 150,
+    "coment": 1,
+    "curtidas": 6,
+    "tempo_s": 6.3
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-20-tarde",
+   "canal": "curiosidades",
+   "data": "2026-12-20",
+   "rodada": "tarde",
+   "titulo": "E se todo mundo pulasse junto?",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 66.4,
+   "teste": null,
+   "youtube": {
+    "views": 1297,
+    "coment": 0,
+    "curtidas": 33,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 142,
+    "coment": 0,
+    "curtidas": 7,
+    "tempo_s": 17.7
+   },
+   "tiktok": {
+    "views": 320,
+    "coment": 0,
+    "curtidas": 6,
+    "tempo_s": 14.6
+   }
+  },
+  {
+   "id": "filmes-2026-12-20-tarde",
+   "canal": "filmes",
+   "data": "2026-12-20",
+   "rodada": "tarde",
+   "titulo": "Duro de Matar resumido com spoiler",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 66.9,
+   "teste": null,
+   "youtube": {
+    "views": 789,
+    "coment": 2,
+    "curtidas": 22,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 132,
+    "coment": 0,
+    "curtidas": 5,
+    "tempo_s": 10.9
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "filmes-2026-12-21",
+   "canal": "filmes",
+   "data": "2026-12-21",
+   "rodada": "manha",
+   "titulo": "Duna: Parte Três resumido",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 66.2,
+   "teste": null,
+   "youtube": {
+    "views": 2237,
+    "coment": 0,
+    "curtidas": 52,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1495,
+    "coment": 0,
+    "curtidas": 48,
+    "tempo_s": 28.7
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-21",
+   "canal": "curiosidades",
+   "data": "2026-12-21",
+   "rodada": "manha",
+   "titulo": "E se os dinossauros não sumissem?",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 66.3,
+   "teste": null,
+   "youtube": {
+    "views": 2410,
+    "coment": 2,
+    "curtidas": 51,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 692,
+    "coment": 0,
+    "curtidas": 34,
+    "tempo_s": 24.9
+   },
+   "tiktok": {
+    "views": 422,
+    "coment": 0,
+    "curtidas": 20,
+    "tempo_s": 14.3
+   }
+  },
+  {
+   "id": "anime-2026-12-21",
+   "canal": "anime",
+   "data": "2026-12-21",
+   "rodada": "manha",
+   "titulo": "Frieren resumido com spoiler",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 62.7,
+   "teste": null,
+   "youtube": {
+    "views": 1383,
+    "coment": 0,
+    "curtidas": 37,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1388,
+    "coment": 0,
+    "curtidas": 119,
+    "tempo_s": 24.9
+   },
+   "tiktok": {
+    "views": 335,
+    "coment": 1,
+    "curtidas": 38,
+    "tempo_s": 11.5
+   }
+  },
+  {
+   "id": "anime-2026-12-21-tarde",
+   "canal": "anime",
+   "data": "2026-12-21",
+   "rodada": "tarde",
+   "titulo": "One Punch Man resumido",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 67.3,
+   "teste": null,
+   "youtube": {
+    "views": 2238,
+    "coment": 2,
+    "curtidas": 49,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1423,
+    "coment": 4,
+    "curtidas": 91,
+    "tempo_s": 24.4
+   },
+   "tiktok": {
+    "views": 156,
+    "coment": 0,
+    "curtidas": 13,
+    "tempo_s": 9.9
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-21-tarde",
+   "canal": "curiosidades",
+   "data": "2026-12-21",
+   "rodada": "tarde",
+   "titulo": "E se as baleias sumissem?",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 66.8,
+   "teste": null,
+   "youtube": {
+    "views": 1279,
+    "coment": 0,
+    "curtidas": 27,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1360,
+    "coment": 1,
+    "curtidas": 78,
+    "tempo_s": 27.0
+   },
+   "tiktok": {
+    "views": 381,
+    "coment": 0,
+    "curtidas": 12,
+    "tempo_s": 7.0
+   }
+  },
+  {
+   "id": "filmes-2026-12-21-tarde",
+   "canal": "filmes",
+   "data": "2026-12-21",
+   "rodada": "tarde",
+   "titulo": "Vingadores: Ultimato resumido",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 64.1,
+   "teste": null,
+   "youtube": {
+    "views": 3055,
+    "coment": 7,
+    "curtidas": 56,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1299,
+    "coment": 0,
+    "curtidas": 71,
+    "tempo_s": 22.1
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "filmes-2026-12-22",
+   "canal": "filmes",
+   "data": "2026-12-22",
+   "rodada": "manha",
+   "titulo": "O Grande Truque resumido",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 66.1,
+   "teste": null,
+   "youtube": {
+    "views": 1244,
+    "coment": 0,
+    "curtidas": 38,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 152,
+    "coment": 0,
+    "curtidas": 4,
+    "tempo_s": 14.6
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-22",
+   "canal": "curiosidades",
+   "data": "2026-12-22",
+   "rodada": "manha",
+   "titulo": "E se nada quebrasse?",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 65.8,
+   "teste": null,
+   "youtube": {
+    "views": 1298,
+    "coment": 0,
+    "curtidas": 28,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 144,
+    "coment": 0,
+    "curtidas": 4,
+    "tempo_s": 19.7
+   },
+   "tiktok": {
+    "views": 438,
+    "coment": 0,
+    "curtidas": 21,
+    "tempo_s": 11.8
+   }
+  },
+  {
+   "id": "anime-2026-12-22",
+   "canal": "anime",
+   "data": "2026-12-22",
+   "rodada": "manha",
+   "titulo": "Fullmetal Alchemist resumido",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 64.7,
+   "teste": null,
+   "youtube": {
+    "views": 1631,
+    "coment": 0,
+    "curtidas": 43,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 162,
+    "coment": 0,
+    "curtidas": 8,
+    "tempo_s": 22.9
+   },
+   "tiktok": {
+    "views": 159,
+    "coment": 0,
+    "curtidas": 15,
+    "tempo_s": 8.8
+   }
+  },
+  {
+   "id": "anime-2026-12-22-tarde",
+   "canal": "anime",
+   "data": "2026-12-22",
+   "rodada": "tarde",
+   "titulo": "Code Geass: o final resumido",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 67.0,
+   "teste": null,
+   "youtube": {
+    "views": 1342,
+    "coment": 7,
+    "curtidas": 31,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 141,
+    "coment": 0,
+    "curtidas": 4,
+    "tempo_s": 13.9
+   },
+   "tiktok": {
+    "views": 735,
+    "coment": 1,
+    "curtidas": 81,
+    "tempo_s": 11.5
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-22-tarde",
+   "canal": "curiosidades",
+   "data": "2026-12-22",
+   "rodada": "tarde",
+   "titulo": "E se fizesse 50 graus aqui?",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 61.8,
+   "teste": null,
+   "youtube": {
+    "views": 1278,
+    "coment": 0,
+    "curtidas": 32,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1298,
+    "coment": 0,
+    "curtidas": 54,
+    "tempo_s": 22.9
+   },
+   "tiktok": {
+    "views": 459,
+    "coment": 0,
+    "curtidas": 20,
+    "tempo_s": 7.8
+   }
+  },
+  {
+   "id": "filmes-2026-12-22-tarde",
+   "canal": "filmes",
+   "data": "2026-12-22",
+   "rodada": "tarde",
+   "titulo": "Clube da Luta resumido",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 64.5,
+   "teste": null,
+   "youtube": {
+    "views": 1239,
+    "coment": 3,
+    "curtidas": 30,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 133,
+    "coment": 0,
+    "curtidas": 1,
+    "tempo_s": 13.6
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "filmes-2026-12-23",
+   "canal": "filmes",
+   "data": "2026-12-23",
+   "rodada": "manha",
+   "titulo": "Gremlins: o presente de Natal maldito",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 64.0,
+   "teste": null,
+   "youtube": {
+    "views": 1604,
+    "coment": 0,
+    "curtidas": 26,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 466,
+    "coment": 0,
+    "curtidas": 12,
+    "tempo_s": 19.2
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-23",
+   "canal": "curiosidades",
+   "data": "2026-12-23",
+   "rodada": "manha",
+   "titulo": "Por que a ceia de Natal dá sono?",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 64.2,
+   "teste": null,
+   "youtube": {
+    "views": 1304,
+    "coment": 0,
+    "curtidas": 43,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 164,
+    "coment": 0,
+    "curtidas": 3,
+    "tempo_s": 11.8
+   },
+   "tiktok": {
+    "views": 498,
+    "coment": 0,
+    "curtidas": 42,
+    "tempo_s": 9.7
+   }
+  },
+  {
+   "id": "anime-2026-12-23",
+   "canal": "anime",
+   "data": "2026-12-23",
+   "rodada": "manha",
+   "titulo": "Jujutsu Kaisen resumido: o dedo maldito",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 65.6,
+   "teste": null,
+   "youtube": {
+    "views": 1786,
+    "coment": 1,
+    "curtidas": 30,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 141,
+    "coment": 0,
+    "curtidas": 3,
+    "tempo_s": 14.4
+   },
+   "tiktok": {
+    "views": 118,
+    "coment": 1,
+    "curtidas": 6,
+    "tempo_s": 6.9
+   }
+  },
+  {
+   "id": "anime-2026-12-23-tarde",
+   "canal": "anime",
+   "data": "2026-12-23",
+   "rodada": "tarde",
+   "titulo": "Solo Leveling: do pior ao mais forte",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 66.5,
+   "teste": null,
+   "youtube": {
+    "views": 1251,
+    "coment": 2,
+    "curtidas": 18,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 143,
+    "coment": 0,
+    "curtidas": 10,
+    "tempo_s": 14.8
+   },
+   "tiktok": {
+    "views": 139,
+    "coment": 1,
+    "curtidas": 12,
+    "tempo_s": 9.6
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-23-tarde",
+   "canal": "curiosidades",
+   "data": "2026-12-23",
+   "rodada": "tarde",
+   "titulo": "E se você morasse em Marte?",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 62.1,
+   "teste": null,
+   "youtube": {
+    "views": 1259,
+    "coment": 2,
+    "curtidas": 28,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 173,
+    "coment": 0,
+    "curtidas": 4,
+    "tempo_s": 20.5
+   },
+   "tiktok": {
+    "views": 384,
+    "coment": 0,
+    "curtidas": 7,
+    "tempo_s": 14.6
+   }
+  },
+  {
+   "id": "filmes-2026-12-23-tarde",
+   "canal": "filmes",
+   "data": "2026-12-23",
+   "rodada": "tarde",
+   "titulo": "Esqueceram de Mim: o vizinho da pá",
+   "obra": null,
+   "formato": null,
+   "look": null,
+   "duracao_s": 64.0,
+   "teste": null,
+   "youtube": {
+    "views": 2994,
+    "coment": 0,
+    "curtidas": 47,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 131,
+    "coment": 0,
+    "curtidas": 2,
+    "tempo_s": 13.5
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "filmes-2026-12-24",
+   "canal": "filmes",
+   "data": "2026-12-24",
+   "rodada": "manha",
+   "titulo": "Top Gun Maverick: o caça roubado #topgun",
+   "obra": null,
+   "formato": null,
+   "look": "quente",
+   "duracao_s": 63.1,
+   "teste": null,
+   "youtube": {
+    "views": 1472,
+    "coment": 0,
+    "curtidas": 37,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 449,
+    "coment": 0,
+    "curtidas": 14,
+    "tempo_s": 17.9
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-24",
+   "canal": "curiosidades",
+   "data": "2026-12-24",
+   "rodada": "manha",
+   "titulo": "E se a Terra parasse de girar? #ciencia",
+   "obra": null,
+   "formato": null,
+   "look": "frio",
+   "duracao_s": 64.9,
+   "teste": null,
+   "youtube": {
+    "views": 1283,
+    "coment": 0,
+    "curtidas": 30,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 160,
+    "coment": 0,
+    "curtidas": 3,
+    "tempo_s": 19.6
+   },
+   "tiktok": {
+    "views": 384,
+    "coment": 0,
+    "curtidas": 11,
+    "tempo_s": 14.5
+   }
+  },
+  {
+   "id": "anime-2026-12-24",
+   "canal": "anime",
+   "data": "2026-12-24",
+   "rodada": "manha",
+   "titulo": "Dragon Ball Z: o pai desiste #anime",
+   "obra": null,
+   "formato": null,
+   "look": "vivo",
+   "duracao_s": 64.1,
+   "teste": null,
+   "youtube": {
+    "views": 1505,
+    "coment": 2,
+    "curtidas": 52,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 165,
+    "coment": 0,
+    "curtidas": 5,
+    "tempo_s": 17.3
+   },
+   "tiktok": {
+    "views": 161,
+    "coment": 1,
+    "curtidas": 13,
+    "tempo_s": 11.9
+   }
+  },
+  {
+   "id": "anime-2026-12-24-tarde",
+   "canal": "anime",
+   "data": "2026-12-24",
+   "rodada": "tarde",
+   "titulo": "Kaiju Nº 8: a reviravolta #anime",
+   "obra": null,
+   "formato": null,
+   "look": "neon",
+   "duracao_s": 62.5,
+   "teste": null,
+   "youtube": {
+    "views": 1263,
+    "coment": 1,
+    "curtidas": 33,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 141,
+    "coment": 0,
+    "curtidas": 2,
+    "tempo_s": 12.2
+   },
+   "tiktok": {
+    "views": 182,
+    "coment": 0,
+    "curtidas": 5,
+    "tempo_s": 6.5
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-24-tarde",
+   "canal": "curiosidades",
+   "data": "2026-12-24",
+   "rodada": "tarde",
+   "titulo": "E se a Terra tivesse anel? #ciencia",
+   "obra": null,
+   "formato": null,
+   "look": "pastel",
+   "duracao_s": 62.0,
+   "teste": null,
+   "youtube": {
+    "views": 1336,
+    "coment": 0,
+    "curtidas": 29,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 136,
+    "coment": 0,
+    "curtidas": 3,
+    "tempo_s": 9.8
+   },
+   "tiktok": {
+    "views": 366,
+    "coment": 0,
+    "curtidas": 17,
+    "tempo_s": 11.6
+   }
+  },
+  {
+   "id": "filmes-2026-12-24-tarde",
+   "canal": "filmes",
+   "data": "2026-12-24",
+   "rodada": "tarde",
+   "titulo": "Jurado Nº 2: o final #clinteastwood",
+   "obra": null,
+   "formato": null,
+   "look": "noir",
+   "duracao_s": 63.4,
+   "teste": null,
+   "youtube": {
+    "views": 1402,
+    "coment": 0,
+    "curtidas": 35,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1344,
+    "coment": 0,
+    "curtidas": 38,
+    "tempo_s": 32.6
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "filmes-2026-12-25",
+   "canal": "filmes",
+   "data": "2026-12-25",
+   "rodada": "manha",
+   "titulo": "O Grinch: o Natal roubado #natal",
+   "obra": null,
+   "formato": null,
+   "look": "quente",
+   "duracao_s": 66.1,
+   "teste": null,
+   "youtube": {
+    "views": 1808,
+    "coment": 0,
+    "curtidas": 40,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 154,
+    "coment": 0,
+    "curtidas": 2,
+    "tempo_s": 17.8
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-25",
+   "canal": "curiosidades",
+   "data": "2026-12-25",
+   "rodada": "manha",
+   "titulo": "E se nevasse no Brasil? #neve",
+   "obra": null,
+   "formato": null,
+   "look": "vivo",
+   "duracao_s": 63.9,
+   "teste": null,
+   "youtube": {
+    "views": 1212,
+    "coment": 0,
+    "curtidas": 29,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1302,
+    "coment": 0,
+    "curtidas": 48,
+    "tempo_s": 24.2
+   },
+   "tiktok": {
+    "views": 394,
+    "coment": 0,
+    "curtidas": 19,
+    "tempo_s": 15.7
+   }
+  },
+  {
+   "id": "anime-2026-12-25",
+   "canal": "anime",
+   "data": "2026-12-25",
+   "rodada": "manha",
+   "titulo": "Naruto: o vilão era o amigo #naruto",
+   "obra": null,
+   "formato": null,
+   "look": "frio",
+   "duracao_s": 62.7,
+   "teste": null,
+   "youtube": {
+    "views": 1719,
+    "coment": 0,
+    "curtidas": 41,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 153,
+    "coment": 0,
+    "curtidas": 6,
+    "tempo_s": 19.9
+   },
+   "tiktok": {
+    "views": 254,
+    "coment": 0,
+    "curtidas": 24,
+    "tempo_s": 16.6
+   }
+  },
+  {
+   "id": "anime-2026-12-25-tarde",
+   "canal": "anime",
+   "data": "2026-12-25",
+   "rodada": "tarde",
+   "titulo": "Hunter x Hunter: o herói virou monstro #anime",
+   "obra": null,
+   "formato": null,
+   "look": "quente",
+   "duracao_s": 64.1,
+   "teste": null,
+   "youtube": {
+    "views": 1376,
+    "coment": 0,
+    "curtidas": 30,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 151,
+    "coment": 0,
+    "curtidas": 1,
+    "tempo_s": 14.8
+   },
+   "tiktok": {
+    "views": 132,
+    "coment": 0,
+    "curtidas": 11,
+    "tempo_s": 7.9
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-25-tarde",
+   "canal": "curiosidades",
+   "data": "2026-12-25",
+   "rodada": "tarde",
+   "titulo": "11 dias sem dormir: o que acontece? #sono",
+   "obra": null,
+   "formato": null,
+   "look": "vintage",
+   "duracao_s": 67.1,
+   "teste": null,
+   "youtube": {
+    "views": 1458,
+    "coment": 1,
+    "curtidas": 40,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 166,
+    "coment": 0,
+    "curtidas": 6,
+    "tempo_s": 21.3
+   },
+   "tiktok": {
+    "views": 369,
+    "coment": 0,
+    "curtidas": 15,
+    "tempo_s": 13.0
+   }
+  },
+  {
+   "id": "filmes-2026-12-25-tarde",
+   "canal": "filmes",
+   "data": "2026-12-25",
+   "rodada": "tarde",
+   "titulo": "Homem-Aranha: o mundo esqueceu ele #marvel",
+   "obra": null,
+   "formato": null,
+   "look": "neon",
+   "duracao_s": 66.1,
+   "teste": null,
+   "youtube": {
+    "views": 1742,
+    "coment": 0,
+    "curtidas": 36,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 146,
+    "coment": 0,
+    "curtidas": 3,
+    "tempo_s": 15.8
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "filmes-2026-12-26",
+   "canal": "filmes",
+   "data": "2026-12-26",
+   "rodada": "manha",
+   "titulo": "Pecadores: o irmão vampiro #pecadores",
+   "obra": null,
+   "formato": null,
+   "look": "vintage",
+   "duracao_s": 65.9,
+   "teste": null,
+   "youtube": {
+    "views": 1557,
+    "coment": 0,
+    "curtidas": 21,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1434,
+    "coment": 0,
+    "curtidas": 73,
+    "tempo_s": 25.1
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-26",
+   "canal": "curiosidades",
+   "data": "2026-12-26",
+   "rodada": "manha",
+   "titulo": "E se a Amazônia secasse? #amazonia",
+   "obra": null,
+   "formato": null,
+   "look": "quente",
+   "duracao_s": 61.6,
+   "teste": null,
+   "youtube": {
+    "views": 1109,
+    "coment": 0,
+    "curtidas": 33,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1404,
+    "coment": 0,
+    "curtidas": 52,
+    "tempo_s": 19.1
+   },
+   "tiktok": {
+    "views": 340,
+    "coment": 0,
+    "curtidas": 14,
+    "tempo_s": 10.0
+   }
+  },
+  {
+   "id": "anime-2026-12-26",
+   "canal": "anime",
+   "data": "2026-12-26",
+   "rodada": "manha",
+   "titulo": "Mob Psycho 100: o mestre falso #anime",
+   "obra": null,
+   "formato": null,
+   "look": "pastel",
+   "duracao_s": 65.9,
+   "teste": null,
+   "youtube": {
+    "views": 1001,
+    "coment": 0,
+    "curtidas": 18,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1351,
+    "coment": 3,
+    "curtidas": 60,
+    "tempo_s": 22.6
+   },
+   "tiktok": {
+    "views": 371,
+    "coment": 7,
+    "curtidas": 34,
+    "tempo_s": 16.3
+   }
+  },
+  {
+   "id": "anime-2026-12-26-tarde",
+   "canal": "anime",
+   "data": "2026-12-26",
+   "rodada": "tarde",
+   "titulo": "Sakamoto Days: o assassino virou caixa #anime",
+   "obra": null,
+   "formato": null,
+   "look": "vivo",
+   "duracao_s": 64.8,
+   "teste": null,
+   "youtube": {
+    "views": 1293,
+    "coment": 1,
+    "curtidas": 40,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1435,
+    "coment": 3,
+    "curtidas": 75,
+    "tempo_s": 28.9
+   },
+   "tiktok": {
+    "views": 131,
+    "coment": 0,
+    "curtidas": 12,
+    "tempo_s": 8.7
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-26-tarde",
+   "canal": "curiosidades",
+   "data": "2026-12-26",
+   "rodada": "tarde",
+   "titulo": "E se todo o gelo derretesse? #clima",
+   "obra": null,
+   "formato": null,
+   "look": "frio",
+   "duracao_s": 66.3,
+   "teste": null,
+   "youtube": {
+    "views": 1104,
+    "coment": 0,
+    "curtidas": 17,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 157,
+    "coment": 0,
+    "curtidas": 3,
+    "tempo_s": 16.9
+   },
+   "tiktok": {
+    "views": 213,
+    "coment": 0,
+    "curtidas": 8,
+    "tempo_s": 10.6
+   }
+  },
+  {
+   "id": "filmes-2026-12-26-tarde",
+   "canal": "filmes",
+   "data": "2026-12-26",
+   "rodada": "tarde",
+   "titulo": "Zootopia 2: o vilão era ele #zootopia2",
+   "obra": null,
+   "formato": null,
+   "look": "quente",
+   "duracao_s": 65.5,
+   "teste": null,
+   "youtube": {
+    "views": 1390,
+    "coment": 2,
+    "curtidas": 28,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1257,
+    "coment": 0,
+    "curtidas": 52,
+    "tempo_s": 18.7
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "filmes-2026-12-27",
+   "canal": "filmes",
+   "data": "2026-12-27",
+   "rodada": "manha",
+   "titulo": "Cliff Booth: o final explicado #bradpitt",
+   "obra": null,
+   "formato": null,
+   "look": "vintage",
+   "duracao_s": 64.6,
+   "teste": null,
+   "youtube": {
+    "views": 1323,
+    "coment": 0,
+    "curtidas": 28,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1514,
+    "coment": 1,
+    "curtidas": 32,
+    "tempo_s": 24.9
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-27",
+   "canal": "curiosidades",
+   "data": "2026-12-27",
+   "rodada": "manha",
+   "titulo": "E se um furacão chegasse ao Rio? #furacao",
+   "obra": null,
+   "formato": null,
+   "look": "vivo",
+   "duracao_s": 61.3,
+   "teste": null,
+   "youtube": {
+    "views": 1279,
+    "coment": 0,
+    "curtidas": 23,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 651,
+    "coment": 0,
+    "curtidas": 14,
+    "tempo_s": 18.5
+   },
+   "tiktok": {
+    "views": 224,
+    "coment": 0,
+    "curtidas": 8,
+    "tempo_s": 7.7
+   }
+  },
+  {
+   "id": "anime-2026-12-27",
+   "canal": "anime",
+   "data": "2026-12-27",
+   "rodada": "manha",
+   "titulo": "Dandadan: a vovó virou gato #anime",
+   "obra": null,
+   "formato": null,
+   "look": "neon",
+   "duracao_s": 63.1,
+   "teste": null,
+   "youtube": {
+    "views": 1046,
+    "coment": 2,
+    "curtidas": 33,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1430,
+    "coment": 6,
+    "curtidas": 87,
+    "tempo_s": 25.7
+   },
+   "tiktok": {
+    "views": 93,
+    "coment": 1,
+    "curtidas": 16,
+    "tempo_s": 14.1
+   }
+  },
+  {
+   "id": "anime-2026-12-27-tarde",
+   "canal": "anime",
+   "data": "2026-12-27",
+   "rodada": "tarde",
+   "titulo": "Diários de uma Apotecária: o segredo #anime",
+   "obra": null,
+   "formato": null,
+   "look": "quente",
+   "duracao_s": null,
+   "teste": null,
+   "youtube": {
+    "views": 1464,
+    "coment": 2,
+    "curtidas": 46,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1314,
+    "coment": 4,
+    "curtidas": 97,
+    "tempo_s": 18.8
+   },
+   "tiktok": {
+    "views": 105,
+    "coment": 3,
+    "curtidas": 12,
+    "tempo_s": 10.7
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-27-tarde",
+   "canal": "curiosidades",
+   "data": "2026-12-27",
+   "rodada": "tarde",
+   "titulo": "E se o Brasil tivesse um vulcão? #vulcao",
+   "obra": null,
+   "formato": null,
+   "look": "quente",
+   "duracao_s": null,
+   "teste": null,
+   "youtube": {
+    "views": 1115,
+    "coment": 2,
+    "curtidas": 18,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1446,
+    "coment": 0,
+    "curtidas": 32,
+    "tempo_s": 26.5
+   },
+   "tiktok": {
+    "views": 371,
+    "coment": 0,
+    "curtidas": 13,
+    "tempo_s": 10.2
+   }
+  },
+  {
+   "id": "filmes-2026-12-27-tarde",
+   "canal": "filmes",
+   "data": "2026-12-27",
+   "rodada": "tarde",
+   "titulo": "Guerreiras do K-Pop: o final #kpop",
+   "obra": null,
+   "formato": null,
+   "look": "neon",
+   "duracao_s": null,
+   "teste": null,
+   "youtube": {
+    "views": 3493,
+    "coment": 2,
+    "curtidas": 51,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 149,
+    "coment": 0,
+    "curtidas": 5,
+    "tempo_s": 13.4
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "filmes-2026-12-28",
+   "canal": "filmes",
+   "data": "2026-12-28",
+   "rodada": "manha",
+   "titulo": "Harry Potter: o vilão era ele #harrypotter",
+   "obra": null,
+   "formato": null,
+   "look": "frio",
+   "duracao_s": 62.6,
+   "teste": null,
+   "instagram": {
+    "views": 1125,
+    "coment": 1,
+    "curtidas": 56,
+    "tempo_s": 18.6
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-28",
+   "canal": "curiosidades",
+   "data": "2026-12-28",
+   "rodada": "manha",
+   "titulo": "E se o café acabasse? #cafe",
+   "obra": null,
+   "formato": null,
+   "look": "pastel",
+   "duracao_s": 61.8,
+   "teste": null,
+   "instagram": {
+    "views": 223,
+    "coment": 1,
+    "curtidas": 4,
+    "tempo_s": 16.7
+   },
+   "tiktok": {
+    "views": 340,
+    "coment": 1,
+    "curtidas": 13,
+    "tempo_s": 8.7
+   }
+  },
+  {
+   "id": "anime-2026-12-28",
+   "canal": "anime",
+   "data": "2026-12-28",
+   "rodada": "manha",
+   "titulo": "Tensei Slime: o homem virou gosma #anime",
+   "obra": null,
+   "formato": null,
+   "look": "vivo",
+   "duracao_s": 65.8,
+   "teste": null,
+   "instagram": {
+    "views": 487,
+    "coment": 2,
+    "curtidas": 30,
+    "tempo_s": 15.7
+   },
+   "tiktok": {
+    "views": 50,
+    "coment": 1,
+    "curtidas": 4,
+    "tempo_s": 10.9
+   }
+  },
+  {
+   "id": "anime-2026-12-28-tarde",
+   "canal": "anime",
+   "data": "2026-12-28",
+   "rodada": "tarde",
+   "titulo": "Chainsaw Man: a garota era uma bomba #anime",
+   "obra": null,
+   "formato": null,
+   "look": "neon",
+   "duracao_s": 63.8,
+   "teste": null,
+   "youtube": {
+    "views": 1405,
+    "coment": 0,
+    "curtidas": 24,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 155,
+    "coment": 0,
+    "curtidas": 7,
+    "tempo_s": 20.1
+   },
+   "tiktok": {
+    "views": 82,
+    "coment": 0,
+    "curtidas": 6,
+    "tempo_s": 10.9
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-28-tarde",
+   "canal": "curiosidades",
+   "data": "2026-12-28",
+   "rodada": "tarde",
+   "titulo": "E se a internet caísse no Brasil? #internet",
+   "obra": null,
+   "formato": null,
+   "look": "vivo",
+   "duracao_s": 64.1,
+   "teste": null,
+   "youtube": {
+    "views": 1202,
+    "coment": 0,
+    "curtidas": 37,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 166,
+    "coment": 0,
+    "curtidas": 4,
+    "tempo_s": 21.7
+   },
+   "tiktok": {
+    "views": 352,
+    "coment": 1,
+    "curtidas": 8,
+    "tempo_s": 16.5
+   }
+  },
+  {
+   "id": "filmes-2026-12-28-tarde",
+   "canal": "filmes",
+   "data": "2026-12-28",
+   "rodada": "tarde",
+   "titulo": "A Empregada: o segredo do sótão #aempregada",
+   "obra": null,
+   "formato": null,
+   "look": "vintage",
+   "duracao_s": 62.7,
+   "teste": null,
+   "youtube": {
+    "views": 1096,
+    "coment": 1,
+    "curtidas": 28,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 132,
+    "coment": 0,
+    "curtidas": 6,
+    "tempo_s": 20.5
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "filmes-2026-12-29",
+   "canal": "filmes",
+   "data": "2026-12-29",
+   "rodada": "manha",
+   "titulo": "Fuga de Alcatraz: eles sumiram #clinteastwood",
+   "obra": null,
+   "formato": null,
+   "look": "frio",
+   "duracao_s": 63.7,
+   "teste": null,
+   "youtube": {
+    "views": 1182,
+    "coment": 0,
+    "curtidas": 33,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 227,
+    "coment": 0,
+    "curtidas": 4,
+    "tempo_s": 16.4
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-29",
+   "canal": "curiosidades",
+   "data": "2026-12-29",
+   "rodada": "manha",
+   "titulo": "E se um meteoro caísse em SP? #meteoro",
+   "obra": null,
+   "formato": null,
+   "look": "quente",
+   "duracao_s": 62.9,
+   "teste": null,
+   "youtube": {
+    "views": 1333,
+    "coment": 0,
+    "curtidas": 25,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 120,
+    "coment": 0,
+    "curtidas": 2,
+    "tempo_s": 15.9
+   },
+   "tiktok": {
+    "views": 361,
+    "coment": 0,
+    "curtidas": 12,
+    "tempo_s": 12.9
+   }
+  },
+  {
+   "id": "anime-2026-12-29",
+   "canal": "anime",
+   "data": "2026-12-29",
+   "rodada": "manha",
+   "titulo": "Dr. Stone: o mundo virou pedra #anime",
+   "obra": null,
+   "formato": null,
+   "look": "pastel",
+   "duracao_s": 64.2,
+   "teste": null,
+   "youtube": {
+    "views": 1355,
+    "coment": 3,
+    "curtidas": 26,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 167,
+    "coment": 1,
+    "curtidas": 10,
+    "tempo_s": 19.5
+   },
+   "tiktok": {
+    "views": 62,
+    "coment": 2,
+    "curtidas": 7,
+    "tempo_s": 12.6
+   }
+  },
+  {
+   "id": "anime-2026-12-29-tarde",
+   "canal": "anime",
+   "data": "2026-12-29",
+   "rodada": "tarde",
+   "titulo": "One Piece: a fruta era de um deus #anime",
+   "obra": null,
+   "formato": null,
+   "look": "quente",
+   "duracao_s": 62.6,
+   "teste": null,
+   "youtube": {
+    "views": 1437,
+    "coment": 0,
+    "curtidas": 31,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 155,
+    "coment": 2,
+    "curtidas": 4,
+    "tempo_s": 22.3
+   },
+   "tiktok": {
+    "views": 52,
+    "coment": 0,
+    "curtidas": 3,
+    "tempo_s": 13.9
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-29-tarde",
+   "canal": "curiosidades",
+   "data": "2026-12-29",
+   "rodada": "tarde",
+   "titulo": "E se um tsunami atingisse o Recife? #tsunami",
+   "obra": null,
+   "formato": null,
+   "look": "frio",
+   "duracao_s": 70.3,
+   "teste": null,
+   "youtube": {
+    "views": 1111,
+    "coment": 0,
+    "curtidas": 14,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1300,
+    "coment": 0,
+    "curtidas": 40,
+    "tempo_s": 32.9
+   },
+   "tiktok": {
+    "views": 451,
+    "coment": 0,
+    "curtidas": 40,
+    "tempo_s": 14.1
+   }
+  },
+  {
+   "id": "filmes-2026-12-29-tarde",
+   "canal": "filmes",
+   "data": "2026-12-29",
+   "rodada": "tarde",
+   "titulo": "Superman: a mensagem secreta #superman",
+   "obra": null,
+   "formato": null,
+   "look": "vivo",
+   "duracao_s": 63.0,
+   "teste": null,
+   "youtube": {
+    "views": 1705,
+    "coment": 2,
+    "curtidas": 44,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1332,
+    "coment": 0,
+    "curtidas": 50,
+    "tempo_s": 25.1
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "filmes-2026-12-30",
+   "canal": "filmes",
+   "data": "2026-12-30",
+   "rodada": "manha",
+   "titulo": "Ele não pode tocar na filha #filmes",
+   "obra": "007 - Sem Tempo para Morrer (No Time to Die, 2021, Cary Joji Fukunaga, Daniel Craig)",
+   "formato": "descubra",
+   "look": "quente",
+   "duracao_s": 63.8,
+   "teste": null,
+   "youtube": {
+    "views": 1307,
+    "coment": 1,
+    "curtidas": 24,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 148,
+    "coment": 0,
+    "curtidas": 2,
+    "tempo_s": 13.8
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-30",
+   "canal": "curiosidades",
+   "data": "2026-12-30",
+   "rodada": "manha",
+   "titulo": "E se o ano tivesse 13 meses? #curiosidades",
+   "obra": null,
+   "formato": null,
+   "look": "pastel",
+   "duracao_s": 64.6,
+   "teste": null,
+   "youtube": {
+    "views": 3048,
+    "coment": 0,
+    "curtidas": 67,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 277,
+    "coment": 1,
+    "curtidas": 13,
+    "tempo_s": 25.7
+   },
+   "tiktok": {
+    "views": 313,
+    "coment": 1,
+    "curtidas": 10,
+    "tempo_s": 23.0
+   }
+  },
+  {
+   "id": "anime-2026-12-30",
+   "canal": "anime",
+   "data": "2026-12-30",
+   "rodada": "manha",
+   "titulo": "Os pais dela viraram porcos #anime",
+   "obra": "A Viagem de Chihiro (Sen to Chihiro no Kamikakushi, 2001, Studio Ghibli, Hayao Miyazaki)",
+   "formato": "descubra",
+   "look": "vivo",
+   "duracao_s": 61.6,
+   "teste": null,
+   "youtube": {
+    "views": 1287,
+    "coment": 3,
+    "curtidas": 20,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 125,
+    "coment": 1,
+    "curtidas": 2,
+    "tempo_s": 14.8
+   },
+   "tiktok": {
+    "views": 104,
+    "coment": 0,
+    "curtidas": 2,
+    "tempo_s": 11.0
+   }
+  },
+  {
+   "id": "anime-2026-12-30-tarde",
+   "canal": "anime",
+   "data": "2026-12-30",
+   "rodada": "tarde",
+   "titulo": "Nesse prédio, só 1 de 300 sobrevive #anime",
+   "obra": "Blue Lock (Muneyuki Kaneshiro e Yusuke Nomura; anime 2022–2024, 8bit)",
+   "formato": "descubra",
+   "look": "neon",
+   "duracao_s": 65.6,
+   "teste": null,
+   "youtube": {
+    "views": 1113,
+    "coment": 3,
+    "curtidas": 14,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 169,
+    "coment": 1,
+    "curtidas": 6,
+    "tempo_s": 15.0
+   },
+   "tiktok": {
+    "views": 125,
+    "coment": 1,
+    "curtidas": 9,
+    "tempo_s": 14.6
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-30-tarde",
+   "canal": "curiosidades",
+   "data": "2026-12-30",
+   "rodada": "tarde",
+   "titulo": "E se você ganhasse 1 bilhão? #megadavirada",
+   "obra": null,
+   "formato": null,
+   "look": "quente",
+   "duracao_s": 62.3,
+   "teste": null,
+   "youtube": {
+    "views": 1029,
+    "coment": 0,
+    "curtidas": 25,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 88,
+    "coment": 0,
+    "curtidas": 2,
+    "tempo_s": 18.2
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "filmes-2026-12-30-tarde",
+   "canal": "filmes",
+   "data": "2026-12-30",
+   "rodada": "tarde",
+   "titulo": "A alegria foi expulsa da cabeça #filmes",
+   "obra": "Divertida Mente 2 (Inside Out 2, 2024, Pixar, Kelsey Mann)",
+   "formato": "descubra",
+   "look": "pastel",
+   "duracao_s": 65.1,
+   "teste": null,
+   "youtube": {
+    "views": 1338,
+    "coment": 2,
+    "curtidas": 20,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 145,
+    "coment": 0,
+    "curtidas": 1,
+    "tempo_s": 13.4
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "filmes-2026-12-31",
+   "canal": "filmes",
+   "data": "2026-12-31",
+   "rodada": "manha",
+   "titulo": "Ela vira monstro toda noite #filmes",
+   "obra": "Shrek (2001, DreamWorks, Andrew Adamson e Vicky Jenson) — relançado nos cinemas pelos 25 anos",
+   "formato": "descubra",
+   "look": "vivo",
+   "duracao_s": 61.97,
+   "teste": null,
+   "youtube": {
+    "views": 1175,
+    "coment": 4,
+    "curtidas": 18,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 161,
+    "coment": 0,
+    "curtidas": 3,
+    "tempo_s": 11.4
+   },
+   "tiktok": {
+    "views": 0,
+    "coment": 0,
+    "curtidas": 0,
+    "tempo_s": null
+   }
+  },
+  {
+   "id": "curiosidades-2026-12-31",
+   "canal": "curiosidades",
+   "data": "2026-12-31",
+   "rodada": "manha",
+   "titulo": "E se um terremoto atingisse SP? #terremoto",
+   "obra": null,
+   "formato": "E se",
+   "look": "frio",
+   "duracao_s": 65.27,
+   "teste": null,
+   "youtube": {
+    "views": 1069,
+    "coment": 0,
+    "curtidas": 16,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 197,
+    "coment": 0,
+    "curtidas": 2,
+    "tempo_s": 19.1
+   },
+   "tiktok": {
+    "views": 226,
+    "coment": 0,
+    "curtidas": 9,
+    "tempo_s": 11.8
+   }
+  },
+  {
+   "id": "anime-2026-12-31",
+   "canal": "anime",
+   "data": "2026-12-31",
+   "rodada": "manha",
+   "titulo": "Só ele nasceu sem poder #anime",
+   "obra": "My Hero Academia (Boku no Hero Academia, Kohei Horikoshi; anime 2016–2025, Bones)",
+   "formato": "descubra",
+   "look": "quente",
+   "duracao_s": 63.67,
+   "teste": null,
+   "youtube": {
+    "views": 1093,
+    "coment": 2,
+    "curtidas": 24,
+    "tempo_s": null
+   },
+   "instagram": {
+    "views": 1316,
+    "coment": 10,
+    "curtidas": 56,
+    "tempo_s": 21.5
+   },
+   "tiktok": {
+    "views": 119,
+    "coment": 1,
+    "curtidas": 10,
+    "tempo_s": 13.6
+   }
+  }
+ ]
+}

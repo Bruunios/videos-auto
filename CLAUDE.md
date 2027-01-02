@@ -28,6 +28,28 @@ Google), gancho com frase grande no quadro 0, ~40–47 cenas curtas, close alter
 labels em toda cena, personagens originais, 62–71 s, título curto (filme/anime: SEM o nome, ver DESCUBRA QUAL É; ImaginaSó: "E se..."), capa com
 3 linhas + badge (SPOILER / E SE?), post às 09:00 nas 3 plataformas. Não mude o formato sem o Bruno pedir.
 
+**MELHORIA CONTÍNUA (pedido do Bruno em 01/01/2027) — OBRIGATÓRIO nas 2 rodadas: cada vídeo tenta ser melhor que o anterior do canal.**
+O que dá certo continua, o que dá errado para. Arquivos: `diario_animacao/aprendizados.md` (decisões) e `diario_animacao/numeros.json` (dados).
+Aqui você decide e aplica sozinho, sem esperar aprovação do Bruno, dentro dos limites abaixo.
+- **1) Medir (só a rodada da manhã, antes do tema):** `list_posts` (status sent, dueAt dos últimos 10 dias, first 100, includeMetrics,
+  `_save_result_to_file`), seguindo `after` até `hasNextPage` = false; depois `python3 $E/aprender.py <arquivos> --grava`. Ele só conta vídeo lido com ≥ 20 h no ar.
+- **2) Entender:** para cada vídeo com número novo, compare com a mediana do canal e escreva 1 linha do provável porquê, olhando tema,
+  1ª frase, abertura, estrutura e o teste dos 100 espectadores. Marque como hipótese o que não dá para provar.
+- **3) Atualizar `aprendizados.md`:** *Continuar* = pelo menos 3 vídeos com a característica acima da mediana do canal; *Parar* = pelo menos 3
+  abaixo. Um vídeo só não cria nem derruba regra. Item que deixou de funcionar em 3 vídeos novos sai da lista. Mantenha curto (até 5 itens
+  por canal), com número em cada item, e anote a mudança no histórico.
+- **4) Aplicar em todo vídeo novo (as 2 rodadas):** antes do tema, leia `aprendizados.md` e o último vídeo do canal com número. Siga o
+  *Continuar*, evite o *Parar* e escolha **UMA melhora concreta** sobre o ponto mais fraco do vídeo anterior. Grave no video.json:
+  `"melhoria": {"anterior": "<id e tempo>", "ponto_fraco": "...", "o_que_mudou": "..."}`.
+- **5) Testar:** no máximo 1 teste por canal de cada vez, mudando uma coisa só, por 3 a 5 vídeos. Grave `"teste": "<nome>"` no video.json e
+  atualize a tabela. No fim, decida: vira *Continuar*, vira *Parar* ou fica sem conclusão.
+- **Medida principal:** tempo médio assistido no Instagram, meta 22 s. Views no YouTube e no TikTok e comentários desempatam.
+- **Limites:** não abandone sozinho um formato que o Bruno pediu (DESCUBRA QUAL É, uma cena só, duração, voz, 2 vídeos por dia); se ele estiver
+  indo mal, mostre o número e pergunte. Não mude horário nem gasto de créditos. Nunca minta nem exagere para segurar gente.
+- **Conflitos:** estas listas valem acima das listas de temas de 24/12 e da `acao` do `formula.py` (o acerto antigo só se repete se não estiver em *Parar*).
+- **No aviso de cada rodada:** por canal, 1 linha com a melhora feita em relação ao vídeo anterior; de manhã, também o que entrou ou saiu das listas.
+  Aos domingos de manhã, o placar: últimos 10 vídeos contra os 10 anteriores (sai do `aprender.py`), dizendo claramente se melhorou ou piorou.
+
 **TESTE DOS 100 ESPECTADORES (pedido do Bruno em 01/01/2027) — OBRIGATÓRIO em todo vídeo, nas 2 rodadas, ANTES de postar.**
 Skill em `skills_animacao/cem-espectadores/` (leia o SKILL.md; `C=skills_animacao/cem-espectadores/scripts/cem.py`). São dois momentos:
 - **A) Roteiro, antes de gerar a voz** (entre os passos 2 e 3): `python3 $C roteiro roteiro.txt /tmp/cem_<canal>_rot`, dê as notas,
@@ -44,7 +66,7 @@ Skill em `skills_animacao/cem-espectadores/` (leia o SKILL.md; `C=skills_animaca
   diario_animacao/previsoes.json`. Anote no video.json, em `cem_espectadores`: previsto antes e depois do conserto, veredito e o que mudou.
 - **Conferir (só na rodada da manhã, no passo Medir):** para cada id de `previsoes.json` sem `real_s` e com ≥ 24 h no ar, pegue no
   Buffer o tempo médio assistido do Instagram e rode `python3 $C conferir --livro diario_animacao/previsoes.json --real <id>=<segundos>`.
-  Com 10+ vídeos conferidos, diga ao Bruno no aviso se a simulação está acertando. Dê as notas dos vídeos novos ANTES de olhar esses números.
+  Com 10+ vídeos conferidos, diga ao Bruno no aviso se a simulação está acertando.
 - No aviso ao Bruno, 1 linha por canal: tempo previsto antes → depois e o que foi consertado. É simulação, não prometa views.
 
 **DESCUBRA QUAL É (pedido do Bruno em 30/12) — OBRIGATÓRIO em todo vídeo do Filme em Minutos e do Studio Anime Flash (não vale
@@ -238,9 +260,7 @@ teste arrasta no 1º segundo (nossos Reels de ~130–160 views são isso).
   com 8.000 horas em 365 dias OU 20 milhões de views de Shorts em 90 dias; canal já monetizado precisa de 10 milhões de
   views de Shorts em 90 dias para receber a parte de anúncios dos Shorts; aceitar os termos novos no YouTube Studio até
   31/01/2027 (Canaltech). **Decisão do Bruno (24/12): SÓ Shorts** — não fazer nem sugerir vídeo longo.
-- **Análise diária**: o scheduled task "Análise diária dos vídeos" (~22:07) analisa os números e manda recomendações ao
-  Bruno até as 23:00, gravando `diario_animacao/AAAA-MM-DD/analise.md`. Recomendação só vira regra aqui quando o Bruno
-  aprovar; as rodadas podem ler a última análise para contexto.
+- **Análise diária das 22:07**: encerrada pelo Bruno em 01/01/2027. Quem analisa agora é a rodada da manhã (ver MELHORIA CONTÍNUA).
 
 **Preparação:** `pip install --break-system-packages -q librosa scipy`; `export E=/home/claude/videos-auto/engine`.
 

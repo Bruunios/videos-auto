@@ -1,19 +1,19 @@
 {
  "anime-2027-01-01-tarde": {
   "titulo": "Nessa escola, o menor quer voar",
-  "previsto_s": 16.8,
-  "veredito": "deve travar",
+  "previsto_s": 18.4,
+  "veredito": "pode ir para qualquer lado",
   "real_s": null
  },
  "filmes-2027-01-01-tarde": {
   "titulo": "Nessa ilha, ela adotou um alien",
-  "previsto_s": 18.8,
+  "previsto_s": 20.5,
   "veredito": "pode ir para qualquer lado",
   "real_s": null
  },
  "curiosidades-2027-01-01-tarde": {
   "titulo": "E se gafanhotos cobrissem o céu?",
-  "previsto_s": 16.0,
+  "previsto_s": 17.7,
   "veredito": "deve travar",
   "real_s": null
  }
