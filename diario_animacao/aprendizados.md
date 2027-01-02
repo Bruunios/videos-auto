@@ -47,9 +47,11 @@ Em 01/01/2027 ele decidiu **manter** o formato por enquanto (acha que a queda é
 |---|---|---|---|---|
 | Filmes e Anime | Uma cena só, com a pergunta no início | 02/01/2027 | 0 | |
 | Os três | Ritmo leve: cenas de 3 a 8 s, sem carimbo nem cartão | 02/01/2027 | 0 | |
-| ImaginaSó | Abertura longa e calma, com "você" | 02/01/2027 | 0 | |
+| ImaginaSó (tarde) | História inventada, em primeira pessoa, com o Nico | 02/01/2027 | 0 | |
+| ImaginaSó (manhã) | Abertura longa e calma, com "você" | 02/01/2027 | 0 | |
 
 ## Histórico de decisões
 - 01/01/2027: primeira versão, com 75 vídeos lidos direto do Buffer.
 - 01/01/2027: Bruno manteve o formato que esconde o nome; rever com 10 vídeos por canal depois do Ano Novo.
 - 01/01/2027: Bruno pediu ritmo leve nos três canais (referência: Tramas que Grudam). Como muda junto com os outros testes de 02/01, compare primeiro o conjunto com os vídeos antigos; não dê o crédito a uma mudança só.
+- 01/01/2027: Bruno pediu histórias inventadas no ImaginaSó, além dos E se com base real. Manhã = real, tarde = história.

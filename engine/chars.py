@@ -1393,6 +1393,11 @@ CHARS.update({
                  armband=False, helmet=False, cap="headband", cap_c="#f2c94c", age="adult", build="wide", label="Caio (black e faixa)"),
     "joana": dict(skin="#efc6a2", hair="#5a3a2a", hair_style="pony", shirt="#5ad07a", shirt2="#46b064", pants="#2a3a5a", shoes="#e8e4dc",
                   armband=False, helmet=False, cap="bone", cap_c="#2a2a3a", age="adult", label="Joana (boné e rabo)"),
+    # ImaginaSó, histórias inventadas (01/01/2027): narrador fixo e a avó dele
+    "nico": dict(skin="#d9a27c", hair="#8a3a22", hair_style="curly", shirt="#3f8f6a", shirt2="#2f7354", pants="#5a4632", shoes="#f4ecd8",
+                 armband=False, helmet=False, cap=None, age="adult", build="slim", glasses=True, freckles=True, scarf="#f2c33a", label="Nico (cacheado, óculos, lenço amarelo)"),
+    "vo_nena": dict(skin="#d9a27c", hair="#e6e2ea", hair_style="bun", shirt="#8a5ac0", shirt2="#6e44a0", pants="#4a3a5a", shoes="#c8503e",
+                    armband=False, helmet=False, cap=None, age="old", glasses=True, earrings=True, label="Vó Nena (coque branco, blusa roxa)"),
     "ravi": dict(skin="#c8906a", hair="#141014", hair_style="side", shirt="#e8e4dc", shirt2="#b8323a", pants="#1e2a3a", shoes="#141418",
                  armband=False, helmet=False, cap=None, age="adult", beard=True, tie=True, label="Ravi (barba e gravata)"),
     "malu": dict(skin="#f2d0b4", hair="#e8a83a", hair_style="pigtails", shirt="#6ad0ff", shirt2="#4ab0e0", pants="#e5566b", shoes="#f0f0f0",

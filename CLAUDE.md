@@ -60,6 +60,14 @@ a ficar: a curiosidade da história e a atuação dos personagens é que seguram
 - **Trava**: `python3 pipeline.py checa out/render.mp4 2.5`. Trecho acusado → dê uma ação ou mova a câmera devagar; não ponha carimbo nem corte.
 - No video.json, grave `"ritmo": "leve"`, para comparar com os vídeos antigos.
 
+**IMAGINASÓ — HISTÓRIAS INVENTADAS (pedido do Bruno em 01/01/2027: "a gente pode criar história também").** O canal estava só com fato real, ciência e
+desastre. Agora são 2 linhas, e as duas começam com "E se...?":
+- **Rodada da MANHÃ: E se com base real** (como antes, mas preferindo o que está em *Continuar* no `aprendizados.md`).
+- **Rodada da TARDE: história inventada nossa**, contada em primeira pessoa pelo Nico. Siga `canais/curiosidades/historias.md` (regras, personagens, banco de
+  ideias e roteiro pronto). Aqui NÃO precisa de tema em alta nem de 2 fontes; precisa ser original, clara e dar vontade de saber o final.
+- No video.json: `"linha": "historia"` ou `"linha": "real"`, e `"parte"` quando tiver continuação. Com 10 vídeos de história com número, compare as duas linhas
+  (tempo no Instagram, views, comentários), mostre ao Bruno e proponha a proporção.
+
 **MELHORIA CONTÍNUA (pedido do Bruno em 01/01/2027) — OBRIGATÓRIO nas 2 rodadas: cada vídeo tenta ser melhor que o anterior do canal.**
 O que dá certo continua, o que dá errado para. Arquivos: `diario_animacao/aprendizados.md` (decisões) e `diario_animacao/numeros.json` (dados).
 Aqui você decide e aplica sozinho, sem esperar aprovação do Bruno, dentro dos limites abaixo.
